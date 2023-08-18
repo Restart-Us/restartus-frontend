@@ -1,5 +1,11 @@
 {
     "Index": {
       "title": "Olá Mundo!"
+    },
+    "heroSection": {
+      "title": "Encontre empregos e ferramentas de IA para transformar o seu futuro profissional hoje!",
+      "description1": "Não importa a sua área ou formação.",
+      "description2": "Faça a sua inscrição gratuita abaixo!",
+      "description3": "Insira o seu e-mail"
     }
 }
