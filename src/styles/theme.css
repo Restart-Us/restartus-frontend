@@ -1,0 +1,21 @@
+:root {
+    /* Colors */
+    --color-primary: #F4B457;
+    --color-secondary: #000000;
+    --color-background: #000000;
+    --color-text: #AAADB3;
+    
+    /* Font Sizes */
+    --font-size-title: 24px;
+    --font-size-subtitle: 18px;
+    --font-size-body: 16px;
+    --font-size-h1: 36px;
+    --font-size-h2: 30px;
+    --font-size-h3: 24px;
+    --font-size-h4: 20px;
+    --font-size-h5: 18px;
+
+    /* Breakpoints */
+    --breakpoint-tablet: 768px;
+    --breakpoint-desktop: 1200px;
+  }
