@@ -7,5 +7,13 @@
       "description1": "RestartUs is now available in Portugal.",
       "description2": "Join our waitlist for English-speaking countries.",
       "description3": "Enter your email"
+    },
+    "jobSection": {
+      "offers": "Job Offers",
+      "employers": "Employers",
+      "remoteJobs": "Remote Jobs",
+      "inPersonJobs": "On-site Jobs",
+      "searchDescription": "Find the best job opportunities using our AI-powered search engine. It’s like Google but for jobs!",
+      "searchButton": "Search"
     }
 }

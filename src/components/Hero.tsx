@@ -11,8 +11,8 @@ const Hero = () => {
 
     return (
         <>
-            <section className="bg-[url(/assets/artHomeHero.webp)] w-full min-h-full h-auto md:h-[900px] bg-[center_center] bg-no-repeat bg-cover px-5 py-0;">
-                <div className="max-w-[1140px] my-0 mx-auto pt-[170px] pb-[100px] px-0 flex-col items-center md:items-start text-center flex flex-wrap md:flex-row flex-column sm:justify-between">
+            <section className="bg-[url(/assets/artHomeHero.webp)] relative w-full min-h-full h-auto md:h-[900px] bg-[center_center] bg-no-repeat bg-cover px-5 py-0 before-hero">
+                <div className="relative max-w-[1140px] my-0 mx-auto pt-[120px] md:pt-[170px] pb-[100px] px-0 flex-col items-center md:items-start text-center flex flex-wrap md:flex-row flex-column sm:justify-between">
                     <div className="sm:max-w-[565px] px-2.5 py-0 md:max-w-[50%]">
 
                         <h1 className={`${plus_jakarta_sans.className}  text-[26px] md:text-left md:text-[36px] lg:text-[52px] text-[#fff] leading-[1.1em] font-semibold`}> {t('title')}</h1>
@@ -27,8 +27,8 @@ const Hero = () => {
                         </form>
                     </div>
 
-                    <div className="w-6/12 flex justify-end md:max-w-[50%] bg-[url(/assets/artHeroPhoneLayer.svg)] bg-[center_center] bg-no-repeat bg-contain mt-[40px] md:mt-[0px]">
-                        <Image src={locale === 'en' ? '/assets/artHeroPhoneEn.webp' : '/assets/artHeroPhone.webp'} className="md:mr-[45px]" width="300" height="629" alt="" />
+                    <div className="md:w-6/12 w-full justify-center flex md:justify-end md:max-w-[50%] bg-[url(/assets/artHeroPhoneLayer.svg)] bg-[center_center] bg-no-repeat bg-contain mt-[40px] md:mt-[0px]">
+                        <Image src={locale === 'en' ? '/assets/artHeroPhoneEn.webp' : '/assets/artHeroPhone.webp'} className="md:mr-[45px] w-4/5 md:max-w-[300px]" width="300" height="629" alt="" />
                     </div>
                 </div>
             </section>
