@@ -15,5 +15,12 @@
       "inPersonJobs": "Empregos Presenciais",
       "searchDescription": "Pesquise empregos com a ajuda da nossa inteligência artificial. É como o Google só que para empregos.",
       "searchButton": "Pesquisar"
+    },
+    "TheFutureOfWorkSection": {
+      "title": "Currículo profissional europeu. Mais prático que nunca e orientado por um coach.",
+      "subtitle": "FUTURO DO TRABALHO",
+      "description1": "Os membros têm acesso a uma ferramenta prática que os vai guiar na construção do seu melhor CV, bem como adquirir nossos certificados de conhecimentos.",
+      "description2": "Faça seu currículo europeu com nossa assessoria e certificados. Tudo grátis.",
+      "button": "Fazer Agora"
     }
 }
