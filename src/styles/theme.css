@@ -4,6 +4,13 @@
     --color-secondary: #000000;
     --color-background: #000000;
     --color-text: #AAADB3;
+
+    --e-global-color-primary: #FFFFFF;
+    --e-global-color-secondary: #54595F;
+    --e-global-color-text: #7A7A7A;
+    --e-global-color-accent: #61CE70;
+    --e-global-color-1c1f77f: #F4B457;
+    --e-global-color-acb3f66: #AAADB3;
     
     /* Font Sizes */
     --font-size-title: 24px;
@@ -18,4 +25,23 @@
     /* Breakpoints */
     --breakpoint-tablet: 768px;
     --breakpoint-desktop: 1200px;
+  }
+
+  .before-hero::before {
+    content: '';
+    display: block;
+    position: absolute;
+    mix-blend-mode: initial;
+    opacity: 1;
+    background-color: transparent;
+    background-image: linear-gradient(180deg, #00000000 90%, #000000 100%);
+    transition: background var(--overlay-transition,.3s),border-radius var(--border-transition,.3s),opacity var(--overlay-transition,.3s);
+    border-top: 0px;
+    border-right: 0px;
+    border-bottom: 0px;
+    border-left: 0px;
+    top: 0px;
+    left: 0px;
+    width: max(100%);
+    height: max(100%);
   }
