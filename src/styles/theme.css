@@ -1,47 +1,102 @@
 :root {
-    /* Colors */
-    --color-primary: #F4B457;
-    --color-secondary: #000000;
-    --color-background: #000000;
-    --color-text: #AAADB3;
+  /* Colors */
+  --color-primary: #f4b457;
+  --color-secondary: #000000;
+  --color-background: #000000;
+  --color-text: #aaadb3;
 
-    --e-global-color-primary: #FFFFFF;
-    --e-global-color-secondary: #54595F;
-    --e-global-color-text: #7A7A7A;
-    --e-global-color-accent: #61CE70;
-    --e-global-color-1c1f77f: #F4B457;
-    --e-global-color-acb3f66: #AAADB3;
-    
-    /* Font Sizes */
-    --font-size-title: 24px;
-    --font-size-subtitle: 18px;
-    --font-size-body: 16px;
-    --font-size-h1: 36px;
-    --font-size-h2: 30px;
-    --font-size-h3: 24px;
-    --font-size-h4: 20px;
-    --font-size-h5: 18px;
+  --e-global-color-primary: #ffffff;
+  --e-global-color-secondary: #54595f;
+  --e-global-color-text: #7a7a7a;
+  --e-global-color-accent: #61ce70;
+  --e-global-color-1c1f77f: #f4b457;
+  --e-global-color-acb3f66: #aaadb3;
 
-    /* Breakpoints */
-    --breakpoint-tablet: 768px;
-    --breakpoint-desktop: 1200px;
+  /* Font Sizes */
+  --font-size-title: 24px;
+  --font-size-subtitle: 18px;
+  --font-size-body: 16px;
+  --font-size-h1: 36px;
+  --font-size-h2: 30px;
+  --font-size-h3: 24px;
+  --font-size-h4: 20px;
+  --font-size-h5: 18px;
+
+  /* Breakpoints */
+  --breakpoint-tablet: 768px;
+  --breakpoint-desktop: 1200px;
+}
+
+.before-hero::before {
+  content: "";
+  display: block;
+  position: absolute;
+  mix-blend-mode: initial;
+  opacity: 1;
+  background-color: transparent;
+  background-image: linear-gradient(180deg, #00000000 90%, #000000 100%);
+  transition: background var(--overlay-transition, 0.3s),
+    border-radius var(--border-transition, 0.3s),
+    opacity var(--overlay-transition, 0.3s);
+  border-top: 0px;
+  border-right: 0px;
+  border-bottom: 0px;
+  border-left: 0px;
+  top: 0px;
+  left: 0px;
+  width: max(100%);
+  height: max(100%);
+}
+
+.light-the-future-of-work {
+  --e-transform-translateX: 0px;
+  --e-transform-scale: 1.59;
+  height: 100%;
+  transform: perspective(var(--e-transform-perspective, 0)) rotate(var(--e-transform-rotateZ, 0)) rotateX(var(--e-transform-rotateX, 0)) rotateY(var(--e-transform-rotateY, 0)) translate(var(--e-transform-translate, 0)) translateX(var(--e-transform-translateX, 0)) translateY(var(--e-transform-translateY, 0)) scaleX(calc(var(--e-transform-flipX, 1) * var(--e-transform-scaleX, var(--e-transform-scale, 1)))) scaleY(calc(var(--e-transform-flipY, 1) * var(--e-transform-scaleY, var(--e-transform-scale, 1)))) skewX(var(--e-transform-skewX, 0)) skewY(var(--e-transform-skewY, 0));
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s,
+    transform var(--e-transform-transition-duration, 0.4s);
+}
+
+.animated {
+  animation-duration: 1.25s;
+}
+
+.slideInRight {
+  visibility: hidden;
+}
+
+.slideInRight.active {
+  animation-name: slideInRight;
+  visibility: visible;
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translate3d(100%, 0, 0);
+    visibility: visible;
   }
 
-  .before-hero::before {
-    content: '';
-    display: block;
-    position: absolute;
-    mix-blend-mode: initial;
-    opacity: 1;
-    background-color: transparent;
-    background-image: linear-gradient(180deg, #00000000 90%, #000000 100%);
-    transition: background var(--overlay-transition,.3s),border-radius var(--border-transition,.3s),opacity var(--overlay-transition,.3s);
-    border-top: 0px;
-    border-right: 0px;
-    border-bottom: 0px;
-    border-left: 0px;
-    top: 0px;
-    left: 0px;
-    width: max(100%);
-    height: max(100%);
+  to {
+    transform: translate3d(0, 0, 0);
   }
+}
+
+@keyframes slideInUp {
+  from {
+    transform: translate3d(0, 100%, 0);
+    visibility: visible;
+  }
+
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.slideInUp {
+  visibility: hidden;
+}
+
+.slideInUp.active {
+  animation-name: slideInUp;
+  visibility: visible;
+}
