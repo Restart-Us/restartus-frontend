@@ -15,5 +15,12 @@
       "inPersonJobs": "On-site Jobs",
       "searchDescription": "Find the best job opportunities using our AI-powered search engine. It’s like Google but for jobs!",
       "searchButton": "Search"
+    },
+    "TheFutureOfWorkSection": {
+      "title": "Your coach-guided <br/> CV builder.",
+      "subtitle": "THE FUTURE OF WORK",
+      "description1": "Members have access to a handy tool that will assist them in crafting their most impressive CVs. They can also obtain certificates from RestartUs, our expert-developed program, and seamlessly add them to their resumes. The tool is freely downloadable and can be used outside the portal without any limitations.",
+      "description2": "Faça seu currículo europeu com nossa assessoria e certificados. Tudo grátis.",
+      "button": "Fazer Agora"
     }
 }
