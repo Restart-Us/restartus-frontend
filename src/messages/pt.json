@@ -7,5 +7,13 @@
       "description1": "Não importa a sua área ou formação.",
       "description2": "Faça a sua inscrição gratuita abaixo!",
       "description3": "Insira o seu e-mail"
+    },
+    "jobSection": {
+      "offers": "Ofertas de Emprego",
+      "employers": "Empregadores",
+      "remoteJobs": "Empregos Remotos",
+      "inPersonJobs": "Empregos Presenciais",
+      "searchDescription": "Pesquise empregos com a ajuda da nossa inteligência artificial. É como o Google só que para empregos.",
+      "searchButton": "Pesquisar"
     }
 }
