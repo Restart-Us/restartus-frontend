@@ -3,6 +3,7 @@
 import Hero from "@/components/Hero";
 import Job from "@/components/Job";
 import Switch from "@/components/Switch";
+import TheFutureOfWork from "@/components/TheFutureOfWork";
 import { useTranslations } from "next-intl";
 
 export default function Index() {
@@ -11,6 +12,7 @@ export default function Index() {
     <>
       <Hero />
       <Job />
+      <TheFutureOfWork />
       <Switch />
 
 
