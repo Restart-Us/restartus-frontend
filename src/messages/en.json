@@ -22,5 +22,16 @@
       "description1": "Members have access to a handy tool that will assist them in crafting their most impressive CVs. They can also obtain certificates from RestartUs, our expert-developed program, and seamlessly add them to their resumes. The tool is freely downloadable and can be used outside the portal without any limitations.",
       "description2": "Faça seu currículo europeu com nossa assessoria e certificados. Tudo grátis.",
       "button": "Fazer Agora"
+    },
+    "WelcomeToSeasonOne": {
+      "title": "Your skill-based reward system. The portal that will revolutionise your life.",
+      "subtitle": "WELCOME TO SEASON 1",
+      "description1": "At RestartUs, our members can earn our digital token coins (RTC) by using bespoke tools and videos to maximise their potential, while partnering businesses can increase sales. In Season 1, we provide many options for members to reach goals and increase their purchasing power.",
+      "description2": "SUPPORTED BLOCKCHAINS",
+      "description3": "Coins issued",
+      "description4": "Last hours",
+      "description5": "Real-Time Quote",
+      "description6": "RTC price",
+      "button": "Watch it in action"
     }
 }
