@@ -1,5 +1,6 @@
 "use client";
 
+import EconomyShop from "@/components/EconomyShop";
 import Hero from "@/components/Hero";
 import Job from "@/components/Job";
 import Switch from "@/components/Switch";
@@ -15,6 +16,7 @@ export default function Index() {
       <Job />
       <TheFutureOfWork />
       <WelcomeToSeasonOne />
+      <EconomyShop />
       <Switch />
 
 
