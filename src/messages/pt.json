@@ -2,6 +2,10 @@
     "Index": {
       "title": "Olá Mundo!"
     },
+    "header": {
+      "button1": "Inscreva-se",
+      "button2": "Sou membro"
+    },
     "heroSection": {
       "title": "Encontre empregos e ferramentas de IA para transformar o seu futuro profissional hoje!",
       "description1": "Não importa a sua área ou formação.",
