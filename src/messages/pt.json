@@ -33,5 +33,11 @@
       "description5": "Cotação",
       "description6": "Valor de RTC",
       "button": "Quero ver"
+    },
+    "EconomyShopSection": {
+      "title": "O Marketplace da nossa comunidade: a revolução do poder de compra.",
+      "subtitle": "ECONOMY SHOP",
+      "description1": "Aqui membros usam suas RTC para fazerem compras em negócios parceiros. A RestartUs constrói um sistema mais justo, onde a economia local circula e os seus trabalhadores se beneficiam, aumentando o seu poder de compra constantemente.",
+      "button": "Saiba mais"
     }
 }
