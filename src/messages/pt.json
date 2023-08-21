@@ -33,5 +33,11 @@
       "description5": "Cotação",
       "description6": "Valor de RTC",
       "button": "Quero ver"
+    },
+    "SocialImpactSection": {
+      "title": "Histórias de sucesso.",
+      "subtitle": "IMPACTO SOCIAL",
+      "description1": "A RestartUs tem um impacto colossal na vida dos seus membros e é isso que nos move. Damos as ferramentas de A a Z que o ajudam a atingir as suas metas. Do seu jeito."
     }
+    
 }
