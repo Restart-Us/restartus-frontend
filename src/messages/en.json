@@ -2,6 +2,10 @@
     "Index": {
       "title": "Hello world!"
     },
+    "header": {
+      "button1": "Find a job",
+      "button2": "Join Waitlist"
+    },
     "heroSection": {
       "title": "Unlimited access to job opportunities and AI powered tools to transform your future today!",
       "description1": "RestartUs is now available in Portugal.",
