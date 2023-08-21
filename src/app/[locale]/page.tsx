@@ -1,6 +1,7 @@
 "use client";
 
 import EconomyShop from "@/components/EconomyShop";
+import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Job from "@/components/Job";
 import SocialImpact from "@/components/SocialImpact";
@@ -13,6 +14,7 @@ export default function Index() {
   const t = useTranslations("Index");
   return (
     <>
+      <Header />
       <Hero />
       <Job />
       <TheFutureOfWork />
