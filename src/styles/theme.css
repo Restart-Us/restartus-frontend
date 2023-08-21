@@ -100,3 +100,239 @@
   animation-name: slideInUp;
   visibility: visible;
 }
+
+/* Welcome To Season 1 */
+
+.gamipress-user-points-amount {
+  font-size: 24px !important;
+}
+
+.gamipress-user-points[class*="gamipress-columns"]>.gamipress-points {
+  overflow: inherit !important;
+}
+
+.v88_128 {
+  width: 100%;
+  height: 300px;
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: relative;
+  top: 0px;
+  left: 10px;
+  transform: scale(1.2);
+  margin-bottom: 120px;
+
+
+}
+
+.v12_60 {
+  width: 197px;
+  height: 156px;
+  background: url("/assets/artWelcomeToSeasonOneCoin2.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 0px;
+  left: 159px;
+  overflow: hidden;
+}
+
+.v12_61 {
+  width: 166px;
+  height: 173px;
+  background: url("/assets/artWelcomeToSeasonOneCoin3.webp");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 175px;
+  left: 0px;
+  overflow: hidden;
+}
+
+.v2_24 {
+  width: 377px;
+  height: 137px;
+  background: rgba(28, 30, 31, 1);
+  opacity: 1;
+  position: absolute;
+  top: 95px;
+  left: 42px;
+  border-top-left-radius: 14px;
+  border-top-right-radius: 14px;
+  border-bottom-left-radius: 14px;
+  border-bottom-right-radius: 14px;
+  overflow: hidden;
+}
+
+/* Image */
+
+
+.v2_39 {
+  width: 100%;
+  color: rgba(144, 144, 144, 1);
+  position: absolute;
+  top: 140px;
+  left: 64px;
+  font-weight: 600;
+  font-size: 13px;
+  opacity: 1;
+  text-align: left;
+}
+
+.v2_31 {
+  width: 250px;
+  height: 101px;
+  background: rgba(28, 30, 31, 1);
+  opacity: 1;
+  position: absolute;
+  top: 67px;
+  left: 288px;
+  border-top-left-radius: 14px;
+  border-top-right-radius: 14px;
+  border-bottom-left-radius: 14px;
+  border-bottom-right-radius: 14px;
+  overflow: hidden;
+}
+
+.v3_47 {
+  width: auto;
+  color: rgba(255, 255, 255, 1);
+  position: absolute;
+  top: 81px;
+  left: 310px;
+
+  font-size: 17px;
+  opacity: 1;
+  text-align: left;
+}
+
+.v3_49 {
+  width: 100%;
+  color: rgba(144, 144, 144, 1);
+  position: absolute;
+  top: 103px;
+  left: 310px;
+  font-weight: 600;
+  font-size: 13px;
+  opacity: 1;
+  text-align: left;
+}
+
+#showtime {
+  font-size: 26px;
+}
+
+.v3_48 {
+
+  color: rgba(244, 180, 88, 1);
+  position: absolute;
+  top: 130px;
+  left: 310px;
+
+  opacity: 1;
+  font-size: 26px;
+  text-align: left;
+}
+
+.v181_246 {}
+
+.coin1 {
+  width: 304px;
+  height: 272px;
+  background: url("/assets/artWelcomeToSeasonOneCoin1.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 179px;
+  left: 155px;
+  overflow: hidden;
+}
+
+
+/* Mobiel */
+
+
+.contador img {
+  width: 70px;
+  position: absolute;
+  bottom: 8px;
+  right: -5px;
+  mix-blend-mode: lighten;
+}
+
+
+.v346_639 {}
+
+.v346_371 {}
+
+.v346_646 {}
+
+.v346_372 {
+  width: 137px;
+  color: rgba(255, 255, 255, 1);
+  position: absolute;
+  top: 61px;
+  left: 18px;
+  font-weight: Regular;
+  font-size: 12px;
+  opacity: 1;
+  text-align: left;
+}
+
+.v346_647 {
+  width: 137px;
+  color: rgba(255, 255, 255, 1);
+  position: absolute;
+  top: 181px;
+  left: 19px;
+  font-weight: Regular;
+  font-size: 12px;
+  opacity: 1;
+  text-align: left;
+}
+
+.v346_373 {
+  width: auto;
+  color: rgba(244, 180, 88, 1);
+  position: absolute;
+  top: 90px;
+  font-size: 26px;
+  left: 17px;
+
+  opacity: 1;
+  text-align: left;
+}
+
+.v346_648 {
+  width: 82px;
+  color: rgba(244, 180, 88, 1);
+  position: absolute;
+  top: 200px;
+  left: 13px;
+
+  font-size: 32px;
+  opacity: 1;
+  text-align: left;
+}
+
+.v346_376 {
+  width: 86px;
+  height: 77px;
+  background: url("https://restartus.org/wp-content/uploads/2022/08/moeda1.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 0px;
+  right: 5px;
+  overflow: hidden;
+}
