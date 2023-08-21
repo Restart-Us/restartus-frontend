@@ -33,5 +33,11 @@
       "description5": "Real-Time Quote",
       "description6": "RTC price",
       "button": "Watch it in action"
+    },
+    "EconomyShopSection": {
+      "title": "Our community marketplace: purchase power revolution.",
+      "subtitle": "ECONOMY SHOP",
+      "description1": "Members can use their RTC tokens to make purchases with our business partners. This is how RestartUs builds a fairer system where the local economy boosts the global market, and its workers benefit by constantly increasing their purchasing power and opportunities.",
+      "button": "Explore the marketplace"
     }
 }
