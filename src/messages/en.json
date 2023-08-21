@@ -33,5 +33,10 @@
       "description5": "Real-Time Quote",
       "description6": "RTC price",
       "button": "Watch it in action"
+    },
+    "SocialImpactSection": {
+      "title": "A community<br/>  of go-getters.",
+      "subtitle": "SOCIAL IMPACT",
+      "description1": "RestartUs has a colossal impact on the lives of its members and that’s what drives us. We provide them with the best tools from A to Z that help them achieve their goals. It’s always the right time for a restart."
     }
 }
