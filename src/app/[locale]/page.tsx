@@ -1,6 +1,7 @@
 "use client";
 
 import EconomyShop from "@/components/EconomyShop";
+import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Job from "@/components/Job";
@@ -22,6 +23,7 @@ export default function Index() {
       <SocialImpact />
       <EconomyShop />
       <Switch />
+      <Footer />
     </>
   );
 }
