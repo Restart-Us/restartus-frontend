@@ -1,5 +1,6 @@
 "use client";
 
+import EconomyShop from "@/components/EconomyShop";
 import Hero from "@/components/Hero";
 import Job from "@/components/Job";
 import SocialImpact from "@/components/SocialImpact";
@@ -17,9 +18,8 @@ export default function Index() {
       <TheFutureOfWork />
       <WelcomeToSeasonOne />
       <SocialImpact />
+      <EconomyShop />
       <Switch />
-
-
     </>
   );
 }
