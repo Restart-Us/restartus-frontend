@@ -22,7 +22,7 @@ const WelcomeToSeasonOne = () => {
 
     return (
         <>
-            <section className="bg-[#000000] relative w-full overflow-hidden min-h-full h-auto bg-[center_center] bg-no-repeat bg-cover px-5 py-0 tfw before:bg-transparent before:bg-[linear-gradient(180deg,#040404_0%,#F2295B00_12%)] before:content-[''] before:block before:absolute before:w-full before:h-full content-[''] before:opacity-100 before:bg-transparent before:w-[max(100%)] before:h-[max(100%)] before:border-0 before:left-0 before:top-0">
+            <section className="bg-[#000000] relative w-full overflow-hidden min-h-full h-auto bg-[center_center] bg-no-repeat bg-cover px-5 py-0 tfw before:bg-transparent before:block before:absolute before:w-full before:h-full content-[''] before:opacity-100 before:bg-transparent before:w-[max(100%)] before:h-[max(100%)] before:border-0 before:left-0 before:top-0">
                 <div ref={ref} className="md:relative flex-col-reverse  md:flex-column max-w-[1140px] overflow-initial justify-center basis-auto grow shrink self-auto flex-col md:flex-row  py-20  gap-5 w-full max-w-[Min(100%,1140px_)] h-full flex mx-auto my-0">
 
                     <div className={`flex justify-start flex-col flex-nowrap flex-col basis-auto grow-0 shrink flex-initial md:max-w-[560px] w-full p-[10px] flex justify-center z-[2] flex-col basis-auto grow-0 shrink gap-5 self-baseline`}>
