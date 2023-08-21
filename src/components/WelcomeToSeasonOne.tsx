@@ -51,16 +51,16 @@ const WelcomeToSeasonOne = () => {
                                         <Image src="/assets/artWelcomeToSeasonCounter.gif" width="70" height="40" alt="" />
                                     </div>
                                 </div>
-                                <span className={`${inter.className} w-[auto] text-[#fff] absolute text-[19px] opacity-100 text-left left-[18px] top-[35px]`}>{t('description5')}</span>
-                                <span className={`${inter.className} w-[218px] text-[#fff] absolute text-[19px] opacity-100 text-left left-[19px] top-[155px]`}>{t('description3')}</span>
-                                <span className={`${inter.className} w-[137px] text-[#fff] absolute font-[Regular] text-xs opacity-100 text-left left-[18px] top-[61px]`}>{t('description6')}</span>
-                                <span className={`${inter.className} w-[137px] text-[#fff] absolute font-[Regular] text-xs opacity-100 text-left left-[19px] top-[181px] `}>{t('description4')}</span>
-                                <span className={`${inter.className} w-auto text-[rgba(244,180,88,1)] absolute text-[26px] opacity-100 text-left left-[17px] top-[90px] `}>US$ 0.001122</span>
-                                <span className={`${inter.className} w-[82px] text-[rgba(244,180,88,1)] absolute text-[32px] opacity-100 text-left left-[13px] top-[200px] `}>
+                                <span className={`${inter.className} w-[auto] text-[#fff] absolute text-[19px] font-bold opacity-100 text-left left-[18px] top-[35px]`}>{t('description5')}</span>
+                                <span className={`${inter.className} w-[218px] text-[#fff] absolute text-[19px] font-bold opacity-100 text-left left-[19px] top-[155px]`}>{t('description3')}</span>
+                                <span className={`${inter.className} w-[137px] text-[#fff] absolute text-xs opacity-100 text-left left-[18px] top-[61px]`}>{t('description6')}</span>
+                                <span className={`${inter.className} w-[137px] text-[#fff] absolute  text-xs opacity-100 text-left left-[19px] top-[181px] `}>{t('description4')}</span>
+                                <span className={`${inter.className} w-auto text-[rgba(244,180,88,1)] absolute text-[26px] opacity-100 text-left left-[17px] top-[90px] font-bold`}>US$ 0.001122</span>
+                                <span className={`${inter.className} w-[82px] text-[rgba(244,180,88,1)] absolute text-[32px] opacity-100 text-left left-[22px] top-[200px] `}>
                                     <div className="">
                                         <div className="gamipress-points gamipress-user-points-rtc">
                                             <div className="gamipress-user-points-description">
-                                                <span className={`${plus_jakarta_sans.className}  text-[26px]`}>20086</span>
+                                                <span className={`${plus_jakarta_sans.className}  text-[26px] font-bold`}>20086</span>
                                             </div>
                                         </div>
                                     </div>
@@ -83,12 +83,12 @@ const WelcomeToSeasonOne = () => {
 
                                     </div>
                                     <div className={`${inter.className} w-[210px] h-[101px] bg-black opacity-[0.6200000047683716] absolute overflow-hidden blur-[20px] rounded-br-[22px] rounded-t-[22px] rounded-bl-[22px] left-[277px] top-[78px]`}></div>
-                                    <span className={`${inter.className} w-full text-[#fff] absolute text-[17px] opacity-100 text-left left-16 top-[118px] font-medium text-[19px]`}>{t('description3')}</span>
+                                    <span className={`${inter.className} w-full text-[#fff] absolute text-[17px] opacity-100 text-left left-16 top-[118px] font-bold text-[19px]`}>{t('description3')}</span>
                                     <span className={`${inter.className} w-full text-[rgba(144,144,144,1)] absolute font-semibold text-[13px] opacity-100 text-left left-16 top-[140px]`}>{t('description4')}</span>
                                     <div className={`${inter.className} v2_31`}><div className="contador">
                                         <Image src="/assets/artWelcomeToSeasonCounter.gif" className="w-[70px] absolute mix-blend-lighten -right-2.5 top-2" width="70" height="40" alt="" />
                                     </div></div>
-                                    <span className={`${inter.className}  v3_47`}>{t('description5')}</span>
+                                    <span className={`${inter.className}  font-bold v3_47`}>{t('description5')}</span>
                                     <span className={`${inter.className}  v3_49`}>{t('description6')}</span>
                                     <span className={`${inter.className}  v3_48`}>US$
                                         <span id="showtime">0.001121</span>
@@ -130,7 +130,7 @@ const WelcomeToSeasonOne = () => {
                         </li>
 
                         <li>
-                            <p className={`${plus_jakarta_sans.className} text-[#AAADB3] text-base md:text-xl font-[bold]`}>More coming</p>
+                            <p className={`${plus_jakarta_sans.className} text-[#AAADB3] text-base md:text-xl font-bold`}>More coming</p>
                         </li>
                     </ul>
 
