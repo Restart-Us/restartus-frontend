@@ -380,3 +380,14 @@
   align-items: center;
   display: flex;
 }
+
+@media (max-width: 440px) {
+  .heroMobileLayer::before {
+    background-image: url(/assets/artHeroPhoneLayer.svg);
+    background-position: unset;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position-x: 30%;
+  }
+
+}

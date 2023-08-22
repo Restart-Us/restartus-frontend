@@ -11,8 +11,8 @@ const Header = () => {
 
     return (
         <>
-            <header className="relative w-full mb-[-85px] z-[2] mt-2.5 px-5 py-0">
-                <div className="relative max-w-[1140px] mx-auto text-[#fff] flex relative justify-between min-h-[71px] items-center">
+            <header className="relative w-full mb-[-85px] z-[2] mt-0 px-2.5 md:mt-2.5 md:px-5 py-0">
+                <div className="relative max-w-[1140px] mx-auto text-[#fff] flex relative justify-between md:min-h-[71px] min-h-[53px] items-center">
 
                     <div>
                         <h1>
