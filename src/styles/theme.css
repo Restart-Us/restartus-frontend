@@ -1,0 +1,393 @@
+:root {
+  /* Colors */
+  --color-primary: #f4b457;
+  --color-secondary: #000000;
+  --color-background: #000000;
+  --color-text: #aaadb3;
+
+  --e-global-color-primary: #ffffff;
+  --e-global-color-secondary: #54595f;
+  --e-global-color-text: #7a7a7a;
+  --e-global-color-accent: #61ce70;
+  --e-global-color-1c1f77f: #f4b457;
+  --e-global-color-acb3f66: #aaadb3;
+
+  /* Font Sizes */
+  --font-size-title: 24px;
+  --font-size-subtitle: 18px;
+  --font-size-body: 16px;
+  --font-size-h1: 36px;
+  --font-size-h2: 30px;
+  --font-size-h3: 24px;
+  --font-size-h4: 20px;
+  --font-size-h5: 18px;
+
+  /* Breakpoints */
+  --breakpoint-tablet: 768px;
+  --breakpoint-desktop: 1200px;
+}
+
+.before-hero::before {
+  content: "";
+  display: block;
+  position: absolute;
+  mix-blend-mode: initial;
+  opacity: 1;
+  background-color: transparent;
+  background-image: linear-gradient(180deg, #00000000 90%, #000000 100%);
+  transition: background var(--overlay-transition, 0.3s),
+    border-radius var(--border-transition, 0.3s),
+    opacity var(--overlay-transition, 0.3s);
+  border-top: 0px;
+  border-right: 0px;
+  border-bottom: 0px;
+  border-left: 0px;
+  top: 0px;
+  left: 0px;
+  width: max(100%);
+  height: max(100%);
+}
+
+.light-the-future-of-work {
+  --e-transform-translateX: 0px;
+  --e-transform-scale: 1.59;
+  height: 100%;
+  transform: perspective(var(--e-transform-perspective, 0)) rotate(var(--e-transform-rotateZ, 0)) rotateX(var(--e-transform-rotateX, 0)) rotateY(var(--e-transform-rotateY, 0)) translate(var(--e-transform-translate, 0)) translateX(var(--e-transform-translateX, 0)) translateY(var(--e-transform-translateY, 0)) scaleX(calc(var(--e-transform-flipX, 1) * var(--e-transform-scaleX, var(--e-transform-scale, 1)))) scaleY(calc(var(--e-transform-flipY, 1) * var(--e-transform-scaleY, var(--e-transform-scale, 1)))) skewX(var(--e-transform-skewX, 0)) skewY(var(--e-transform-skewY, 0));
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s,
+    transform var(--e-transform-transition-duration, 0.4s);
+}
+
+.light-economy-shop {
+  --e-transform-scale: 1.5;
+  --e-transform-translateX: 0px;
+  height: 100%;
+  transform: perspective(var(--e-transform-perspective, 0)) rotate(var(--e-transform-rotateZ, 0)) rotateX(var(--e-transform-rotateX, 0)) rotateY(var(--e-transform-rotateY, 0)) translate(var(--e-transform-translate, 0)) translateX(var(--e-transform-translateX, 0)) translateY(var(--e-transform-translateY, 0)) scaleX(calc(var(--e-transform-flipX, 1) * var(--e-transform-scaleX, var(--e-transform-scale, 1)))) scaleY(calc(var(--e-transform-flipY, 1) * var(--e-transform-scaleY, var(--e-transform-scale, 1)))) skewX(var(--e-transform-skewX, 0)) skewY(var(--e-transform-skewY, 0));
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s,
+    transform var(--e-transform-transition-duration, 0.4s);
+}
+
+.animated {
+  animation-duration: 1.25s;
+}
+
+.slideInLeft {
+  opacity: 0;
+}
+
+.slideInLeft.active {
+  animation-name: slideInLeft;
+  opacity: 1;
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translate3d(-100%, 0, 0);
+    opacity: 0;
+  }
+
+  to {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+}
+
+.slideInRight {
+  visibility: hidden;
+}
+
+.slideInRight.active {
+  animation-name: slideInRight;
+  visibility: visible;
+}
+
+
+
+@keyframes slideInRight {
+  from {
+    transform: translate3d(100%, 0, 0);
+    visibility: visible;
+  }
+
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    transform: translate3d(0, 100%, 0);
+    visibility: visible;
+  }
+
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.slideInUp {
+  visibility: hidden;
+}
+
+.slideInUp.active {
+  animation-name: slideInUp;
+  visibility: visible;
+}
+
+/* Welcome To Season 1 */
+
+.gamipress-user-points-amount {
+  font-size: 24px !important;
+}
+
+.gamipress-user-points[class*="gamipress-columns"]>.gamipress-points {
+  overflow: inherit !important;
+}
+
+.v88_128 {
+  width: 100%;
+  height: 300px;
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: relative;
+  top: 0px;
+  left: 10px;
+  transform: scale(1.2);
+  margin-bottom: 120px;
+
+
+}
+
+.v12_60 {
+  width: 197px;
+  height: 156px;
+  background: url("/assets/artWelcomeToSeasonOneCoin2.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 0px;
+  left: 159px;
+  overflow: hidden;
+}
+
+.v12_61 {
+  width: 166px;
+  height: 173px;
+  background: url("/assets/artWelcomeToSeasonOneCoin3.webp");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 175px;
+  left: 0px;
+  overflow: hidden;
+}
+
+.v2_24 {
+  width: 377px;
+  height: 137px;
+  background: rgba(28, 30, 31, 1);
+  opacity: 1;
+  position: absolute;
+  top: 95px;
+  left: 42px;
+  border-top-left-radius: 14px;
+  border-top-right-radius: 14px;
+  border-bottom-left-radius: 14px;
+  border-bottom-right-radius: 14px;
+  overflow: hidden;
+}
+
+/* Image */
+
+
+.v2_39 {
+  width: 100%;
+  color: rgba(144, 144, 144, 1);
+  position: absolute;
+  top: 140px;
+  left: 64px;
+  font-weight: 600;
+  font-size: 13px;
+  opacity: 1;
+  text-align: left;
+}
+
+.v2_31 {
+  width: 250px;
+  height: 101px;
+  background: rgba(28, 30, 31, 1);
+  opacity: 1;
+  position: absolute;
+  top: 67px;
+  left: 288px;
+  border-top-left-radius: 14px;
+  border-top-right-radius: 14px;
+  border-bottom-left-radius: 14px;
+  border-bottom-right-radius: 14px;
+  overflow: hidden;
+}
+
+.v3_47 {
+  width: auto;
+  color: rgba(255, 255, 255, 1);
+  position: absolute;
+  top: 81px;
+  left: 310px;
+
+  font-size: 17px;
+  opacity: 1;
+  text-align: left;
+}
+
+.v3_49 {
+  width: 100%;
+  color: rgba(144, 144, 144, 1);
+  position: absolute;
+  top: 103px;
+  left: 310px;
+  font-weight: 600;
+  font-size: 13px;
+  opacity: 1;
+  text-align: left;
+}
+
+#showtime {
+  font-size: 26px;
+}
+
+.v3_48 {
+
+  color: rgba(244, 180, 88, 1);
+  position: absolute;
+  top: 130px;
+  left: 310px;
+
+  opacity: 1;
+  font-size: 26px;
+  text-align: left;
+}
+
+.v181_246 {}
+
+.coin1 {
+  width: 304px;
+  height: 272px;
+  background: url("/assets/artWelcomeToSeasonOneCoin1.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 179px;
+  left: 155px;
+  overflow: hidden;
+}
+
+
+/* Mobiel */
+
+
+.contador img {
+  width: 70px;
+  position: absolute;
+  bottom: 8px;
+  right: -5px;
+  mix-blend-mode: lighten;
+}
+
+
+.v346_639 {}
+
+.v346_371 {}
+
+.v346_646 {}
+
+.v346_372 {
+  width: 137px;
+  color: rgba(255, 255, 255, 1);
+  position: absolute;
+  top: 61px;
+  left: 18px;
+  font-weight: Regular;
+  font-size: 12px;
+  opacity: 1;
+  text-align: left;
+}
+
+.v346_647 {
+  width: 137px;
+  color: rgba(255, 255, 255, 1);
+  position: absolute;
+  top: 181px;
+  left: 19px;
+  font-weight: Regular;
+  font-size: 12px;
+  opacity: 1;
+  text-align: left;
+}
+
+.v346_373 {
+  width: auto;
+  color: rgba(244, 180, 88, 1);
+  position: absolute;
+  top: 90px;
+  font-size: 26px;
+  left: 17px;
+
+  opacity: 1;
+  text-align: left;
+}
+
+.v346_648 {
+  width: 82px;
+  color: rgba(244, 180, 88, 1);
+  position: absolute;
+  top: 200px;
+  left: 13px;
+
+  font-size: 32px;
+  opacity: 1;
+  text-align: left;
+}
+
+.v346_376 {
+  width: 86px;
+  height: 77px;
+  background: url("https://restartus.org/wp-content/uploads/2022/08/moeda1.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 0px;
+  right: 5px;
+  overflow: hidden;
+}
+
+/* Economy Inclusive */
+
+.itemMobileCarrosel {
+  flex-shrink: 0;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+@media (max-width: 440px) {
+  .heroMobileLayer::before {
+    background-image: url(/assets/artHeroPhoneLayer.svg);
+    background-position: unset;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position-x: 30%;
+  }
+
+}
