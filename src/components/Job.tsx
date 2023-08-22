@@ -1,14 +1,16 @@
 "use client";
 import React from "react";
-import Image from "next/image";
 import { plus_jakarta_sans } from "@/app/fonts";
 import { useLocale, useTranslations } from "next-intl";
 import JobItem from "./JobItem";
+import ModalEmail from "./ModalEmail";
 
 
 const Job = () => {
 
     const [locale, t] = [useLocale(), useTranslations('jobSection')];
+
+    const [isOpen, setIsOpen] = React.useState<boolean>(false)
 
     const Item = ({ title, numbers, sum = false }: { title: string, numbers: number, sum?: boolean }) => {
         return <>
@@ -40,13 +42,15 @@ const Job = () => {
                         </li>
 
                         <li className="w-full justify-center flex pt-[15px] md:pt-[0px]">
-                            <button className={`${plus_jakarta_sans.className} hover:text-[#fff] hover:bg-[color:var(--e-global-color-secondary_)] font-semibold fill-black text-black bg-[#F4B457] w-auto shadow-none no-underline text-[15px] text-center transition-all duration-[0.3s] inline-block leading-none box-border px-6 py-3 rounded-[3px]`}>
+                            <button onClick={() => setIsOpen(true)} className={`${plus_jakarta_sans.className} hover:text-[#fff] hover:bg-[color:var(--e-global-color-secondary_)] font-semibold fill-black text-black bg-[#F4B457] w-auto shadow-none no-underline text-[15px] text-center transition-all duration-[0.3s] inline-block leading-none box-border px-6 py-3 rounded-[3px]`}>
                                 {t('searchButton')}
                             </button>
                         </li>
 
                     </ul>
                 </div>
+
+                {isOpen && <ModalEmail isOpen={setIsOpen} /> }
 
             </section>
         </>

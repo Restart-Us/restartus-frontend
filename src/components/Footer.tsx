@@ -1,5 +1,5 @@
 "use client";
-import React from "react";
+import React, { useState } from "react";
 import Image from "next/image";
 import { plus_jakarta_sans } from "@/app/fonts";
 import { useLocale, useTranslations } from "next-intl";
@@ -8,6 +8,20 @@ import Link from "next-intl/link";
 const Footer = () => {
 
     const [locale, t] = [useLocale(), useTranslations('footer')];
+
+    const [email, setEmail] = useState('');
+
+    const handleEmailChange = (event: any) => {
+        setEmail(event.target.value);
+    };
+
+    const handleSubmit = (event: any) => {
+        event.preventDefault();
+        const encodedEmail = encodeURIComponent(email);
+        const link = `https://restartus.org/restartus-signup.php/?email=${encodedEmail}`;
+        window.open(link, '_self')
+    };
+
 
     return (
         <>
@@ -133,8 +147,9 @@ const Footer = () => {
                             <h3>{t('description1')}</h3>
 
 
-                            <form action="" method="post" className="w-full h-[46px] bg-[#ffffff] mt-5 rounded-[5px] flex bg-white">
-                                <input type="email" required placeholder={t('description2')} className="w-full h-[46px] text-[#000] outline-none w-[calc(100%_-_34px)] p-4 rounded-[5px]" />
+                            <form action=""  onSubmit={handleSubmit}  method="post" className="w-full h-[46px] bg-[#ffffff] mt-5 rounded-[5px] flex bg-white">
+                                <input type="email" value={email}
+                            onChange={handleEmailChange} required placeholder={t('description2')} className="w-full h-[46px] text-[#000] outline-none w-[calc(100%_-_34px)] p-4 rounded-[5px]" />
                                 <button className="transition-transform duration-[0.3s] ease-[ease] hover:translate-x-[3px] min-w-[36px]">
                                     <Image src={'/assets/icoArrowEmail.svg'} className="ml-[5px] mr-[3px] my-0" width="18" height="18" alt="" />
                                 </button>

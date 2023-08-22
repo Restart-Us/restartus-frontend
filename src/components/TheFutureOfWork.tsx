@@ -3,6 +3,7 @@ import React, { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { plus_jakarta_sans } from "@/app/fonts";
 import { useLocale, useTranslations } from "next-intl";
+import ModalEmail from "./ModalEmail";
 
 
 const TheFutureOfWork = () => {
@@ -11,6 +12,7 @@ const TheFutureOfWork = () => {
 
     const imageRef = useRef<any>(null);
     const [isVisible, setIsVisible] = useState(false);
+    const [isOpen, setIsOpen] = useState<boolean>(false)
 
 
     useEffect(() => {
@@ -61,7 +63,7 @@ const TheFutureOfWork = () => {
                                 </div>
 
                                 <div className="w-full justify-center flex pt-[20px] md:pt-[20px]">
-                                    <button className={`${plus_jakarta_sans.className} hover:text-[#fff] hover:bg-[color:var(--e-global-color-secondary_)] font-semibold fill-black text-black bg-[#F4B457] w-auto shadow-none no-underline text-[15px] text-center transition-all duration-[0.3s] inline-block leading-none box-border px-6 py-3 rounded-[3px]`}>
+                                    <button onClick={() => setIsOpen(true)} className={`${plus_jakarta_sans.className} hover:text-[#fff] hover:bg-[color:var(--e-global-color-secondary_)] font-semibold fill-black text-black bg-[#F4B457] w-auto shadow-none no-underline text-[15px] text-center transition-all duration-[0.3s] inline-block leading-none box-border px-6 py-3 rounded-[3px]`}>
                                         {t('button')}
                                     </button>
                                 </div>
@@ -70,13 +72,14 @@ const TheFutureOfWork = () => {
 
                         <div className={`left-[-21px] max-w-full  absolute mb-0 top-0 z-[1]`}>
                             <div className={`light-the-future-of-work w-full`}>
-
                                 <Image src={'/assets/artTheFutureOfWorkLight.svg'} className="max-w-full align-middle inline-block shadow-none pt-[330px] sm:pt-[250px] md:pt-[0px] rounded-none border-[none]" width="1147" height="1058" alt="" />
                             </div>
                         </div>
 
                     </div>
                 </div>
+
+                {isOpen && <ModalEmail isOpen={setIsOpen} /> }
             </section>
         </>
     );
