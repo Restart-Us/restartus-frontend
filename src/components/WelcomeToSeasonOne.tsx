@@ -11,15 +11,65 @@ const WelcomeToSeasonOne = () => {
     const [locale, t] = [useLocale(), useTranslations('WelcomeToSeasonOne')];
 
     const [count, setCount] = useState(9);
+    const [price, setPrice] = useState<string>();
+    const [point, setPoint] = useState<string>();
     const [isOpen, setIsOpen] = useState<boolean>(false)
     const [ref, inView] = useInView({ threshold: 0 });
 
-    const decrementCount = useCallback(() => setCount(c => c === 1 ? 9 : c - 1), []);
+
+    const getPrice = async () => {
+        const response = await fetch('/api/token_price');
+        const data: any = await response.json()
+        setPrice(data.USD_PRICE)
+    }
+
+    const getPointsFromHTML = (html: any) => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, 'text/html');
+        const pointsElement = doc.querySelector('.gamipress-user-points-amount');
+        if (pointsElement) {
+            const pointsValue = pointsElement.textContent;
+            // console.log('Pontos:', pointsValue);
+            return pointsValue;
+        } else {
+            console.log('Elemento de pontos não encontrado.');
+        }
+    };
+
+    const getPoint = async () => {
+
+        try {
+            const response = await fetch('/api/points');
+            const html = await response.json();
+            const value = getPointsFromHTML(html.content);
+            setPoint(value?.toString())
+        } catch (error) {
+            console.error('Erro ao obter os pontos:', error);
+        }
+    }
+
+    const decrementCount = useCallback(() => {
+        setCount(c => c === 1 ? 9 : c - 1)
+
+    }, []);
+
+    useEffect(() => {
+        const interval: any = setInterval(() => {
+            getPrice()
+            getPoint()
+        }, 10000);
+        return () => clearInterval(interval);
+    }, []);
 
     useEffect(() => {
         const interval: any = inView && setInterval(decrementCount, 1000);
         return () => clearInterval(interval);
     }, [decrementCount, inView]);
+
+    useEffect(() => {
+        getPrice()
+        getPoint()
+    }, []);
 
 
     return (
@@ -34,7 +84,7 @@ const WelcomeToSeasonOne = () => {
                         <p className={`${plus_jakarta_sans.className} text-base leading-[1.6em] font-normal text-[#AAADB3] md:leading-7 md:text-xl md:max-w-[495px]`}>{t('description1')}</p>
 
                         <div className="w-full justify-left flex">
-                            <button onClick={() => setIsOpen(true)}  className={`${plus_jakarta_sans.className} hover:text-[#fff] hover:bg-[color:var(--e-global-color-secondary_)] font-semibold fill-black text-black bg-[#F4B457] w-auto shadow-none no-underline text-[15px] text-center transition-all duration-[0.3s] inline-block leading-none box-border px-6 py-3 rounded-[3px]`}>
+                            <button onClick={() => setIsOpen(true)} className={`${plus_jakarta_sans.className} hover:text-[#fff] hover:bg-[color:var(--e-global-color-secondary_)] font-semibold fill-black text-black bg-[#F4B457] w-auto shadow-none no-underline text-[15px] text-center transition-all duration-[0.3s] inline-block leading-none box-border px-6 py-3 rounded-[3px]`}>
                                 {t('button')}
                             </button>
                         </div>
@@ -57,12 +107,12 @@ const WelcomeToSeasonOne = () => {
                                 <span className={`${inter.className} w-[218px] text-[#fff] absolute text-[19px] font-bold opacity-100 text-left left-[19px] top-[155px]`}>{t('description3')}</span>
                                 <span className={`${inter.className} w-[137px] text-[#fff] absolute text-xs opacity-100 text-left left-[18px] top-[61px]`}>{t('description6')}</span>
                                 <span className={`${inter.className} w-[137px] text-[#fff] absolute  text-xs opacity-100 text-left left-[19px] top-[181px] `}>{t('description4')}</span>
-                                <span className={`${inter.className} w-auto text-[rgba(244,180,88,1)] absolute text-[26px] opacity-100 text-left left-[17px] top-[90px] font-bold`}>US$ 0.001122</span>
+                                <span className={`${inter.className} w-auto text-[rgba(244,180,88,1)] absolute text-[26px] opacity-100 text-left left-[17px] top-[90px] font-bold`}>US$ {price}</span>
                                 <span className={`${inter.className} w-[82px] text-[rgba(244,180,88,1)] absolute text-[32px] opacity-100 text-left left-[22px] top-[200px] `}>
                                     <div className="">
                                         <div className="gamipress-points gamipress-user-points-rtc">
                                             <div className="gamipress-user-points-description">
-                                                <span className={`${plus_jakarta_sans.className}  text-[26px] font-bold`}>20086</span>
+                                                <span className={`${plus_jakarta_sans.className}  text-[26px] font-bold`}>{point}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -93,13 +143,13 @@ const WelcomeToSeasonOne = () => {
                                     <span className={`${inter.className}  font-bold v3_47`}>{t('description5')}</span>
                                     <span className={`${inter.className}  v3_49`}>{t('description6')}</span>
                                     <span className={`${inter.className}  v3_48`}>US$
-                                        <span id="showtime">0.001121</span>
+                                        <span id="showtime">{price}</span>
                                     </span>
                                     <span className="w-auto text-[rgba(244,180,88,1)] absolute text-[26px] opacity-100 text-left left-[65px] top-[154px]">
                                         <div className="gamipress-user-points gamipress-is-current-user gamipress-columns-1 gamipress-layout-left gamipress-align-none">
                                             <div className="gamipress-points gamipress-user-points-rtc">
                                                 <div className="gamipress-user-points-description">
-                                                    <span className="text-[26px]">20086</span>
+                                                    <span className="text-[26px]">{point}</span>
                                                 </div>
                                             </div>
                                         </div>
@@ -138,7 +188,7 @@ const WelcomeToSeasonOne = () => {
 
                 </div>
 
-                {isOpen && <ModalYoutube isOpen={setIsOpen} /> }
+                {isOpen && <ModalYoutube isOpen={setIsOpen} />}
             </section>
         </>
     );
