@@ -6,32 +6,6 @@
       "button1": "Inscreva-se",
       "button2": "Já sou membro"
     },
-    "footer": {
-      "title1": "Projeto",
-      "title2": "Comunidade",
-      "title3": "Contato",
-      "title4": "Quer começar já a melhorar o seu futuro profissional? Faça já o seu registo no Portal!",
-      "description1": "Acesso gratuito. Insira o seu email abaixo para iniciar.",
-      "description2": "Insira o seu e-mail",
-
-      "link1": "Sobre nós",
-      "link2": "Economy Shop",
-      "link3": "Whitepaper RTCash",
-      "link4": "Parcerias de Impacto",
-      "link5": "Prémios",
-      "link6": "Renda Básica",
-
-      "link7": "Perguntas Frequentes",
-      "link8": "Mentoria",
-      "link9": "Termos de Utilização",
-      "link10": "Política de Privacidade",
-      "link11": "Política de Cookies",
-
-      "link12": "Contato Europa",
-      "link13": "Compartilhe suas ideias",
-
-      "copyright": "©2023 RestartUs. Todos os direitos reservados."
-    },
     "heroSection": {
       "title": "Encontre empregos e ferramentas de IA para transformar o seu futuro profissional hoje!",
       "description1": "Não importa a sua área ou formação.",
@@ -74,6 +48,31 @@
       "title": "Histórias de sucesso.",
       "subtitle": "IMPACTO SOCIAL",
       "description1": "A RestartUs tem um impacto colossal na vida dos seus membros e é isso que nos move. Damos as ferramentas de A a Z que o ajudam a atingir as suas metas. Do seu jeito."
+    },
+    "footer": {
+      "title1": "Projeto",
+      "title2": "Comunidade",
+      "title3": "Contato",
+      "title4": "Quer começar já a melhorar o seu futuro profissional? Faça já o seu registo no Portal!",
+      "description1": "Acesso gratuito. Insira o seu email abaixo para iniciar.",
+      "description2": "Insira o seu e-mail",
+
+      "link1": "Sobre nós",
+      "link2": "Economy Shop",
+      "link3": "Whitepaper RTCash",
+      "link4": "Parcerias de Impacto",
+      "link5": "Prémios",
+      "link6": "Renda Básica",
+
+      "link7": "Perguntas Frequentes",
+      "link8": "Mentoria",
+      "link9": "Termos de Utilização",
+      "link10": "Política de Privacidade",
+      "link11": "Política de Cookies",
+
+      "link12": "Contato Europa",
+      "link13": "Compartilhe suas ideias",
+
+      "copyright": "©2023 RestartUs. Todos os direitos reservados."
     }
-    
 }

@@ -4,6 +4,7 @@ import EconomyShop from "@/components/EconomyShop";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
+import InclusiveEconomy from "@/components/InclusiveEconomy";
 import Job from "@/components/Job";
 import SocialImpact from "@/components/SocialImpact";
 import Switch from "@/components/Switch";
@@ -21,6 +22,7 @@ export default function Index() {
       <TheFutureOfWork />
       <WelcomeToSeasonOne />
       <SocialImpact />
+      <InclusiveEconomy />
       <EconomyShop />
       <Switch />
       <Footer />
