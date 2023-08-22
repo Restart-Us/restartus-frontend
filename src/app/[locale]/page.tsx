@@ -26,7 +26,6 @@ export default function Index() {
       <SocialImpact />
       <InclusiveEconomy />
       <EconomyShop />
-      <Switch />
       <Footer />
     </>
   );
