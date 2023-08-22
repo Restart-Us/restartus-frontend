@@ -4,12 +4,14 @@ import Image from "next/image";
 import { plus_jakarta_sans, inter } from "@/app/fonts";
 import { useLocale, useTranslations } from "next-intl";
 import { useInView } from 'react-intersection-observer';
+import ModalYoutube from "./ModalYoutube";
 
 const WelcomeToSeasonOne = () => {
 
     const [locale, t] = [useLocale(), useTranslations('WelcomeToSeasonOne')];
 
     const [count, setCount] = useState(9);
+    const [isOpen, setIsOpen] = useState<boolean>(false)
     const [ref, inView] = useInView({ threshold: 0 });
 
     const decrementCount = useCallback(() => setCount(c => c === 1 ? 9 : c - 1), []);
@@ -32,7 +34,7 @@ const WelcomeToSeasonOne = () => {
                         <p className={`${plus_jakarta_sans.className} text-base leading-[1.6em] font-normal text-[#AAADB3] md:leading-7 md:text-xl md:max-w-[495px]`}>{t('description1')}</p>
 
                         <div className="w-full justify-left flex">
-                            <button className={`${plus_jakarta_sans.className} hover:text-[#fff] hover:bg-[color:var(--e-global-color-secondary_)] font-semibold fill-black text-black bg-[#F4B457] w-auto shadow-none no-underline text-[15px] text-center transition-all duration-[0.3s] inline-block leading-none box-border px-6 py-3 rounded-[3px]`}>
+                            <button onClick={() => setIsOpen(true)}  className={`${plus_jakarta_sans.className} hover:text-[#fff] hover:bg-[color:var(--e-global-color-secondary_)] font-semibold fill-black text-black bg-[#F4B457] w-auto shadow-none no-underline text-[15px] text-center transition-all duration-[0.3s] inline-block leading-none box-border px-6 py-3 rounded-[3px]`}>
                                 {t('button')}
                             </button>
                         </div>
@@ -135,6 +137,8 @@ const WelcomeToSeasonOne = () => {
                     </ul>
 
                 </div>
+
+                {isOpen && <ModalYoutube isOpen={setIsOpen} /> }
             </section>
         </>
     );
