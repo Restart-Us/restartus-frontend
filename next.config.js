@@ -1,4 +1,20 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {}
+const nextConfig = {
+    async rewrites() {
+        return [
+          {
+            source: '/api/token_price/:path*',
+            destination: 'https://api.restartus.org/v1/token_price',
+          },
+          {
+            source: '/api/points/:path*',
+            destination: 'https://restartus.org/wp-json/custom/v1/gamipress-points',
+          },
+
+
+          
+        ]
+      },
+}
 
 module.exports = nextConfig
