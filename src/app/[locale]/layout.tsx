@@ -6,11 +6,18 @@ export function generateStaticParams() {
   return [{locale: 'en'}, {locale: 'pt'}];
 }
  
+export const metadata = {
+  icons: {
+    icon: '/assets/favicon.png',
+  },
+};
+
 export default async function LocaleLayout({children, params: {locale}}: {
     children: React.ReactNode,
     params: any
   }) {
   let messages;
+
   try {
     messages = (await import(`../../messages/${locale}.json`)).default;
   } catch (error) {

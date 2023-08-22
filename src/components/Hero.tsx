@@ -25,8 +25,8 @@ const Hero = () => {
 
     return (
         <>
-            <section className="bg-[url(/assets/artHomeHero.webp)] relative w-full min-h-full h-auto md:h-[900px] bg-[center_center] bg-no-repeat bg-cover px-5 py-0 before-hero">
-                <div className="relative max-w-[1140px] my-0 mx-auto pt-[120px] md:pt-[170px] pb-[100px] px-0 flex-col items-center md:items-start text-center flex flex-wrap md:flex-row flex-column sm:justify-between">
+            <section className="bg-[url(/assets/artHomeHero.webp)] heroMobileLayer relative w-full min-h-full h-auto md:h-[900px] bg-[center_center] bg-no-repeat bg-cover px-5 py-0 before-hero">
+                <div className="relative max-w-[1140px] my-0 mx-auto pt-[110px] md:pt-[170px] pb-[100px] px-0 flex-col items-center md:items-start text-center flex flex-wrap md:flex-row flex-column sm:justify-between">
                     <div className="sm:max-w-[565px] px-2.5 py-0 md:max-w-[50%]">
 
                         <h1 className={`${plus_jakarta_sans.className}  text-[26px] md:text-left md:text-[36px] lg:text-[52px] text-[#fff] leading-[1.1em] font-semibold`}> {t('title')}</h1>

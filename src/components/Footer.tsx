@@ -27,19 +27,20 @@ const Footer = () => {
         <>
             <footer className="relative w-full bg-[#000]">
                 <div className="relative max-w-[1140px] max-w-[calc(1140px_+_40px)] px-5 py-0 mx-auto text-[#fff] flex relative justify-between flex-col items-center border-solid border-[1px_0px_0px_0px] border-[#8C8C8C]">
-                <div className="block md:hidden md:w-[32.758%] max-w-[90%] text-center pb-5">
-                            <h2 className="text-xl font-bold pb-[14px]">{t('title4')}</h2>
+                    <div className="block md:hidden md:w-[32.758%] max-w-[90%] text-center pb-5">
+                        <h2 className="text-xl font-bold pb-[14px]">{t('title4')}</h2>
 
-                            <h3>{t('description1')}</h3>
+                        <h3>{t('description1')}</h3>
 
 
-                            <form action="" method="post" className="w-full h-[46px] bg-[#ffffff] mt-5 rounded-[5px] flex bg-white">
-                                <input type="email" required placeholder={t('description2')} className="w-full h-[46px] text-[#000] outline-none w-[calc(100%_-_34px)] p-4 rounded-[5px]" />
-                                <button className="transition-transform duration-[0.3s] ease-[ease] hover:translate-x-[3px] min-w-[36px]">
-                                    <Image src={'/assets/icoArrowEmail.svg'} className="ml-[5px] mr-[3px] my-0" width="18" height="18" alt="" />
-                                </button>
-                            </form>
-                        </div>
+                        <form action="" onSubmit={handleSubmit} method="post" className="w-full h-[46px] bg-[#ffffff] mt-5 rounded-[5px] flex bg-white">
+                            <input type="email" value={email}
+                                onChange={handleEmailChange} required placeholder={t('description2')} className="w-full h-[46px] text-[#000] outline-none w-[calc(100%_-_34px)] p-4 rounded-[5px]" />
+                            <button className="transition-transform duration-[0.3s] ease-[ease] hover:translate-x-[3px] min-w-[36px]">
+                                <Image src={'/assets/icoArrowEmail.svg'} className="ml-[5px] mr-[3px] my-0" width="18" height="18" alt="" />
+                            </button>
+                        </form>
+                    </div>
 
 
                     <div className="flex relative flex-col md:flex-row w-[100%] justify-between w-full pt-[30px] border-t-[#8C8C8C] border-t border-solid items-start">
@@ -78,7 +79,7 @@ const Footer = () => {
                                         </li>
 
                                         <li>
-                                            { locale === 'pt' && <Link href="https://www.youtube.com/watch?v=vtLHcoj5_yA" target="_blank" className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5">{t('link6')}</Link> }
+                                            {locale === 'pt' && <Link href="https://www.youtube.com/watch?v=vtLHcoj5_yA" target="_blank" className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5">{t('link6')}</Link>}
                                         </li>
                                     </ul>
                                 </nav>
@@ -147,9 +148,9 @@ const Footer = () => {
                             <h3>{t('description1')}</h3>
 
 
-                            <form action=""  onSubmit={handleSubmit}  method="post" className="w-full h-[46px] bg-[#ffffff] mt-5 rounded-[5px] flex bg-white">
+                            <form action="" onSubmit={handleSubmit} method="post" className="w-full h-[46px] bg-[#ffffff] mt-5 rounded-[5px] flex bg-white">
                                 <input type="email" value={email}
-                            onChange={handleEmailChange} required placeholder={t('description2')} className="w-full h-[46px] text-[#000] outline-none w-[calc(100%_-_34px)] p-4 rounded-[5px]" />
+                                    onChange={handleEmailChange} required placeholder={t('description2')} className="w-full h-[46px] text-[#000] outline-none w-[calc(100%_-_34px)] p-4 rounded-[5px]" />
                                 <button className="transition-transform duration-[0.3s] ease-[ease] hover:translate-x-[3px] min-w-[36px]">
                                     <Image src={'/assets/icoArrowEmail.svg'} className="ml-[5px] mr-[3px] my-0" width="18" height="18" alt="" />
                                 </button>

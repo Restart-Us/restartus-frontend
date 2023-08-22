@@ -86,9 +86,6 @@ const InclusiveEconomy = () => {
 
 
             slideMobRef.current.style.transform = `transform: translateX(-${slideMobRef.current.offsetWidth * (slideMob + 1)}px);`
-
-            console.log(`translate3d(-${slideMobRef.current.offsetWidth * (slideMob + 1)}px, 0px, 0px);`)
-            console.log(slideMobRef.current.offsetWidth)
         }, 3000); // Autoplay a cada 2 segundos
 
         return () => {

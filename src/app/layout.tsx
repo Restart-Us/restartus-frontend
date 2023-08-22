@@ -7,7 +7,7 @@ const plusjakartasans = Plus_Jakarta_Sans({ subsets: ['latin'], variable: '--fon
 
 export const metadata: Metadata = {
   title: 'RestartUs: The One-Stop Solution Portal &#8211; RestartUs Portugal: entre e comece a evoluir',
-  description: 'The One-Stop Solution Portal &#8211; RestartUs Portugal: entre e comece a evoluir',
+  description: '',
 }
 export default function RootLayout({
   children,
