@@ -3,6 +3,7 @@ import React, { useState } from "react";
 import Image from "next/image";
 import { plus_jakarta_sans } from "@/app/fonts";
 import { useLocale, useTranslations } from "next-intl";
+import { createContact } from "@/services/contactService";
 
 
 
@@ -16,8 +17,9 @@ const Hero = () => {
         setEmail(event.target.value);
     };
 
-    const handleSubmit = (event: any) => {
+    const handleSubmit = async (event: any) => {
         event.preventDefault();
+        const result = await createContact(email);
         const encodedEmail = encodeURIComponent(email);
         const link = `https://restartus.org/restartus-signup.php/?email=${encodedEmail}`;
         window.open(link, '_self')
@@ -25,15 +27,15 @@ const Hero = () => {
 
     return (
         <>
-            <section className="bg-[url(/assets/artHomeHero.webp)] heroMobileLayer relative w-full min-h-full h-auto md:h-[900px] bg-[center_center] bg-no-repeat bg-cover px-5 py-0 before-hero">
-                <div className="relative max-w-[1140px] my-0 mx-auto pt-[110px] md:pt-[170px] pb-[100px] px-0 flex-col items-center md:items-start text-center flex flex-wrap md:flex-row flex-column sm:justify-between">
+            <section className="bg-[url(/assets/artHomeHeroMobile.webp)] md:bg-[url(/assets/artHomeHero.webp)] heroMobileLayer relative w-full min-h-full h-auto md:h-[900px] bg-[center_center] bg-no-repeat bg-cover px-5 py-0 before-hero">
+                <div className="relative max-w-[1140px] my-0 mx-auto pt-[110px] md:pt-[170px] pb-[50px] md:pb-[100px] px-0 flex-col items-center md:items-start text-center flex flex-wrap md:flex-row flex-column sm:justify-between">
                     <div className="sm:max-w-[565px] px-2.5 py-0 md:max-w-[50%]">
 
                         <h1 className={`${plus_jakarta_sans.className}  text-[26px] md:text-left md:text-[36px] lg:text-[52px] text-[#fff] leading-[1.1em] font-semibold`}> {t('title')}</h1>
-                        <p className={`${plus_jakarta_sans.className} font-normal md:text-left text-[#fff] text-[18px] md:text-[26px] pt-[20px]`}> {t('description1')}</p>
-                        <p className={`${plus_jakarta_sans.className} text-center md:text-left text-[#fff] text-[18px] md:text-xl pt-[20px] pb-[20px] leading-[1em] w-full max-w-full`}>{t('description2')}</p>
+                        <p className={`${plus_jakarta_sans.className} font-normal md:text-left text-[#fff] text-[18px] md:text-[26px] md:pt-[20px] pt-[10px] `}> {t('description1')}</p>
+                        <p className={`${plus_jakarta_sans.className} text-center md:text-left text-[#fff] text-[18px] md:text-xl pt-3.5 pb-0 px-0 md:pt-[20px] md:pb-[20px] leading-[1em] w-full max-w-full`}>{t('description2')}</p>
 
-                        <form action="" method="post" onSubmit={handleSubmit} className="w-full h-[46px] bg-[#ffffff] mt-5 rounded-[5px] flex bg-white">
+                        <form action="" method="post" onSubmit={handleSubmit} className="w-full h-[46px] bg-[#ffffff] mt-[25px] md:mt-5 rounded-[5px] flex bg-white">
                             <input type="email" value={email}
                             onChange={handleEmailChange} required placeholder={t('description3')} className="w-full h-[46px] outline-none w-[calc(100%_-_34px)] p-4 rounded-[5px]" />
                             <button className="transition-transform duration-[0.3s] ease-[ease] hover:translate-x-[3px] min-w-[36px]">
@@ -42,7 +44,7 @@ const Hero = () => {
                         </form>
                     </div>
 
-                    <div className="md:w-6/12 w-full justify-center flex md:justify-end md:max-w-[50%] bg-[url(/assets/artHeroPhoneLayer.svg)] bg-[center_center] bg-no-repeat bg-contain mt-[40px] md:mt-[0px]">
+                    <div className="md:w-6/12 w-full justify-center flex md:justify-end md:max-w-[50%] bg-[url(/assets/artHeroPhoneLayer.svg)] bg-[center_center] bg-no-repeat bg-contain mt-[25px] md:mt-[40px] md:mt-[0px]">
                         <Image src={locale === 'en' ? '/assets/artHeroPhoneEn.webp' : '/assets/artHeroPhone.webp'} className="md:mr-[45px] w-4/5 md:max-w-[300px]" width="300" height="629" alt="" />
                     </div>
                 </div>
