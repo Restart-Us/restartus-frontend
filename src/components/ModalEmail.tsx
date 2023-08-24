@@ -2,9 +2,11 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import { createContact } from "@/services/contactService";
+import { useLocale } from "next-intl";
 
 const ModalEmail = ({ isOpen, label }: any) => {
 
+    const [locale] = [useLocale()];
     const [email, setEmail] = useState('');
 
     const handleEmailChange = (event: any) => {
@@ -13,7 +15,7 @@ const ModalEmail = ({ isOpen, label }: any) => {
 
     const handleSubmit = async (event: any) => {
         event.preventDefault();
-        const result = await createContact(email);
+        const result = await createContact(email, locale);
         const encodedEmail = encodeURIComponent(email);
         const link = `https://restartus.org/restartus-signup.php/?email=${encodedEmail}`;
         window.open(link, '_self')
