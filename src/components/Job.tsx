@@ -29,7 +29,7 @@ const Job = () => {
                     <ul className="flex flex-wrap justify-center md:justify-evenly items-center basis-auto grow shrink self-auto gap-[0px] md:gap-[15px]">
                         <JobItem title={t('offers')} numbers={58.000} sum />
 
-                        <JobItem title={t('employers')} numbers={11.500} />
+                        <JobItem title={t('employers')} numbers={11.500} sum />
 
                         <JobItem title={t('remoteJobs')} numbers={370} sum />
 
