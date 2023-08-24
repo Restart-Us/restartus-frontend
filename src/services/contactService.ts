@@ -1,6 +1,10 @@
+import { useLocale } from "next-intl";
 
-const createContact = async (email: string) => {
+const createContact = async (email: string, locale: string) => {
+    
     const apiKey = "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";
+
+    const emailList = locale === "pt" ? 5 : 9
   
     const requestOptions = {
       method: 'POST',
@@ -10,7 +14,7 @@ const createContact = async (email: string) => {
       },
       body: JSON.stringify({
         email,
-        listIds: [5],
+        listIds: [emailList],
         emailBlacklisted: false,
         updateEnabled: true,
         attributes: { status: "STARTED" }
