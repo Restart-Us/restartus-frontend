@@ -4,6 +4,7 @@ import Image from "next/image";
 import { plus_jakarta_sans } from "@/app/fonts";
 import { useLocale, useTranslations } from "next-intl";
 import Link from "next-intl/link";
+import { createContact } from "@/services/contactService";
 
 const Footer = () => {
 
@@ -15,12 +16,14 @@ const Footer = () => {
         setEmail(event.target.value);
     };
 
-    const handleSubmit = (event: any) => {
+    const handleSubmit = async (event: any) => {
         event.preventDefault();
+        const result = await createContact(email);
         const encodedEmail = encodeURIComponent(email);
         const link = `https://restartus.org/restartus-signup.php/?email=${encodedEmail}`;
         window.open(link, '_self')
     };
+
 
 
     return (
