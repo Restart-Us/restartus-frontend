@@ -126,7 +126,7 @@ const InclusiveEconomy = () => {
     return (
         <>
             <section ref={imageRef} className="bg-[#000000] relative w-full overflow-hidden min-h-full h-auto bg-[center_center] bg-no-repeat bg-cover px-5 py-0 tfw before:bg-transparent before:bg-[linear-gradient(180deg,#040404_0%,#F2295B00_12%)] before:content-[''] before:block before:absolute before:w-full before:h-full content-[''] before:opacity-100 before:bg-transparent before:w-[max(100%)] before:h-[max(100%)] before:border-0 before:left-0 before:top-0">
-                <div className="md:relative max-w-[1140px] overflow-initial justify-center basis-auto grow shrink self-auto flex-col-reverse md:flex-row  pt-20  gap-5 w-full max-w-[Min(100%,1140px_)] h-full flex mx-auto my-0">
+                <div className="md:relative max-w-[1140px] overflow-initial justify-center basis-auto grow shrink self-auto flex-col-reverse md:flex-row   py-[50px] md:py-20  gap-5 w-full max-w-[Min(100%,1140px_)] h-full flex mx-auto my-0">
 
                     <div className="md:relative flex  justify-start flex-col flex-nowrap flex-col basis-auto grow-0 shrink flex-initial  md:max-w-[560px] w-full p-[10px]">
                         <div className="z-[2]">
@@ -196,35 +196,35 @@ const InclusiveEconomy = () => {
                     </div>
                 </div>
 
-                <div className="py-20">
+                <div className=" py-[50px] md:py-20">
                     <h6 className={`text-center text-[#AAADB3] text-sm font-semibold tracking-[3.1px] pb-[30px] px-0`}>ACEDA ONDE E QUANDO QUISER</h6>
 
                     <ul className="flex-col md:flex-row items-center gap-10 md:gap-0 flex justify-center">
                         <li className="md:mr-[40px]">
-                            <Image className="w-[120px] h-15 object-scale-down  max-w-[100%]" src="/assets/artInclusiveEconomyIphone.svg" alt="" width="200" height="80"></Image>
+                            <Image className="w-[140px] h-[50px] object-contain  max-w-[100%]" src="/assets/artInclusiveEconomyIphone.svg" alt="" width="200" height="80"></Image>
                         </li>
 
                         <li className="md:mr-[40px]">
-                            <Image className="w-[120px] h-15 object-scale-down  max-w-[100%]" src="/assets/artInclusiveEconomyAppleTv.svg" alt="" width="200" height="80" ></Image>
-                        </li>
-
-
-                        <li className="md:mr-[40px]">
-                            <Image className="w-[120px] h-15 object-scale-down max-w-[100%]" src="/assets/artInclusiveEconomyChromeCast.svg" alt="" width="200" height="80" ></Image>
+                            <Image className="w-[60px] h-[50px]  object-contain  max-w-[100%]" src="/assets/artInclusiveEconomyAppleTv.svg" alt="" width="200" height="80" ></Image>
                         </li>
 
 
                         <li className="md:mr-[40px]">
-                            <Image className="w-[120px] h-15 object-scale-down  max-w-[100%]" src="/assets/artInclusiveEconomyAndroid.svg" alt="" width="200" height="80" ></Image>
-                        </li>
-
-                        <li className="md:mr-[40px]">
-                            <Image className="w-[120px] h-15 object-scale-down  max-w-[100%]" src="/assets/artInclusiveEconomySamsung.svg" alt="" width="200" height="80" ></Image>
+                            <Image className="w-[153px] h-[50px] object-contain md:pt-3 max-w-[100%]" src="/assets/artInclusiveEconomyChromeCast.svg" alt="" width="200" height="80" ></Image>
                         </li>
 
 
                         <li className="md:mr-[40px]">
-                            <Image className="w-[120px] h-15 object-scale-down  max-w-[100%]" src="/assets/artInclusiveEconomyXbox.svg" alt="" width="200" height="80"></Image>
+                            <Image className="w-[124px] h-[50px] object-contain   max-w-[100%]" src="/assets/artInclusiveEconomyAndroid.svg" alt="" width="200" height="80" ></Image>
+                        </li>
+
+                        <li className="md:mr-[40px]">
+                            <Image className="w-[93px] h-[50px] object-contain   max-w-[100%]" src="/assets/artInclusiveEconomySamsung.svg" alt="" width="200" height="80" ></Image>
+                        </li>
+
+
+                        <li className="md:mr-[40px]">
+                            <Image className="w-[93px] h-[50px] object-contain max-w-[100%]" src="/assets/artInclusiveEconomyXbox.svg" alt="" width="200" height="80"></Image>
                         </li>
                     </ul>
 
