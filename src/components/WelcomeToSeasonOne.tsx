@@ -18,7 +18,9 @@ const WelcomeToSeasonOne = () => {
 
 
     const getPrice = async () => {
-        const response = await fetch('/api/token_price');
+        const response = await fetch('/api/token_price', {
+            next: { revalidate: 10 },
+        });
         const data: any = await response.json()
         setPrice(data.USD_PRICE)
     }
@@ -39,7 +41,9 @@ const WelcomeToSeasonOne = () => {
     const getPoint = async () => {
 
         try {
-            const response = await fetch('/api/points');
+            const response = await fetch('/api/points', {
+                next: { revalidate: 10 },
+            });
             const html = await response.json();
             const value = getPointsFromHTML(html.content);
             setPoint(value?.toString())
