@@ -20,7 +20,7 @@ export async function generateMetadata(
 ): Promise<Metadata> {
 
   const en = {
-    title: 'RestartUs: The One-Stop Solution Portal &#8211; RestartUs Portugal: entre e comece a evoluir',
+    title: 'RestartUs: The One-Stop Solution Portal – RestartUs Portugal: entre e comece a evoluir',
     description: 'Unlimited access to job opportunities and AI powered tools to transform your future today! RestartUs is now available in Portugal. Join our waitlist for',
   }
 
