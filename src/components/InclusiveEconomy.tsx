@@ -136,19 +136,19 @@ const InclusiveEconomy = () => {
                                 >
                                     <li className={`${slider[slide].li1} transition-all duration-[400ms]  ease-[ease-in-out]`} onClick={() => setSlide(0)}>
                                         <div className={slider[slide].div1}>
-                                            <Image src="/assets/joanaAlmeida.webp" alt="" />
+                                            <Image src="/assets/joanaAlmeida.webp" alt="" width={300} height={382} />
 
                                         </div>
                                     </li>
-                                    <li className={`${slider[slide].li2}  transition-all duration-[400ms] ease-[ease-in-out]`} onClick={() => setSlide(1)}>
+                                    <li className={`${slider[slide].li2}  transition-all duration-[300ms] ease-[ease-in-out]`} onClick={() => setSlide(1)}>
                                         <div className={slider[slide].div2}>
-                                            <Image src="/assets/AliceVeiga.webp" alt="" />
+                                            <Image src="/assets/AliceVeiga.webp" alt="" width={300} height={382} />
 
                                         </div>
                                     </li>
-                                    <li className={`${slider[slide].li3}  transition-all duration-[400ms] ease-[ease-in-out]`} onClick={() => setSlide(2)}>
+                                    <li className={`${slider[slide].li3}  transition-all duration-[300ms] ease-[ease-in-out]`} onClick={() => setSlide(2)}>
                                         <div className={slider[slide].div3}>
-                                            <Image src="/assets/CarlosAntunes.webp" alt="" />
+                                            <Image src="/assets/CarlosAntunes.webp" alt="" width={300} height={382} />
                                         </div>
                                     </li>
                                 </ul>
