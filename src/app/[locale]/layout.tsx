@@ -26,6 +26,12 @@ export default async function LocaleLayout({children, params: {locale}}: {
  
   return (
     <html lang={locale}>
+      <head>
+        <meta property="og:image" content="/assets/restartus_share_image.png" />
+        <meta property="og:image:type" content="image/png" />
+        <meta property="og:image:width" content="400" />
+        <meta property="og:image:height" content="241" />
+      </head>
       <body> 
         <NextIntlClientProvider locale={locale} messages={messages}>
           {children}
