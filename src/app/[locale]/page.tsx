@@ -21,7 +21,7 @@ export async function generateMetadata(
 
   const en = {
     title: "RestartUs – the all-in-one job seekers' solution, find jobs using AI, enhance your CV",
-    description: 'Find top jobs in under a second & essential tools for workers of any sector or educational level',
+    description: 'Find top jobs in under a second & essential tools for workers of any sector or educational level.',
   }
 
   const pt = {
