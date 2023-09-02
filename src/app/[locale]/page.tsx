@@ -20,13 +20,13 @@ export async function generateMetadata(
 ): Promise<Metadata> {
 
   const en = {
-    title: 'RestartUs: The One-Stop Solution Portal – RestartUs Portugal: entre e comece a evoluir',
-    description: 'Unlimited access to job opportunities and AI powered tools to transform your future today! RestartUs is now available in Portugal. Join our waitlist for',
+    title: "RestartUs – the all-in-one job seekers' solution, find jobs using AI, enhance your CV",
+    description: 'Find top jobs in under a second & essential tools for workers of any sector or educational level',
   }
 
   const pt = {
-    title: 'RestartUs Portugal: Evolução Recompensada - RestartUs Portugal: entre e comece a evoluir',
-    description: 'Encontre empregos e ferramentas de IA para transformar o seu futuro profissional hoje! Não importa a sua área ou formação. Faça a sua inscrição gratuita',
+    title: 'RestartUs Portugal - encontre empregos em 1 segundo, recolocação profissional, CV personalizado',
+    description: 'Descubra as últimas ofertas de emprego em Portugal! Portal gratuito que utiliza IA e traz as melhores ferramentas para profissionais de todas as áreas.',
   }
 
   return params?.locale === "en" ? en : pt;
