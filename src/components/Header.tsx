@@ -15,7 +15,7 @@ const Header = () => {
                 <div className="relative max-w-[1140px] mx-auto text-[#fff] flex relative justify-between md:min-h-[71px] min-h-[53px] items-center">
 
                     <div>
-                        <h1>
+                        <h1 className="cursor-pointer">
                             <Image src="/assets/artLogoRestartUs.svg" alt="RestartUs" className="w-[28vw] md:max-[218px] md:max-w-[218px]" width={218} height={38}></Image>
                         </h1>
                     </div>
