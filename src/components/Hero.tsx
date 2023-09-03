@@ -38,7 +38,7 @@ const Hero = () => {
                         <form action="" method="post" onSubmit={handleSubmit} className="w-full h-[46px] bg-[#ffffff] mt-[25px] md:mt-5 rounded-[5px] flex bg-white">
                             <input type="email" value={email}
                             onChange={handleEmailChange} required placeholder={t('description3')} className="w-full h-[46px] outline-none w-[calc(100%_-_34px)] p-4 rounded-[5px] text-[#000000]" />
-                            <button className="transition-transform duration-[0.3s] ease-[ease] hover:translate-x-[3px] min-w-[36px]">
+                            <button className="transition-transform duration-[0.3s] ease-[ease] hover:translate-x-[3px] min-w-[36px]" title="" aria-label="signup">
                                 <Image src={'/assets/icoArrowEmail.svg'} className="ml-[5px] mr-[3px] my-0" width="18" height="18" alt="" />
                             </button>
                         </form>
