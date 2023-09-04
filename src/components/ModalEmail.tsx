@@ -17,8 +17,10 @@ const ModalEmail = ({ isOpen, label }: any) => {
         event.preventDefault();
         const result = await createContact(email, locale);
         const encodedEmail = encodeURIComponent(email);
-        const link = `https://restartus.org/restartus-signup.php/?email=${encodedEmail}`;
-        window.open(link, '_self')
+        if(locale === "pt") {
+            const link = `https://restartus.org/restartus-signup.php/?email=${encodedEmail}`;
+            window.open(link, '_self')
+        }
     };
 
 

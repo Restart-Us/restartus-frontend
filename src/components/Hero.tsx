@@ -21,8 +21,12 @@ const Hero = () => {
         event.preventDefault();
         const result = await createContact(email, locale);
         const encodedEmail = encodeURIComponent(email);
-        const link = `https://restartus.org/restartus-signup.php/?email=${encodedEmail}`;
-        window.open(link, '_self')
+
+        if(locale === "pt") {
+            const link = `https://restartus.org/restartus-signup.php/?email=${encodedEmail}`;
+            window.open(link, '_self')
+        }
+   
     };
 
     return (
@@ -44,7 +48,7 @@ const Hero = () => {
                         </form>
                     </div>
 
-                    <div className="md:w-6/12 w-full justify-center flex md:justify-end md:max-w-[50%] bg-[url(/assets/artHeroPhoneLayer.svg)] bg-[center_center] bg-no-repeat bg-contain mt-[25px] md:mt-[40px] md:mt-[0px]">
+                    <div className="md:w-6/12 w-full justify-center flex md:justify-end md:max-w-[50%] bg-[url(/assets/artHeroPhoneLayer.svg)] bg-[center_center] bg-no-repeat bg-contain mt-[25px] md:mt-[0px]">
                         <Image src={locale === 'en' ? '/assets/artHeroPhoneEn.webp' : '/assets/artHeroPhone.webp'} className="md:mr-[45px] w-4/5 md:max-w-[300px]" width="300" height="629" alt="" />
                     </div>
                 </div>
