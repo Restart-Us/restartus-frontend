@@ -27,7 +27,7 @@ export default async function LocaleLayout({children, params: {locale}}: {
   return (
     <html lang={locale}>
       <head>
-        <meta property="og:image" content="https://restartus.org/wp-content/uploads/2023/09/restartus_share_image.png" />
+        <meta property="og:image" content="/restartus_share_image.png" />
         <meta property="og:image:type" content="image/png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
