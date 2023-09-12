@@ -62,27 +62,27 @@ const Footer = () => {
 
                                     <ul>
                                         <li>
-                                            <Link href="" className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5">{t('link1')}</Link>
+                                            <a href="" className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5">{t('link1')}</a>
                                         </li>
 
                                         <li>
-                                            <Link href="https://shop.restartus.org/" className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5">{t('link2')}</Link>
+                                            <a href="https://shop.restartus.org/" className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5">{t('link2')}</a>
                                         </li>
 
                                         <li>
-                                            <Link href="https://restartus.org/wp-content/uploads/2023/06/RCTWhitepaper.pdf" className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5">{t('link3')}</Link>
+                                            <a href="https://restartus.org/wp-content/uploads/2023/06/RCTWhitepaper.pdf" className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5">{t('link3')}</a>
                                         </li>
 
                                         <li>
-                                            <Link href="https://restartus.org/parcerias-de-impacto/" className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5">{t('link4')}</Link>
+                                            <a href="https://restartus.org/parcerias-de-impacto/"  className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5">{t('link4')}</a>
                                         </li>
 
                                         <li>
-                                            <Link href="https://restartus.org/premios/" className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5">{t('link5')}</Link>
+                                            <a href="https://restartus.org/premios/" className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5">{t('link5')}</a>
                                         </li>
 
                                         <li>
-                                            {locale === 'pt' && <Link href="https://www.youtube.com/watch?v=vtLHcoj5_yA" target="_blank" className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5">{t('link6')}</Link>}
+                                            {locale === 'pt' && <a href="https://www.youtube.com/watch?v=vtLHcoj5_yA" target="_blank" className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5">{t('link6')}</a>}
                                         </li>
                                     </ul>
                                 </nav>
@@ -118,7 +118,7 @@ const Footer = () => {
 
                                     <ul>
                                         <li>
-                                            <Link href="https://restartus.org/contato-europa/" className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5">{t('link12')}</Link>
+                                            <Link href={ locale === "en" ? "https://restartus.org/contato-europa-en/" : "https://restartus.org/contato-europa/"} className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5">{t('link12')}</Link>
                                         </li>
 
                                         <li>
