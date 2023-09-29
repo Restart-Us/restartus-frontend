@@ -18,7 +18,9 @@ const WelcomeToSeasonOne = () => {
 
 
     const getPrice = async () => {
-        const response = await fetch('/api/token_price');
+        const response = await fetch('/api/token_price', {
+            next: { revalidate: 10 },
+        });
         const data: any = await response.json()
         setPrice(data.USD_PRICE)
     }
@@ -39,7 +41,9 @@ const WelcomeToSeasonOne = () => {
     const getPoint = async () => {
 
         try {
-            const response = await fetch('/api/points');
+            const response = await fetch('/api/points', {
+                next: { revalidate: 10 },
+            });
             const html = await response.json();
             const value = getPointsFromHTML(html.content);
             setPoint(value?.toString())
@@ -75,7 +79,7 @@ const WelcomeToSeasonOne = () => {
     return (
         <>
             <section className="bg-[#000000] relative w-full overflow-hidden min-h-full h-auto bg-[center_center] bg-no-repeat bg-cover px-5 py-0 tfw before:bg-transparent before:block before:absolute before:w-full before:h-full content-[''] before:opacity-100 before:bg-transparent before:w-[max(100%)] before:h-[max(100%)] before:border-0 before:left-0 before:top-0">
-                <div ref={ref} className="md:relative flex-col-reverse  md:flex-column max-w-[1140px] overflow-initial justify-center basis-auto grow shrink self-auto flex-col md:flex-row  py-20  gap-5 w-full max-w-[Min(100%,1140px_)] h-full flex mx-auto my-0">
+                <div ref={ref} className="md:relative flex-col-reverse  md:flex-column max-w-[1140px] overflow-initial justify-center basis-auto grow shrink self-auto flex-col md:flex-row  py-[50px] pt-[30px] md:py-20  gap-5 w-full max-w-[Min(100%,1140px_)] h-full flex mx-auto my-0">
 
                     <div className={`flex justify-start flex-col flex-nowrap flex-col basis-auto grow-0 shrink flex-initial md:max-w-[560px] w-full p-[10px] flex justify-center z-[2] flex-col basis-auto grow-0 shrink gap-5 self-baseline`}>
 
@@ -83,8 +87,8 @@ const WelcomeToSeasonOne = () => {
                         <h2 className={`${plus_jakarta_sans.className} text-[#FFFFFF] text-[25px] leading-[1.2em] md:text-[32px]  font-semibold md:leading-[38px]  md:max-w-[432px]`} dangerouslySetInnerHTML={{ __html: t('title') }} />
                         <p className={`${plus_jakarta_sans.className} text-base leading-[1.6em] font-normal text-[#AAADB3] md:leading-7 md:text-xl md:max-w-[495px]`}>{t('description1')}</p>
 
-                        <div className="w-full justify-left flex">
-                            <button onClick={() => setIsOpen(true)} className={`${plus_jakarta_sans.className} hover:text-[#fff] hover:bg-[color:var(--e-global-color-secondary_)] font-semibold fill-black text-black bg-[#F4B457] w-auto shadow-none no-underline text-[15px] text-center transition-all duration-[0.3s] inline-block leading-none box-border px-6 py-3 rounded-[3px]`}>
+                        <div className="w-full justify-left mt-[15px] flex">
+                            <button aria-label={t('button')} onClick={() => setIsOpen(true)} className={`${plus_jakarta_sans.className} hover:text-[#fff] hover:bg-[color:var(--e-global-color-secondary_)] font-semibold fill-black text-[#000000] bg-[#F4B457] w-auto shadow-none no-underline text-[15px] text-center transition-all duration-[0.3s] inline-block leading-none box-border px-6 py-3 rounded-[3px]`}>
                                 {t('button')}
                             </button>
                         </div>
@@ -105,8 +109,8 @@ const WelcomeToSeasonOne = () => {
                                 </div>
                                 <span className={`${inter.className} w-[auto] text-[#fff] absolute text-[19px] font-bold opacity-100 text-left left-[18px] top-[35px]`}>{t('description5')}</span>
                                 <span className={`${inter.className} w-[218px] text-[#fff] absolute text-[19px] font-bold opacity-100 text-left left-[19px] top-[155px]`}>{t('description3')}</span>
-                                <span className={`${inter.className} w-[137px] text-[#fff] absolute text-xs opacity-100 text-left left-[18px] top-[61px]`}>{t('description6')}</span>
-                                <span className={`${inter.className} w-[137px] text-[#fff] absolute  text-xs opacity-100 text-left left-[19px] top-[181px] `}>{t('description4')}</span>
+                                <span className={`${inter.className} w-[137px] text-[#fff] absolute text-xs opacity-100 text-left left-[20px] top-[61px]`}>{t('description6')}</span>
+                                <span className={`${inter.className} w-[137px] text-[#fff] absolute  text-xs opacity-100 text-left left-[20px] top-[181px] `}>{t('description4')}</span>
                                 <span className={`${inter.className} w-auto text-[rgba(244,180,88,1)] absolute text-[26px] opacity-100 text-left left-[17px] top-[90px] font-bold`}>US$ {price}</span>
                                 <span className={`${inter.className} w-[82px] text-[rgba(244,180,88,1)] absolute text-[32px] opacity-100 text-left left-[22px] top-[200px] `}>
                                     <div className="">

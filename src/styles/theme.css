@@ -300,13 +300,6 @@
   mix-blend-mode: lighten;
 }
 
-
-.v346_639 {}
-
-.v346_371 {}
-
-.v346_646 {}
-
 .v346_372 {
   width: 137px;
   color: rgba(255, 255, 255, 1);
@@ -358,7 +351,7 @@
 .v346_376 {
   width: 86px;
   height: 77px;
-  background: url("https://restartus.org/wp-content/uploads/2022/08/moeda1.png");
+  background: url("/assets/moeda1.webp");
   background-repeat: no-repeat;
   background-position: center center;
   background-size: cover;
@@ -389,5 +382,21 @@
     background-repeat: no-repeat;
     background-position-x: 30%;
   }
-
 }
+
+input::placeholder { /* Chrome, Firefox, Opera, Safari 10.1+ */
+  color: #000000;
+  opacity: 1; /* Firefox */
+}
+
+input:-ms-input-placeholder { /* Internet Explorer 10-11 */
+  color: #000000;
+}
+
+input::-ms-input-placeholder { /* Microsoft Edge */
+  color: #000000;
+}
+
+input {
+  color: #000000;
+} 

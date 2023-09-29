@@ -1,20 +1,26 @@
 "use client";
 import React, { useState } from "react";
 import Image from "next/image";
+import { createContact } from "@/services/contactService";
+import { useLocale } from "next-intl";
 
-const ModalEmail = ({ isOpen }: any) => {
+const ModalEmail = ({ isOpen, label }: any) => {
 
+    const [locale] = [useLocale()];
     const [email, setEmail] = useState('');
 
     const handleEmailChange = (event: any) => {
         setEmail(event.target.value);
     };
 
-    const handleSubmit = (event: any) => {
+    const handleSubmit = async (event: any) => {
         event.preventDefault();
+        const result = await createContact(email, locale);
         const encodedEmail = encodeURIComponent(email);
-        const link = `https://restartus.org/restartus-signup.php/?email=${encodedEmail}`;
-        window.open(link, '_self')
+        if(locale === "pt") {
+            const link = `https://restartus.org/restartus-signup.php/?email=${encodedEmail}`;
+            window.open(link, '_self')
+        }
     };
 
 
@@ -23,7 +29,7 @@ const ModalEmail = ({ isOpen }: any) => {
             <section className="flex select-auto  z-[9999] justify-center items-center bg-[#B7B7B7CC] fixed h-full w-full left-0 bottom-0">
                 <span className="w-full h-full absolute" onClick={() => isOpen(false)}></span>
                 <div style={{pointerEvents: 'all'}} className="bg-[#212121]   z-[99999999] relative h-[304px] md:max-w-[640px] w-full text-center text-[#fff] p-5 md:w-4/5 shadow-[2px_8px_23px_3px_rgba(0,0,0,0.2)] w-auto overflow-visible max-w-full max-h-full rounded-none">
-                    <h2 className="text-xl font-normal pb-[14px] pt-[50px]">Para pesquisar empregos usando nossa Inteligência Artificial é preciso ser membro.</h2>
+                    <h2 className="font-normal pb-[14px] pt-[50px] text-center text-2xl">{ label ? label : "Para pesquisar empregos usando nossa Inteligência Artificial é preciso ser membro."}</h2>
 
                     <p>Insira o seu email.</p>
 
