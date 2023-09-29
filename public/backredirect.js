@@ -12,7 +12,11 @@ class PageMapper {
         this.addMapping("https://restartus.org/convites/", this.defaultParentPage);
         this.addMapping("https://streaming.restartus.org/", this.defaultParentPage);
         this.addMapping("https://restartus.org/mentorias/", this.defaultParentPage);
-        this.addMapping("https://restartus.org/certificados/", "https://restartus.org/menu-certificados/");
+        this.addMapping("https://restartus.org/menu-coin/", this.defaultParentPage);
+        this.addMapping("https://restartus.org/ganhar-moedas/", "https://restartus.org/menu-coin/");
+        this.addMapping("https://restartus.org/historico-de-moedas/", "https://restartus.org/menu-coin/");
+        this.addMapping("https://restartus.org/historico-de-moedas/", "https://restartus.org/menu-coin/");
+        this.addMapping("https://restartus.org/menu-certificados/", "https://restartus.org/menu-coin/");
         this.addMapping("https://restartus.org/", this.defaultParentPage);
         this.addMapping("https://restartus.org/menu-certificados/", this.defaultParentPage);
         this.addMapping("https://restartus.org/certificados/", "https://restartus.org/menu-certificados/");
