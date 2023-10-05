@@ -125,6 +125,12 @@ function verificarEExibirPaginaPai() {
                 hamburgerPanelIcon.innerHTML = '<i class="fa fa-arrow-left" aria-hidden="true" style="color: #fff; cursor: pointer;"></i>';
             }
 
+
+            if(document.querySelector("body > nav > div > a.navbar-brand.m-auto")?.href === 'https://restartus.org/') {
+                document.querySelector("body > nav > div > a.navbar-brand.m-auto").href = '/logged';
+            }
+
+
             const elementorElement = document.querySelector(".elementor-element-bb34fd3");
             if (elementorElement) {
                 elementorElement.onclick = (event) => {
