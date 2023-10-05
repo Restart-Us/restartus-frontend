@@ -32,6 +32,8 @@ class PageMapper {
         this.addMapping("https://restartus.org/job-search/dashboard.php", "https://restartus.org/job-search/");
         this.addMapping("https://restartus.org/job-search/history.php", "https://restartus.org/job-search/");
         this.addMapping("https://restartus.org/job-search/saved.php", "https://restartus.org/job-search/");
+        this.addMapping("https://restartus.org/job-search/index.php", this.defaultParentPage);
+        
     }
 
     addMapping(childPage, parentPage) {
