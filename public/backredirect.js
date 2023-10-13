@@ -288,10 +288,6 @@ if (window.location.href.includes("https://restartus.org/job-search/index.php") 
             background: #e6e6e6;
         }
 
-        .history-suggest ul li:hover button {
-            display: block;
-        }
-
         .history-suggest ul li:hover {
             background: #f6f6f6;
         }
