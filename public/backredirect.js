@@ -215,7 +215,6 @@ if (window.location.href.includes("https://restartus.org/job-search/index.php") 
         :
         ` .history-suggest {
                 margin-top: 6px;
-                min-height: 150px;
             }
 
           
