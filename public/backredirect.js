@@ -364,7 +364,12 @@ if (window.location.href.includes("https://restartus.org/job-search/index.php") 
         inputElement.setAttribute("autocomplete", "off");
         inputElement.addEventListener('input', listemInput);
         inputElement.addEventListener('focus', function () {
-            document.querySelector(".history-suggest ul").style.display = 'block';
+            const listItems = ulElement.querySelectorAll('.history-suggest ul li'); 
+
+            if (listItems.length === 0) {
+                document.querySelector(".history-suggest ul").style.display = 'block';
+            }
+            
         });
         
         // Adicione um ouvinte de evento para ocultar a lista quando clicar fora do campo de pesquisa
@@ -380,7 +385,11 @@ if (window.location.href.includes("https://restartus.org/job-search/index.php") 
         inputElementLogged.setAttribute("autocomplete", "off");
         inputElementLogged.addEventListener('input', listemInput);
         inputElementLogged.addEventListener('focus', function () {
-            document.querySelector(".history-suggest ul").style.display = 'block';
+            const listItems = ulElement.querySelectorAll('.history-suggest ul li'); 
+
+            if (listItems.length === 0) {
+                document.querySelector(".history-suggest ul").style.display = 'block';
+            }
         });
         
         // Adicione um ouvinte de evento para ocultar a lista quando clicar fora do campo de pesquisa
@@ -464,6 +473,7 @@ if (window.location.href.includes("https://restartus.org/job-search/index.php") 
 
             if (listItems.length === 0) {
             ulElement.style.border = 'none'; 
+            document.querySelector(".history-suggest ul").style.display = 'none';
             } else {
             ulElement.style.border = '2px solid #d0cece'; 
             document.querySelector(".history-suggest ul").style.display = 'block';
