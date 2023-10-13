@@ -210,7 +210,7 @@ if (window.location.href.includes("https://restartus.org/job-search/index.php") 
             z-index: 999;
             max-width: 700px;
             width: 90%;
-            margin-left: -32px;
+            margin-left: -35px;
         }` 
         :
         ` .history-suggest {
