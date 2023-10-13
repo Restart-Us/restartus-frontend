@@ -177,7 +177,7 @@ function verificarEExibirPaginaPai() {
 
 verificarEExibirPaginaPai();
 
-// Verifique se estamos na página https://restartus.org/job-search/index.php
+
 if (window.location.href.includes("https://restartus.org/job-search/index.php") || window.location.href === "https://restartus.org/job-search" || window.location.href === "https://restartus.org/logged/") {
 
     // Selecione o formulário
@@ -202,7 +202,8 @@ if (window.location.href.includes("https://restartus.org/job-search/index.php") 
     // Defina o HTML do novo elemento
     historySuggestDiv.innerHTML = `
     <style>
-       ${formElementDiv ? `.history-suggest {
+       ${formElementDiv 
+        ? `.history-suggest {
             margin-top: 6px;
             margin-top: 6px;
             position: fixed;
@@ -210,9 +211,15 @@ if (window.location.href.includes("https://restartus.org/job-search/index.php") 
             max-width: 700px;
             width: 90%;
             margin-left: -32px;
-        }` : ` .history-suggest {
-            margin-top: 6px;
-        }`}
+        }` 
+        :
+        ` .history-suggest {
+                margin-top: 6px;
+                min-height: 150px;
+            }
+
+          
+        `}
 
         .history-suggest ul {
             list-style: none;
@@ -222,6 +229,23 @@ if (window.location.href.includes("https://restartus.org/job-search/index.php") 
             border-radius: 8px;
             background: #ffffff;
         }
+
+        ${formElementDiv 
+            ? `` 
+            :
+            ` 
+                @media (max-width: 990px) {
+                    .history-suggest {
+                        min-height: 150px;
+                        margin-top: -142px;
+                    }
+                    .history-suggest ul {
+                        position: relative;
+                        margin-bottom: 80px;
+                    }
+                }
+            `}
+
 
         .history-suggest ul li {
             display: flex;
@@ -244,6 +268,9 @@ if (window.location.href.includes("https://restartus.org/job-search/index.php") 
         .history-suggest ul li div p {
             margin: 0;
             padding: 0 8px;
+            font-weight: bold;
+            font-size: 16px;
+            line-height: 22px;
         }
 
         .history-suggest ul li button {
@@ -252,9 +279,9 @@ if (window.location.href.includes("https://restartus.org/job-search/index.php") 
             font-size: 12px;
             color: #a1a1a1;
             font-weight: 500;
-            padding: 7px 12px;
+            padding: 8px 8px;
             border-radius: 28px;
-            visibility: hidden;
+            visibility: visible;
         }
 
          .history-suggest ul li button:hover {
@@ -331,20 +358,39 @@ if (window.location.href.includes("https://restartus.org/job-search/index.php") 
         return suggestions;
     }
 
+    
     var inputElement = document.querySelector('input[name="q"]');
     if (inputElement) {
         inputElement.setAttribute("autocomplete", "off");
         inputElement.addEventListener('input', listemInput);
+        inputElement.addEventListener('focus', function () {
+            document.querySelector(".history-suggest ul").style.display = 'block';
+        });
+        
+        // Adicione um ouvinte de evento para ocultar a lista quando clicar fora do campo de pesquisa
+        document.addEventListener('click', function (event) {
+            if (event.target !== inputElement) {
+                document.querySelector(".history-suggest ul").style.display = 'none';
+            }
+        });
     }
-
-
+    
     var inputElementLogged = document.querySelector('#form-field-search');
     if (inputElementLogged) {
         inputElementLogged.setAttribute("autocomplete", "off");
-        // Adicione um ouvinte de evento para o evento "input"
         inputElementLogged.addEventListener('input', listemInput);
-
+        inputElementLogged.addEventListener('focus', function () {
+            document.querySelector(".history-suggest ul").style.display = 'block';
+        });
+        
+        // Adicione um ouvinte de evento para ocultar a lista quando clicar fora do campo de pesquisa
+        document.addEventListener('click', function (event) {
+            if (event.target !== inputElementLogged) {
+                document.querySelector(".history-suggest ul").style.display = 'none';
+            }
+        });
     }
+
 
 
 
@@ -361,7 +407,7 @@ if (window.location.href.includes("https://restartus.org/job-search/index.php") 
         const novoValor = event.target.value;
         //console.log('Valor atual do campo de entrada:', novoValor);
 
-        if (novoValor !== '') {
+        if (true) {
 
             // Obtenha sugestões com base no que foi digitado
             const suggestions = getSearchSuggestions(novoValor);
@@ -386,7 +432,12 @@ if (window.location.href.includes("https://restartus.org/job-search/index.php") 
                 </span>
                 <p>${suggestion.search}</p>
             </div>
-            <button type="button" class="delete-button" data-url="${suggestion.url}">X</button>
+            <button type="button" class="delete-button" data-url="${suggestion.url}">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 6L6 18" stroke="#74797D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M6 6L18 18" stroke="#74797D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+            </button>
         `;
 
                 item.innerHTML = itemContent;
