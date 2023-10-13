@@ -462,16 +462,26 @@ if (window.location.href.includes("https://restartus.org/job-search/index.php") 
 
             const listItems = ulElement.querySelectorAll('.history-suggest ul li'); 
 
-            // Verifique se a lista está vazia
             if (listItems.length === 0) {
-            ulElement.style.border = 'none'; // Remove a borda
+            ulElement.style.border = 'none'; 
             } else {
-            ulElement.style.border = '2px solid #d0cece'; // Define a borda novamente
+            ulElement.style.border = '2px solid #d0cece'; 
             }
             document.querySelector(".history-suggest ul").style.display = 'block';
         } else {
             document.querySelector(".history-suggest ul").innerHTML = '';
             document.querySelector(".history-suggest ul").style.display = 'none';
+            const ulElement = document.querySelector(".history-suggest ul");
+            if(ulElement) {
+                const listItems = ulElement.querySelectorAll('.history-suggest ul li'); 
+          
+                if (listItems.length === 0) {
+                ulElement.style.border = 'none'; 
+                } else {
+                ulElement.style.border = '2px solid #d0cece'; 
+                }
+            }
+          
         }
     }
 
