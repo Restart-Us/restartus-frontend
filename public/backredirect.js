@@ -177,7 +177,8 @@ function verificarEExibirPaginaPai() {
 
 verificarEExibirPaginaPai();
 
-if (window.location.href.includes("restartus.org/job-search/index.php") || window.location.href === "restartus.org/job-search" || window.location.href === "restartus.org/logged/") {
+// Verifique se estamos na página https://restartus.org/job-search/index.php
+if (window.location.href.includes("https://restartus.org/job-search/index.php") || window.location.href === "https://restartus.org/job-search" || window.location.href === "https://restartus.org/logged/") {
 
     // Selecione o formulário
     let formElement = document.querySelector("form");
@@ -420,6 +421,9 @@ if (window.location.href.includes("restartus.org/job-search/index.php") || windo
         window.localStorage.setItem('history-search', JSON.stringify(updatedHistories));
     }
 }
+
+
+
 
 
 
