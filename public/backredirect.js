@@ -466,8 +466,9 @@ if (window.location.href.includes("https://restartus.org/job-search/index.php") 
             ulElement.style.border = 'none'; 
             } else {
             ulElement.style.border = '2px solid #d0cece'; 
-            }
             document.querySelector(".history-suggest ul").style.display = 'block';
+            }
+            
         } else {
             document.querySelector(".history-suggest ul").innerHTML = '';
             document.querySelector(".history-suggest ul").style.display = 'none';
