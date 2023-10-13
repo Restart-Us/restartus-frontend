@@ -177,8 +177,6 @@ function verificarEExibirPaginaPai() {
 
 verificarEExibirPaginaPai();
 
-
-
 if (window.location.href.includes("restartus.org/job-search/index.php") || window.location.href === "restartus.org/job-search" || window.location.href === "restartus.org/logged/") {
 
     // Selecione o formulário
@@ -200,6 +198,7 @@ if (window.location.href.includes("restartus.org/job-search/index.php") || windo
 
     //historySuggestDiv.classList.add('history-suggest');
 
+    // Defina o HTML do novo elemento
     historySuggestDiv.innerHTML = `
     <style>
        ${formElementDiv ? `.history-suggest {
@@ -282,7 +281,7 @@ if (window.location.href.includes("restartus.org/job-search/index.php") || windo
     formElement.insertAdjacentElement('afterend', historySuggestDiv);
 
     document.querySelector(".history-suggest ul").style.display = 'none';
-  
+    // Função para adicionar uma nova entrada ao histórico
     function addToSearchHistory(search, url) {
         const histories = getSearchHistory();
         const history = {
@@ -294,15 +293,16 @@ if (window.location.href.includes("restartus.org/job-search/index.php") || windo
         window.localStorage.setItem('history-search', JSON.stringify(histories));
     }
 
+    // Função para recuperar o histórico de pesquisas
     function getSearchHistory() {
         const historiesSaved = window.localStorage.getItem('history-search');
         return JSON.parse(historiesSaved) || [];
     }
 
-   
+    // Função para listar as últimas 5 pesquisas
     function listLast5Searches() {
         const searchHistory = getSearchHistory();
-        const last5Searches = searchHistory.slice(-5); 
+        const last5Searches = searchHistory.slice(-5); // Pega as últimas 5 pesquisas
         return last5Searches;
     }
 
@@ -314,9 +314,10 @@ if (window.location.href.includes("restartus.org/job-search/index.php") || windo
             )
             .map((history) => history);
 
-       
+        // Crie um conjunto (Set) para garantir valores únicos
         suggestions = Array.from(new Set(suggestions.map(JSON.stringify))).map(JSON.parse);
 
+        // Se houver menos de 5 sugestões, preencha com as últimas pesquisas
         const remainingSuggestions = 5 - suggestions.length;
         if (remainingSuggestions > 0) {
             const lastSearches = listLast5Searches();
@@ -339,13 +340,19 @@ if (window.location.href.includes("restartus.org/job-search/index.php") || windo
     var inputElementLogged = document.querySelector('#form-field-search');
     if (inputElementLogged) {
         inputElementLogged.setAttribute("autocomplete", "off");
+        // Adicione um ouvinte de evento para o evento "input"
         inputElementLogged.addEventListener('input', listemInput);
+
     }
 
+
+
+    // Verifique se há um valor no parâmetro "q" na URL
     const urlParams = new URLSearchParams(window.location.search);
     const searchTerm = urlParams.get('q');
 
     if (searchTerm) {
+        // Adicione a pesquisa ao histórico apenas se houver um valor em "q"
         addToSearchHistory(searchTerm, window.location.href);
     }
 
@@ -354,6 +361,8 @@ if (window.location.href.includes("restartus.org/job-search/index.php") || windo
         //console.log('Valor atual do campo de entrada:', novoValor);
 
         if (novoValor !== '') {
+
+            // Obtenha sugestões com base no que foi digitado
             const suggestions = getSearchSuggestions(novoValor);
             // console.log('Sugestões atualizadas:', suggestions);
             const ulElement = document.querySelector(".history-suggest ul");
@@ -380,15 +389,19 @@ if (window.location.href.includes("restartus.org/job-search/index.php") || windo
         `;
 
                 item.innerHTML = itemContent;
+
+                // Adicionar evento de clique para abrir o link
                 item.addEventListener('click', function () {
                     window.open(suggestion.url, '_self');
                 });
+
+                // Adicionar evento de clique para excluir o histórico
                 const deleteButton = item.querySelector('.delete-button');
                 deleteButton.addEventListener('click', function (e) {
-                    e.stopPropagation(); 
+                    e.stopPropagation(); // Impedir a propagação do evento de clique para o item
                     const urlToDelete = e.target.getAttribute('data-url');
                     deleteSearchHistory(urlToDelete);
-                    item.remove(); 
+                    item.remove(); // Remover o item da lista
                 });
 
                 ulElement.appendChild(item);
@@ -407,6 +420,10 @@ if (window.location.href.includes("restartus.org/job-search/index.php") || windo
         window.localStorage.setItem('history-search', JSON.stringify(updatedHistories));
     }
 }
+
+
+
+
 
 
 
