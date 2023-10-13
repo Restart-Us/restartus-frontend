@@ -33,7 +33,7 @@ class PageMapper {
         this.addMapping("https://restartus.org/job-search/history.php", "https://restartus.org/job-search/");
         this.addMapping("https://restartus.org/job-search/saved.php", "https://restartus.org/job-search/");
         this.addMapping("https://restartus.org/job-search/index.php", this.defaultParentPage);
-        
+
     }
 
     addMapping(childPage, parentPage) {
@@ -126,7 +126,7 @@ function verificarEExibirPaginaPai() {
             }
 
 
-            if(document.querySelector("body > nav > div > a.navbar-brand.m-auto")?.href === 'https://restartus.org/') {
+            if (document.querySelector("body > nav > div > a.navbar-brand.m-auto")?.href === 'https://restartus.org/') {
                 document.querySelector("body > nav > div > a.navbar-brand.m-auto").href = '/logged';
             }
 
@@ -176,3 +176,226 @@ function verificarEExibirPaginaPai() {
 }
 
 verificarEExibirPaginaPai();
+
+
+// Crie um novo elemento div
+
+
+// Verifique se estamos na página https://restartus.org/job-search/index.php
+if (window.location.href.includes("https://restartus.org/job-search/index.php") || window.location.href === "https://restartus.org/job-search") {
+
+    const historySuggestDiv = document.createElement('div');
+    historySuggestDiv.classList.add('history-suggest');
+
+    // Defina o HTML do novo elemento
+    historySuggestDiv.innerHTML = `
+    <style>
+        .history-suggest {
+            margin-top: 6px;
+        }
+
+        .history-suggest ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            border: 2px solid #d0cece;
+            border-radius: 8px;
+            background: #ffffff;
+        }
+
+        .history-suggest ul li {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            padding: 12px 8px;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .history-suggest ul li a {}
+
+        .history-suggest ul li div {
+            display: flex;
+            align-items: center;
+        }
+
+        .history-suggest ul li div span {}
+
+        .history-suggest ul li div p {
+            margin: 0;
+            padding: 0 8px;
+        }
+
+        .history-suggest ul li button {
+            background: unset;
+            border: unset;
+            font-size: 12px;
+            color: #a1a1a1;
+            font-weight: 500;
+            padding: 7px 12px;
+            border-radius: 28px;
+            visibility: hidden;
+        }
+
+         .history-suggest ul li button:hover {
+            background: #e6e6e6;
+        }
+
+        .history-suggest ul li:hover button {
+            display: block;
+        }
+
+        .history-suggest ul li:hover {
+            background: #f6f6f6;
+        }
+
+        .history-suggest ul li:hover button {
+            visibility: visible;
+        }
+    </style>
+
+    <div class="history-suggest">
+       <ul></ul>
+    </div>
+`;
+
+    // Selecione o formulário
+    const formElement = document.querySelector("form");
+
+    // Insira o novo div como um elemento irmão após o formulário
+    formElement.insertAdjacentElement('afterend', historySuggestDiv);
+
+    document.querySelector(".history-suggest ul").style.display = 'none';
+    // Função para adicionar uma nova entrada ao histórico
+    function addToSearchHistory(search, url) {
+        const histories = getSearchHistory();
+        const history = {
+            search,
+            url,
+            timestamp: new Date().toISOString(),
+        };
+        histories.push(history);
+        window.localStorage.setItem('history-search', JSON.stringify(histories));
+    }
+
+    // Função para recuperar o histórico de pesquisas
+    function getSearchHistory() {
+        const historiesSaved = window.localStorage.getItem('history-search');
+        return JSON.parse(historiesSaved) || [];
+    }
+
+    // Função para listar as últimas 5 pesquisas
+    function listLast5Searches() {
+        const searchHistory = getSearchHistory();
+        const last5Searches = searchHistory.slice(-5); // Pega as últimas 5 pesquisas
+        return last5Searches;
+    }
+
+    function getSearchSuggestions(input) {
+        const searchHistory = getSearchHistory();
+        let suggestions = searchHistory
+            .filter((history) =>
+                history.search.toLowerCase().includes(input.toLowerCase())
+            )
+            .map((history) => history);
+
+        // Crie um conjunto (Set) para garantir valores únicos
+        suggestions = Array.from(new Set(suggestions.map(JSON.stringify))).map(JSON.parse);
+
+        // Se houver menos de 5 sugestões, preencha com as últimas pesquisas
+        const remainingSuggestions = 5 - suggestions.length;
+        if (remainingSuggestions > 0) {
+            const lastSearches = listLast5Searches();
+            const additionalSuggestions = lastSearches
+                .filter((search) => !suggestions.some(suggestion => suggestion.search === search.search))
+                .slice(0, remainingSuggestions);
+            suggestions.push(...additionalSuggestions);
+        }
+
+        return suggestions;
+    }
+
+    var inputElement = document.querySelector('input[name="q"]');
+    inputElement.setAttribute("autocomplete", "off");
+
+
+    // Verifique se há um valor no parâmetro "q" na URL
+    const urlParams = new URLSearchParams(window.location.search);
+    const searchTerm = urlParams.get('q');
+
+    if (searchTerm) {
+        // Adicione a pesquisa ao histórico apenas se houver um valor em "q"
+        addToSearchHistory(searchTerm, window.location.href);
+    }
+
+    // Adicione um ouvinte de evento para o evento "input"
+    inputElement.addEventListener('input', function (event) {
+        const novoValor = event.target.value;
+        console.log('Valor atual do campo de entrada:', novoValor);
+
+        if (document.querySelector("form input").value !== '') {
+
+            // Obtenha sugestões com base no que foi digitado
+            const suggestions = getSearchSuggestions(novoValor);
+            console.log('Sugestões atualizadas:', suggestions);
+            const ulElement = document.querySelector(".history-suggest ul");
+            ulElement.innerHTML = '';
+
+            const uniqueSuggestions = suggestions.filter((value, index, self) =>
+                self.findIndex((s) => s.search === value.search) === index
+            );
+
+            uniqueSuggestions.map((suggestion) => {
+                const item = document.createElement("li");
+
+                const itemContent = `
+            <div>
+                <span>
+                    <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M13 3.25C7.61719 3.25 3.25 7.61719 3.25 13C3.25 18.3828 7.61719 22.75 13 22.75C18.3828 22.75 22.75 18.3828 22.75 13C22.75 7.61719 18.3828 3.25 13 3.25Z" stroke="#7F7F7F" stroke-width="2" stroke-miterlimit="10"></path>
+                        <path d="M13 6.5V13.8125H17.875" stroke="#7F7F7F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                </span>
+                <p>${suggestion.search}</p>
+            </div>
+            <button type="button" class="delete-button" data-url="${suggestion.url}">X</button>
+        `;
+
+                item.innerHTML = itemContent;
+
+                // Adicionar evento de clique para abrir o link
+                item.addEventListener('click', function () {
+                    window.open(suggestion.url, '_self');
+                });
+
+                // Adicionar evento de clique para excluir o histórico
+                const deleteButton = item.querySelector('.delete-button');
+                deleteButton.addEventListener('click', function (e) {
+                    e.stopPropagation(); // Impedir a propagação do evento de clique para o item
+                    const urlToDelete = e.target.getAttribute('data-url');
+                    deleteSearchHistory(urlToDelete);
+                    item.remove(); // Remover o item da lista
+                });
+
+                ulElement.appendChild(item);
+            });
+
+            document.querySelector(".history-suggest ul").style.display = 'block';
+        } else {
+            document.querySelector(".history-suggest ul").innerHTML = '';
+            document.querySelector(".history-suggest ul").style.display = 'none';
+        }
+
+    });
+
+
+    function deleteSearchHistory(url) {
+        const histories = getSearchHistory();
+        const updatedHistories = histories.filter((history) => history.url !== url);
+        window.localStorage.setItem('history-search', JSON.stringify(updatedHistories));
+    }
+}
+
+
+
+
