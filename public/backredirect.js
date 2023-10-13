@@ -281,6 +281,7 @@ if (window.location.href.includes("https://restartus.org/job-search/index.php") 
             padding: 8px 8px;
             border-radius: 28px;
             visibility: visible;
+            display: flex;
         }
 
          .history-suggest ul li button:hover {
