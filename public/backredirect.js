@@ -113,7 +113,7 @@ function verificarEExibirPaginaPai() {
         getJobSearchParentPage(paginaAtual);
 
     if (paginaPai) {
-        console.log('Página Pai:', paginaPai);
+        // console.log('Página Pai:', paginaPai);
         try {
             const navLink = document.querySelector("body > nav > div > a");
             if (navLink) {
@@ -178,21 +178,41 @@ function verificarEExibirPaginaPai() {
 verificarEExibirPaginaPai();
 
 
-// Crie um novo elemento div
 
+if (window.location.href.includes("restartus.org/job-search/index.php") || window.location.href === "restartus.org/job-search" || window.location.href === "restartus.org/logged/") {
 
-// Verifique se estamos na página https://restartus.org/job-search/index.php
-if (window.location.href.includes("https://restartus.org/job-search/index.php") || window.location.href === "https://restartus.org/job-search") {
+    // Selecione o formulário
+    let formElement = document.querySelector("form");
+    let formElementDiv = document.querySelector("body > div.elementor.elementor-8716 > div.elementor-element.elementor-element-1e3b47e.e-flex.e-con-boxed.e-con > div > div")
 
     const historySuggestDiv = document.createElement('div');
-    historySuggestDiv.classList.add('history-suggest');
+    if (formElementDiv) {
+        formElementDiv.insertAdjacentElement('beforebegin', historySuggestDiv);
+    } else {
+        formElementDiv = null;
+    }
 
-    // Defina o HTML do novo elemento
+    if (formElement) {
+        formElement.insertAdjacentElement('beforebegin', historySuggestDiv);
+    }
+
+
+
+    //historySuggestDiv.classList.add('history-suggest');
+
     historySuggestDiv.innerHTML = `
     <style>
-        .history-suggest {
+       ${formElementDiv ? `.history-suggest {
             margin-top: 6px;
-        }
+            margin-top: 6px;
+            position: fixed;
+            z-index: 999;
+            max-width: 700px;
+            width: 90%;
+            margin-left: -32px;
+        }` : ` .history-suggest {
+            margin-top: 6px;
+        }`}
 
         .history-suggest ul {
             list-style: none;
@@ -259,14 +279,10 @@ if (window.location.href.includes("https://restartus.org/job-search/index.php") 
     </div>
 `;
 
-    // Selecione o formulário
-    const formElement = document.querySelector("form");
-
-    // Insira o novo div como um elemento irmão após o formulário
     formElement.insertAdjacentElement('afterend', historySuggestDiv);
 
     document.querySelector(".history-suggest ul").style.display = 'none';
-    // Função para adicionar uma nova entrada ao histórico
+  
     function addToSearchHistory(search, url) {
         const histories = getSearchHistory();
         const history = {
@@ -278,16 +294,15 @@ if (window.location.href.includes("https://restartus.org/job-search/index.php") 
         window.localStorage.setItem('history-search', JSON.stringify(histories));
     }
 
-    // Função para recuperar o histórico de pesquisas
     function getSearchHistory() {
         const historiesSaved = window.localStorage.getItem('history-search');
         return JSON.parse(historiesSaved) || [];
     }
 
-    // Função para listar as últimas 5 pesquisas
+   
     function listLast5Searches() {
         const searchHistory = getSearchHistory();
-        const last5Searches = searchHistory.slice(-5); // Pega as últimas 5 pesquisas
+        const last5Searches = searchHistory.slice(-5); 
         return last5Searches;
     }
 
@@ -299,10 +314,9 @@ if (window.location.href.includes("https://restartus.org/job-search/index.php") 
             )
             .map((history) => history);
 
-        // Crie um conjunto (Set) para garantir valores únicos
+       
         suggestions = Array.from(new Set(suggestions.map(JSON.stringify))).map(JSON.parse);
 
-        // Se houver menos de 5 sugestões, preencha com as últimas pesquisas
         const remainingSuggestions = 5 - suggestions.length;
         if (remainingSuggestions > 0) {
             const lastSearches = listLast5Searches();
@@ -316,28 +330,32 @@ if (window.location.href.includes("https://restartus.org/job-search/index.php") 
     }
 
     var inputElement = document.querySelector('input[name="q"]');
-    inputElement.setAttribute("autocomplete", "off");
+    if (inputElement) {
+        inputElement.setAttribute("autocomplete", "off");
+        inputElement.addEventListener('input', listemInput);
+    }
 
 
-    // Verifique se há um valor no parâmetro "q" na URL
+    var inputElementLogged = document.querySelector('#form-field-search');
+    if (inputElementLogged) {
+        inputElementLogged.setAttribute("autocomplete", "off");
+        inputElementLogged.addEventListener('input', listemInput);
+    }
+
     const urlParams = new URLSearchParams(window.location.search);
     const searchTerm = urlParams.get('q');
 
     if (searchTerm) {
-        // Adicione a pesquisa ao histórico apenas se houver um valor em "q"
         addToSearchHistory(searchTerm, window.location.href);
     }
 
-    // Adicione um ouvinte de evento para o evento "input"
-    inputElement.addEventListener('input', function (event) {
+    function listemInput(event) {
         const novoValor = event.target.value;
-        console.log('Valor atual do campo de entrada:', novoValor);
+        //console.log('Valor atual do campo de entrada:', novoValor);
 
-        if (document.querySelector("form input").value !== '') {
-
-            // Obtenha sugestões com base no que foi digitado
+        if (novoValor !== '') {
             const suggestions = getSearchSuggestions(novoValor);
-            console.log('Sugestões atualizadas:', suggestions);
+            // console.log('Sugestões atualizadas:', suggestions);
             const ulElement = document.querySelector(".history-suggest ul");
             ulElement.innerHTML = '';
 
@@ -362,19 +380,15 @@ if (window.location.href.includes("https://restartus.org/job-search/index.php") 
         `;
 
                 item.innerHTML = itemContent;
-
-                // Adicionar evento de clique para abrir o link
                 item.addEventListener('click', function () {
                     window.open(suggestion.url, '_self');
                 });
-
-                // Adicionar evento de clique para excluir o histórico
                 const deleteButton = item.querySelector('.delete-button');
                 deleteButton.addEventListener('click', function (e) {
-                    e.stopPropagation(); // Impedir a propagação do evento de clique para o item
+                    e.stopPropagation(); 
                     const urlToDelete = e.target.getAttribute('data-url');
                     deleteSearchHistory(urlToDelete);
-                    item.remove(); // Remover o item da lista
+                    item.remove(); 
                 });
 
                 ulElement.appendChild(item);
@@ -385,9 +399,7 @@ if (window.location.href.includes("https://restartus.org/job-search/index.php") 
             document.querySelector(".history-suggest ul").innerHTML = '';
             document.querySelector(".history-suggest ul").style.display = 'none';
         }
-
-    });
-
+    }
 
     function deleteSearchHistory(url) {
         const histories = getSearchHistory();
