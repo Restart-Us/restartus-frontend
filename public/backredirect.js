@@ -611,7 +611,7 @@ if (window.location.href.includes("restartus.org/mentoriaportugal1")) {
 
     let url;
     if (isUserLoggedIn) {
-      url = `/mentoriaportugal1-detalhes/?email=${email}`;
+      url = `/mentoriaportugal1-detalhes/`;
     } else {
       url = `/restartus-signup.php/?email=${email}&redirect=mentoriaportugal1-detalhes`;
     }
