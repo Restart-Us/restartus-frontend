@@ -595,7 +595,7 @@ if (
 
 if (window.location.href.includes("restartus.org/mentoriaportugal1")) {
   document.querySelector("#button").onclick = (event) => {
-    event.preventDefault(); // Impede o comportamento padrão de envio do formulário
+    event.preventDefault();
     const email = document.querySelector("#form-field-email").value;
     sessionStorage.setItem("mentor-way", "ok");
     sessionStorage.setItem("mentor-way-email", email);
@@ -619,3 +619,31 @@ if (window.location.href.includes("restartus.org/mentoriaportugal1")) {
     window.location.href = url;
   }
 }
+
+if (window.location.href.includes("restartus.org/mentoriaportugal")) {
+    document.querySelector("#button").onclick = (event) => {
+      event.preventDefault(); 
+      const email = document.querySelector("#form-field-email").value;
+      sessionStorage.setItem("mentor-way-market", "ok");
+      sessionStorage.setItem("mentor-way-market-email", email);
+      document.querySelector("form[name=formSearch1]").submit();
+    };
+  
+    if (sessionStorage.getItem("mentor-way-market") === "ok") {
+      const email = sessionStorage.getItem("mentor-way-email");
+  
+      const isUserLoggedIn = !!document.querySelector(
+        'input[name="form_fields[user_id]"]'
+      ).value;
+  
+      let url;
+      if (isUserLoggedIn) {
+        url = `/mentoriaportugal-detalhes/`;
+      } else {
+        url = `/restartus-signup.php/?email=${email}&redirect=mentoriaportugal-detalhes`;
+      }
+      sessionStorage.removeItem("mentor-way-market");
+      window.location.href = url;
+    }
+  }
+  
