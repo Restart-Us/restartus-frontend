@@ -630,7 +630,7 @@ if (window.location.href.includes("restartus.org/mentoriaportugal")) {
     };
   
     if (sessionStorage.getItem("mentor-way-market") === "ok") {
-      const email = sessionStorage.getItem("mentor-way-email");
+      const email = sessionStorage.getItem("mentor-way-market-email");
   
       const isUserLoggedIn = !!document.querySelector(
         'input[name="form_fields[user_id]"]'
