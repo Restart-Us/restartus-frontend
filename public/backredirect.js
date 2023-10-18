@@ -593,7 +593,7 @@ if (
   }
 }
 
-if (window.location.href.includes("restartus.org/mentoriaportugal1")) {
+if (window.location.href.includes("-restartus.org/mentoriaportugal1")) {
   document.querySelector("#button").onclick = (event) => {
     event.preventDefault();
     const email = document.querySelector("#form-field-email").value;
@@ -620,7 +620,7 @@ if (window.location.href.includes("restartus.org/mentoriaportugal1")) {
   }
 }
 
-if (window.location.href.includes("restartus.org/mentoriaportugal")) {
+if (window.location.href.includes("-restartus.org/mentoriaportugal")) {
     document.querySelector("#button").onclick = (event) => {
       event.preventDefault(); 
       const email = document.querySelector("#form-field-email").value;
