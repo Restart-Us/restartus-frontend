@@ -23,8 +23,10 @@ const Hero = () => {
         const result = await createContact(userEmail, locale);
         const encodedEmail = encodeURIComponent(userEmail);
 
-        const link = `https://restartus.org/restartus-signup.php?email=${encodedEmail}`;
-        window.location.href = link;
+        if(locale == "pt") {
+            const link = `https://restartus.org/restartus-signup.php?email=${encodedEmail}`;
+            window.location.href = link;
+        };
 
    
     };
