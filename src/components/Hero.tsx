@@ -19,13 +19,13 @@ const Hero = () => {
 
     const handleSubmit = async (event: any) => {
         event.preventDefault();
-        const result = await createContact(email, locale);
-        const encodedEmail = encodeURIComponent(email);
+        let userEmail = event.target.querySelector("input[type=email]").value;
+        const result = await createContact(userEmail, locale);
+        const encodedEmail = encodeURIComponent(userEmail);
 
-        if(locale === "pt") {
-            const link = `https://restartus.org/restartus-signup.php/?email=${encodedEmail}`;
-            window.open(link, '_self')
-        }
+        const link = `https://restartus.org/restartus-signup.php?email=${encodedEmail}`;
+        window.location.href = link;
+
    
     };
 
