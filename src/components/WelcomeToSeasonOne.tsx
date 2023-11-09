@@ -18,7 +18,7 @@ const WelcomeToSeasonOne = () => {
 
 
     const getPrice = async () => {
-        const response = await fetch('/api/token_price', {
+        const response = await fetch('https://api-coin.restartus.org/v1/token_price', {
             next: { revalidate: 10 },
         });
         const data: any = await response.json()
