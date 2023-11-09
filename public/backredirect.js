@@ -267,9 +267,7 @@ if (
 ) {
   // Selecione o formulário
   let formElement = document.querySelector("form");
-  let formElementDiv = document.querySelector(
-    "body > div.elementor.elementor-8716 > div.elementor-element.elementor-element-1e3b47e.e-flex.e-con-boxed.e-con > div > div"
-  );
+  let formElementDiv = document.querySelector("body > div.elementor.elementor-21 > div.elementor-element.elementor-element-8af1057.e-flex.e-con-boxed.e-con.e-parent > div")
 
   const historySuggestDiv = document.createElement("div");
   if (formElementDiv) {
