@@ -4,6 +4,7 @@ import Image from "next/image";
 import { plus_jakarta_sans } from "@/app/fonts";
 import { useLocale, useTranslations } from "next-intl";
 import { createContact } from "@/services/contactService";
+import { redirect } from "next/navigation";
 
 
 
@@ -24,8 +25,7 @@ const Hero = () => {
         const encodedEmail = encodeURIComponent(userEmail);
 
         if(locale == "pt") {
-            const link = `https://restartus.org/restartus-signup.php?email=${encodedEmail}`;
-            window.location.href = link;
+            window.open(`https://restartus.org/restartus-signup.php?email=${encodedEmail}`, '_self')
         };
 
    
