@@ -24,11 +24,10 @@ const Hero = () => {
         const encodedEmail = encodeURIComponent(userEmail);
 
   
-        if(locale == "pt") {
-                 router.push(`https://restartus.org/restartus-signup.php?email=${encodedEmail}`)
-        };
-
-   
+        if(locale == "en") return;
+        
+        router.push(`https://restartus.org/restartus-signup.php?email=${encodedEmail}`)
+    
     };
 
     return (
