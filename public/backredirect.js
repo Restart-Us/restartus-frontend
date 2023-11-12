@@ -456,7 +456,7 @@ if (
     inputElement.setAttribute("autocomplete", "off");
     inputElement.addEventListener("input", listemInput);
     inputElement.addEventListener("focus", function () {
-      const listItems = ulElement.querySelectorAll(".history-suggest ul li");
+      const listItems = document.querySelectorAll(".history-suggest ul li");
 
       if (listItems.length === 0) {
         document.querySelector(".history-suggest ul").style.display = "block";
