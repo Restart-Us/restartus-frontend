@@ -198,7 +198,7 @@ function verificarEExibirPaginaPai() {
       }
 
       const elementorElement = document.querySelector(
-        ".elementor-element-bb34fd3"
+        ".elementor-element-275ff50"
       );
       if (elementorElement) {
         elementorElement.onclick = (event) => {
