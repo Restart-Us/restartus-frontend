@@ -71,6 +71,10 @@ class PageMapper {
       this.jobSearchParentPage
     );
     this.addMapping(
+      "https://restartus.org/shop/",
+      "https://restartus.org/"
+    );
+    this.addMapping(
       "https://restartus.org/certificate-verification/**/",
       "https://restartus.org/certificados/"
     );
