@@ -72,7 +72,7 @@ class PageMapper {
     );
     this.addMapping(
       "https://restartus.org/shop/",
-      "https://restartus.org/"
+      "https://restartus.org/logged/"
     );
     this.addMapping(
       "https://restartus.org/certificate-verification/**/",
