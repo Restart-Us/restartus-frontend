@@ -4,11 +4,11 @@ import Image from "next/image";
 import { plus_jakarta_sans } from "@/app/fonts";
 import { useLocale, useTranslations } from "next-intl";
 import { createContact } from "@/services/contactService";
-
+import { useRouter } from 'next/navigation'
 
 
 const Hero = () => {
-
+    const router = useRouter()
     const [locale, t] = [useLocale(), useTranslations('heroSection')];
 
     const [email, setEmail] = useState('');
@@ -19,14 +19,15 @@ const Hero = () => {
 
     const handleSubmit = async (event: any) => {
         event.preventDefault();
-        const result = await createContact(email, locale);
-        const encodedEmail = encodeURIComponent(email);
+        let userEmail = event.target.querySelector("input[type=email]").value;
+        const result = await createContact(userEmail, locale);
+        const encodedEmail = encodeURIComponent(userEmail);
 
-        if(locale === "pt") {
-            const link = `https://restartus.org/restartus-signup.php/?email=${encodedEmail}`;
-            window.open(link, '_self')
-        }
-   
+  
+        if(locale == "en") return;
+        
+        router.push(`https://restartus.org/restartus-signup.php?email=${encodedEmail}`)
+    
     };
 
     return (
