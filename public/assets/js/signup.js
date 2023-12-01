@@ -3,7 +3,7 @@ $('select[name="nationality"]').customSelect({
 $('select[name="job"]').customSelect({
 });
 $('#otp-input').mask("0 0 0 0 0 0", {placeholder: "_ _ _ _ _ _"});
-
+/*
 $("#show_hide_password a").on('click', function(event) {
     event.preventDefault();
     if($('#show_hide_password input').attr("type") == "text"){
@@ -16,7 +16,7 @@ $("#show_hide_password a").on('click', function(event) {
         $('#show_hide_password i').html( "<img src='https://restartus.org/images/hide.png' class='pass-icon'>" );
     }
 });
-
+*/
 function OTPInput()
 {
     const inputs = document.querySelectorAll('#otp > *[id]');

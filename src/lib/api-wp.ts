@@ -18,8 +18,8 @@ export async function checkEmailInWordPress(formData : any) {
     if(formData?.email != '') {
         try {
             const result = await api.post('/api/signup', formData );
-            console.log(result);
-            return result.data.msg;
+            if(result?.data.length > 0)
+                return result?.data?.msg;
         } catch (error) {
             console.error('Erro ao verificar e-mail | ERROR: ', error);
             return 'Erro ao verificar e-mail | ERROR: ' + error;
