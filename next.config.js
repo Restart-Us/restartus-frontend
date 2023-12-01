@@ -10,9 +10,10 @@ const nextConfig = {
             source: '/api/points/:path*',
             destination: 'https://restartus.org/wp-json/custom/v1/gamipress-points',
           },
-
-
-          
+          {
+            source: '/api/signup',
+            destination: 'https://restartus.org/signup.php',
+          }          
         ]
       },
 }
