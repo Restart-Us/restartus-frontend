@@ -7,7 +7,7 @@ import { rangeDays, rangeYears, months, countries, nationalities, jobs } from "@
 
 export default function FormSignUp() {
 
-  const [step, setStep] = useState<number>(4);
+  const [step, setStep] = useState<number>(1);
   const [error, setError] = useState<string>('');
   const [showPassword, setShowPassword] = useState(true);
   const [showLoading, setShowLoading] = useState(true);
