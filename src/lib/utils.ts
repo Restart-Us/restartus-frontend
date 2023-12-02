@@ -48,6 +48,13 @@ export function extractRedirectValue(url: string) {
     const urlSearchParams = new URLSearchParams(url.split('?')[1]);
     return urlSearchParams.get("redirect");
 }
+export const loadScript = ( file : string) => {
+    const script = document.createElement('script')
+    script.src = '/assets/js/' + file
+    script.async = true
+    script.defer = true
+    document.body.append(script)
+};
 export function OTPInput() {
     const inputs = document.querySelectorAll<HTMLElement>('#otp > *[id]');
   

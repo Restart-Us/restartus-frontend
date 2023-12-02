@@ -96,21 +96,9 @@ export default function FormSignUp() {
     event.preventDefault();
     setShowPassword((prevState) => !prevState);
   };
-
-  /*
-  const loadScript = ( file : string) => {
-    const script = document.createElement('script')
-    script.src = '/assets/js/' + file
-    script.async = true
-    script.defer = true
-    document.body.append(script)
-  };
-  */
+  
   useEffect(() => {
     setShowLoading(false); 
-    document.addEventListener("DOMContentLoaded", function(event) {
-      //OTPInput();
-    });
   }, []);
 
   return (
