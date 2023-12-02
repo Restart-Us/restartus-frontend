@@ -14,12 +14,10 @@ const options = {
 // CRIAR INSTANCIA COM VALORES DE OPTIONS
 const api = axios.create(options);
 
-export async function checkEmailInWordPress(formData : any) {
+export async function checkEmail(formData : any) {
     if(formData?.email != '') {
         try {
-            const result = await api.post('/api/signup', formData );
-            if(result?.data.length > 0)
-                return result?.data?.msg;
+            return await sendData(formData);
         } catch (error) {
             console.error('Erro ao verificar e-mail | ERROR: ', error);
             return 'Erro ao verificar e-mail | ERROR: ' + error;
@@ -27,5 +25,13 @@ export async function checkEmailInWordPress(formData : any) {
     } else {
         return 'E-mail é obritatório';
     }
-    return false;
+};
+export async function sendData(formData : any) {
+    try {
+        const result = await api.post('/api/signup', formData);
+        return result?.data?.msg;
+    } catch (error) {
+        console.error('Erro ao enviar dados | ERROR: ', error);
+        return 'Erro ao enviar dados | ERROR: ' + error;
+    }
 };

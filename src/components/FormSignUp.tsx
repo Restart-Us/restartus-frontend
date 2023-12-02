@@ -2,13 +2,15 @@
 
 import React, { useState } from "react";
 import { useEffect } from "react";
-import { checkEmailInWordPress } from "@/lib/api-wp";
+import { checkEmail, sendData } from "@/lib/api-signup";
+import { rangeDays, rangeYears, months, countries, nationalities, jobs } from "@/lib/utils";
 
 export default function FormSignUp() {
 
-  const [step, setStep] = useState<number>(1);
+  const [step, setStep] = useState<number>(4);
   const [error, setError] = useState<string>('');
   const [showPassword, setShowPassword] = useState(true);
+  const [showLoading, setShowLoading] = useState(true);
   const [formData, setFormData] = useState<any>(
     {
       ajax: true,
@@ -29,21 +31,31 @@ export default function FormSignUp() {
 
   const handleInputChange = (stepIndex: number, obj: any) => {
     const updatedFormData = { ...formData };
-    updatedFormData['step'] = step
+    updatedFormData['step'] = stepIndex
     updatedFormData[obj.target.name] = obj.target.value
     setFormData(updatedFormData);
   };
 
   const handleStepTransition = async (event: React.FormEvent<HTMLFormElement>) => {
+    
     event.preventDefault();
+    setShowLoading(true);
 
     if(step === 1) {
-      const e = await checkEmailInWordPress(formData);
-      console.log(e);
+      const e = await checkEmail(formData);
+      setShowLoading(false);
       if(e) {
-        setError(e);
+        setError(e);        
         return false;
       } 
+    }
+    if(step === 2 || step === 3 || step === 4) {
+      const e = await sendData(formData);
+      setShowLoading(false);
+      if(e) {
+        setError(e);        
+        return false;
+      }      
     }
     const nextStep = step + 1;
     if (nextStep < 5)
@@ -51,7 +63,14 @@ export default function FormSignUp() {
 
     console.log(formData); //debug
   };
-
+  const resendCode = async() => {
+    const e = await sendData(formData);
+    setShowLoading(false);
+    if(e) {
+      setError(e);        
+      return false;
+    }  
+  }
   const togglePasswordVisibility = (event: React.MouseEvent<HTMLButtonElement>) => {
     event.preventDefault();
     setShowPassword((prevState) => !prevState);
@@ -61,15 +80,20 @@ export default function FormSignUp() {
     const script = document.createElement('script')
     script.src = '/assets/js/' + file
     script.async = true
+    script.defer = true
     document.body.append(script)
   };
 
   useEffect(() => {
-    loadScript('signup.js');
+    setShowLoading(false); 
+    document.addEventListener("DOMContentLoaded", function(event) {
+      loadScript('signup.js');
+    });
   }, []);
 
   return (
     <div>
+      { (showLoading) ? (<div className="loading"></div>) : '' }
       {step === 1 && (
         <div className="step-1 clearfix">
           <h2 className="h3 mb-3 fw-bold step-title">Crie sua senha</h2>
@@ -105,56 +129,131 @@ export default function FormSignUp() {
           </form>
         </div>
       )}
-      {step === 2 && (
-        <form id="step-2" method="post" onSubmit={handleStepTransition} autoComplete="off">
-          <div>
-            <label htmlFor="floatingInputFirstName" id="label-nome">Nome</label>
-            <input id="floatingInputFirstName" type="text" name="first_name" className="form-control rounded" onChange={(e) => handleInputChange(step, e)} required />
-          </div>
-          <div>
-            <label htmlFor="floatingInputLastName" id="label-sobrenome">Sobrenome</label>
-            <input id="floatingInputLastName" type="text" name="last_name" className="form-control rounded" onChange={(e) => handleInputChange(step, e)} required />
-          </div>
-          <div>
-            <label className="text-secondary">Data de nascimento</label>
-            <select name="birth_day" className="form-control rounded" onChange={(e) => handleInputChange(step, e)} required>
-              {/* Opções de dia */}
-            </select>
-            <select name="birth_month" className="form-control rounded" onChange={(e) => handleInputChange(step, e)} required>
-              {/* Opções de mês */}
-            </select>
-            <select name="birth_year" className="form-control rounded" onChange={(e) => handleInputChange(step, e)} required>
-              {/* Opções de ano */}
-            </select>
-          </div>
-          <button type="submit">Próxima etapa</button>
-        </form>
+      { (step === 2 && !showLoading ) && (
+        <div className="step-2 clearfix"> 
+          <h2 className="h3 mb-3 fw-bold step-title">Informações do profissional</h2>
+          <form id="step-2" method="post" onSubmit={handleStepTransition} autoComplete="off">
+            <div>
+              <label htmlFor="floatingInputFirstName" id="label-nome">Nome</label>
+              <input id="floatingInputFirstName" type="text" name="first_name" className="form-control rounded" onChange={(e) => handleInputChange(step, e)} required />
+            </div>
+            <div>
+              <label htmlFor="floatingInputLastName" id="label-sobrenome">Sobrenome</label>
+              <input id="floatingInputLastName" type="text" name="last_name" className="form-control rounded" onChange={(e) => handleInputChange(step, e)} required />
+            </div>
+            <div>
+              <label className="text-secondary">Data de nascimento</label>
+              <div className="row">			
+                <div className="col">
+                  <select id="birth_day" name="birth_day" className="form-select rounded" onChange={(e) => handleInputChange(step, e)} required>
+                    <option value="">Dia</option>
+                    {rangeDays()?.map((day, index) => (                         
+                        <option key={index} value={day}>{day}</option>                    
+                    ))}
+                  </select>
+                </div>    		
+                <div className="col p-0">
+                  <select id="birth_month" name="birth_month" className="form-select rounded" onChange={(e) => handleInputChange(step, e)} required>
+                  <option value="">Mês</option>
+                    {months()?.map((mes, index) => (                         
+                        <option key={index} value={mes.number}>{mes.name}</option>                    
+                    ))}
+                  </select>
+                </div>        	
+                <div className="col">
+                  <select id="birth_year" name="birth_year" className="form-select rounded" onChange={(e) => handleInputChange(step, e)} required>
+                  <option value="">Ano</option>
+                    {rangeYears()?.map((year, index) => (                         
+                        <option key={index} value={year}>{year}</option>                    
+                    ))}
+                  </select>
+                </div>
+              </div> 
+            </div>
+            <div className="form-floating">			
+              <button className="btn btn-lg btn-primary w-100 fw-bold" id="button-step2" type="submit">Avançar</button>
+            </div>
+          </form>
+        </div>
       )}
-      {step === 3 && (
-        <form id="step-3" method="post" onSubmit={handleStepTransition} autoComplete="off">
-          <div>
-            <label htmlFor="floatingInputPais" id="label-pais">País de Residência</label>
-            <input id="floatingInputPais" type="text" name="country" className="form-control rounded" onChange={(e) => handleInputChange(step, e)} required />
-          </div>
-          <div>
-            <label htmlFor="floatingInputNacionalidade" id="label-nacionalidade">Nacionalidade</label>
-            <input id="floatingInputNacionalidade" type="text" name="nationality" className="form-control rounded" onChange={(e) => handleInputChange(step, e)} required />
-          </div>
-          <div>
-            <label htmlFor="floatingInputSituacao" id="label-situacao">Situação profissional atual</label>
-            <input id="floatingInputSituacao" type="text" name="job" className="form-control rounded" onChange={(e) => handleInputChange(step, e)} required />
-          </div>
-          <button type="submit">Enviar e-mail com código de verificação</button>
-        </form>
+      { (step === 3 && !showLoading ) && (
+        <div className="step-3 clearfix">
+          <h2 className="h3 mb-3 fw-bold step-title">Quase concluído!</h2>
+          <form id="step-3" method="post" onSubmit={handleStepTransition} autoComplete="off">
+            <div>
+              <label htmlFor="floatingInputPais" id="label-pais">País de residência</label>
+              <div className="form-floating" id="country">
+                <select className="form-select rounded" name="country" onChange={(e) => handleInputChange(step, e)} required>
+                  <option value="">Em que país se encontra atualmente?</option>
+                  {countries()?.map((country, index) => (                         
+                      <option key={index} value={country}>{country}</option>                    
+                  ))}
+                </select>
+              </div>
+            </div>
+            <div>
+              <div className="form-floating" id="nationality">
+                <select className="form-select rounded" name="nationality" onChange={(e) => handleInputChange(step, e)} required>
+                  <option value="">Nacionalidade</option>
+                  {nationalities()?.map((nationality, index) => (                         
+                      <option key={index} value={nationality}>{nationality}</option>                    
+                  ))}
+                </select>
+              </div>
+            </div>
+            <div>
+              <div className="form-floating" id="job">
+                <select className="form-select rounded" name="job" onChange={(e) => handleInputChange(step, e)} required>
+                  <option value="">Situação profissional atual</option>
+                  {jobs()?.map((job, index) => (                         
+                      <option key={index} value={job}>{job}</option>                    
+                  ))}
+                </select>
+              </div>
+            </div>
+            <div className="form-floating">			
+              <button className="btn btn-lg btn-primary w-100 fw-bold" id="button-step3" type="submit">Avançar</button>
+            </div>
+          </form>
+        </div>
       )}
-      {step === 4 && (
-        <form id="step-4" method="post" onSubmit={handleStepTransition}>
-          <div>
-            <label htmlFor="floatingInputCodigo" id="label-codigo">Código de verificação (OTP)</label>
-            <input id="floatingInputCodigo" type="text" name="otp" className="form-control rounded" onChange={(e) => handleInputChange(step, e)} required />
-          </div>
-          <button type="submit">Finalizar cadastro</button>
-        </form>
+      { (step === 4 && !showLoading ) && (
+        <div className="step-4 clearfix">
+          <h2 className="h3 mb-3 fw-bold step-title">Confirme seu e-mail</h2>
+          <form id="step-4" method="post" onSubmit={handleStepTransition}>
+            
+            <div className="alert alert-primary fw-bold alert-for-email" role="alert">
+              Insira o código que enviamos para <span id="alert-email"></span>. Verifique também a caixa de spam e promoções do e-mail.
+            </div>
+
+            <div className="form-floating">
+              <div id="otp" className="inputs d-flex flex-row justify-content-center mt-2">
+                <input className="m-2 text-center form-control rounded otp" type="text" name="otp" id="otp-input" min="000000" max="999999" minLength={6} maxLength={6} required />
+              </div>
+            </div>
+
+            <div className="form-floating mb-1">
+              <p className="fs-6 text-center color-white" id="terms-step4">
+                Ao clicar em "Aceitar e confirmar" logo abaixo, você aceita os &nbsp;
+                <a href="https://restartus.org/termos-de-uso/" title="Termos de Utilização">Termos de Utilização</a>, a &nbsp;
+                <a href="https://restartus.org/politica-de-privacidade/" title="Política de Privacidade">Política de Privacidade</a> e a &nbsp;
+                <a href="https://restartus.org/cookies/" title="Política de Cookies">Política de Cookies</a> da RestartUs.
+              </p>
+            </div>
+
+            <hr className="divider" />
+
+            <div className="form-floating mt-2">
+              <p className="fs-6 text-center color-white">
+                Não recebeu o e-mail? &nbsp; <button type="button" onClick={resendCode}>Reenviar código</button>
+              </p>
+            </div>
+
+            <div className="form-floating">			
+              <button className="btn btn-lg btn-primary w-100 fw-bold" id="button-step4" type="submit">Aceitar e confirmar</button>
+            </div>            
+          </form>
+        </div>
       )}
     </div>
   );
