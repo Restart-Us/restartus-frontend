@@ -5,7 +5,12 @@ text-anchor: middle;
 -moz-user-select: none;
 user-select: none;
 }
-
+.react-select__control {
+    padding: 10px;
+}
+.react-select__indicator-separator {
+    display: none;
+}
 @media (min-width: 768px) {
 .bd-placeholder-img-lg {
     font-size: 3.5rem;

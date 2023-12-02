@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import { useEffect } from "react";
 import { checkEmail, sendData } from "@/lib/api-signup";
 import { rangeDays, rangeYears, months, countries, nationalities, jobs } from "@/lib/utils";
+import Select from 'react-select'
 
 export default function FormSignUp() {
 
@@ -11,6 +12,7 @@ export default function FormSignUp() {
   const [error, setError] = useState<string>('');
   const [showPassword, setShowPassword] = useState(true);
   const [showLoading, setShowLoading] = useState(true);
+  const defaultValueCountry = { value: 'Brasil', label: 'Brasil' };
   const [formData, setFormData] = useState<any>(
     {
       ajax: true,
@@ -34,6 +36,13 @@ export default function FormSignUp() {
     updatedFormData['step'] = stepIndex
     updatedFormData[obj.target.name] = obj.target.value
     setFormData(updatedFormData);
+  };
+  const handleSelectChange = (stepIndex: number, name: string, obj: any) => {
+    const updatedFormData = { ...formData };
+    updatedFormData['step'] = stepIndex
+    updatedFormData[name] = obj.value
+    setFormData(updatedFormData);
+    console.log(formData);
   };
 
   const handleStepTransition = async (event: React.FormEvent<HTMLFormElement>) => {
@@ -94,7 +103,7 @@ export default function FormSignUp() {
   return (
     <div>
       { (showLoading) ? (<div className="loading"></div>) : '' }
-      {step === 1 && (
+      { (step === 1 && !showLoading ) && (
         <div className="step-1 clearfix">
           <h2 className="h3 mb-3 fw-bold step-title">Crie sua senha</h2>
           <form id="step-1" method="post" onSubmit={handleStepTransition} autoComplete="off">
@@ -183,32 +192,44 @@ export default function FormSignUp() {
             <div>
               <label htmlFor="floatingInputPais" id="label-pais">País de residência</label>
               <div className="form-floating" id="country">
-                <select className="form-select rounded" name="country" onChange={(e) => handleInputChange(step, e)} required>
-                  <option value="">Em que país se encontra atualmente?</option>
-                  {countries()?.map((country, index) => (                         
-                      <option key={index} value={country}>{country}</option>                    
-                  ))}
-                </select>
+                <Select
+                  options={countries()}
+                  isSearchable={true}
+                  placeholder="Em que país se encontra atualmente?"
+                  defaultValue={defaultValueCountry}
+                  className="react-select-container"
+                  classNamePrefix="react-select"
+                  name="country"
+                  onChange={(obj) => handleSelectChange(step, 'country', obj)}
+                  required
+                />
               </div>
             </div>
             <div>
               <div className="form-floating" id="nationality">
-                <select className="form-select rounded" name="nationality" onChange={(e) => handleInputChange(step, e)} required>
-                  <option value="">Nacionalidade</option>
-                  {nationalities()?.map((nationality, index) => (                         
-                      <option key={index} value={nationality}>{nationality}</option>                    
-                  ))}
-                </select>
+                <Select
+                  options={nationalities()}
+                  isSearchable={true}
+                  placeholder="Nacionalidade"
+                  className="react-select-container"
+                  classNamePrefix="react-select"
+                  name="nationality"
+                  onChange={(obj) => handleSelectChange(step, 'nationality', obj)}
+                  required
+                />
               </div>
             </div>
             <div>
               <div className="form-floating" id="job">
-                <select className="form-select rounded" name="job" onChange={(e) => handleInputChange(step, e)} required>
-                  <option value="">Situação profissional atual</option>
-                  {jobs()?.map((job, index) => (                         
-                      <option key={index} value={job}>{job}</option>                    
-                  ))}
-                </select>
+                <Select
+                  options={jobs()}
+                  placeholder="Situação profissional atual"
+                  className="react-select-container"
+                  classNamePrefix="react-select"
+                  name="job"
+                  onChange={(obj) => handleSelectChange(step, 'job', obj)}
+                  required
+                />
               </div>
             </div>
             <div className="form-floating">			

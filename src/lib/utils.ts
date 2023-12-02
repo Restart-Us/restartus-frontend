@@ -21,21 +21,27 @@ export function months() {
         {number : '12', name : 'Dezembro'}
     ];
 }
-
+export function mapOptions (options: string[]){
+    return options.map((option: string) => {
+        return { value: option, label: option };
+    });
+}
 export function countries() {
-    return [
+    const options = [
         "Brasil", "Portugal", "Angola", "Antígua e Barbuda", "Argentina", "Bahamas", "Barbados", "Belize", "Bolívia", "Chile", "Colômbia", "Costa Rica", "Cuba", "Dominica", "Equador", "El Salvador", "Granada", "Guatemala", "Guiana", "Guiana Francesa", "Haiti", "Honduras", "Jamaica", "México", "Nicarágua", "Panamá", "Paraguai", "Peru", "Porto Rico", "República Dominicana", "São Cristóvão e Nevis", "São Vicente e Granadinas", "Santa Lúcia", "Suriname", "Trinidad e Tobago", "Uruguai", "Venezuela", "Alemanha", "Áustria", "Bélgica", "Croácia", "Dinamarca", "Eslováquia", "Eslovênia", "Espanha", "França", "Grécia", "Hungria", "Irlanda", "Itália", "Noruega", "Países Baixos", "Polônia", "Reino Unido", "Inglaterra", "País de Gales", "Escócia", "Romênia", "Rússia", "Sérvio", "Suécia", "Suíça", "Turquia", "Ucrânia", "Estados Unidos", "Canadá", "Guiné-Bissau", "Moçambique", "África do Sul", "Zimbabue", "Argélia", "Comores", "Egito", "Líbia", "Marrocos", "Gana", "Quênia", "Ruanda", "Uganda", "Botsuana", "Costa do Marfim", "Camarões", "Nigéria", "Somália", "Austrália", "Nova Zelândia", "Afeganistão", "Arábia Saudita", "Armênia", "Armeno", "China", "Coréia do Norte", "Coréia do Sul", "Índia", "Indonésia", "Iraque", "Irã", "Israel", "Japão", "Malásia", "Nepal", "Omã", "Paquistão", "Palestina", "Qatar", "Síria", "Sri Lanka", "Tailândia", "Timor-Leste", "Emirados Árabes Unidos", "Vietnã", "Iêmen"
     ];
+    return mapOptions(options);
 }
-
 export function nationalities() {
-    return [
+    const options = [
         "Brasileiro", "Português", "Angolano", "Antiguano", "Argentino", "Bahamense", "Barbadiano, barbadense", "Belizenho", "Boliviano", "Chileno", "Colombiano", "Costarriquenho", "Cubano", "Dominicano", "Equatoriano", "Salvadorenho", "Granadino", "Guatemalteco", "Guianês", "Guianense", "Haitiano", "Hondurenho", "Jamaicano", "Mexicano", "Nicaraguense", "Panamenho", "Paraguaio", "Peruano", "Portorriquenho", "Dominicana", "São-cristovense", "São-vicentino", "Santa-lucense", "Surinamês", "Trindadense", "Uruguaio", "Venezuelano", "Alemão", "Austríaco", "Belga", "Croata", "Dinamarquês", "Eslovaco", "Esloveno", "Espanhol", "Francês", "Grego", "Húngaro", "Irlandês", "Italiano", "Noruego", "Holandês", "Polonês", "Britânico", "Inglês", "Galês", "Escocês", "Romeno", "Russo", "Sérvio", "Sueco", "Suíço", "Turco", "Ucraniano", "Americano", "Canadense", "Guineense", "Moçambicano", "Sul-africano", "Zimbabuense", "Argélia", "Comorense", "Egípcio", "Líbio", "Marroquino", "Ganés", "Queniano", "Ruandês", "Ugandense", "Bechuano", "Marfinense", "Camaronense", "Nigeriano", "Somali", "Australiano", "Neozelandês", "Afegão", "Saudita", "Armeno", "Bangladesh", "Chinês", "Norte-coreano, coreano", "Sul-coreano, coreano", "Indiano", "Indonésio", "Iraquiano", "Iraniano", "Israelita", "Japonês", "Malaio", "Nepalês", "Omanense", "Paquistanês", "Palestino", "Qatarense", "Sírio", "Cingalês", "Tailandês", "Timorense, maubere", "Árabe, emiratense", "Vietnamita", "Iemenita"
     ];
+    return mapOptions(options);
+}
+export function jobs() {
+    const options = [
+        "Empregado", "Desempregado", "Estudante", "Trabalhador-estudante", "Reformado"
+    ];      
+    return mapOptions(options);
 }
 
-export function jobs() {
-    return [
-        "Empregado", "Desempregado", "Estudante", "Trabalhador-estudante", "Reformado"
-    ];
-}
