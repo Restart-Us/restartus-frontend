@@ -4,7 +4,8 @@ import React, { useState } from "react";
 import { useEffect } from "react";
 import { checkEmail, sendData } from "@/lib/api-signup";
 import { rangeDays, rangeYears, months, countries, nationalities, jobs } from "@/lib/utils";
-import Select from 'react-select'
+import Select from 'react-select';
+import { IMaskInput } from 'react-imask';
 
 export default function FormSignUp() {
 
@@ -42,13 +43,21 @@ export default function FormSignUp() {
     updatedFormData['step'] = stepIndex
     updatedFormData[name] = obj.value
     setFormData(updatedFormData);
-    console.log(formData);
+  };
+  const handleInputMask = (stepIndex: number, obj: any) => {
+    if(obj.value.length > 5) {
+      const updatedFormData = { ...formData };
+      updatedFormData['step'] = stepIndex
+      updatedFormData[obj.name] = obj.value
+      setFormData(updatedFormData);
+    }
   };
 
   const handleStepTransition = async (event: React.FormEvent<HTMLFormElement>) => {
     
     event.preventDefault();
     setShowLoading(true);
+    setError('');
 
     if(step === 1) {
       const e = await checkEmail(formData);
@@ -66,11 +75,14 @@ export default function FormSignUp() {
         return false;
       }      
     }
+    if(step === 5) {
+      return false;
+    }
     const nextStep = step + 1;
-    if (nextStep < 5)
+    if (nextStep < 6)
       setStep(nextStep);
 
-    console.log(formData); //debug
+    //console.log(formData); //debug
   };
   const resendCode = async() => {
     const e = await sendData(formData);
@@ -85,6 +97,7 @@ export default function FormSignUp() {
     setShowPassword((prevState) => !prevState);
   };
 
+  /*
   const loadScript = ( file : string) => {
     const script = document.createElement('script')
     script.src = '/assets/js/' + file
@@ -92,11 +105,11 @@ export default function FormSignUp() {
     script.defer = true
     document.body.append(script)
   };
-
+  */
   useEffect(() => {
     setShowLoading(false); 
     document.addEventListener("DOMContentLoaded", function(event) {
-      loadScript('signup.js');
+      //OTPInput();
     });
   }, []);
 
@@ -241,21 +254,44 @@ export default function FormSignUp() {
       { (step === 4 && !showLoading ) && (
         <div className="step-4 clearfix">
           <h2 className="h3 mb-3 fw-bold step-title">Confirme seu e-mail</h2>
-          <form id="step-4" method="post" onSubmit={handleStepTransition}>
-            
-            <div className="alert alert-primary fw-bold alert-for-email" role="alert">
-              Insira o código que enviamos para <span id="alert-email"></span>. Verifique também a caixa de spam e promoções do e-mail.
-            </div>
-
+          <form id="step-4" method="post" onSubmit={handleStepTransition}>     
+            { 
+              (error != '') ? (
+                <>
+                  <div className="alert alert-danger fw-bold" role="alert" id="alert-msg">
+                        <div  dangerouslySetInnerHTML={{
+                              __html: error,
+                            }}
+                        />
+                  </div>
+                </>
+              ) : (
+                <>
+                  <div className="alert alert-primary fw-bold alert-for-email" role="alert">
+                    Insira o código que enviamos para <span id="alert-email">{formData?.email}</span>. Verifique também a caixa de spam e promoções do e-mail.
+                  </div>
+                </>
+              )
+            }
             <div className="form-floating">
               <div id="otp" className="inputs d-flex flex-row justify-content-center mt-2">
-                <input className="m-2 text-center form-control rounded otp" type="text" name="otp" id="otp-input" min="000000" max="999999" minLength={6} maxLength={6} required />
+                <IMaskInput 
+                  mask="0 0 0 0 0 0"
+                  unmask={true}
+                  placeholder="_ _ _ _ _ _"
+                  type="text"
+                  className="m-2 text-center form-control rounded otp"
+                  name="otp"
+                  id="otp-input"
+                  onAccept={(unmaskedValue, mask) => handleInputMask(step, { name: 'otp', value: unmaskedValue } ) }
+                  required 
+                />
               </div>
             </div>
 
             <div className="form-floating mb-1">
               <p className="fs-6 text-center color-white" id="terms-step4">
-                Ao clicar em "Aceitar e confirmar" logo abaixo, você aceita os &nbsp;
+                Ao clicar em "Aceitar e confirmar", você aceita os &nbsp;
                 <a href="https://restartus.org/termos-de-uso/" title="Termos de Utilização">Termos de Utilização</a>, a &nbsp;
                 <a href="https://restartus.org/politica-de-privacidade/" title="Política de Privacidade">Política de Privacidade</a> e a &nbsp;
                 <a href="https://restartus.org/cookies/" title="Política de Cookies">Política de Cookies</a> da RestartUs.
@@ -266,7 +302,7 @@ export default function FormSignUp() {
 
             <div className="form-floating mt-2">
               <p className="fs-6 text-center color-white">
-                Não recebeu o e-mail? &nbsp; <button type="button" onClick={resendCode}>Reenviar código</button>
+                Não recebeu o e-mail? &nbsp; <button type="button" onClick={resendCode} className="btn-link">Reenviar código</button>
               </p>
             </div>
 
@@ -274,6 +310,11 @@ export default function FormSignUp() {
               <button className="btn btn-lg btn-primary w-100 fw-bold" id="button-step4" type="submit">Aceitar e confirmar</button>
             </div>            
           </form>
+        </div>
+      )}
+      { (step === 5 ) && (
+        <div className="step-5 clearfix">
+          <div className="loading"></div>
         </div>
       )}
     </div>

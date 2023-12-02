@@ -44,4 +44,38 @@ export function jobs() {
     ];      
     return mapOptions(options);
 }
-
+export function extractRedirectValue(url: string) {
+    const urlSearchParams = new URLSearchParams(url.split('?')[1]);
+    return urlSearchParams.get("redirect");
+}
+export function OTPInput() {
+    const inputs = document.querySelectorAll<HTMLElement>('#otp > *[id]');
+  
+    for (let i = 0; i < inputs.length; i++) {
+      inputs[i].addEventListener('keydown', function (event: KeyboardEvent) {
+        if (event.key === "Backspace") {
+          inputs[i].textContent = '';
+          if (i !== 0) (inputs[i - 1] as HTMLInputElement).focus();
+        } else {
+          // vazio
+          if (i === inputs.length - 1 && inputs[i].textContent !== '') {
+            return true;
+          }
+          // números de 0-9 (teclado + numérico)
+          else if (
+            (event.keyCode > 47 && event.keyCode < 58) ||
+            (event.keyCode > 95 && event.keyCode < 106)
+          ) {
+            inputs[i].textContent = event.key;
+            if (i !== inputs.length - 1)
+              (inputs[i + 1] as HTMLInputElement).focus();
+            event.preventDefault();
+          } else {
+            inputs[i].textContent = '';
+            event.preventDefault();
+          }
+        }
+      });
+    }
+  }
+  

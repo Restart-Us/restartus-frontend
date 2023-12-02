@@ -62,11 +62,11 @@ h1, h2{
 .bg-white {background-color: white;}
 .color-white {color: white;}
 .otp {font-size:29px}
-a{
-    color:#FFC107;
+a, .btn-link, .btn-link:visited, .btn-link:active{
+    color:#FFC107 !important;
 }
-
-a:hover{
+#otp-input {letter-spacing: 5px;}
+a:hover, .btn-link:hover{
     color:#FFF;
 }
 

@@ -1,4 +1,5 @@
 import axios from "axios";
+import { extractRedirectValue } from "@/lib/utils";
 
 // DEFINIR VALORES PARA A CONEXÃO
 const options = {
@@ -29,7 +30,22 @@ export async function checkEmail(formData : any) {
 export async function sendData(formData : any) {
     try {
         const result = await api.post('/api/signup', formData);
-        return result?.data?.msg;
+
+        const redirectValue = extractRedirectValue(window.location.href);
+        if (redirectValue) {
+            location.href = `/${redirectValue}`;
+            return false;
+        } else {
+            if(result.data.redirect_url) {
+              location.href = result?.data?.redirect_url;
+              return false;
+            } else {
+                if(result.data.msg)
+                    return result?.data?.msg;
+                else 
+                    return false;
+            }
+        }
     } catch (error) {
         console.error('Erro ao enviar dados | ERROR: ', error);
         return 'Erro ao enviar dados | ERROR: ' + error;
