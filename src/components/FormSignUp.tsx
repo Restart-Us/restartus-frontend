@@ -81,7 +81,6 @@ export default function FormSignUp() {
     const nextStep = step + 1;
     if (nextStep < 6)
       setStep(nextStep);
-
     //console.log(formData); //debug
   };
   const resendCode = async() => {
