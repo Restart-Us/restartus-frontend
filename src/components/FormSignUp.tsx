@@ -286,7 +286,7 @@ export default function FormSignUp() {
               </p>
             </div>
 
-            <hr className="divider" />
+            <hr className="divider" />  
 
             <div className="form-floating mt-2">
               <p className="fs-6 text-center color-white">
