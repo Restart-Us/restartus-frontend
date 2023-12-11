@@ -6,6 +6,7 @@ import { checkEmail, sendData } from "@/lib/api-signup";
 import { rangeDays, rangeYears, months, countries, nationalities, jobs } from "@/lib/utils";
 import Select from 'react-select';
 import { IMaskInput } from 'react-imask';
+import Image from "next/image";
 
 export default function FormSignUp() {
 
@@ -128,7 +129,7 @@ export default function FormSignUp() {
               <div className="input-group" id="show_hide_password">
                 <input className="form-control rounded" type={showPassword ? 'text' : 'password'} id="floatingPassword" name="password" onChange={(e) => handleInputChange(step, e)} autoComplete="off" required />
                 <div className="input-group-addon">
-                  <button title="hide/show password" onClick={togglePasswordVisibility}><i aria-hidden="true"><img src={`https://restartus.org/images/${showPassword ? 'hide.png' : 'show.png'}`} alt="hide/show password" className='pass-icon' /></i></button>
+                  <button title="hide/show password" onClick={togglePasswordVisibility}><i aria-hidden="true"><Image width={32} height={32} src={`https://restartus.org/images/${showPassword ? 'hide.png' : 'show.png'}`} alt="hide/show password" className='pass-icon' /></i></button>
                 </div>
               </div>
             </div>
@@ -278,9 +279,9 @@ export default function FormSignUp() {
 
             <div className="form-floating mb-1">
               <p className="fs-6 text-center color-white" id="terms-step4">
-                Ao clicar em "Aceitar e confirmar", você aceita os &nbsp;
-                <a href="https://restartus.org/termos-de-uso/" title="Termos de Utilização">Termos de Utilização</a>, a &nbsp;
-                <a href="https://restartus.org/politica-de-privacidade/" title="Política de Privacidade">Política de Privacidade</a> e a &nbsp;
+                { `Ao clicar em "Aceitar e confirmar", você aceita os`} <span className="space" />
+                <a href="https://restartus.org/termos-de-uso/" title="Termos de Utilização">Termos de Utilização</a>, a <span className="space" />
+                <a href="https://restartus.org/politica-de-privacidade/" title="Política de Privacidade">Política de Privacidade</a> e a <span className="space" />
                 <a href="https://restartus.org/cookies/" title="Política de Cookies">Política de Cookies</a> da RestartUs.
               </p>
             </div>
@@ -289,7 +290,7 @@ export default function FormSignUp() {
 
             <div className="form-floating mt-2">
               <p className="fs-6 text-center color-white">
-                Não recebeu o e-mail? &nbsp; <button type="button" onClick={resendCode} className="btn-link">Reenviar código</button>
+                Não recebeu o e-mail? <span className="space" /> <button type="button" onClick={resendCode} className="btn-link">Reenviar código</button>
               </p>
             </div>
 
