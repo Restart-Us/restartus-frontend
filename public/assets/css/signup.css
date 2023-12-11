@@ -8,6 +8,7 @@ user-select: none;
 .react-select__control {
     padding: 10px;
 }
+.space {width:20px;}
 .react-select__indicator-separator {
     display: none;
 }

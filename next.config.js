@@ -1,4 +1,5 @@
 /** @type {import('next').NextConfig} */
+const urlServeName = 'https://app.restartus.org'
 const nextConfig = {
     async rewrites() {
         return [
@@ -15,7 +16,15 @@ const nextConfig = {
             destination: 'https://restartus.org/signup.php',
           }          
         ]
-      },
+    },
+    images: {
+      remotePatterns: [
+        {
+          protocol: "https",
+          hostname: "**",
+        },
+      ],
+    },
 }
 
 module.exports = nextConfig
