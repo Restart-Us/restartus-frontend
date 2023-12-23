@@ -1,3 +1,4 @@
+import Analytics from '@/components/Anatytics';
 import '../../styles/theme.css'
 import {NextIntlClientProvider} from 'next-intl';
 import {notFound} from 'next/navigation';
@@ -31,7 +32,7 @@ export default async function LocaleLayout({children, params: {locale}}: {
         <meta property="og:image:type" content="image/png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
-
+        <Analytics />
       </head>
       <body> 
         <NextIntlClientProvider locale={locale} messages={messages}>

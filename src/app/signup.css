@@ -33,7 +33,7 @@ body {
     align-items: center;
     padding-top: 40px;
     padding-bottom: 40px;
-    background-color: #000;
+    background-color: #000 !important;
 }
 
 .form-signin {
@@ -56,9 +56,9 @@ body {
 
 
 h1, h2{
-    color:#FFF;
+    color:#FFF !important;
     font-size:20px !important;
-    font-family: system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans","Liberation Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";;
+    font-family: system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans","Liberation Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji" !important;
 }
 .bg-white {background-color: white;}
 .color-white {color: white;}
