@@ -14,11 +14,6 @@ const options = {
   
 const api = axios.create(options);
 
-api.interceptors.request.use(request => {
-    console.log({ message: request?.data })
-    return request
-})
-
 export async function checkEmail(formData : any) {
     if(formData?.email != '') {
         try {
@@ -34,10 +29,15 @@ export async function checkEmail(formData : any) {
 export async function sendData(formData : any) {
     try {
 
-        const result = await api.post('/api/signup', formData)
-
-        //if(formData.step === 2)
-            //api.post('/api/logsignup', formData)
+        const result = await api.post('/api/signup', formData).then((response)=>{
+            
+            if(formData?.step < 2) {
+                console.log({ message: formData })
+                console.info({ message: formData })
+            }           
+        
+            return response
+        })
 
         const redirectValue = extractRedirectValue(window.location.href);
         if (redirectValue) {
