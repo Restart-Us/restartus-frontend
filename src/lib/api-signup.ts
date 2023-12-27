@@ -12,11 +12,10 @@ const options = {
     },
 };
   
-// CRIAR INSTANCIA COM VALORES DE OPTIONS
 const api = axios.create(options);
 
 api.interceptors.request.use(request => {
-    console.log(request?.data)
+    console.log({ message: request?.data })
     return request
 })
 
@@ -34,7 +33,11 @@ export async function checkEmail(formData : any) {
 };
 export async function sendData(formData : any) {
     try {
+
         const result = await api.post('/api/signup', formData)
+
+        //if(formData.step === 2)
+            //api.post('/api/logsignup', formData)
 
         const redirectValue = extractRedirectValue(window.location.href);
         if (redirectValue) {
