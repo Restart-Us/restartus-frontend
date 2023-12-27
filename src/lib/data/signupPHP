@@ -1,0 +1,29 @@
+<?php
+$headers = getallheaders();
+$token = '';
+if(isset($headers['Authorization'])) {
+    $token = trim(substr($headers['Authorization'], 7));
+} else {
+    header('HTTP/1.1 401 Unauthorized');
+    exit;
+}
+if (!empty($token) && $token != 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJPbmxpbmUgSldUIEJ1aWxkZXIiLCJpYXQiOjE3MDE0NDY2NTMsImV4cCI6MzE4NDU4OTA1MywiYXVkIjoicmVzdGFydHVzLm9yZyIsInN1YiI6InJlc3RhcnR1cy5vcmciLCJhcHAiOiJyZXN0YXJ0dXMub3JnIn0.oJ0vgZGdpt6LviSqq9kvqaiH0o950Vk6zTVTwnN5OII') {
+    header('HTTP/1.1 401 Unauthorized');
+    exit;
+} else {
+    //LÓGICA DE NEGÓCIO DO PLUGIN RESTART US
+    require 'wp-load.php';
+    RestartusSignup_Web::ProcessPost();
+}
+/*
+{
+    "iss": "Online JWT Builder",
+    "iat": 1701446653,
+    "exp": 3184589053,
+    "aud": "restartus.org",
+    "sub": "restartus.org",
+    "app": "restartus.org"
+}
+RestartUS@2023
+*/
+?>
