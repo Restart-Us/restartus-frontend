@@ -1,15 +1,17 @@
-export default function Analytics(){
+import Script from 'next/script'
+
+export default function Analytics( { GTAG = "G-S3NNLBH5YJ" } ){
     return (
         <>
-            <script async src="https://www.googletagmanager.com/gtag/js?id=G-S3NNLBH5YJ"></script>
-            <script dangerouslySetInnerHTML={{
-                __html: `
+            <Script async src={`https://www.googletagmanager.com/gtag/js?id=${GTAG}`} />
+            <Script id="google-analytics">
+                {`
                     window.dataLayer = window.dataLayer || [];
                     function gtag(){dataLayer.push(arguments);}
                     gtag('js', new Date());
-                    gtag('config', 'G-S3NNLBH5YJ');
-                `
-            }} />
+                    gtag('config', '${GTAG}');
+            `}
+            </Script>
         </>
     )
 }

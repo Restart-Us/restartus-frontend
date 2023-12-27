@@ -68,6 +68,9 @@ export default function FormSignUp() {
         return false;
       } 
     }
+    if(step === 2) {
+      console.log(formData)
+    }
     if(step === 2 || step === 3 || step === 4) {
       const e = await sendData(formData);
       setShowLoading(false);
