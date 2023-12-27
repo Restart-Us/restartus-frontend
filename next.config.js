@@ -14,6 +14,10 @@ const nextConfig = {
           {
             source: '/api/signup/:path*',
             destination: 'https://restartus.org/signup.php',
+          },
+          {
+            source: '/api/log/:path*',
+            destination: 'https://restartus.org/log.php',
           }          
         ]
     },
