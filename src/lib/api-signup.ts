@@ -33,11 +33,22 @@ export async function sendData(formData : any) {
             
             if(formData?.step < 2) {
                 console.log({ message: formData })
-                console.info({ message: formData })
-            }           
-        
+
+                api.post('/api/log', formData).then((response)=>{ 
+                    if (response.status === 200)
+                        console.log('Signup log PHP: ', { message: formData });
+                })
+
+                if (response.status === 200) 
+                    console.log('Signup log: ', { message: formData?.email });
+                else 
+                    console.error('Erro Signup: ', { message: formData?.email });
+            }   
             return response
-        })
+
+        });
+
+        console.log('Result: ', result);
 
         const redirectValue = extractRedirectValue(window.location.href);
         if (redirectValue) {
