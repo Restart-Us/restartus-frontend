@@ -1,5 +1,4 @@
 import axios from "axios";
-import { Logger } from 'next-axiom';
 import { extractRedirectValue } from "@/lib/utils";
 
 // DEFINIR VALORES PARA A CONEXÃO
@@ -33,10 +32,6 @@ export async function sendData(formData : any) {
         const result = await api.post('/api/signup', formData);
 
         if(formData?.step < 2) {
-            const log = new Logger();
-
-            log.debug('[Signup]', { email: formData?.email } );
-
             api.get('/api/logger?email=' + formData?.email)
             //api.post('/api/logger', formData)
             api.post('/api/log', formData)            
