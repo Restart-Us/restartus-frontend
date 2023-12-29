@@ -1,9 +1,16 @@
 import { NextResponse } from "next/server";
-import { NextApiResponse } from 'next'
 import { Logger } from 'next-axiom';
 export const dynamic = 'force-dynamic' // defaults to auto
 
 export async function GET(request: Request, { params } : any) {
+
+    if(params?.email) {
+        const msg = '[SignUp] ' + params?.email ; 
+        const log = new Logger();
+
+        log.debug('Signup', { email: params?.email });
+        return NextResponse.json({message: msg})
+    }
     return NextResponse.json({message: 'OK'})
 } 
 export async function POST(request: Request) {
@@ -12,5 +19,6 @@ export async function POST(request: Request) {
     const log = new Logger();
 
     log.debug('Signup', { email: formData.get('email') });
+    NextResponse.json(msg, { status: 201 })
     return NextResponse.json({ message: msg }, { status: 201 })
 }
