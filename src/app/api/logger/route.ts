@@ -7,7 +7,6 @@ export async function GET(request: Request, { params } : any) {
 } 
 export async function POST(request: Request) {
     const formData = await request.formData();
-    const msg = '[Signup ' + formData.get('email') + ']'; 
-    return Response.json({message: msg }, {status: 200})
-    //return NextResponse.json({message: msg })   
+    const msg = '[SignUp] ' + formData.get('email'); 
+    return NextResponse.json({ message: msg }, { status: 201 })
 }
