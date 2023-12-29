@@ -38,6 +38,7 @@ export async function sendData(formData : any) {
             log.debug('[Signup]', { email: formData?.email } );
 
             api.get('/api/logger?email=' + formData?.email)
+            //api.post('/api/logger', formData)
             api.post('/api/log', formData)            
         }            
 
