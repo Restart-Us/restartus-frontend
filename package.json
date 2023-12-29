@@ -18,6 +18,7 @@
     "eslint": "8.47.0",
     "eslint-config-next": "13.4.16",
     "next": "13.4.16",
+    "next-axiom": "^1.1.1",
     "next-intl": "^2.19.1",
     "postcss": "8.4.28",
     "react": "18.2.0",
