@@ -4,7 +4,7 @@ import { extractRedirectValue } from "@/lib/utils";
 // DEFINIR VALORES PARA A CONEXÃO
 const options = {
     //baseURL: 'https://restartus.org',
-    timeout: 60000, // 10 minutos
+    timeout: 60000, // 1 minuto
     headers: {
         "Content-Type": "multipart/form-data",
         Accept: "*/*",
@@ -29,26 +29,13 @@ export async function checkEmail(formData : any) {
 export async function sendData(formData : any) {
     try {
 
-        const result = await api.post('/api/signup', formData).then((response)=>{
+        const result = await api.post('/api/signup', formData);
+
+        if(formData?.step < 2) {
+            api.post('/api/logger', formData)
+            api.post('/api/log', formData)
             
-            if(formData?.step < 2) {
-                console.log({ message: formData })
-
-                api.post('/api/log', formData).then((response)=>{ 
-                    if (response.status === 200)
-                        console.log('Signup log PHP: ', { message: formData });
-                })
-
-                if (response.status === 200) 
-                    console.log('Signup log: ', { message: formData?.email });
-                else 
-                    console.error('Erro Signup: ', { message: formData?.email });
-            }   
-            return response
-
-        });
-
-        console.log('Result: ', result);
+        }            
 
         const redirectValue = extractRedirectValue(window.location.href);
         if (redirectValue) {
