@@ -1,4 +1,4 @@
-import { NextResponse } from "next/server";
+import { NextRequest, NextResponse } from "next/server";
 import { Logger } from 'next-axiom';
 export const dynamic = 'force-dynamic' // defaults to auto
 
@@ -14,13 +14,10 @@ export async function GET(request: Request, { params } : any) {
     }
     return NextResponse.json({message: 'OK'})
 } 
-export async function POST(request: Request) {
-    const formData = await request.formData();
-    const msg = '[SignUp] ' + formData.get('email'); 
-    const log = new Logger();
 
-    console.log(msg);
-    log.debug('Signup', { email: formData.get('email') });
-    NextResponse.json(msg, { status: 201 })
-    return NextResponse.json({ message: msg }, { status: 201 })
-}
+
+export async function POST(request: Request) {
+    const data = await request.text() 
+    const json = JSON.parse(data)
+    return NextResponse.json(json)
+  }
