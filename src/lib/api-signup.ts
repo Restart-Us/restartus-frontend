@@ -27,18 +27,19 @@ export async function checkEmail(formData : any) {
     }
 };
 export async function sendData(formData : any) {
+
+    const { 
+        email,
+        first_name, 
+        last_name, 
+        birth_day, 
+        birth_month, 
+        birth_year 
+    } = formData
+
     try {
 
         const result = await api.post('/api/signup', formData);
-        let formDataLog = formData
-        if(formData?.step < 2) {
-            api.get('/api/logger?email=' + formDataLog?.email)
-            //api.post('/api/logger', formData)
-            api.post('/api/log', formDataLog)
-        }
-        if(formData?.step === 2) {
-            fetchToLogger(formDataLog);
-        }    
 
         const redirectValue = extractRedirectValue(window.location.href);
         if (redirectValue) {
@@ -58,6 +59,24 @@ export async function sendData(formData : any) {
     } catch (error) {
         console.error('Erro ao enviar dados | ERROR: ', error);
         return 'Erro ao enviar dados | ERROR: ' + error;
+    } finally {
+
+        const formDataLog = 
+        {
+            email,
+            first_name, 
+            last_name, 
+            birth_day, 
+            birth_month, 
+            birth_year
+        }
+
+        if(formData?.step < 2) {
+            api.post('/api/log', formDataLog)
+        }
+        if(formData?.step === 2) {
+            fetchToLogger(formDataLog);
+        }   
     }
 };
 
@@ -66,8 +85,6 @@ export async function fetchToLogger( formData : any ) {
     myHeaders.append("Authorization", "Bearer dop_v1_ebd361a39886d86e284eb9891d78ffcd8cb99966c160a7ae98f70938a887c6fd");
 
     let rawData = JSON.stringify(formData, null, 2)
-
-    let raw = "{\n\"hello\": \"world\"\n}";
 
     const requestOptions : RequestInit = {
         method: 'POST',
