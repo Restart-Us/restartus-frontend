@@ -18,6 +18,7 @@ export async function POST(request: Request) {
 
     const data = await request.text()
     const json = JSON.parse(data)
+    console.log(json);
     return NextResponse.json(json)
 
 }
