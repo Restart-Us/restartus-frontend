@@ -55,6 +55,16 @@ export const loadScript = ( file : string) => {
     script.defer = true
     document.body.append(script)
 };
+
+export function formatObjectToString(obj : any) {
+  const jsonString = JSON.stringify(obj, null, 2); // Converte o objeto para uma string JSON formatada
+  const escapedString = jsonString.replace(/\\/g, '\\\\').replace(/"/g, '\\"'); // Escapa as barras e as aspas duplas
+
+  const finalString = `"${escapedString.split('\n').join('\n')}"`; // Adiciona os caracteres de escape para as quebras de linha
+
+  return finalString;
+}
+
 export function OTPInput() {
     const inputs = document.querySelectorAll<HTMLElement>('#otp > *[id]');
   
