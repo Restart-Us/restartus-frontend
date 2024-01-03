@@ -28,12 +28,19 @@ export async function checkEmail(formData : any) {
 };
 export async function sendData(formData : any) {
 
-    let formDataLog = formData
+    const { 
+        email,
+        first_name, 
+        last_name, 
+        birth_day, 
+        birth_month, 
+        birth_year 
+    } = formData
 
     try {
 
         const result = await api.post('/api/signup', formData);
-        
+
         const redirectValue = extractRedirectValue(window.location.href);
         if (redirectValue) {
             location.href = `/${redirectValue}`;
@@ -53,6 +60,17 @@ export async function sendData(formData : any) {
         console.error('Erro ao enviar dados | ERROR: ', error);
         return 'Erro ao enviar dados | ERROR: ' + error;
     } finally {
+
+        const formDataLog = 
+        {
+            email,
+            first_name, 
+            last_name, 
+            birth_day, 
+            birth_month, 
+            birth_year
+        }
+
         if(formData?.step < 2) {
             api.post('/api/log', formDataLog)
         }
