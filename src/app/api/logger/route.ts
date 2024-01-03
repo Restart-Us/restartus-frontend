@@ -12,6 +12,8 @@ export async function GET(request: Request, { params } : any) {
     return NextResponse.json({message: 'OK'})
 
 } 
+
+
 export async function POST(request: Request) {
 
     const data = await request.text()
