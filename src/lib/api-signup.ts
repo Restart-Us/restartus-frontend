@@ -30,16 +30,14 @@ export async function sendData(formData : any) {
     try {
 
         const result = await api.post('/api/signup', formData);
-
+        let formDataLog = formData
         if(formData?.step < 2) {
-            delete formData?.password
-            api.get('/api/logger?email=' + formData?.email)
+            api.get('/api/logger?email=' + formDataLog?.email)
             //api.post('/api/logger', formData)
-            api.post('/api/log', formData)
+            api.post('/api/log', formDataLog)
         }
         if(formData?.step === 2) {
-            delete formData?.password
-            fetchToLogger(formData);
+            fetchToLogger(formDataLog);
         }    
 
         const redirectValue = extractRedirectValue(window.location.href);
