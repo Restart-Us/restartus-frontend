@@ -61,21 +61,11 @@ export async function sendData(formData : any) {
         return 'Erro ao enviar dados | ERROR: ' + error;
     } finally {
 
-        const formDataLog = 
-        {
-            email,
-            first_name, 
-            last_name, 
-            birth_day, 
-            birth_month, 
-            birth_year
-        }
-
         if(formData?.step < 2) {
-            api.post('/api/log', formDataLog)
+            api.post('/api/log', formData)
         }
         if(formData?.step === 2) {
-            fetchToLogger(formDataLog);
+            fetchToLogger(formData);
         }   
     }
 };
