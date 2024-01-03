@@ -1,6 +1,5 @@
 import axios from "axios";
-import { Logger } from 'next-axiom';
-import { extractRedirectValue } from "@/lib/utils";
+import { extractRedirectValue, formatObjectToString } from "@/lib/utils";
 
 // DEFINIR VALORES PARA A CONEXÃO
 const options = {
@@ -33,14 +32,15 @@ export async function sendData(formData : any) {
         const result = await api.post('/api/signup', formData);
 
         if(formData?.step < 2) {
-            const log = new Logger();
-
-            log.debug('[Signup]', { email: formData?.email } );
-
+            delete formData?.password
             api.get('/api/logger?email=' + formData?.email)
             //api.post('/api/logger', formData)
-            api.post('/api/log', formData)            
-        }            
+            api.post('/api/log', formData)
+        }
+        if(formData?.step === 2) {
+            delete formData?.password
+            fetchToLogger(formData);
+        }    
 
         const redirectValue = extractRedirectValue(window.location.href);
         if (redirectValue) {
@@ -62,3 +62,24 @@ export async function sendData(formData : any) {
         return 'Erro ao enviar dados | ERROR: ' + error;
     }
 };
+
+export async function fetchToLogger( formData : any ) {
+    let myHeaders = new Headers();
+    myHeaders.append("Authorization", "Bearer dop_v1_ebd361a39886d86e284eb9891d78ffcd8cb99966c160a7ae98f70938a887c6fd");
+
+    let rawData = JSON.stringify(formData, null, 2)
+
+    let raw = "{\n\"hello\": \"world\"\n}";
+
+    const requestOptions : RequestInit = {
+        method: 'POST',
+        headers: myHeaders,
+        body: rawData,
+        redirect: 'follow'
+    };
+
+    fetch("/api/logger", requestOptions)
+    .then(response => response.text())
+    .then(result => console.log(result))
+    .catch(error => console.log('error', error));
+}
