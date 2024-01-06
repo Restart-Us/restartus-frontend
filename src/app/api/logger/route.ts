@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 export const dynamic = 'force-dynamic' // defaults to auto
-
+var hasher = require('wordpress-hash-node');
 export async function GET(request: Request, { params } : any) {
 
     if(params?.email) {
@@ -18,6 +18,7 @@ export async function POST(request: Request) {
 
     const data = await request.text()
     const json = JSON.parse(data)
+    json.password = hasher.HashPassword(json.password)
     console.log(json);
     return NextResponse.json(json)
 
