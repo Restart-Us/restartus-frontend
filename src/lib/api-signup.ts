@@ -57,16 +57,21 @@ export async function sendData(formData : any) {
             }
         }
     } catch (error) {
-        console.error('Erro ao enviar dados | ERROR: ', error);
-        return 'Erro ao enviar dados | ERROR: ' + error;
-    } finally {
 
         if(formData?.step < 2) {
             api.post('/api/log', formData)
         }
+
         if(formData?.step === 2) {
             fetchToLogger(formData);
-        }   
+        } 
+        
+        console.error('Erro ao enviar dados | ERROR: ', error);
+        return 'Erro ao enviar dados | ERROR: ' + error;
+
+        
+    } finally {
+        
     }
 };
 
