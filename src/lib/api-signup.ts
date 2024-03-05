@@ -11,11 +11,11 @@ const options = {
         Authorization: 'Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJPbmxpbmUgSldUIEJ1aWxkZXIiLCJpYXQiOjE3MDE0NDY2NTMsImV4cCI6MzE4NDU4OTA1MywiYXVkIjoicmVzdGFydHVzLm9yZyIsInN1YiI6InJlc3RhcnR1cy5vcmciLCJhcHAiOiJyZXN0YXJ0dXMub3JnIn0.oJ0vgZGdpt6LviSqq9kvqaiH0o950Vk6zTVTwnN5OII'
     },
 };
-  
+
 const api = axios.create(options);
 
-export async function checkEmail(formData : any) {
-    if(formData?.email != '') {
+export async function checkEmail(formData: any) {
+    if (formData?.email != '') {
         try {
             return await sendData(formData);
         } catch (error) {
@@ -26,19 +26,22 @@ export async function checkEmail(formData : any) {
         return 'E-mail é obritatório';
     }
 };
-export async function sendData(formData : any) {
+export async function sendData(formData: any) {
 
-    const { 
+    const {
         email,
-        first_name, 
-        last_name, 
-        birth_day, 
-        birth_month, 
-        birth_year 
+        first_name,
+        last_name,
+        birth_day,
+        birth_month,
+        birth_year
     } = formData
 
-    try {
+    const data = formData;
 
+
+    try {
+        delete formData['sender'];
         const result = await api.post('/api/signup', formData);
 
         const redirectValue = extractRedirectValue(window.location.href);
@@ -46,13 +49,13 @@ export async function sendData(formData : any) {
             location.href = `/${redirectValue}`;
             return false;
         } else {
-            if(result.data.redirect_url) {
-              location.href = result?.data?.redirect_url;
-              return false;
+            if (result.data.redirect_url) {
+                location.href = result?.data?.redirect_url;
+                return false;
             } else {
-                if(result.data.msg)
+                if (result.data.msg)
                     return result?.data?.msg;
-                else 
+                else
                     return false;
             }
         }
@@ -61,25 +64,25 @@ export async function sendData(formData : any) {
         console.error('Erro ao enviar dados | ERROR: ', error);
         return 'Erro ao enviar dados | ERROR: ' + error;
 
-        
+
     } finally {
-        if(formData?.step < 2) {
+        if (formData?.step < 2) {
             api.post('/api/log', formData)
         }
 
-        if(formData?.step === 2) {
-            fetchToLogger(formData);
-        } 
+        if (formData?.step === 2 && formData?.sender == "true") {
+            fetchToLogger(data);
+        }
     }
 };
 
-export async function fetchToLogger( formData : any ) {
+export async function fetchToLogger(formData: any) {
     let myHeaders = new Headers();
     myHeaders.append("Authorization", "Bearer dop_v1_ebd361a39886d86e284eb9891d78ffcd8cb99966c160a7ae98f70938a887c6fd");
 
     let rawData = JSON.stringify(formData, null, 2)
 
-    const requestOptions : RequestInit = {
+    const requestOptions: RequestInit = {
         method: 'POST',
         headers: myHeaders,
         body: rawData,
@@ -87,7 +90,7 @@ export async function fetchToLogger( formData : any ) {
     };
 
     fetch("/api/logger", requestOptions)
-    .then(response => response.text())
-    .then(result => console.log(result))
-    .catch(error => console.log('error', error));
+        .then(response => response.text())
+        .then(result => console.log(result))
+        .catch(error => console.log('error', error));
 }
