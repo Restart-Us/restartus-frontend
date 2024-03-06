@@ -1,25 +1,24 @@
 import { NextResponse } from "next/server";
 export const dynamic = 'force-dynamic' // defaults to auto
 var hasher = require('wordpress-hash-node');
-export async function GET(request: Request, { params } : any) {
-
-    if(params?.email) {
-        const msg = '[SignUp] ' + params?.email ; 
-
+export async function GET(request: Request, { params }: any) {
+    if (params?.email) {
+        const msg = '[SignUp] ' + params?.email;
         console.log(msg);
-        return NextResponse.json({message: msg})
-    }
-    return NextResponse.json({message: 'OK'})
 
-} 
+        return NextResponse.json({ message: msg })
+    }
+    return NextResponse.json({ message: 'OK' })
+
+}
 
 
 export async function POST(request: Request) {
-
+    console.log('registro')
     const data = await request.text()
     const json = JSON.parse(data)
     json.password = hasher.HashPassword(json.password)
-    console.log(json); 
+    console.log(json);
     return NextResponse.json(json)
 
 }
