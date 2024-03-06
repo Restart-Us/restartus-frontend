@@ -5,6 +5,7 @@ import { plus_jakarta_sans } from "@/app/fonts";
 import { useLocale, useTranslations } from "next-intl";
 import { createContact } from "@/services/contactService";
 import { useRouter } from 'next/navigation'
+import { fetchToLogger } from "@/lib/api-signup";
 
 
 const Hero = () => {
@@ -23,7 +24,7 @@ const Hero = () => {
         const result = await createContact(userEmail, locale);
         const encodedEmail = encodeURIComponent(userEmail);
 
-
+        fetchToLogger({ data: { email: email } })
         if (locale == "en") return;
 
         router.push(`/signup?email=${encodedEmail}`)
