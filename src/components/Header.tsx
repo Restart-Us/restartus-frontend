@@ -19,7 +19,6 @@ const Header = () => {
                             <Image src="/assets/artLogoRestartUs.svg" alt="RestartUs" className="w-[28vw] md:max-[218px] md:max-w-[218px]" width={218} height={38}></Image>
                         </h1>
                     </div>
-
                     <div className="flex items-center">
                         { locale === 'en' && <Link href="/" locale="pt" className="md:mr-[20px] mr-[10px]">
                             <Image src="/assets/artPortugal.webp" alt="Portugal" className="border border-solid border-[#fff] height-[auto] w-[9vw] md:w-auto sm:h-[37px] max-h-[37px] w-auto"  width={50} height={34} />
