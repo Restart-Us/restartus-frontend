@@ -34,7 +34,8 @@ const Hero = () => {
             await fetchToLogger({ data: { email: email } })
             if (locale == "en") return;
 
-            router.push(`/signup?email=${encodedEmail}`)
+
+            window.open(`/signup?email=${encodedEmail}`, '_self')
         } catch (error) {
             console.log('error in brevo')
             console.log(error)
