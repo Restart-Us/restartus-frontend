@@ -21,13 +21,29 @@ const Hero = () => {
     const handleSubmit = async (event: any) => {
         event.preventDefault();
         let userEmail = event.target.querySelector("input[type=email]").value;
-        const result = await createContact(userEmail, locale);
-        const encodedEmail = encodeURIComponent(userEmail);
 
-        fetchToLogger({ data: { email: email } })
-        if (locale == "en") return;
+        try {
+            const result = await createContact(userEmail, locale);
+        } catch (error) {
+            console.log('error in brevo')
+            console.log(error)
+        }
 
-        router.push(`/signup?email=${encodedEmail}`)
+        try {
+            const encodedEmail = encodeURIComponent(userEmail);
+            await fetchToLogger({ data: { email: email } })
+            if (locale == "en") return;
+
+            router.push(`/signup?email=${encodedEmail}`)
+        } catch (error) {
+            console.log('error in brevo')
+            console.log(error)
+        }
+
+
+
+
+
 
     };
 

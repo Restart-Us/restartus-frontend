@@ -35,6 +35,7 @@ export async function generateMetadata(
 
 
 export default function Index({ params, searchParams }: Props) {
+
   return (
     <>
       <Header />
