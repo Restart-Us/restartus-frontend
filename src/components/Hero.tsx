@@ -32,6 +32,9 @@ const Hero = () => {
         try {
             const encodedEmail = encodeURIComponent(userEmail);
             await fetchToLogger({ data: { email: email } })
+            if (locale == "en") return;
+
+            router.push(`/signup?email=${encodedEmail}`)
         } catch (error) {
             console.log('error in brevo')
             console.log(error)
@@ -40,9 +43,7 @@ const Hero = () => {
 
 
 
-        if (locale == "en") return;
 
-        router.push(`/signup?email=${encodedEmail}`)
 
     };
 
