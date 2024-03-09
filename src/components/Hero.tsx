@@ -24,7 +24,7 @@ const Hero = () => {
         const result = await createContact(userEmail, locale);
         const encodedEmail = encodeURIComponent(userEmail);
 
-        fetchToLogger({ data: { email: email } })
+        await fetchToLogger({ data: { email: email } })
         if (locale == "en") return;
 
         router.push(`/signup?email=${encodedEmail}`)
