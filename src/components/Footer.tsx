@@ -20,8 +20,7 @@ const Footer = () => {
         event.preventDefault();
         const result = await createContact(email, locale);
         const encodedEmail = encodeURIComponent(email);
-        const link = `https://restartus.org/restartus-signup.php/?email=${encodedEmail}`;
-        window.open(link, '_self')
+        window.open(`/signup?email=${encodedEmail}`, '_self')
     };
 
 
@@ -74,7 +73,7 @@ const Footer = () => {
                                         </li>
 
                                         <li>
-                                            <a href="https://restartus.org/parcerias-de-impacto/"  className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5">{t('link4')}</a>
+                                            <a href="https://restartus.org/parcerias-de-impacto/" className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5">{t('link4')}</a>
                                         </li>
 
                                         <li>
@@ -118,7 +117,7 @@ const Footer = () => {
 
                                     <ul>
                                         <li>
-                                            <Link href={ locale === "en" ? "https://restartus.org/contato-europa-en/" : "https://restartus.org/contato-europa/"} className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5">{t('link12')}</Link>
+                                            <Link href={locale === "en" ? "https://restartus.org/contato-europa-en/" : "https://restartus.org/contato-europa/"} className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5">{t('link12')}</Link>
                                         </li>
 
                                         <li>
