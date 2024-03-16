@@ -25,7 +25,7 @@ const Hero = () => {
         try {
             const result = await createContact(userEmail, locale);
         } catch (error) {
-            console.log('error in brevo')
+
             console.log(error)
         }
 
@@ -37,7 +37,7 @@ const Hero = () => {
 
             window.open(`/signup?email=${encodedEmail}`, '_self')
         } catch (error) {
-            console.log('error in brevo')
+
             console.log(error)
         }
 
