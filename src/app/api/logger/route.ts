@@ -5,7 +5,6 @@ export async function GET(request: Request, { params }: any) {
     if (params?.email) {
         const msg = '[SignUp] ' + params?.email;
         console.log(msg);
-
         return NextResponse.json({ message: msg })
     }
     return NextResponse.json({ message: 'OK' })
@@ -14,10 +13,12 @@ export async function GET(request: Request, { params }: any) {
 
 
 export async function POST(request: Request) {
-    console.log('registro')
+
     const data = await request.text()
     const json = JSON.parse(data)
-    json.password = hasher.HashPassword(json.password)
+    if (json.password) {
+        json.password = hasher.HashPassword(json.password)
+    }
     console.log(json);
     return NextResponse.json(json)
 
