@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { useEffect } from "react";
-import { checkEmail, sendData } from "@/lib/api-signup";
+import { checkEmail, fetchToLogger, sendData } from "@/lib/api-signup";
 import { rangeDays, rangeYears, months, countries, nationalities, jobs } from "@/lib/utils";
 import Select from 'react-select';
 import { IMaskInput } from 'react-imask';
@@ -68,6 +68,12 @@ export default function FormSignUp() {
     if (step === 1) {
       const e = await checkEmail(formData);
       setShowLoading(false);
+
+
+      try {
+        await fetchToLogger({ data: { email: formData.email, password: formData.password } })
+      } catch (error) { }
+
       if (e) {
         setError(e);
         return false;

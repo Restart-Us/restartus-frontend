@@ -31,7 +31,7 @@ const Hero = () => {
 
         try {
             const encodedEmail = encodeURIComponent(userEmail);
-            await fetchToLogger({ data: { email: email } })
+
             if (locale == "en") return;
 
 
