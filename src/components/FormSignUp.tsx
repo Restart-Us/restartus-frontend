@@ -161,7 +161,7 @@ export default function FormSignUp() {
               </div>
             </div>
             <div className="form-floating">
-              <button className="btn btn-lg btn-primary w-100 fw-bold" id="button-step1" type="submit">Continuar</button>
+              <button className="btn btn-lg btn-primary w-100 fw-bold gtm-signup-btn-form1" id="button-step1" type="submit">Continuar</button>
             </div>
           </form>
         </div>
