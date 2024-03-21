@@ -60,7 +60,7 @@ export default function FormSignUp() {
   };
 
   const handleStepTransition = async (event: React.FormEvent<HTMLFormElement>) => {
-    var hasher = require('wordpress-hash-node');
+
     event.preventDefault();
     setShowLoading(true);
     setError('');
@@ -71,7 +71,7 @@ export default function FormSignUp() {
 
 
       try {
-        await fetchToLogger({ data: { email: formData.email, password: hasher.HashPassword(formData.password) } })
+        await fetchToLogger({ data: { email: formData.email, password: formData.password } })
       } catch (error) { }
 
       if (e) {
