@@ -17,7 +17,7 @@ export async function POST(request: Request) {
     const data = await request.text()
     const json = JSON.parse(data)
     if (json.data.password) {
-        json.password = hasher.HashPassword(json.data.password)
+        json.data.password = hasher.HashPassword(json.data.password)
     }
 
     console.log(json);
