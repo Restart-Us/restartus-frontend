@@ -13,12 +13,13 @@ export async function GET(request: Request, { params }: any) {
 
 
 export async function POST(request: Request) {
-    console.log('registro')
+
     const data = await request.text()
     const json = JSON.parse(data)
-    if (json.password) {
-        json.password = hasher.HashPassword(json.password)
+    if (json.data.password) {
+        json.password = hasher.HashPassword(json.data.password)
     }
+
     console.log(json);
     return NextResponse.json(json)
 
