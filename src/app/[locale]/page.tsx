@@ -8,7 +8,6 @@ import SocialImpact from "@/components/SocialImpact";
 import TheFutureOfWork from "@/components/TheFutureOfWork";
 import WelcomeToSeasonOne from "@/components/WelcomeToSeasonOne";
 import { Metadata, ResolvingMetadata } from "next";
-import TagManager from "react-gtm-module";
 
 type Props = {
   params?: { locale: string }
