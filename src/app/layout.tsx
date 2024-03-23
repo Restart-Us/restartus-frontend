@@ -24,7 +24,7 @@ export default function RootLayout({
     <html lang="en">
       <head>
 
-        <Script
+        <Script id='googletmanager'
           dangerouslySetInnerHTML={{
             __html: `
                 (function(w,d,s,l,i){w[l] = w[l] || [];w[l].push({'gtm.start':
