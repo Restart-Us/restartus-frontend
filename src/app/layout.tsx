@@ -2,6 +2,7 @@
 import './globals.css'
 import type { Metadata } from 'next'
 import { Inter, Plus_Jakarta_Sans } from 'next/font/google'
+import Script from 'next/script'
 
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter', })
@@ -23,7 +24,7 @@ export default function RootLayout({
     <html lang="en">
       <head>
 
-        <script
+        <Script
           dangerouslySetInnerHTML={{
             __html: `
                 (function(w,d,s,l,i){w[l] = w[l] || [];w[l].push({'gtm.start':

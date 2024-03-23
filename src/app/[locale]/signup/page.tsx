@@ -4,6 +4,8 @@ import './../../signup.css'
 export default function Index() {
   return (
     <>
+
+
       <meta name="theme-color" content="black" />
       <title>RestartUS - Signup</title>
       <main className="form-signin">
