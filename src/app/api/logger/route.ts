@@ -11,6 +11,10 @@ export async function GET(request: Request, { params }: any) {
 
 }
 
+export async function OPTIONS() {
+    return NextResponse.json(null, { headers: corsHeaders });
+  }
+
 
 export async function POST(request: Request) {
 
@@ -21,6 +25,14 @@ export async function POST(request: Request) {
     }
 
     console.log(json);
-    return NextResponse.json(json)
+    return NextResponse.json(json, { headers: corsHeaders });
+    
+
 
 }
+
+export const corsHeaders = {
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Methods": "POST",
+    "Access-Control-Allow-Headers": "Content-Type, Authorization",
+  }
