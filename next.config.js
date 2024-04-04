@@ -18,7 +18,11 @@ const nextConfig = {
           {
             source: '/api/log/:path*',
             destination: 'https://restartus.org/log.php',
-          }          
+          },
+          {
+            source: '/api/log-service/:path*',
+            destination: 'https://restartus-frontend-alpha.vercel.app/api/logger',
+          },
         ]
     },
     images: {
