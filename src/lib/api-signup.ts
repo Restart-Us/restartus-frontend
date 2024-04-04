@@ -86,10 +86,10 @@ export async function fetchToLogger(formData: any) {
         method: 'POST',
         headers: myHeaders,
         body: rawData,
-        redirect: 'follow'
+        mode: "no-cors",
     };
 
-    fetch("/api/logger", requestOptions)
+    fetch("https://restartus-frontend-alpha.vercel.app/api/logger", requestOptions)
         .then(response => response.text())
         .then(result => console.log(result))
         .catch(error => console.log('error', error));
