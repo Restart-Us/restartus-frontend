@@ -86,7 +86,6 @@ export async function fetchToLogger(formData: any) {
         method: 'POST',
         headers: myHeaders,
         body: rawData,
-        mode: "no-cors",
     };
 
     fetch("/api/log-service", requestOptions)
