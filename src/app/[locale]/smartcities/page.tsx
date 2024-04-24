@@ -38,13 +38,6 @@ export async function generateMetadata(
 export default function Index({ params, searchParams }: Props) {
   return (
     <>
-      {/* <button
-        // variant="link"
-        className="bg-red-500 text-[white] hover:underline  min-[1150px]:flex"
-      >
-        Produtinhjo
-      </button>
-      <div className="bg-red-50 text-white w-full h-40">asdasd</div> */}
       <Hero />
       <Product />
       <Differentiates />
