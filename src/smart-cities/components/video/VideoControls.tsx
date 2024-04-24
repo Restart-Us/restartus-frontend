@@ -12,11 +12,6 @@ type VideoControlProps = ButtonProps & {
 export function VideoControls({ videoRef, className, ...props }: VideoControlProps) {
   const [isPlaying, setIsPlaying] = useState(!videoRef?.current?.paused)
 
-  useEffect(() => {
-    videoRef?.current?.play()
-    if (!videoRef?.current?.paused) setIsPlaying(true)
-  }, [videoRef])
-
   const togglePlay = () => {
     if (videoRef?.current) {
       if (videoRef.current.paused) {
