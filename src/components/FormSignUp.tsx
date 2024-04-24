@@ -3,14 +3,7 @@
 import React, { useState } from 'react'
 import { useEffect } from 'react'
 import { checkEmail, fetchToLogger, sendData } from '@/lib/api-signup'
-import {
-  rangeDays,
-  rangeYears,
-  months,
-  countries,
-  nationalities,
-  jobs
-} from '@/smart-cities/lib/utils'
+import { rangeDays, rangeYears, months, countries, nationalities, jobs } from '@/lib/utils'
 import Select from 'react-select'
 import { IMaskInput } from 'react-imask'
 import Image from 'next/image'

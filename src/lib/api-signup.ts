@@ -1,5 +1,5 @@
 import axios from 'axios'
-import { extractRedirectValue, formatObjectToString } from '@/smart-cities/lib/utils'
+import { extractRedirectValue, formatObjectToString } from '@/lib/utils'
 
 // DEFINIR VALORES PARA A CONEXÃO
 const options = {
