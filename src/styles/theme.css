@@ -28,7 +28,7 @@
 }
 
 .before-hero::before {
-  content: "";
+  content: '';
   display: block;
   position: absolute;
   mix-blend-mode: initial;
@@ -36,8 +36,7 @@
   background-color: transparent;
   background-image: linear-gradient(180deg, #00000000 90%, #000000 100%);
   transition: background var(--overlay-transition, 0.3s),
-    border-radius var(--border-transition, 0.3s),
-    opacity var(--overlay-transition, 0.3s);
+    border-radius var(--border-transition, 0.3s), opacity var(--overlay-transition, 0.3s);
   border-top: 0px;
   border-right: 0px;
   border-bottom: 0px;
@@ -52,7 +51,17 @@
   --e-transform-translateX: 0px;
   --e-transform-scale: 1.59;
   height: 100%;
-  transform: perspective(var(--e-transform-perspective, 0)) rotate(var(--e-transform-rotateZ, 0)) rotateX(var(--e-transform-rotateX, 0)) rotateY(var(--e-transform-rotateY, 0)) translate(var(--e-transform-translate, 0)) translateX(var(--e-transform-translateX, 0)) translateY(var(--e-transform-translateY, 0)) scaleX(calc(var(--e-transform-flipX, 1) * var(--e-transform-scaleX, var(--e-transform-scale, 1)))) scaleY(calc(var(--e-transform-flipY, 1) * var(--e-transform-scaleY, var(--e-transform-scale, 1)))) skewX(var(--e-transform-skewX, 0)) skewY(var(--e-transform-skewY, 0));
+  transform: perspective(var(--e-transform-perspective, 0)) rotate(var(--e-transform-rotateZ, 0))
+    rotateX(var(--e-transform-rotateX, 0)) rotateY(var(--e-transform-rotateY, 0))
+    translate(var(--e-transform-translate, 0)) translateX(var(--e-transform-translateX, 0))
+    translateY(var(--e-transform-translateY, 0))
+    scaleX(
+      calc(var(--e-transform-flipX, 1) * var(--e-transform-scaleX, var(--e-transform-scale, 1)))
+    )
+    scaleY(
+      calc(var(--e-transform-flipY, 1) * var(--e-transform-scaleY, var(--e-transform-scale, 1)))
+    )
+    skewX(var(--e-transform-skewX, 0)) skewY(var(--e-transform-skewY, 0));
   transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s,
     transform var(--e-transform-transition-duration, 0.4s);
 }
@@ -61,7 +70,17 @@
   --e-transform-scale: 1.5;
   --e-transform-translateX: 0px;
   height: 100%;
-  transform: perspective(var(--e-transform-perspective, 0)) rotate(var(--e-transform-rotateZ, 0)) rotateX(var(--e-transform-rotateX, 0)) rotateY(var(--e-transform-rotateY, 0)) translate(var(--e-transform-translate, 0)) translateX(var(--e-transform-translateX, 0)) translateY(var(--e-transform-translateY, 0)) scaleX(calc(var(--e-transform-flipX, 1) * var(--e-transform-scaleX, var(--e-transform-scale, 1)))) scaleY(calc(var(--e-transform-flipY, 1) * var(--e-transform-scaleY, var(--e-transform-scale, 1)))) skewX(var(--e-transform-skewX, 0)) skewY(var(--e-transform-skewY, 0));
+  transform: perspective(var(--e-transform-perspective, 0)) rotate(var(--e-transform-rotateZ, 0))
+    rotateX(var(--e-transform-rotateX, 0)) rotateY(var(--e-transform-rotateY, 0))
+    translate(var(--e-transform-translate, 0)) translateX(var(--e-transform-translateX, 0))
+    translateY(var(--e-transform-translateY, 0))
+    scaleX(
+      calc(var(--e-transform-flipX, 1) * var(--e-transform-scaleX, var(--e-transform-scale, 1)))
+    )
+    scaleY(
+      calc(var(--e-transform-flipY, 1) * var(--e-transform-scaleY, var(--e-transform-scale, 1)))
+    )
+    skewX(var(--e-transform-skewX, 0)) skewY(var(--e-transform-skewY, 0));
   transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s,
     transform var(--e-transform-transition-duration, 0.4s);
 }
@@ -100,8 +119,6 @@
   visibility: visible;
 }
 
-
-
 @keyframes slideInRight {
   from {
     transform: translate3d(100%, 0, 0);
@@ -139,7 +156,7 @@
   font-size: 24px !important;
 }
 
-.gamipress-user-points[class*="gamipress-columns"]>.gamipress-points {
+.gamipress-user-points[class*='gamipress-columns'] > .gamipress-points {
   overflow: inherit !important;
 }
 
@@ -155,14 +172,12 @@
   left: 10px;
   transform: scale(1.2);
   margin-bottom: 120px;
-
-
 }
 
 .v12_60 {
   width: 197px;
   height: 156px;
-  background: url("/assets/artWelcomeToSeasonOneCoin2.png");
+  background: url('/assets/artWelcomeToSeasonOneCoin2.png');
   background-repeat: no-repeat;
   background-position: center center;
   background-size: cover;
@@ -176,7 +191,7 @@
 .v12_61 {
   width: 166px;
   height: 173px;
-  background: url("/assets/artWelcomeToSeasonOneCoin3.webp");
+  background: url('/assets/artWelcomeToSeasonOneCoin3.webp');
   background-repeat: no-repeat;
   background-position: center center;
   background-size: cover;
@@ -203,7 +218,6 @@
 }
 
 /* Image */
-
 
 .v2_39 {
   width: 100%;
@@ -261,7 +275,6 @@
 }
 
 .v3_48 {
-
   color: rgba(244, 180, 88, 1);
   position: absolute;
   top: 130px;
@@ -272,12 +285,13 @@
   text-align: left;
 }
 
-.v181_246 {}
+.v181_246 {
+}
 
 .coin1 {
   width: 304px;
   height: 272px;
-  background: url("/assets/artWelcomeToSeasonOneCoin1.png");
+  background: url('/assets/artWelcomeToSeasonOneCoin1.png');
   background-repeat: no-repeat;
   background-position: center center;
   background-size: cover;
@@ -288,9 +302,7 @@
   overflow: hidden;
 }
 
-
 /* Mobiel */
-
 
 .contador img {
   width: 70px;
@@ -351,7 +363,7 @@
 .v346_376 {
   width: 86px;
   height: 77px;
-  background: url("/assets/moeda1.webp");
+  background: url('/assets/moeda1.webp');
   background-repeat: no-repeat;
   background-position: center center;
   background-size: cover;
@@ -384,19 +396,22 @@
   }
 }
 
-input::placeholder { /* Chrome, Firefox, Opera, Safari 10.1+ */
+input::placeholder {
+  /* Chrome, Firefox, Opera, Safari 10.1+ */
   color: #000000;
   opacity: 1; /* Firefox */
 }
 
-input:-ms-input-placeholder { /* Internet Explorer 10-11 */
+input:-ms-input-placeholder {
+  /* Internet Explorer 10-11 */
   color: #000000;
 }
 
-input::-ms-input-placeholder { /* Microsoft Edge */
+input::-ms-input-placeholder {
+  /* Microsoft Edge */
   color: #000000;
 }
 
 input {
   color: #000000;
-} 
+}

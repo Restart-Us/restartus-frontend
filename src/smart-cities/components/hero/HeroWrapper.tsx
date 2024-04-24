@@ -1,0 +1,21 @@
+import { useTranslations } from 'next-intl'
+import { HtmlHTMLAttributes, RefObject } from 'react'
+
+type HeroWrapperProps = HtmlHTMLAttributes<HTMLElement> & {
+  videoRef: RefObject<HTMLVideoElement>
+}
+
+export function HeroWrapper({ children, videoRef, ...props }: HeroWrapperProps) {
+  const t = useTranslations('Hero')
+
+  return (
+    <section {...props} className="w-full h-screen relative">
+      <video ref={videoRef} className="w-full h-full object-cover" autoPlay loop muted>
+        <source src="/videos/hero.mp4" type="video/mp4" />
+        {t('videoIsNotSupported')}
+      </video>
+
+      {children}
+    </section>
+  )
+}

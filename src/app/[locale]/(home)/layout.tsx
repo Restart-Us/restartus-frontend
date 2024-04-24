@@ -1,32 +1,33 @@
-import Analytics from '@/components/Anatytics';
-import '../../styles/theme.css'
-import { NextIntlClientProvider } from 'next-intl';
-import { notFound } from 'next/navigation';
-import Script from 'next/script';
+import Analytics from '@/components/Anatytics'
+import '../../../styles/theme.css'
+import { NextIntlClientProvider } from 'next-intl'
+import { notFound } from 'next/navigation'
+import Script from 'next/script'
 
 export function generateStaticParams() {
-  return [{ locale: 'en' }, { locale: 'pt' }];
+  return [{ locale: 'en' }, { locale: 'pt' }]
 }
 
 export const metadata = {
   icons: {
-    icon: '/assets/favicon.png',
-  },
-};
+    icon: '/assets/favicon.png'
+  }
+}
 
-export default async function LocaleLayout({ children, params: { locale } }: {
-  children: React.ReactNode,
+export default async function LocaleLayout({
+  children,
+  params: { locale }
+}: {
+  children: React.ReactNode
   params: any
 }) {
-  let messages;
+  let messages
 
   try {
-    messages = (await import(`../../messages/${locale}.json`)).default;
+    messages = (await import(`../../../messages/${locale}.json`)).default
   } catch (error) {
-    notFound();
+    notFound()
   }
-
-
 
   return (
     <html lang={locale}>
@@ -43,5 +44,5 @@ export default async function LocaleLayout({ children, params: { locale } }: {
         </NextIntlClientProvider>
       </body>
     </html>
-  );
+  )
 }

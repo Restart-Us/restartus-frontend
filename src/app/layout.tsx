@@ -1,30 +1,25 @@
-
 import './globals.css'
 import type { Metadata } from 'next'
 import { Inter, Plus_Jakarta_Sans } from 'next/font/google'
 import Script from 'next/script'
 
-
-const inter = Inter({ subsets: ['latin'], variable: '--font-inter', })
-const plusjakartasans = Plus_Jakarta_Sans({ subsets: ['latin'], variable: '--font-plus-jakarta-sans', })
-
+const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
+const plusjakartasans = Plus_Jakarta_Sans({
+  subsets: ['latin'],
+  variable: '--font-plus-jakarta-sans'
+})
 
 export const metadata: Metadata = {
-  title: 'RestartUs: The One-Stop Solution Portal &#8211; RestartUs Portugal: entre e comece a evoluir',
-  description: '',
+  title:
+    'RestartUs: The One-Stop Solution Portal &#8211; RestartUs Portugal: entre e comece a evoluir',
+  description: ''
 }
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode
-}) {
-
-
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
       <head>
-
-        <Script id='googletmanager'
+        <Script
+          id="googletmanager"
           dangerouslySetInnerHTML={{
             __html: `
                 (function(w,d,s,l,i){w[l] = w[l] || [];w[l].push({'gtm.start':
@@ -32,7 +27,7 @@ export default function RootLayout({
                 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
                 })(window,document,'script','dataLayer','GTM-KVD2WH7L');
-              `,
+              `
           }}
         />
       </head>
@@ -45,7 +40,8 @@ export default function RootLayout({
             style={{ display: 'none', visibility: 'hidden' }}
           ></iframe>
         </noscript>
-        {children}</body>
+        {children}
+      </body>
     </html>
   )
 }

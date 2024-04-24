@@ -1,0 +1,103 @@
+{
+  "Header": {
+    "contact": "Contact",
+    "phone": "Phone",
+    "close": "Close",
+    "product": "The Product",
+    "differentiates": "What set us apart?",
+    "ourProducts": "Our Products",
+    "techSolution": "Tech Solution",
+    "beneficiaries": "Beneficiaries",
+    "workers": "Workers",
+    "companies": "Companies",
+    "municipalities": "Municipalities"
+  },
+  "Hero": {
+    "videoIsNotSupported": "Your browser does not support the video element.",
+    "learnAbout": "Learn more about the project",
+    "title": "Work Technology for Smart Cities",
+    "subtitle": "We promote the transformation of the future of work in cities, offering access to strategic data, employability and AI-based tools."
+  },
+  "Product": {
+    "topic": "THE PRODUCT",
+    "title": "RestartUs Platform",
+    "description": "We present an all-in-one solution developed by experts in human resources, social impact and technology. Easy to use on any device, it solves the challenges of job search and training, bridging the gap between workers and SMEs in today's dynamic market."
+  },
+  "Differentiates": {
+    "title": "What sets us apart?",
+    "digitalizationAI": "Digitalization of employment with AI",
+    "predictiveData": "Strategic Predictive Data",
+    "tokens": "Tokens’ System",
+    "smes": "Digitalization of SMEs",
+    "professionalTraining": "Professional Training"
+  },
+  "OurProducts": {
+    "topic": "OUR PRODUCTS",
+    "title": "Predictive analytics: a way of getting ahead of the future through our technology",
+    "strategicData": "Strategic data for decision making",
+    "sectoralAnalysis": "Graphs with regional sectoral analysis",
+    "reportAnalysis": "Intelligent report analysis"
+  },
+  "TechSolution": {
+    "topic": "OUR WORK TECH SOLUTION",
+    "title": "Technology and Performance for Smart Cities",
+    "practical": "more practical than Linkedin and other platforms",
+    "faster": "faster than other online job offer tools",
+    "deliver": "to deliver results generated in the job search",
+    "second": "second"
+  },
+  "Beneficiaries": {
+    "title": "Main beneficiaries",
+    "workers": "Workers",
+    "companies": "Companies",
+    "municipalities": "Municipalities"
+  },
+  "Workers": {
+    "topic": "BENEFITS",
+    "title": "Workers with any level of education",
+    "description": "Our job search tool, known as the 'Google of jobs', effectively connects workers and companies. We offer online mentoring and certificates of competence for workers, while rewarding them with our digital currency token $RTC for actions such as searching for jobs and building their CV. This increases their purchasing power to unlock discounts and products in the Marketplace."
+  },
+  "Companies": {
+    "topic": "BENEFITS",
+    "title": "Small and Medium-sized Enterprises",
+    "description": "Companies that have not yet gone digital use traditional and inefficient methods to recruit employees. With digitalization, the quality and speed of job offers increases exponentially. By adopting digitalization in the hiring and training process, SMEs have access to new tools that optimize various stages of the operation. Through RestartUs, companies can advertise their products and services on the Marketplace, expanding their potential market."
+  },
+  "Municipalities": {
+    "topic": "BENEFITS",
+    "title": "Municipalities fully integrated with the future of work",
+    "description": "Through RestartUs, the municipality solves one of the main social and economic challenges: job placement and relocation. We provide strategic data on the on-demand activity of workers and companies in each region, including real-time socio-economic information such as interests, skill needs and educational level. Our SaaS offers a complete dashboard with information for strategic municipal decisions based on up-to-date data. This information is delivered in specific dashboards or reports, without the need for integration, with total security."
+  },
+  "HowItWorks": {
+    "title": "Smart Cities technology focused on delivering results",
+    "step1": "Reducing Unemployment: Our tool is focused on solving social problems in the labor market with the complete digitalization of this process in local economies.",
+    "step2": "Geolocation: Fast delivery through geolocation resources, we bring you all the information available online in the chosen region.",
+    "step3": "Artificial Intelligence: our tool manages the essential online job offer data in each municipality to aid decision-making and local strategic actions.",
+    "step4": "Digital transformation: We offer an integrated platform to facilitate the search for human resources and business expansion"
+  },
+  "footer": {
+    "title1": "Project",
+    "title2": "Community",
+    "title3": "Contact",
+    "title4": "Want to start improving your professional future now? Register on the Portal now!",
+    "link1": "About Us",
+    "link2": "Economy Shop",
+    "link3": "RTCash Whitepaper",
+    "link4": "Impact Partnerships",
+    "link5": "Awards",
+    "link6": "Basic Income",
+    "link7": "FAQ",
+    "link8": "Mentorship",
+    "link9": "Terms of Use",
+    "link10": "Privacy Policy",
+    "link11": "Cookie Policy",
+    "link12": "Europe Contact",
+    "link13": "Share your ideas",
+    "copyright": "©2024 RestartUs. All rights reserved."
+  },
+  "Components": {
+    "Video": {
+      "play": "Play video",
+      "pause": "Pause video"
+    }
+  }
+}

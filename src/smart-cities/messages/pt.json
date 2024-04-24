@@ -1,0 +1,106 @@
+{
+  "Header": {
+    "contact": "Contacto",
+    "phone": "Telefone",
+    "close": "Fechar",
+    "product": "O Produto",
+    "differentiates": "O que nos diferencia?",
+    "ourProducts": "Nossos Produtos",
+    "techSolution": "Solução Tecnológica",
+    "beneficiaries": "Beneficiários",
+    "workers": "Trabalhadores",
+    "companies": "Empresas",
+    "municipalities": "Municípios"
+  },
+  "Hero": {
+    "videoIsNotSupported": "O seu navegador não suporta o elemento de vídeo.",
+    "learnAbout": "Saiba mais sobre o projeto",
+    "title": "Tecnologia de Trabalho para Cidades Inteligentes",
+    "subtitle": "Promovemos a transformação do futuro do trabalho nas cidades, oferecendo acesso a dados estratégicos, empregabilidade e ferramentas baseadas em IA."
+  },
+  "Product": {
+    "topic": "O PRODUTO",
+    "title": "Plataforma RestartUs",
+    "description": "Apresentamos uma solução all-in-one desenvolvida por especialistas em recursos humanos, impacto social e tecnologia. Fácil de usar em qualquer dispositivo, resolve os desafios da procura de emprego e formação, preenchendo a lacuna entre os trabalhadores e  as PME no dinâmico mercado atual."
+  },
+  "Differentiates": {
+    "title": "O que nos diferencia?",
+    "digitalizationAI": "Digitalização do emprego com IA",
+    "predictiveData": "Dados Estratégicos Preditivos",
+    "tokens": "Sistema de Tokens",
+    "smes": "Digitalização das PME",
+    "professionalTraining": "Capacitação Profissional"
+  },
+  "OurProducts": {
+    "topic": "OS NOSSOS PRODUTOS",
+    "title": "Análise preditiva: uma forma de se adiantar ao futuro através da nossa tecnologia",
+    "strategicData": "Dados estratégicos para tomada de decisão",
+    "sectoralAnalysis": "Gráficos com análise sectorial regional",
+    "reportAnalysis": "Análise Inteligente de relatórios"
+  },
+  "TechSolution": {
+    "topic": "NOSSA SOLUÇÃO TECNOLÓGICA DE TRABALHO",
+    "title": "Tecnologia e Performance para Smart Cities",
+    "practical": "mais prático comparado ao Linkedin e outras plataformas",
+    "faster": "mais rápido do que outras ferramentas de oferta de trabalho online",
+    "deliver": "para entrega de resultados gerados na procura de emprego",
+    "second": "segundo"
+  },
+  "Beneficiaries": {
+    "title": "Principais Beneficiários",
+    "workers": "Trabalhadores",
+    "companies": "Empresas",
+    "municipalities": "Municípios"
+  },
+  "Workers": {
+    "topic": "BENEFÍCIOS",
+    "title": "Trabalhadores com qualquer nível de formação",
+    "description": "A nossa ferramenta de procura de empregos, conhecida como o 'Google dos empregos', conecta trabalhadores e empresas de forma eficaz. Oferecemos mentorias online e certificados de competência para os trabalhadores, enquanto os recompensamos com a nossa moeda digital token $RTC por ações como procurar emprego e construir o seu currículo. Isto aumenta o seu poder de compra para desbloquear descontos e produtos no Marketplace."
+  },
+  "Companies": {
+    "topic": "BENEFÍCIOS",
+    "title": "Pequenas e Médias Empresas",
+    "description": "As empresas que ainda não se digitalizaram utilizam métodos tradicionais e ineficientes para recrutar colaboradores. Com a digitalização, a qualidade e a velocidade da oferta de emprego aumenta exponencialmente. Ao adotar a digitalização no processo de contratação e capacitação, as PMEs têm acesso a novas ferramentas que otimizam várias etapas da operação. Através da RestartUs, as empresas podem anunciar no Marketplace os seus produtos e serviços, ampliando o seu mercado potencial."
+  },
+  "Municipalities": {
+    "topic": "BENEFÍCIOS",
+    "title": "Municípios totalmente integrados com o futuro do trabalho",
+    "description": "Através da RestartUs, o município resolve um dos principais desafios sociais e económicos: a colocação e recolocação profissional. Fornecemos dados estratégicos sobre a atividade on-demand de trabalhadores e empresas de cada região, incluindo informações socioeconómicas em tempo real, como interesses, necessidades de habilidades e nível educacional. O nosso SaaS oferece um painel de controlo completo com informações para decisões estratégicas municipais baseadas em dados atualizados. Estas informações são entregues em dashboards ou relatórios específicos, sem necessidade de integração com total segurança."
+  },
+  "HowItWorks": {
+    "title": "Uma tecnologia Smart Cities focada na entrega de resultado",
+    "step1": "Redução do Desemprego: A nossa ferramenta é focada na solução de problemas sociais do mercado de trabalho com a digitalização completa deste processo nas economias locais.",
+    "step2": "Geolocalização: Entrega de forma rápida através de recursos de geolocalização, trazemos todas as informações disponíveis online na região escolhida.",
+    "step3": "Inteligência Artificial: a nossa ferramenta gerencia os dados essenciais da oferta de emprego online em cada município para auxílio na tomada de decisão e ações estratégicas locais.",
+    "step4": "Transformação Digital: Oferecemos uma plataforma integrada para facilitar a procura de recursos humanos e ampliação dos negócios."
+  },
+  "footer": {
+    "title1": "Projeto",
+    "title2": "Comunidade",
+    "title3": "Contato",
+    "title4": "Quer começar já a melhorar o seu futuro profissional? Faça já o seu registo no Portal!",
+    "link1": "Sobre nós",
+    "link2": "Economy Shop",
+    "link3": "Whitepaper RTCash",
+    "link4": "Parcerias de Impacto",
+    "link5": "Prémios",
+    "link6": "Renda Básica",
+
+    "link7": "Perguntas Frequentes",
+    "link8": "Mentoria",
+    "link9": "Termos de Utilização",
+    "link10": "Política de Privacidade",
+    "link11": "Política de Cookies",
+
+    "link12": "Contato Europa",
+    "link13": "Compartilhe suas ideias",
+
+    "copyright": "©2024 RestartUs. Todos os direitos reservados."
+  },
+  "Components": {
+    "Video": {
+      "play": "Reproduzir vídeo",
+      "pause": "Pausar vídeo"
+    }
+  }
+}
