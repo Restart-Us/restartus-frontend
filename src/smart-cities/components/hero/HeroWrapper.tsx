@@ -10,7 +10,7 @@ export function HeroWrapper({ children, videoRef, ...props }: HeroWrapperProps) 
 
   return (
     <section {...props} className="w-full h-screen relative">
-      <video ref={videoRef} className="w-full h-full object-cover" autoPlay loop muted>
+      <video ref={videoRef} className="w-full h-full object-cover" autoPlay loop muted playsInline>
         <source src="/videos/hero.mp4" type="video/mp4" />
         {t('videoIsNotSupported')}
       </video>
