@@ -3,11 +3,11 @@
     "contact": "Contact",
     "phone": "Phone",
     "close": "Close",
-    "product": "The Product",
-    "differentiates": "What set us apart?",
-    "ourProducts": "Our Products",
-    "techSolution": "Tech Solution",
-    "beneficiaries": "Beneficiaries",
+    "product": "Platform",
+    "differentiates": "Differentiators",
+    "ourProducts": "Products",
+    "techSolution": "Solutions",
+    "beneficiaries": "Benefits",
     "workers": "Workers",
     "companies": "Companies",
     "municipalities": "Municipalities"
@@ -19,7 +19,7 @@
     "subtitle": "We promote the transformation of the future of work in cities, offering access to strategic data, employability and AI-based tools."
   },
   "Product": {
-    "topic": "THE PRODUCT",
+    "topic": "WHAT WE DO",
     "title": "RestartUs Platform",
     "description": "We present an all-in-one solution developed by experts in human resources, social impact and technology. Easy to use on any device, it solves the challenges of job search and training, bridging the gap between workers and SMEs in today's dynamic market."
   },

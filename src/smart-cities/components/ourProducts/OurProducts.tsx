@@ -29,9 +29,9 @@ export function OurProducts() {
         <SectionTopic>{t('topic')}</SectionTopic>
         <SectionTitle>{t('title')}</SectionTitle>
         <ul className="pl-6 list-disc gap-16">
-          <li className="text-xl leading-10">{t('strategicData')}</li>
-          <li className="text-xl leading-10">{t('sectoralAnalysis')}</li>
-          <li className="text-xl leading-10">{t('reportAnalysis')}</li>
+          <li className="text-md md:text-xl leading-10">{t('strategicData')}</li>
+          <li className="text-md md:text-xl leading-10">{t('sectoralAnalysis')}</li>
+          <li className="text-md md:text-xl leading-10">{t('reportAnalysis')}</li>
         </ul>
       </SectionContentArea>
     </Section>

@@ -91,7 +91,7 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
                 {t('beneficiaries')}
               </Button>
             </PopoverTrigger>
-            <PopoverContent className="p-0 flex flex-col bg-transparent">
+            <PopoverContent className="p-0 flex flex-col bg-[black]">
               <Button
                 onClick={e => {
                   scrollToElementById('workers')

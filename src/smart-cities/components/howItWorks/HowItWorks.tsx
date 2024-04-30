@@ -17,7 +17,13 @@ export function HowItWorks() {
       "
         >
           <div className="grid grid-cols-1 lg:grid-cols-2">
-            <Image src="/assets/howItWorks1.jpg" alt="" width={360} height={200} />
+            <Image
+              className="rounded-md"
+              src="/assets/howItWorks1.jpg"
+              alt=""
+              width={360}
+              height={200}
+            />
 
             <p className="text-[black] pl-2 pt-2 lg:pl-0 lg:pt-0 lg:text-lg font-semibold">
               {t('step1')}
@@ -31,7 +37,13 @@ export function HowItWorks() {
       "
         >
           <div className="grid grid-cols-1 lg:grid-cols-2">
-            <Image src="/assets/howItWorks2.jpg" alt="" width={360} height={200} />
+            <Image
+              className="rounded-md"
+              src="/assets/howItWorks2.jpg"
+              alt=""
+              width={360}
+              height={200}
+            />
 
             <p className="text-[black] pl-2 pt-2 lg:pl-0 lg:pt-0 lg:text-lg font-semibold">
               {t('step2')}
@@ -45,7 +57,13 @@ export function HowItWorks() {
       "
         >
           <div className="grid grid-cols-1 lg:grid-cols-2">
-            <Image src="/assets/howItWorks3.jpg" alt="" width={360} height={200} />
+            <Image
+              className="rounded-md"
+              src="/assets/howItWorks3.jpg"
+              alt=""
+              width={360}
+              height={200}
+            />
 
             <p className="text-[black] pl-2 pt-2 lg:pl-0 lg:pt-0 lg:text-lg font-semibold">
               {t('step3')}
@@ -55,7 +73,13 @@ export function HowItWorks() {
 
         <div className="pl-10 lg:pl-0 relative before:bg-[black] content-none before:block before:w-[9px] before:h-[9px] before:absolute before:left-[1px] lg:before:left-[40%]">
           <div className="grid grid-cols-1 lg:grid-cols-2">
-            <Image src="/assets/howItWorks4.jpg" alt="" width={360} height={200} />
+            <Image
+              className="rounded-md"
+              src="/assets/howItWorks4.jpg"
+              alt=""
+              width={360}
+              height={200}
+            />
 
             <p className="text-[black] pl-2 pt-2 lg:pl-0 lg:pt-0 lg:text-lg font-semibold">
               {t('step4')}

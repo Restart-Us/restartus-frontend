@@ -1,4 +1,4 @@
-import { useLocale, useTranslations } from 'next-intl'
+import { useTranslations } from 'next-intl'
 import { HtmlHTMLAttributes, RefObject } from 'react'
 
 type HeroWrapperProps = HtmlHTMLAttributes<HTMLElement> & {
@@ -7,8 +7,6 @@ type HeroWrapperProps = HtmlHTMLAttributes<HTMLElement> & {
 
 export function HeroWrapper({ children, videoRef, ...props }: HeroWrapperProps) {
   const t = useTranslations('Hero')
-
-  const locale = useLocale()
 
   return (
     <section {...props} className="w-full h-screen relative">
@@ -20,7 +18,7 @@ export function HeroWrapper({ children, videoRef, ...props }: HeroWrapperProps) 
         muted
         playsInline
       >
-        <source src={`/videos/${locale === 'en' ? 'hero1' : 'hero2'}.mp4`} type="video/mp4" />
+        <source src={`/videos/hero.mp4`} type="video/mp4" />
         {t('videoIsNotSupported')}
       </video>
 
