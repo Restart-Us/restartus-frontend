@@ -9,6 +9,8 @@ import {
   SectionTitle,
   SectionTopic
 } from '../section'
+import { Dialog, DialogContent, DialogTrigger } from '../ui/dialog'
+import { Button } from '../ui/button'
 
 export function OurProducts() {
   const t = useTranslations('OurProducts')
@@ -33,6 +35,25 @@ export function OurProducts() {
           <li className="text-md md:text-xl leading-10">{t('sectoralAnalysis')}</li>
           <li className="text-md md:text-xl leading-10">{t('reportAnalysis')}</li>
         </ul>
+
+        <Dialog>
+          <DialogTrigger asChild>
+            <div className="md:w-9/12 md:mt-8 flex items-center justify-center">
+              <Button variant="outline" className="font-bold w-full " size="lg">
+                {t('learnAbout')}
+              </Button>
+            </div>
+          </DialogTrigger>
+
+          <DialogContent className="h-[50vh] w-[100vw] p-2 rounded">
+            <iframe
+              src="https://www.youtube.com/embed/dheWQodzAZY"
+              className="w-full h-full"
+              allowFullScreen
+              title="RestartUs - Futuro do Trabalho para Smart Cities | Work Tech AI"
+            />
+          </DialogContent>
+        </Dialog>
       </SectionContentArea>
     </Section>
   )

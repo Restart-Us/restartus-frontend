@@ -14,19 +14,19 @@ export function TechSolution() {
         <div className="w-full flex flex-col gap-8 mx-auto mt-8 lg:flex-row lg:justify-between">
           <div className="flex flex-col gap-4">
             <p className="text-[#000] font-bold text-2xl md:text-4xl md:font-bold ">5x</p>
-            <p className="text-[#5B6987] text-md">{t('practical')}</p>
+            <p className="text-[#5B6987] text-xl">{t('practical')}</p>
           </div>
 
           <div className="flex flex-col gap-4">
             <p className="text-[#000] font-bold text-2xl md:text-4xl md:font-bold">8x</p>
-            <p className="text-[#5B6987] text-md">{t('faster')}</p>
+            <p className="text-[#5B6987] text-xl">{t('faster')}</p>
           </div>
 
           <div className="flex flex-col gap-4">
             <p className="text-[#000] font-bold text-2xl md:text-4xl md:font-bold ">{`< 1 ${t(
               'second'
             )}`}</p>
-            <p className="text-[#5B6987] text-md">{t('deliver')}</p>
+            <p className="text-[#5B6987] text-xl">{t('deliver')}</p>
           </div>
         </div>
       </div>

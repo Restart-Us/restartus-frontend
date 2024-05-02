@@ -26,6 +26,7 @@ export function HowItWorks() {
             />
 
             <p className="text-[black] pl-2 pt-2 lg:pl-0 lg:pt-0 lg:text-lg font-semibold">
+              <b>{t('titleStep1')} </b>
               {t('step1')}
             </p>
           </div>
@@ -46,6 +47,7 @@ export function HowItWorks() {
             />
 
             <p className="text-[black] pl-2 pt-2 lg:pl-0 lg:pt-0 lg:text-lg font-semibold">
+              <b>{t('titleStep2')} </b>
               {t('step2')}
             </p>
           </div>
@@ -66,6 +68,7 @@ export function HowItWorks() {
             />
 
             <p className="text-[black] pl-2 pt-2 lg:pl-0 lg:pt-0 lg:text-lg font-semibold">
+              <b>{t('titleStep3')} </b>
               {t('step3')}
             </p>
           </div>
@@ -82,6 +85,7 @@ export function HowItWorks() {
             />
 
             <p className="text-[black] pl-2 pt-2 lg:pl-0 lg:pt-0 lg:text-lg font-semibold">
+              <b>{t('titleStep4')} </b>
               {t('step4')}
             </p>
           </div>

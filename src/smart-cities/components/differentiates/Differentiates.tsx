@@ -8,10 +8,10 @@ export function Differentiates() {
 
   return (
     <Section id="differentiates">
-      <div className="flex flex-col gap-16 w-full">
+      <div className="flex flex-col w-full">
         <SectionTitle className="text-center md:text-left">{t('title')}</SectionTitle>
 
-        <div className="grid grid-cols-1 w-full gap-x-8 gap-y-24 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-16 flex flex-col gap-8 items-center justify-between md:flex-row">
           <div className="flex flex-col gap-4 items-center">
             <Image src="/assets/digitalizationAI.png" alt="" height={64} width={64} />
 
@@ -29,7 +29,9 @@ export function Differentiates() {
 
             <p className="text-[black] text-xl font-semibold">{t('tokens')}</p>
           </div>
+        </div>
 
+        <div className="mt-8 flex flex-col gap-8 items-center justify-around md:flex-row md:mt-16">
           <div className="flex flex-col gap-4 items-center">
             <Image src="/assets/smes.png" alt="" height={64} width={64} />
 

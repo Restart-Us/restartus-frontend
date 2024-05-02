@@ -36,7 +36,8 @@
     "title": "Predictive analytics: a way of getting ahead of the future through our technology",
     "strategicData": "Strategic data for decision making",
     "sectoralAnalysis": "Graphs with regional sectoral analysis",
-    "reportAnalysis": "Intelligent report analysis"
+    "reportAnalysis": "Intelligent report analysis",
+    "learnAbout": "Learn more"
   },
   "TechSolution": {
     "topic": "OUR WORK TECH SOLUTION",
@@ -69,10 +70,14 @@
   },
   "HowItWorks": {
     "title": "Smart Cities technology focused on delivering results",
-    "step1": "Reducing Unemployment: Our tool is focused on solving social problems in the labor market with the complete digitalization of this process in local economies.",
-    "step2": "Geolocation: Fast delivery through geolocation resources, we bring you all the information available online in the chosen region.",
-    "step3": "Artificial Intelligence: our tool manages the essential online job offer data in each municipality to aid decision-making and local strategic actions.",
-    "step4": "Digital transformation: We offer an integrated platform to facilitate the search for human resources and business expansion"
+    "titleStep1": "Reducing Unemployment:",
+    "titleStep2": "Geolocation:",
+    "titleStep3": "Artificial Intelligence:",
+    "titleStep4": "Digital transformation:",
+    "step1": "Our tool is focused on solving social problems in the labor market with the complete digitalization of this process in local economies.",
+    "step2": "Fast delivery through geolocation resources, we bring you all the information available online in the chosen region.",
+    "step3": "our tool manages the essential online job offer data in each municipality to aid decision-making and local strategic actions.",
+    "step4": "We offer an integrated platform to facilitate the search for human resources and business expansion"
   },
   "footer": {
     "title1": "Project",

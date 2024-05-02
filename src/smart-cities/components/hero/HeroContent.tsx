@@ -15,23 +15,23 @@ export function HeroContent({ videoRef, ...props }: HeroContentProps) {
   return (
     <div
       {...props}
-      className="absolute bottom-8 left-1/2 transform -translate-x-1/2 w-full px-4 md:px-8"
+      className="absolute bottom-16 md:bottom-8 left-1/2 transform -translate-x-1/2 w-full px-4 md:px-8"
     >
       <div className="w-full flex flex-col gap-8 md:gap-16">
-        <div className="flex flex-col gap-4 xl:mx-12">
-          <h1 className="text-secondary text-5xl sm:text-7xl pointer-events-auto font-medium">
+        <div className="flex flex-col gap-4 xl:mx-48">
+          <h1 className="text-secondary text-4xl md:text-7xl pointer-events-auto md:font-medium md:max-w-screen-lg">
             {t('title')}
           </h1>
           <h2 className="hidden sm:block text-secondary text-3xl pointer-events-auto max-w-screen-lg">
             {t('subtitle')}
           </h2>
         </div>
-        <div className="flex items-center justify-between w-full ">
+        <div className="flex items-center justify-between w-full">
           <Dialog>
             <DialogTrigger asChild>
               <Button
                 variant="outline"
-                className="w-fit bg-transparent text-[white] font-bold md:text-md xl:ml-12"
+                className="w-fit bg-transparent text-[white] font-bold md:text-md xl:ml-48"
               >
                 {t('learnAbout')}
               </Button>

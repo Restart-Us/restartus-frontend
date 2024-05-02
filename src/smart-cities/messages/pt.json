@@ -36,7 +36,8 @@
     "title": "Análise preditiva: uma forma de se adiantar ao futuro através da nossa tecnologia",
     "strategicData": "Dados estratégicos para tomada de decisão",
     "sectoralAnalysis": "Gráficos com análise sectorial regional",
-    "reportAnalysis": "Análise Inteligente de relatórios"
+    "reportAnalysis": "Análise Inteligente de relatórios",
+    "learnAbout": "Saiba mais"
   },
   "TechSolution": {
     "topic": "NOSSA SOLUÇÃO TECNOLÓGICA DE TRABALHO",
@@ -69,10 +70,14 @@
   },
   "HowItWorks": {
     "title": "Uma tecnologia Smart Cities focada na entrega de resultado",
-    "step1": "Redução do Desemprego: A nossa ferramenta é focada na solução de problemas sociais do mercado de trabalho com a digitalização completa deste processo nas economias locais.",
-    "step2": "Geolocalização: Entrega de forma rápida através de recursos de geolocalização, trazemos todas as informações disponíveis online na região escolhida.",
-    "step3": "Inteligência Artificial: a nossa ferramenta gerencia os dados essenciais da oferta de emprego online em cada município para auxílio na tomada de decisão e ações estratégicas locais.",
-    "step4": "Transformação Digital: Oferecemos uma plataforma integrada para facilitar a procura de recursos humanos e ampliação dos negócios."
+    "titleStep1": "Redução do Desemprego:",
+    "titleStep2": "Geolocalização:",
+    "titleStep3": "Inteligência Artificial:",
+    "titleStep4": "Transformação Digital:",
+    "step1": "A nossa ferramenta é focada na solução de problemas sociais do mercado de trabalho com a digitalização completa deste processo nas economias locais.",
+    "step2": "Entrega de forma rápida através de recursos de geolocalização, trazemos todas as informações disponíveis online na região escolhida.",
+    "step3": "A nossa ferramenta gerencia os dados essenciais da oferta de emprego online em cada município para auxílio na tomada de decisão e ações estratégicas locais.",
+    "step4": "Oferecemos uma plataforma integrada para facilitar a procura de recursos humanos e ampliação dos negócios."
   },
   "footer": {
     "title1": "Projeto",
