@@ -15,7 +15,7 @@ export function HeroContent({ videoRef, ...props }: HeroContentProps) {
   return (
     <div
       {...props}
-      className="absolute bottom-16 md:bottom-8 left-1/2 transform -translate-x-1/2 w-full px-4 md:px-8"
+      className="absolute bottom-[10%] md:bottom-8 left-1/2 transform -translate-x-1/2 w-full px-4 md:px-8"
     >
       <div className="w-full flex flex-col gap-8 md:gap-16">
         <div className="flex flex-col gap-4 xl:mx-48">
