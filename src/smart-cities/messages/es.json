@@ -1,0 +1,112 @@
+{
+  "Header": {
+    "contact": "Contacto",
+    "phone": "Teléfono",
+    "close": "Cerrar",
+    "product": "Plataforma",
+    "differentiates": "Diferenciales",
+    "ourProducts": "Productos",
+    "techSolution": "Soluciones",
+    "beneficiaries": "Beneficios",
+    "workers": "Trabajadores",
+    "companies": "Empresas",
+    "municipalities": "Municipios",
+    "preferenceLanguage": "Seleccione el idioma de su preferencia"
+  },
+  "Hero": {
+    "videoIsNotSupported": "Tu navegador no admite el elemento de vídeo.",
+    "learnAbout": "Aprende más sobre el proyecto",
+    "title": "Tecnología de Trabajo para Ciudades Inteligentes",
+    "subtitle": "Promovemos la transformación del futuro del trabajo en las ciudades, ofreciendo acceso a datos estratégicos, empleabilidad y herramientas basadas en IA."
+  },
+  "Product": {
+    "topic": "QUÉ OFRECEMOS",
+    "title": "Plataforma RestartUs",
+    "description": "Presentamos una solución todo en uno desarrollada por expertos en recursos humanos, impacto social y tecnología. Fácil de usar en cualquier dispositivo, resuelve los desafíos de la búsqueda de empleo y formación, cerrando la brecha entre los trabajadores y las PYME en el dinámico mercado actual."
+  },
+  "Differentiates": {
+    "title": "¿Qué nos diferencia?",
+    "digitalizationAI": "Digitalización del empleo con IA",
+    "predictiveData": "Datos Estratégicos Predictivos",
+    "tokens": "Sistema de Tokens",
+    "smes": "Digitalización de las PYME",
+    "professionalTraining": "Capacitación Profesional"
+  },
+  "OurProducts": {
+    "topic": "NUESTROS PRODUCTOS",
+    "title": "Análisis predictivo: una forma de anticiparse al futuro a través de nuestra tecnología",
+    "strategicData": "Datos estratégicos para la toma de decisiones",
+    "sectoralAnalysis": "Gráficos con análisis sectorial regional",
+    "reportAnalysis": "Análisis Inteligente de informes",
+    "learnAbout": "Saber más"
+  },
+  "TechSolution": {
+    "topic": "NUESTRA SOLUCIÓN TECNOLÓGICA DE TRABAJO",
+    "title": "Tecnología y Rendimiento para Ciudades Inteligentes",
+    "practical": "más práctico en comparación con Linkedin y otras plataformas",
+    "faster": "más rápido que otras herramientas de oferta de trabajo en línea",
+    "deliver": "para la entrega de resultados generados en la búsqueda de empleo",
+    "second": "segundo"
+  },
+  "Beneficiaries": {
+    "title": "Principales Beneficiarios",
+    "workers": "Trabajadores",
+    "companies": "Empresas",
+    "municipalities": "Municipios"
+  },
+  "Workers": {
+    "topic": "BENEFICIOS",
+    "title": "Trabajadores con cualquier nivel de formación",
+    "description": "Nuestra herramienta de búsqueda de empleo, conocida como el 'Google de los empleos', conecta trabajadores y empresas de manera efectiva. Ofrecemos mentorías en línea y certificados de competencia para los trabajadores, mientras los recompensamos con nuestra moneda digital token $RTC por acciones como buscar empleo y construir su currículum. Esto aumenta su poder adquisitivo para desbloquear descuentos y productos en el Marketplace."
+  },
+  "Companies": {
+    "topic": "BENEFICIOS",
+    "title": "Pequeñas y Medianas Empresas",
+    "description": "Las empresas que aún no se han digitalizado utilizan métodos tradicionales e ineficientes para reclutar colaboradores. Con la digitalización, la calidad y la velocidad de la oferta de empleo aumentan exponencialmente. Al adoptar la digitalización en el proceso de contratación y capacitación, las PYMEs tienen acceso a nuevas herramientas que optimizan varias etapas de la operación. A través de RestartUs, las empresas pueden anunciar en el Marketplace sus productos y servicios, ampliando su mercado potencial."
+  },
+  "Municipalities": {
+    "topic": "BENEFICIOS",
+    "title": "Municipios totalmente integrados con el futuro del trabajo",
+    "description": "A través de RestartUs, el municipio resuelve uno de los principales desafíos sociales y económicos: la colocación y recolocación profesional. Proporcionamos datos estratégicos sobre la actividad on-demand de trabajadores y empresas de cada región, incluyendo información socioeconómica en tiempo real, como intereses, necesidades de habilidades y nivel educativo. Nuestro SaaS ofrece un panel de control completo con información para decisiones estratégicas municipales basadas en datos actualizados. Esta información se entrega en paneles o informes específicos, sin necesidad de integración con total seguridad."
+  },
+  "HowItWorks": {
+    "title": "Una tecnología Smart Cities enfocada en la entrega de resultados",
+    "titleStep1": "Reducción del Desempleo:",
+    "titleStep2": "Geolocalización:",
+    "titleStep3": "Inteligencia Artificial:",
+    "titleStep4": "Transformación Digital:",
+    "step1": "Nuestra herramienta se enfoca en la solución de problemas sociales del mercado laboral con la digitalización completa de este proceso en las economías locales.",
+    "step2": "Entrega de forma rápida a través de recursos de geolocalización, traemos toda la información disponible en línea en la región elegida.",
+    "step3": "Nuestra herramienta gestiona los datos esenciales de la oferta de empleo en línea en cada municipio para ayudar en la toma de decisiones y acciones estratégicas locales.",
+    "step4": "Ofrecemos una plataforma integrada para facilitar la búsqueda de recursos humanos y la expansión de negocios."
+  },
+  "footer": {
+    "title1": "Proyecto",
+    "title2": "Comunidad",
+    "title3": "Contacto",
+    "title4": "¿Quieres empezar a mejorar tu futuro profesional ahora mismo? ¡Regístrate ya en el Portal!",
+    "link1": "Sobre nosotros",
+    "link2": "Economy Shop",
+    "link3": "Whitepaper RTCash",
+    "link4": "Asociaciones de Impacto",
+    "link5": "Premios",
+    "link6": "Renta Básica",
+
+    "link7": "Preguntas Frecuentes",
+    "link8": "Mentoría",
+    "link9": "Términos de Uso",
+    "link10": "Política de Privacidad",
+    "link11": "Política de Cookies",
+
+    "link12": "Contacto Europa",
+    "link13": "Comparte tus ideas",
+
+    "copyright": "©2024 RestartUs. Todos los derechos reservados."
+  },
+  "Components": {
+    "Video": {
+      "play": "Reproducir vídeo",
+      "pause": "Pausar vídeo"
+    }
+  }
+}

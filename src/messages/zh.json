@@ -1,0 +1,78 @@
+{
+  "Index": {
+    "title": "你好，世界！"
+  },
+  "header": {
+    "button1": "注册",
+    "button2": "我已是会员"
+  },
+  "heroSection": {
+    "title": "找工作和智能工具，改变你的职业未来！",
+    "description1": "不管你的领域或教育背景。",
+    "description2": "立即免费注册！",
+    "description3": "请输入你的电子邮件"
+  },
+  "jobSection": {
+    "offers": "职位提供",
+    "employers": "雇主",
+    "remoteJobs": "远程工作",
+    "inPersonJobs": "现场工作",
+    "searchDescription": "利用我们的人工智能帮助搜索工作。就像谷歌搜索工作一样。",
+    "searchButton": "搜索"
+  },
+  "TheFutureOfWorkSection": {
+    "title": "欧洲专业简历。比以往更实用，由教练指导。",
+    "subtitle": "未来工作",
+    "description1": "会员们可以访问一个实用工具，它将引导他们建立最佳的简历，还可以获得我们的知识证书。",
+    "description2": "通过我们的指导和证书，创建你的欧洲简历。完全免费。",
+    "button": "立即开始"
+  },
+  "WelcomeToSeasonOne": {
+    "title": "奖励式发展。<br/>将改变你的生活的门户。",
+    "subtitle": "获奖知识",
+    "description1": "在这里，会员们因成长而受到奖励。使用门户工具或获得证书时，会获得我们的数字货币 $RTC，帮助他们实现目标并提高购买力。另一个货币选项也可供社会投资者使用。",
+    "description2": "支持的区块链",
+    "description3": "已发行货币",
+    "description4": "最新动态",
+    "description5": "报价",
+    "description6": "RTC 价值",
+    "button": "我要查看"
+  },
+  "EconomyShopSection": {
+    "title": "我们社区的市场：购买力的革命。",
+    "subtitle": "经济商店",
+    "description1": "在这里，会员们可以使用他们的 RTC 在合作商店购物。 RestartUs 建立了一个更公平的系统，其中本地经济循环，并且其工作者受益，不断提高他们的购买力。",
+    "button": "了解更多"
+  },
+  "SocialImpactSection": {
+    "title": "成功故事。",
+    "subtitle": "社会影响",
+    "description1": "RestartUs 对其会员的生活产生了巨大影响，这正是我们的动力所在。 我们提供 A 到 Z 的工具，帮助你实现目标。 按照你的方式。"
+  },
+  "footer": {
+    "title1": "项目",
+    "title2": "社区",
+    "title3": "联系方式",
+    "title4": "想要立即改善您的职业未来吗？立即在门户网站上注册！",
+    "description1": "免费访问。 在下面输入您的电子邮件以开始。",
+    "description2": "输入您的电子邮件",
+
+    "link1": "关于我们",
+    "link2": "经济商店",
+    "link3": "RTCash 白皮书",
+    "link4": "影响合作伙伴",
+    "link5": "奖项",
+    "link6": "基本收入",
+
+    "link7": "常见问题",
+    "link8": "导师",
+    "link9": "使用条款",
+    "link10": "隐私政策",
+    "link11": "Cookie 政策",
+
+    "link12": "联系欧洲",
+    "link13": "分享你的想法",
+
+    "copyright": "©2023 RestartUs。保留所有权利。"
+  }
+}

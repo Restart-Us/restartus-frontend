@@ -13,7 +13,7 @@ const fontSans = FontSans({
 })
 
 export function generateStaticParams() {
-  return [{ locale: 'en' }, { locale: 'pt' }]
+  return [{ locale: 'en' }, { locale: 'pt' }, { locale: 'es' }, { locale: 'zh' }]
 }
 
 export const metadata = {

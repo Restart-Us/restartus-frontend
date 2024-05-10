@@ -4,8 +4,10 @@ import { Globe, X } from 'lucide-react'
 import { useLocale, useTranslations } from 'next-intl'
 import Link from 'next-intl/link'
 import Image from 'next/image'
-import { PropsWithChildren, useContext, useState } from 'react'
+import { PropsWithChildren, useContext, useMemo, useState } from 'react'
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '../ui/accordion'
+import { Button } from '../ui/button'
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '../ui/sheet'
 
 export function Layout({ children }: PropsWithChildren) {
   const { mobileMenu, toggleMobileMenu } = useContext(LayoutContext)
@@ -16,6 +18,35 @@ export function Layout({ children }: PropsWithChildren) {
     const solutionElement = window.document.getElementById(id)
     solutionElement?.scrollIntoView({ behavior: 'instant' })
   }
+
+  const language = useMemo(() => {
+    if (locale === 'pt') return 'PT'
+
+    if (locale === 'es') return 'ES'
+
+    if (locale === 'zh') return '官话'
+
+    return 'EN'
+  }, [locale])
+
+  const languages = [
+    {
+      value: 'en',
+      label: 'English'
+    },
+    {
+      value: 'pt',
+      label: 'Português'
+    },
+    {
+      value: 'es',
+      label: 'Español'
+    },
+    {
+      value: 'zh',
+      label: '官话'
+    }
+  ]
 
   return (
     <div className={`${mobileMenu ? 'overflow-hidden' : 'overflow-auto'} h-screen`}>
@@ -138,7 +169,39 @@ export function Layout({ children }: PropsWithChildren) {
         </div>
 
         <div className="mt-4 flex justify-between items-center px-4">
-          {locale === 'en' ? (
+          <Sheet>
+            <SheetTrigger asChild>
+              <Button
+                variant="ghost"
+                className="items-center gap-2 flex hover:bg-[#66666680] rounded-full"
+              >
+                <Globe size={20} color="#000" />
+
+                <p className="text-[black] text-sm">{language}</p>
+              </Button>
+            </SheetTrigger>
+            <SheetContent side="top" className="h-full md:p-20 lg:p-40">
+              <SheetHeader>
+                <SheetTitle className="text-3xl lg:text-4xl font-bold">
+                  {t('preferenceLanguage')}
+                </SheetTitle>
+              </SheetHeader>
+              <div className="mt-16 grid sm:grid-cols-2 xl:grid-cols-4 gap-8">
+                {languages.map(language => (
+                  <Link key={language.value} href="/smartcities" locale={language.value}>
+                    <Button
+                      variant={language.value === locale ? 'default' : 'ghost'}
+                      className="h-[56px] w-full lg:w-[254px] text-lg justify-start"
+                    >
+                      {language.label}
+                    </Button>
+                  </Link>
+                ))}
+              </div>
+            </SheetContent>
+          </Sheet>
+
+          {/* {locale === 'en' ? (
             <Link href="/smartcities" locale="pt" className="flex items-center gap-2 p-4">
               <Globe size={20} color="#000" />
 
@@ -150,7 +213,7 @@ export function Layout({ children }: PropsWithChildren) {
 
               <p className="text-[black] text-sm">EN</p>
             </Link>
-          )}
+          )} */}
         </div>
       </div>
 

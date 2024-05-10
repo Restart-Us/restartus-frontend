@@ -1,21 +1,13 @@
 'use client'
-import { cn } from '@/smart-cities/lib/utils'
-import { Globe } from 'lucide-react'
-import { useLocale, useTranslations } from 'next-intl'
-import Link from 'next-intl/link'
-import { HtmlHTMLAttributes, PropsWithChildren, useContext } from 'react'
-import { Button } from '../ui/button'
-import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuGroup,
-  DropdownMenuItem,
-  DropdownMenuTrigger
-} from '../ui/dropdown-menu'
-import { Popover, PopoverContent, PopoverTrigger } from '../ui/popover'
-import Image from 'next/image'
-import { LayoutContext } from '@/smart-cities/contexts'
 import { plus_jakarta_sans } from '@/app/fonts'
+import { LayoutContext } from '@/smart-cities/contexts'
+import { cn } from '@/smart-cities/lib/utils'
+import { useLocale, useTranslations } from 'next-intl'
+import Image from 'next/image'
+import { HtmlHTMLAttributes, useContext } from 'react'
+import { LanguageSheet } from '../language'
+import { Button } from '../ui/button'
+import { Popover, PopoverContent, PopoverTrigger } from '../ui/popover'
 
 export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>) {
   const [locale, t] = [useLocale(), useTranslations('Header')]
@@ -118,27 +110,11 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
         </div>
 
         <div className="flex items-center gap-4">
-          {locale === 'en' ? (
-            <Link
-              href="/smartcities"
-              locale="pt"
-              className="items-center gap-2 hidden min-[1150px]:flex"
-            >
-              <Globe size={20} color="#fff" />
-
-              <p className="text-[white] text-sm">PT</p>
-            </Link>
-          ) : (
-            <Link
-              href="/smartcities"
-              locale="en"
-              className="items-center gap-2 hidden min-[1150px]:flex"
-            >
-              <Globe size={20} color="#fff" />
-
-              <p className="text-[white] text-sm">EN</p>
-            </Link>
-          )}
+          <LanguageSheet
+            buttonProps={{
+              className: 'hidden min-[1150px]:flex text-[white] text-sm'
+            }}
+          />
 
           <Popover>
             <PopoverTrigger asChild>

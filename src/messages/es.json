@@ -1,0 +1,78 @@
+{
+  "Index": {
+    "title": "¡Hola Mundo!"
+  },
+  "header": {
+    "button1": "Regístrate",
+    "button2": "Ya soy miembro"
+  },
+  "heroSection": {
+    "title": "¡Encuentra trabajos y herramientas de IA para transformar tu futuro profesional hoy mismo!",
+    "description1": "No importa tu área o formación.",
+    "description2": "¡Regístrate gratis a continuación!",
+    "description3": "Ingresa tu correo electrónico"
+  },
+  "jobSection": {
+    "offers": "Ofertas de Empleo",
+    "employers": "Empleadores",
+    "remoteJobs": "Trabajos Remotos",
+    "inPersonJobs": "Trabajos Presenciales",
+    "searchDescription": "Busca empleos con la ayuda de nuestra inteligencia artificial. Es como Google pero para empleos.",
+    "searchButton": "Buscar"
+  },
+  "TheFutureOfWorkSection": {
+    "title": "Currículum profesional europeo. Más práctico que nunca y orientado por un coach.",
+    "subtitle": "FUTURO DEL TRABAJO",
+    "description1": "Los miembros tienen acceso a una herramienta práctica que los guiará en la construcción de su mejor CV, así como a adquirir nuestros certificados de conocimientos.",
+    "description2": "Haz tu currículum europeo con nuestra asesoría y certificados. Todo gratis.",
+    "button": "Hacer Ahora"
+  },
+  "WelcomeToSeasonOne": {
+    "title": "Evolución recompensada. <br/> El portal que revolucionará tu vida.",
+    "subtitle": "CONOCIMIENTO GALARDONADO",
+    "description1": "Aquí los miembros son recompensados por el crecimiento. Al usar las herramientas del portal o adquirir certificados, son recompensados con nuestra moneda digital $RTC que los ayuda a alcanzar sus objetivos y aumentar su poder adquisitivo. Otra opción de la moneda está disponible y listada para inversores sociales.",
+    "description2": "BLOCKCHAINS SOPORTADAS",
+    "description3": "Monedas emitidas",
+    "description4": "Últimas horas",
+    "description5": "Cotización",
+    "description6": "Valor de RTC",
+    "button": "Quiero ver"
+  },
+  "EconomyShopSection": {
+    "title": "El Marketplace de nuestra comunidad: la revolución del poder adquisitivo.",
+    "subtitle": "ECONOMY SHOP",
+    "description1": "Aquí los miembros usan sus RTC para realizar compras en negocios asociados. RestartUs construye un sistema más justo, donde la economía local circula y sus trabajadores se benefician, aumentando constantemente su poder adquisitivo.",
+    "button": "Saber más"
+  },
+  "SocialImpactSection": {
+    "title": "Historias de éxito.",
+    "subtitle": "IMPACTO SOCIAL",
+    "description1": "RestartUs tiene un impacto colosal en la vida de sus miembros y eso es lo que nos mueve. Damos las herramientas de la A a la Z que te ayudan a alcanzar tus metas. A tu manera."
+  },
+  "footer": {
+    "title1": "Proyecto",
+    "title2": "Comunidad",
+    "title3": "Contacto",
+    "title4": "¿Quieres empezar ya a mejorar tu futuro profesional? ¡Regístrate ya en el Portal!",
+    "description1": "Acceso gratuito. Ingresa tu correo electrónico abajo para comenzar.",
+    "description2": "Ingresa tu correo electrónico",
+
+    "link1": "Sobre nosotros",
+    "link2": "Economy Shop",
+    "link3": "Whitepaper RTCash",
+    "link4": "Asociaciones de Impacto",
+    "link5": "Premios",
+    "link6": "Renta Básica",
+
+    "link7": "Preguntas Frecuentes",
+    "link8": "Mentoría",
+    "link9": "Términos de Uso",
+    "link10": "Política de Privacidad",
+    "link11": "Política de Cookies",
+
+    "link12": "Contacto Europa",
+    "link13": "Comparte tus ideas",
+
+    "copyright": "©2023 RestartUs. Todos los derechos reservados."
+  }
+}

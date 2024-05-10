@@ -10,7 +10,8 @@
     "beneficiaries": "Benefits",
     "workers": "Workers",
     "companies": "Companies",
-    "municipalities": "Municipalities"
+    "municipalities": "Municipalities",
+    "preferenceLanguage": "Select your preferred language"
   },
   "Hero": {
     "videoIsNotSupported": "Your browser does not support the video element.",
