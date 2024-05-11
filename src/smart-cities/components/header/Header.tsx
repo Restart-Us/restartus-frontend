@@ -136,7 +136,7 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
         </div>
 
         <button className="min-[1150px]:hidden text-sm text-[white]" onClick={toggleMobileMenu}>
-          Menu
+          {t('menu')}
         </button>
       </nav>
     </header>

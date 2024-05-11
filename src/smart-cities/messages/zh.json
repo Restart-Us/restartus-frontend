@@ -11,7 +11,8 @@
     "workers": "工人",
     "companies": "公司",
     "municipalities": "市政府",
-    "preferenceLanguage": "请选择您偏爱的语言"
+    "preferenceLanguage": "请选择您偏爱的语言",
+    "menu": "菜单"
   },
   "Hero": {
     "videoIsNotSupported": "您的浏览器不支持视频元素。",

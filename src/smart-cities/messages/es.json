@@ -11,7 +11,8 @@
     "workers": "Trabajadores",
     "companies": "Empresas",
     "municipalities": "Municipios",
-    "preferenceLanguage": "Seleccione el idioma de su preferencia"
+    "preferenceLanguage": "Seleccione el idioma de su preferencia",
+    "menu": "Menú"
   },
   "Hero": {
     "videoIsNotSupported": "Tu navegador no admite el elemento de vídeo.",

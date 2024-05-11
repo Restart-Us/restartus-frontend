@@ -11,7 +11,8 @@
     "workers": "Workers",
     "companies": "Companies",
     "municipalities": "Municipalities",
-    "preferenceLanguage": "Select your preferred language"
+    "preferenceLanguage": "Select your preferred language",
+    "menu": "Menu"
   },
   "Hero": {
     "videoIsNotSupported": "Your browser does not support the video element.",
