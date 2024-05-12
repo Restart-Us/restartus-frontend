@@ -1,0 +1,113 @@
+{
+  "Header": {
+    "contact": "联系方式",
+    "phone": "电话",
+    "close": "关闭",
+    "product": "平台",
+    "differentiates": "差异化",
+    "ourProducts": "我们的产品",
+    "techSolution": "技术解决方案",
+    "beneficiaries": "受益者",
+    "workers": "工人",
+    "companies": "公司",
+    "municipalities": "市政府",
+    "preferenceLanguage": "请选择您偏爱的语言",
+    "menu": "菜单"
+  },
+  "Hero": {
+    "videoIsNotSupported": "您的浏览器不支持视频元素。",
+    "learnAbout": "了解更多关于项目的信息",
+    "title": "智慧城市的工作技术",
+    "subtitle": "我们推动城市工作的未来转型，提供战略数据访问、就业机会和基于人工智能的工具。"
+  },
+  "Product": {
+    "topic": "我们提供什么",
+    "title": "RestartUs 平台",
+    "description": "我们提供一站式解决方案，由人力资源、社会影响和技术专家共同开发。易于在任何设备上使用，解决了求职和培训方面的挑战，填补了工人与中小企业之间在当前动态市场上的差距。"
+  },
+  "Differentiates": {
+    "title": "我们的差异",
+    "digitalizationAI": "人工智能的就业数字化",
+    "predictiveData": "预测性数据",
+    "tokens": "代币系统",
+    "smes": "中小企业的数字化",
+    "professionalTraining": "专业培训"
+  },
+  "OurProducts": {
+    "topic": "我们的产品",
+    "title": "预测性分析：通过我们的技术提前了解未来",
+    "strategicData": "战略数据支持决策",
+    "sectoralAnalysis": "区域行业分析图表",
+    "reportAnalysis": "智能报告分析",
+    "learnAbout": "了解更多"
+  },
+  "TechSolution": {
+    "topic": "我们的技术解决方案",
+    "title": "智慧城市的技术和性能",
+    "practical": "比领英和其他平台更实用",
+    "faster": "比其他在线招聘工具更快",
+    "deliver": "为就业搜索产生的结果提供交付",
+    "second": "秒"
+  },
+  "Beneficiaries": {
+    "title": "主要受益者",
+    "workers": "工人",
+    "companies": "公司",
+    "municipalities": "市政府"
+  },
+  "Workers": {
+    "topic": "工人的好处",
+    "title": "任何教育水平的工人",
+    "description": "我们的求职工具，即所谓的“求职之谷”，有效地连接了工人和公司。我们为工人提供在线指导和能力证书，同时通过他们参与求职和简历构建等活动以我们的数字代币 $RTC 作为奖励。这提高了他们的购买力，以解锁市场上的折扣和产品。"
+  },
+  "Companies": {
+    "topic": "公司的好处",
+    "title": "中小企业",
+    "description": "尚未数字化的企业采用传统且效率低下的方法招聘员工。随着数字化的推广，招聘质量和速度呈指数级增长。通过在招聘和培训过程中采用数字化方法，中小企业可以获得一系列新工具，优化操作的多个环节。通过 RestartUs，企业可以在市场上宣传他们的产品和服务，扩大潜在市场。"
+  },
+  "Municipalities": {
+    "topic": "市政府的好处",
+    "title": "与未来工作完全整合的市政府",
+    "description": "通过 RestartUs，市政府解决了其中一个主要的社会和经济挑战：职业安置和再就业。我们提供每个地区工人和公司的即时按需活动的战略数据，包括实时的社会经济信息，如兴趣、技能需求和教育水平。我们的 SaaS 提供全面的控制面板，提供基于最新数据的市政战略决策信息。这些信息以仪表板或特定报告的形式交付，无需整合即可确保完全安全。"
+  },
+  "HowItWorks": {
+    "title": "致力于交付结果的智慧城市技术",
+    "titleStep1": "减少失业：",
+    "titleStep2": "地理定位：",
+    "titleStep3": "人工智能：",
+    "titleStep4": "数字化转型：",
+    "step1": "我们的工具旨在通过完全数字化本地经济的过程，解决劳动力市场的社会问题。",
+    "step2": "通过地理定位资源快速交付，我们将所选地区的所有在线信息提供给您。",
+    "step3": "我们的工具管理每个市政府在线招聘的关键数据，以帮助决策和本地战略行动。",
+    "step4": "我们提供一体化平台，简化人力资源搜索和业务扩展。"
+  },
+  "footer": {
+    "title1": "项目",
+    "title2": "社区",
+    "title3": "联系方式",
+    "title4": "想要立即改善您的职业未来吗？立即在门户网站上注册！",
+    "link1": "关于我们",
+    "link2": "经济商店",
+    "link3": "RTCash 白皮书",
+    "link4": "影响合作伙伴",
+    "link5": "奖项",
+    "link6": "基本收入",
+
+    "link7": "常见问题",
+    "link8": "导师",
+    "link9": "使用条款",
+    "link10": "隐私政策",
+    "link11": "Cookie 政策",
+
+    "link12": "欧洲联系",
+    "link13": "分享你的想法",
+
+    "copyright": "©2024 RestartUs。保留所有权利。"
+  },
+  "Components": {
+    "Video": {
+      "play": "播放视频",
+      "pause": "暂停视频"
+    }
+  }
+}
