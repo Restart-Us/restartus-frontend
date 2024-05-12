@@ -38,8 +38,8 @@ export function OurProducts() {
 
         <Dialog>
           <DialogTrigger asChild>
-            <div className="md:w-9/12 md:mt-8 flex items-center justify-center">
-              <Button variant="outline" className="font-bold w-full " size="lg">
+            <div className="md:w-9/12 md:mt-8 flex items-center">
+              <Button className="font-bold" size="lg">
                 {t('learnAbout')}
               </Button>
             </div>
