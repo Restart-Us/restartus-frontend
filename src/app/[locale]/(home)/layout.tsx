@@ -1,8 +1,13 @@
 import Analytics from '@/components/Anatytics'
-import '../../../styles/theme.css'
 import { NextIntlClientProvider } from 'next-intl'
+import { Plus_Jakarta_Sans as FontSans } from 'next/font/google'
 import { notFound } from 'next/navigation'
-import Script from 'next/script'
+import '../../../styles/theme.css'
+
+const fontSans = FontSans({
+  subsets: ['latin'],
+  variable: '--font-sans'
+})
 
 export function generateStaticParams() {
   return [{ locale: 'en' }, { locale: 'pt' }]
@@ -38,7 +43,7 @@ export default async function LocaleLayout({
         <meta property="og:image:height" content="630" />
         <Analytics />
       </head>
-      <body>
+      <body className={fontSans.className}>
         <NextIntlClientProvider locale={locale} messages={messages}>
           {children}
         </NextIntlClientProvider>
