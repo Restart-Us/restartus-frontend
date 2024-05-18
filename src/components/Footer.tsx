@@ -24,7 +24,10 @@ const Footer = () => {
 
   return (
     <>
-      <footer className="relative w-full bg-[#000]">
+      <footer
+        className={`relative w-full bg-[#000] ${plus_jakarta_sans.className}`}
+        style={plus_jakarta_sans.style}
+      >
         <div className="relative max-w-[1140px] max-w-[calc(1140px_+_40px)] px-5 py-0 mx-auto text-[#fff] flex relative justify-between flex-col items-center border-solid border-[1px_0px_0px_0px] border-[#8C8C8C]">
           <div className="block md:hidden md:w-[32.758%] max-w-[90%] text-center pb-5">
             <h2 className="text-xl font-bold pb-[14px]">{t('title4')}</h2>
