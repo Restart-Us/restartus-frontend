@@ -3,76 +3,91 @@
     "title": "你好，世界！"
   },
   "header": {
-    "button1": "注册",
-    "button2": "我已是会员"
+    "button1": "登录",
+    "button2": "我是会员",
+    "menu1": "简历",
+    "menu2": "商务",
+    "menu3": "商店"
   },
   "heroSection": {
-    "title": "找工作和智能工具，改变你的职业未来！",
-    "description1": "不管你的领域或教育背景。",
-    "description2": "立即免费注册！",
-    "description3": "请输入你的电子邮件"
+    "title": "只需点击一次，搜索所有招聘网站",
+    "inputPlaceholder": "输入职位或地点",
+    "carouselTitle": "我们如何在葡萄牙帮助您？",
+    "description1": "无论您的领域或教育背景如何。",
+    "description2": "在下面免费注册！",
+    "description3": "输入您的电子邮件",
+    "modalTitle": "登录或免费注册，享受无限搜索、额外资源等更多服务。",
+    "button1": "登录",
+    "button2": "免费注册"
+  },
+  "carouselSection": {
+    "title": "我们如何在葡萄牙帮助您？",
+    "itemTitle1": "简历",
+    "itemTitle2": "额外收入",
+    "itemTitle3": "证书和培训",
+    "itemTitle4": "独家辅导",
+    "description1": "快速安全地更新、创建和存储您的简历",
+    "description2": "与我们一起赚取奖励，增加您的购买力",
+    "description3": "提升您的技能，获得更好的薪水",
+    "description4": "参与互动课程，达到您的职业目标"
   },
   "jobSection": {
-    "offers": "职位提供",
+    "offers": "工作机会",
     "employers": "雇主",
     "remoteJobs": "远程工作",
     "inPersonJobs": "现场工作",
-    "searchDescription": "利用我们的人工智能帮助搜索工作。就像谷歌搜索工作一样。",
+    "searchDescription": "在我们的人工智能帮助下搜索工作。这就像谷歌，但用于找工作。",
     "searchButton": "搜索"
   },
   "TheFutureOfWorkSection": {
-    "title": "欧洲专业简历。比以往更实用，由教练指导。",
-    "subtitle": "未来工作",
-    "description1": "会员们可以访问一个实用工具，它将引导他们建立最佳的简历，还可以获得我们的知识证书。",
-    "description2": "通过我们的指导和证书，创建你的欧洲简历。完全免费。",
-    "button": "立即开始"
+    "title": "欧洲专业简历。比以往任何时候都更实用，并由教练指导。",
+    "subtitle": "工作的未来",
+    "description1": "会员可以使用一个实用的工具来指导他们制作最好的简历，并获得我们的知识证书。",
+    "description2": "在我们的支持和证书下制作您的欧洲简历。全部免费。",
+    "button": "立即制作"
   },
   "WelcomeToSeasonOne": {
-    "title": "奖励式发展。<br/>将改变你的生活的门户。",
-    "subtitle": "获奖知识",
-    "description1": "在这里，会员们因成长而受到奖励。使用门户工具或获得证书时，会获得我们的数字货币 $RTC，帮助他们实现目标并提高购买力。另一个货币选项也可供社会投资者使用。",
+    "title": "有奖励的进步。 <br/> 将改变您生活的门户。",
+    "subtitle": "奖励知识",
+    "description1": "在这里，会员因成长而获得奖励。通过使用门户工具或获得证书，他们会获得我们的数字货币 $RTC，帮助他们实现目标并增加购买力。另一种货币选择可供社会投资者使用并上市。",
     "description2": "支持的区块链",
-    "description3": "已发行货币",
-    "description4": "最新动态",
+    "description3": "已发行的货币",
+    "description4": "最后几小时",
     "description5": "报价",
-    "description6": "RTC 价值",
-    "button": "我要查看"
+    "description6": "RTC 值",
+    "button": "我想看"
   },
   "EconomyShopSection": {
     "title": "我们社区的市场：购买力的革命。",
     "subtitle": "经济商店",
-    "description1": "在这里，会员们可以使用他们的 RTC 在合作商店购物。 RestartUs 建立了一个更公平的系统，其中本地经济循环，并且其工作者受益，不断提高他们的购买力。",
+    "description1": "在这里，会员使用他们的 RTC 在合作商家购物。RestartUs 构建了一个更公平的系统，本地经济循环，其工人受益，不断增加他们的购买力。",
     "button": "了解更多"
   },
   "SocialImpactSection": {
     "title": "成功故事。",
     "subtitle": "社会影响",
-    "description1": "RestartUs 对其会员的生活产生了巨大影响，这正是我们的动力所在。 我们提供 A 到 Z 的工具，帮助你实现目标。 按照你的方式。"
+    "description1": "RestartUs 对其会员的生活产生了巨大的影响，这就是我们的动力。我们提供从 A 到 Z 的工具，帮助您实现目标。以您的方式。"
   },
   "footer": {
     "title1": "项目",
     "title2": "社区",
-    "title3": "联系方式",
-    "title4": "想要立即改善您的职业未来吗？立即在门户网站上注册！",
-    "description1": "免费访问。 在下面输入您的电子邮件以开始。",
+    "title3": "联系",
+    "title4": "想立即开始改善您的职业未来吗？立即注册门户！",
+    "description1": "免费访问。输入您的电子邮件以开始。",
     "description2": "输入您的电子邮件",
-
     "link1": "关于我们",
     "link2": "经济商店",
     "link3": "RTCash 白皮书",
-    "link4": "影响合作伙伴",
+    "link4": "影响力伙伴",
     "link5": "奖项",
     "link6": "基本收入",
-
     "link7": "常见问题",
-    "link8": "导师",
+    "link8": "指导",
     "link9": "使用条款",
     "link10": "隐私政策",
     "link11": "Cookie 政策",
-
-    "link12": "联系欧洲",
-    "link13": "分享你的想法",
-
-    "copyright": "©2023 RestartUs。保留所有权利。"
+    "link12": "欧洲联系",
+    "link13": "分享您的想法",
+    "copyright": "©2023 RestartUs. 保留所有权利。"
   }
 }

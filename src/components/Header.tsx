@@ -4,6 +4,8 @@ import Image from "next/image";
 import { plus_jakarta_sans } from "@/app/fonts";
 import { useLocale, useTranslations } from "next-intl";
 import Link from "next-intl/link";
+import { IoClose } from "react-icons/io5";
+import { handleLoginFlow } from "@/lib/utils";
 
 const Header = () => {
 
@@ -11,22 +13,49 @@ const Header = () => {
 
     return (
         <>
-            <header className="relative w-full mb-[-85px] z-[2] mt-0 px-2.5 md:mt-2.5 md:px-5 py-0">
-                <div className="relative max-w-[1140px] mx-auto text-[#fff] flex relative justify-between md:min-h-[71px] min-h-[53px] items-center">
+            <header className="drawer absolute top-0 bg-[--restartus-bg-color]">
+                <input id="my-drawer-3" type="checkbox" className="drawer-toggle" />
+                <div className="drawer-content flex flex-col">
+                    {/* Navbar */}
+                    <div className="w-full navbar bg-[--restartus-bg-color]">
+                        <div className="flex-none absolute left-0 hidden mr-[60px] lg:block">
+                            <ul className="menu menu-horizontal text-gray-50">
+                                {/* Navbar menu content here */}
+                                <li><a href='https://restartus.org/cv-tools/'>{t('menu1')}</a></li>
+                                <li><a href='#!'>{t('menu2')}</a></li>
+                                <li><a href='https://restartus.org/shop/'>{t('menu3')}</a></li>
+                            </ul>
+                        </div>
+                        <div className="flex-none lg:hidden relative">
+                            <label htmlFor="my-drawer-3" aria-label="open sidebar" className="btn absolute left -top-[21px] btn-square btn-ghost">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" className="inline-block w-6 h-6 text-gray-100 stroke-current"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                            </label>
+                        </div>
+                        <div className='h-[40px] w-full flex-1 px-2 mx-2 flex justify-center items-center'>
+                            <span className='md:hidden'><img className='w-[170px]' src='./assets/logo.svg' /></span>
+                        </div>
+                        <div>
+                            <button onClick={() => handleLoginFlow("#login")} className="btn-cta-login absolute right-2 text-black top-[14px] bg-[#FFCA2C]">{t('button1')}</button>
+                        </div>
 
-                    <div>
-                        <h1 className="cursor-pointer">
-                            <Image src="/assets/artLogoRestartUs.svg" alt="RestartUs" className="w-[28vw] md:max-[218px] md:max-w-[218px]" width={218} height={38}></Image>
-                        </h1>
                     </div>
-                    <div className="flex items-center">
-                        {locale === 'en' && <Link href="/" locale="pt" className="md:mr-[20px] mr-[10px]">
-                            <Image src="/assets/artPortugal.webp" alt="Portugal" className="border border-solid border-[#fff] height-[auto] w-[9vw] md:w-auto sm:h-[37px] max-h-[37px] w-auto" width={50} height={34} />
-                        </Link>}
-                        <a href="/signup" className={`${plus_jakarta_sans.className} gtm-signup-btn fill-[#F4B457] font-semibold hover:text-[#000] hover:bg-[#fff] text-[3vw] px-[5px] py-2.5 hover:border-white border border-solid mr-[10px] text-[#F4B457] bg-[#00000000] md:text-[15px] inline-block leading-none text-center transition-all duration-[0.3s] shadow-none no-underline md:px-5 md:py-2.5 rounded-[4px_4px_4px_4px] border-solid border-[1px_1px_1px_1px] min-w-max`} aria-label={t('button')}>{t('button1')}</a>
-                        <Link href="https://restartus.org/restartus_login/" className={`${plus_jakarta_sans.className} fill-black hover:text-[#000] font-semibold hover:bg-[#fff] hover:border-white text-[#000] bg-[#F4B457] border shadow-none no-underline text-center transition-all duration-[0.3s] text-[3vw] px-[5px] py-2.5 md:text-[15px] inline-block leading-none md:px-5 md:py-2.5 rounded-[4px_4px_4px_4px] border-solid border-[1px_1px_1px_1px] min-w-max`} aria-label={t('button2')}>{t('button2')}</Link>
-                    </div>
-
+                </div>
+                <div className="drawer-side z-50">
+                    <label htmlFor="my-drawer-3" aria-label="close sidebar" className="drawer-overlay"></label>
+                    <ul className="menu p-4 w-80 min-h-full text-gray-50 bg-[--restartus-bg-color]">
+                        {/* Sidebar content here */}
+                        <li className="flex mb-4 flex-row items-center">
+                            {locale === 'en' && <Link href="/" locale="pt" className="inline-flex h-10 w-1/2 py-0.5">
+                                <Image src="/assets/artPortugal.webp" alt="Portugal" className="border border-solid border-[#fff] height-[auto] w-[9vw] md:w-auto sm:h-[37px] max-h-[37px] " width={50} height={34} />
+                            </Link>}
+                            <label htmlFor="my-drawer-3" className={`py-0.5 h-10 pr-2 min-h-0 btn btn-ghost justify-end ${locale === 'en' ? "w-1/2" : "w-full"}  inline-flex`}>
+                                <IoClose color='#e1e1e1' size={25} />
+                            </label>
+                        </li>
+                        <li className='text-2xl'><a href='https://restartus.org/cv-tools/'>{t('menu1')}</a></li>
+                        <li className='text-2xl'><a href='#!'>{t('menu2')}</a></li>
+                        <li className='text-2xl'><a href='https://restartus.org/shop/'>{t('menu3')}</a></li>
+                    </ul>
                 </div>
             </header>
         </>

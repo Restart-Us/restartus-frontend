@@ -16,16 +16,19 @@ const config: Config = {
       lg: '976px',
       xl: '1440px'
     },
-    colors: {
-      primaryColor: '#F4B457'
-    },
+    // colors: {
+    //   primaryColor: '#F4B457'
+    // },
     extend: {
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
         'gradient-conic': 'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))'
-      }
+      },
+      colors: {
+        primaryColor: '#F4B457'
+      },
     }
   },
-  plugins: [require('tailwindcss-animate')]
+  plugins: [require('tailwindcss-animate'), require('daisyui'),]
 }
 export default config

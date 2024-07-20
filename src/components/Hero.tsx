@@ -1,10 +1,13 @@
 "use client";
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Image from "next/image";
 import { plus_jakarta_sans } from "@/app/fonts";
 import { useLocale, useTranslations } from "next-intl";
 import { createContact } from "@/services/contactService";
 import { useRouter } from 'next/navigation'
+import { IoClose, IoSearch, IoSend } from "react-icons/io5";
+import { handleLoginFlow } from "@/lib/utils";
+import Carousel from "./Carousel";
 
 
 
@@ -12,69 +15,78 @@ const Hero = () => {
     const router = useRouter()
     const [locale, t] = [useLocale(), useTranslations('heroSection')];
 
-    const [email, setEmail] = useState('');
+    const [inputValue, setInputValue] = useState('');
+    const [placeholder, setPlaceholder] = useState('');
+    const [updateCount, setUpdateCount] = useState(0);
 
-    const handleEmailChange = (event: any) => {
-        setEmail(event.target.value);
+    const handleInputChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+        setInputValue(e.target.value);
     };
 
-    const handleSubmit = async (event: any) => {
-        event.preventDefault();
-        let userEmail = event.target.querySelector("input[type=email]").value;
-
-        try {
-            const result = await createContact(userEmail, locale);
-        } catch (error) {
-
-            console.log(error)
-        }
-
-        try {
-            const encodedEmail = encodeURIComponent(userEmail);
-
-            if (locale == "en") return;
-
-
-            window.open(`/signup?email=${encodedEmail}`, '_self')
-        } catch (error) {
-
-            console.log(error)
-        }
-
-
-
-
-
-
+    const dynamicPlaceHolder = (PlaceHolders: string[]) => {
+        setInterval(() => {
+            setUpdateCount((prevCount) => {
+                const newPlaceholder = PlaceHolders[prevCount];
+                setPlaceholder(newPlaceholder);
+                return (prevCount + 1) % PlaceHolders.length;
+            });
+        }, 1600);
     };
+
+    useEffect(() => {
+        dynamicPlaceHolder(['Cozinheira', 'Programador', 'Assistente de Marketing', 'Professor', 'Enfermeira', 'Contabilista', 'Engenheiro Civil', 'Motorista', 'Arquiteto', 'Técnico de Informática', 'Vendedora', 'Mecânico', 'Eletricista', 'Advogado', 'Rececionista']);
+    }, []);
+
+    useEffect(() => {
+        if (window.location.href.includes('login')) {
+            handleLoginFlow();
+        }
+    }, []);
 
     return (
-        <>
-            <section className="bg-[url(/assets/artHomeHeroMobile.webp)] md:bg-[url(/assets/artHomeHero.webp)] heroMobileLayer relative w-full min-h-full h-auto md:h-[900px] bg-[center_center] bg-no-repeat bg-cover px-5 py-0 before-hero">
-                <div className="relative max-w-[1140px] my-0 mx-auto pt-[120px] md:pt-[170px] pb-[50px] md:pb-[100px] px-0 flex-col items-center md:items-start text-center flex flex-wrap md:flex-row flex-column sm:justify-between">
-                    <div className="sm:max-w-[565px] px-2.5 py-0 md:max-w-[50%]">
+        <div className="bg-[#000000]">
+            <div className="h-[81vh] md:min-h-[88vh] bg-[--restartus-bg-color] justify-center items-center flex flex-col w-full px-5">
+                <div className='flex md:relative flex-col w-full max-w-[700px]'>
+                    <span className='md:flex hidden mb-10 absolute -top-[100px] justify-center align-top w-full'><img className='w-[290px]' src='./assets/logo.svg' /></span>
 
-                        <h1 className={`${plus_jakarta_sans.className}  text-[26px] md:text-left md:text-[36px] lg:text-[52px] text-[#fff] leading-[1.1em] font-semibold`}> {t('title')}</h1>
-                        <p className={`${plus_jakarta_sans.className} font-normal md:text-left text-[#fff] text-[18px] md:text-[26px] md:pt-[20px] pt-[10px] `}> {t('description1')}</p>
-                        <p className={`${plus_jakarta_sans.className} text-center md:text-left text-[#fff] text-[18px] md:text-xl pt-3.5 pb-0 px-0 md:pt-[20px] md:pb-[20px] leading-[1em] w-full max-w-full`}>{t('description2')}</p>
-
-                        <form action="" method="post" onSubmit={handleSubmit} className="w-full h-[46px] bg-[#ffffff] mt-[25px] md:mt-5 rounded-[5px] flex bg-white">
-                            <input type="email" value={email}
-                                onChange={handleEmailChange} required placeholder={t('description3')} className="w-full h-[46px] outline-none w-[calc(100%_-_34px)] p-4 rounded-[5px] text-[#000000]" />
-                            <button className="transition-transform duration-[0.3s] ease-[ease] hover:translate-x-[3px] min-w-[36px]" title="" aria-label="signup">
-                                <Image src={'/assets/icoArrowEmail.svg'} className="ml-[5px] mr-[3px] my-0" width="18" height="18" alt="" />
-                            </button>
-                        </form>
-                    </div>
-
-                    <div className="md:w-6/12 w-full justify-center flex md:justify-end md:max-w-[50%] bg-[url(/assets/artHeroPhoneLayer.svg)] bg-[center_center] bg-no-repeat bg-contain mt-[25px] md:mt-[0px] gtm-signup-email">
-                        <Image src={locale === 'en' ? '/assets/artHeroPhoneEn.webp' : '/assets/artHeroPhone.webp'} className="md:mr-[45px] w-4/5 md:max-w-[300px]" width="300" height="629" alt="" />
+                    <h1 className='text-[2rem] leading-9 md:text-4xl mb-12 w-full text-gray-200 text-center flex justify-center font-normal'>{t('title')}</h1>
+                    <form method='get' target='_blank' action='https://job-search.restartus.org/' className="relative flex w-full flex-col max-w-[920px] mx-auto">
+                        <label
+                            htmlFor="inputField"
+                            className={`absolute top-[48%] left-2.5 transform -translate-y-1/2 px-9 py-0.5 text-[1.125rem] leading-6 text-[#4e4e51] w-[calc(100%-18px)] text-left overflow-hidden overflow-ellipsis whitespace-nowrap pointer-events-none z-0 ${inputValue ? 'hidden' : ''
+                                }`}
+                        >
+                            <span className="relative -animate-placeholderAnimation">{t('inputPlaceholder') ?? placeholder}</span>
+                        </label>
+                        <input
+                            type="text"
+                            id="inputField"
+                            className="text-[1.237rem] leading-7  focus-visible:ring-1 ring-offset-[0.265625rem] ring-[#ffc107] bg-[#F1F1F1] text-left text-gray-800 mx-auto px-11 h-[55px] rounded-[100px]  w-full border border-gray-300 cursor-text outline-none"
+                            value={inputValue}
+                            name='q'
+                            onChange={handleInputChange}
+                        />
+                        <span className='absolute top-0 flex items-center justify-center left-2.5 h-full'>
+                            <IoSearch className='text-[#33363A]/60' size={"30"} />
+                        </span>
+                        <button className='absolute top-0 flex items-center justify-center right-2.5 h-full'>
+                            <IoSend className="text-[#33363A]" size={"30"} />
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <Carousel />
+            <dialog id="login-modal" className="modal">
+                <div className="modal-box absolute p-0 w-full bg-[#000000] bottom-1">
+                    <h3 className="font-bold text-lg"></h3>
+                    <p className="py-4 text-[1.125rem] leading-7 px-4 pt-4 text-center text-white">{t('modalTitle')}</p>
+                    <div className="modal-action flex flex-col gap-3 px-1">
+                        <a href='https://restartus.org/restartus_login' className='btn btn-cta-login border !text-base !m-0'>{t('button1')}</a>
+                        <a href='https://restartus.org/restartus-signup.php' className='btn gtm-signup-btn btn-cta-login !text-base !m-0 border-transparent bg-[#FFCA2C]'>{t('button2')}</a>
                     </div>
                 </div>
-            </section>
-
-
-        </>
+            </dialog>
+        </div>
     );
 };
 

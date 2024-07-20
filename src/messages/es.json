@@ -3,14 +3,33 @@
     "title": "¡Hola Mundo!"
   },
   "header": {
-    "button1": "Regístrate",
-    "button2": "Ya soy miembro"
+    "button1": "Iniciar sesión",
+    "button2": "Ya soy miembro",
+    "menu1": "Currículum",
+    "menu2": "Negocios",
+    "menu3": "Tienda"
   },
   "heroSection": {
-    "title": "¡Encuentra trabajos y herramientas de IA para transformar tu futuro profesional hoy mismo!",
+    "title": "Busca en todos los sitios de empleo con solo un clic",
+    "inputPlaceholder": "Ingrese función o ubicación",
+    "carouselTitle": "¿Cómo podemos ayudarte en Portugal?",
     "description1": "No importa tu área o formación.",
     "description2": "¡Regístrate gratis a continuación!",
-    "description3": "Ingresa tu correo electrónico"
+    "description3": "Introduce tu correo electrónico",
+    "modalTitle": "Inicia sesión o regístrate gratis para búsquedas ilimitadas, recursos extra y mucho más.",
+    "button1": "Iniciar sesión",
+    "button2": "Regístrate gratis"
+  },
+  "carouselSection": {
+    "title": "¿Cómo podemos ayudarte en Portugal?",
+    "itemTitle1": "Currículums",
+    "itemTitle2": "Ingreso Extra",
+    "itemTitle3": "Certificados y formación",
+    "itemTitle4": "Mentorías exclusivas",
+    "description1": "Actualiza, crea y almacena tus currículums de manera rápida y segura",
+    "description2": "Gana recompensas y aumenta tu poder adquisitivo con nosotros",
+    "description3": "Desarrolla tus habilidades y alcanza mejores salarios",
+    "description4": "Participa en sesiones interactivas y alcanza tus objetivos profesionales"
   },
   "jobSection": {
     "offers": "Ofertas de Empleo",
@@ -24,13 +43,13 @@
     "title": "Currículum profesional europeo. Más práctico que nunca y orientado por un coach.",
     "subtitle": "FUTURO DEL TRABAJO",
     "description1": "Los miembros tienen acceso a una herramienta práctica que los guiará en la construcción de su mejor CV, así como a adquirir nuestros certificados de conocimientos.",
-    "description2": "Haz tu currículum europeo con nuestra asesoría y certificados. Todo gratis.",
-    "button": "Hacer Ahora"
+    "description2": "Haz tu currículum europeo con nuestro asesoramiento y certificados. Todo gratis.",
+    "button": "Hazlo ahora"
   },
   "WelcomeToSeasonOne": {
     "title": "Evolución recompensada. <br/> El portal que revolucionará tu vida.",
-    "subtitle": "CONOCIMIENTO GALARDONADO",
-    "description1": "Aquí los miembros son recompensados por el crecimiento. Al usar las herramientas del portal o adquirir certificados, son recompensados con nuestra moneda digital $RTC que los ayuda a alcanzar sus objetivos y aumentar su poder adquisitivo. Otra opción de la moneda está disponible y listada para inversores sociales.",
+    "subtitle": "CONOCIMIENTO PREMIADO",
+    "description1": "Aquí los miembros son recompensados por el crecimiento. Al usar las herramientas del portal o adquirir certificados, son recompensados con nuestra moneda digital $RTC, que les ayuda a alcanzar sus objetivos y aumentar su poder adquisitivo. Otra opción de moneda está disponible y listada para inversionistas sociales.",
     "description2": "BLOCKCHAINS SOPORTADAS",
     "description3": "Monedas emitidas",
     "description4": "Últimas horas",
@@ -41,38 +60,34 @@
   "EconomyShopSection": {
     "title": "El Marketplace de nuestra comunidad: la revolución del poder adquisitivo.",
     "subtitle": "ECONOMY SHOP",
-    "description1": "Aquí los miembros usan sus RTC para realizar compras en negocios asociados. RestartUs construye un sistema más justo, donde la economía local circula y sus trabajadores se benefician, aumentando constantemente su poder adquisitivo.",
+    "description1": "Aquí los miembros usan su RTC para hacer compras en negocios asociados. RestartUs construye un sistema más justo, donde la economía local circula y sus trabajadores se benefician, aumentando constantemente su poder adquisitivo.",
     "button": "Saber más"
   },
   "SocialImpactSection": {
     "title": "Historias de éxito.",
     "subtitle": "IMPACTO SOCIAL",
-    "description1": "RestartUs tiene un impacto colosal en la vida de sus miembros y eso es lo que nos mueve. Damos las herramientas de la A a la Z que te ayudan a alcanzar tus metas. A tu manera."
+    "description1": "RestartUs tiene un impacto colosal en la vida de sus miembros y eso es lo que nos motiva. Proporcionamos las herramientas de la A a la Z que te ayudan a alcanzar tus metas. A tu manera."
   },
   "footer": {
     "title1": "Proyecto",
     "title2": "Comunidad",
     "title3": "Contacto",
-    "title4": "¿Quieres empezar ya a mejorar tu futuro profesional? ¡Regístrate ya en el Portal!",
-    "description1": "Acceso gratuito. Ingresa tu correo electrónico abajo para comenzar.",
-    "description2": "Ingresa tu correo electrónico",
-
+    "title4": "¿Quieres comenzar a mejorar tu futuro profesional ahora? ¡Regístrate en el Portal ahora!",
+    "description1": "Acceso gratuito. Introduce tu correo electrónico a continuación para comenzar.",
+    "description2": "Introduce tu correo electrónico",
     "link1": "Sobre nosotros",
     "link2": "Economy Shop",
-    "link3": "Whitepaper RTCash",
-    "link4": "Asociaciones de Impacto",
+    "link3": "Libro blanco de RTCash",
+    "link4": "Socios de Impacto",
     "link5": "Premios",
     "link6": "Renta Básica",
-
     "link7": "Preguntas Frecuentes",
     "link8": "Mentoría",
     "link9": "Términos de Uso",
     "link10": "Política de Privacidad",
     "link11": "Política de Cookies",
-
     "link12": "Contacto Europa",
     "link13": "Comparte tus ideas",
-
     "copyright": "©2023 RestartUs. Todos los derechos reservados."
   }
 }
