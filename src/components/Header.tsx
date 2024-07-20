@@ -34,8 +34,11 @@ const Header = () => {
                         <div className='h-[40px] w-full flex-1 px-2 mx-2 flex justify-center items-center'>
                             <span className='md:hidden'><img className='w-[170px]' src='./assets/logo.svg' /></span>
                         </div>
-                        <div>
-                            <button onClick={() => handleLoginFlow("#login")} className="btn-cta-login absolute right-2 text-black top-[14px] bg-[#FFCA2C]">{t('button1')}</button>
+                        <div className="flex items-center absolute right-2 md:right-4 md:min-w-[150px] justify-end">
+                            {locale === 'en' && <Link href="/" locale="pt" className="md:inline-flex hidden h-10 w-1/2 py-0.5">
+                                <Image src="/assets/artPortugal.webp" alt="Portugal" className="border border-solid border-[#fff] height-[auto] w-[9vw] md:w-auto sm:h-[37px] max-h-[37px] " width={50} height={34} />
+                            </Link>}
+                            <button onClick={() => handleLoginFlow("#login")} className="btn-cta-login text-black top-[14px] bg-[#FFCA2C]">{t('button1')}</button>
                         </div>
 
                     </div>
