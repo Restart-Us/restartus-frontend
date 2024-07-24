@@ -9,8 +9,6 @@ import { IoClose, IoSearch, IoSend } from "react-icons/io5";
 import { handleLoginFlow } from "@/lib/utils";
 import Carousel from "./Carousel";
 
-
-
 const Hero = () => {
     const router = useRouter()
     const [locale, t] = [useLocale(), useTranslations('heroSection')];
@@ -50,7 +48,7 @@ const Hero = () => {
                     <span className='md:flex hidden mb-10 absolute -top-[100px] justify-center align-top w-full'><img className='w-[290px]' src='./assets/logo.svg' /></span>
 
                     <h1 className='text-[2rem] leading-9 md:text-4xl mb-12 w-full text-gray-200 text-center flex justify-center font-normal'>{t('title')}</h1>
-                    <form method='get' target='_blank' action='https://job-search.restartus.org/' className="relative flex w-full flex-col max-w-[920px] mx-auto">
+                    <form onSubmit={locale !== 'pt' ? (e) => { e.preventDefault() } : undefined} method='get' target='_blank' action='https://job-search.restartus.org/' className="relative flex w-full flex-col max-w-[920px] mx-auto">
                         <label
                             htmlFor="inputField"
                             className={`absolute top-[48%] left-2.5 transform -translate-y-1/2 px-9 py-0.5 text-[1.125rem] leading-6 text-[#4e4e51] w-[calc(100%-18px)] text-left overflow-hidden overflow-ellipsis whitespace-nowrap pointer-events-none z-0 ${inputValue ? 'hidden' : ''
@@ -64,12 +62,13 @@ const Hero = () => {
                             className="text-[1.237rem] leading-7  focus-visible:ring-1 ring-offset-[0.265625rem] ring-[#ffc107] bg-[#F1F1F1] text-left text-gray-800 mx-auto px-11 h-[55px] rounded-[100px]  w-full border border-gray-300 cursor-text outline-none"
                             value={inputValue}
                             name='q'
+                            required
                             onChange={handleInputChange}
                         />
                         <span className='absolute top-0 flex items-center justify-center left-2.5 h-full'>
                             <IoSearch className='text-[#33363A]/60' size={"30"} />
                         </span>
-                        <button className='absolute top-0 flex items-center justify-center right-2.5 h-full'>
+                        <button className={`absolute top-0 flex items-center justify-center right-2.5 h-full ${locale === 'pt' && 'submit'}`}>
                             <IoSend className="text-[#33363A]" size={"30"} />
                         </button>
                     </form>

@@ -20,8 +20,15 @@
     "button1": "登录",
     "button2": "免费注册"
   },
+  "ModalEmailSection": {
+    "title": "RestartUs 现已在葡萄牙上线。",
+    "description": "如果您在亚洲或英语国家，请加入我们的候补名单。",
+    "description2": "或者点击这里，发现葡萄牙语版本",
+    "placeholder": "输入您的电子邮件。",
+    "thanks": "感谢您的注册"
+  },
   "carouselSection": {
-    "title": "我们如何在葡萄牙帮助您？",
+    "title": "我们如何帮助您？",
     "itemTitle1": "简历",
     "itemTitle2": "额外收入",
     "itemTitle3": "证书和培训",

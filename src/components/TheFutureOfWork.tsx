@@ -3,7 +3,7 @@ import React, { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { plus_jakarta_sans } from "@/app/fonts";
 import { useLocale, useTranslations } from "next-intl";
-import ModalEmail from "./ModalEmail";
+// import ModalEmail from "./ModalEmail";
 
 
 const TheFutureOfWork = () => {
@@ -79,7 +79,7 @@ const TheFutureOfWork = () => {
                     </div>
                 </div>
 
-                {isOpen && <ModalEmail isOpen={setIsOpen} label="Para fazer seu currículo com nossos certificados e cursos grátis é preciso ser membro." /> }
+                {/* {isOpen && <ModalEmail isOpen={setIsOpen} label="Para fazer seu currículo com nossos certificados e cursos grátis é preciso ser membro." /> } */}
             </section>
         </>
     );

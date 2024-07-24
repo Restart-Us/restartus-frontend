@@ -192,7 +192,7 @@ const WelcomeToSeasonOne = () => {
 
                 </div>
 
-                {isOpen && <ModalYoutube isOpen={setIsOpen} />}
+                {/* {isOpen && <ModalYoutube isOpen={setIsOpen} />} */}
             </section>
         </>
     );

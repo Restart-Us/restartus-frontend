@@ -20,6 +20,11 @@
     "button1": "Entrar",
     "button2": "Registe-se grátis"
   },
+  "ModalEmailSection": {
+    "title": "Para pesquisar empregos usando nossa Inteligência Artificial é preciso ser membro.",
+    "description": "Insira o seu email.",
+    "placeholder": "Insira o seu email."
+  },
   "carouselSection": {
     "title": "Como te podemos ajudar em Portugal?",
     "itemTitle1": "Currículos",

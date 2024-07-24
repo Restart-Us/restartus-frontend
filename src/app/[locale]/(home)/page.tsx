@@ -4,6 +4,7 @@ import Header from '@/components/Header'
 import Hero from '@/components/Hero'
 import InclusiveEconomy from '@/components/InclusiveEconomy'
 import Job from '@/components/Job'
+import ShowPopup from '@/components/ShowPopup'
 import SocialImpact from '@/components/SocialImpact'
 import TheFutureOfWork from '@/components/TheFutureOfWork'
 import WelcomeToSeasonOne from '@/components/WelcomeToSeasonOne'
@@ -46,6 +47,7 @@ export default function Index({ params, searchParams }: Props) {
       <InclusiveEconomy />
       <EconomyShop />
       <Footer />
+      <ShowPopup />
     </>
   )
 }

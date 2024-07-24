@@ -48,7 +48,7 @@ const Footer = () => {
                 placeholder={t('description2')}
                 className="w-full h-[46px] text-[#000] outline-none w-[calc(100%_-_34px)] p-4 rounded-[5px]"
               />
-              <button className="transition-transform duration-[0.3s] ease-[ease] hover:translate-x-[3px] min-w-[36px]">
+              <button className="transition-transform duration-[0.3s] submit ease-[ease] hover:translate-x-[3px] min-w-[36px]">
                 <Image
                   src={'/assets/icoArrowEmail.svg'}
                   className="ml-[5px] mr-[3px] my-0"
@@ -270,7 +270,7 @@ const Footer = () => {
                   placeholder={t('description2')}
                   className="w-full h-[46px] text-[#000] outline-none w-[calc(100%_-_34px)] p-4 rounded-[5px]"
                 />
-                <button className="transition-transform duration-[0.3s] ease-[ease] hover:translate-x-[3px] min-w-[36px]">
+                <button className="transition-transform duration-[0.3s] submit ease-[ease] hover:translate-x-[3px] min-w-[36px]">
                   <Image
                     src={'/assets/icoArrowEmail.svg'}
                     className="ml-[5px] mr-[3px] my-0"

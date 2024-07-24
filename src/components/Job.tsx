@@ -3,8 +3,6 @@ import React from "react";
 import { plus_jakarta_sans } from "@/app/fonts";
 import { useLocale, useTranslations } from "next-intl";
 import JobItem from "./JobItem";
-import ModalEmail from "./ModalEmail";
-
 
 const Job = () => {
 
@@ -49,9 +47,6 @@ const Job = () => {
 
                     </ul>
                 </div>
-
-                {isOpen && <ModalEmail isOpen={setIsOpen} /> }
-
             </section>
         </>
     );

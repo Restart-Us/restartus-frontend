@@ -9,10 +9,17 @@
     "menu2": "Negocios",
     "menu3": "Tienda"
   },
+  "ModalEmailSection": {
+    "title": "RestartUs ya está disponible en Portugal.",
+    "description": "Únete a nuestra lista de espera si estás en un país asiático o de habla inglesa.",
+    "description2": "O haz clic aquí y descubre la versión en portugués",
+    "placeholder": "Introduce tu correo electrónico.",
+    "thanks": "Gracias por tu inscripción"
+  },
   "heroSection": {
     "title": "Busca en todos los sitios de empleo con solo un clic",
     "inputPlaceholder": "Ingrese función o ubicación",
-    "carouselTitle": "¿Cómo podemos ayudarte en Portugal?",
+    "carouselTitle": "¿Cómo podemos ayudarte?",
     "description1": "No importa tu área o formación.",
     "description2": "¡Regístrate gratis a continuación!",
     "description3": "Introduce tu correo electrónico",

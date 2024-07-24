@@ -3,7 +3,7 @@
     "title": "Hello World!"
   },
   "header": {
-    "button1": "Log In",
+    "button1": "Join Waitlist",
     "button2": "I am already a member",
     "menu1": "Resume",
     "menu2": "Business",
@@ -12,7 +12,7 @@
   "heroSection": {
     "title": "Search all job sites with just one click",
     "inputPlaceholder": "Enter job title or location",
-    "carouselTitle": "How can we help you in Portugal?",
+    "carouselTitle": "How can we help you?",
     "description1": "No matter your field or education.",
     "description2": "Sign up for free below!",
     "description3": "Enter your email",
@@ -62,6 +62,13 @@
     "subtitle": "ECONOMY SHOP",
     "description1": "Here members use their RTC to shop at partner businesses. RestartUs builds a fairer system where the local economy circulates and its workers benefit, constantly increasing their purchasing power.",
     "button": "Learn more"
+  },
+  "ModalEmailSection": {
+    "title": "RestartUs is now available in Portugal.",
+    "description": "Join our waitlist if you are in an Asian or English-speaking country.",
+    "description2": "Or click here and discover the Portuguese version",
+    "placeholder": "Enter your email.",
+    "thanks": "Thank you for your registration"
   },
   "SocialImpactSection": {
     "title": "Success stories.",
