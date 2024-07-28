@@ -11,16 +11,19 @@ const ShowPopup = () => {
     const [isOpen, setIsOpen] = useState<boolean>();
 
     useEffect(() => {
-        const triggers = document.querySelectorAll('button:not(.submit), .carousel-item, .job-item');
+        const triggers = document.querySelectorAll(`button:not(.submit), .carousel-item, .job-item${locale !== 'pt' ? " , ul li a" : " , .trigger-modal"}`);
 
         if (triggers.length) {
             triggers.forEach((el) => {
-                el.addEventListener('click', () => {
+                el.addEventListener('click', (e) => {
                     if (locale === 'pt') {
                         handleLoginFlow("#login")
                     }
                     else {
                         setIsOpen(true)
+
+                        if (el.tagName.toLowerCase() === 'a')
+                            e.preventDefault();
                     }
                 });
             })

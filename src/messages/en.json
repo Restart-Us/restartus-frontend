@@ -21,7 +21,7 @@
     "button2": "Register for free"
   },
   "carouselSection": {
-    "title": "How can we help you in Portugal?",
+    "title": "How can we help you?",
     "itemTitle1": "Resumes",
     "itemTitle2": "Extra Income",
     "itemTitle3": "Certificates and Training",
@@ -66,8 +66,8 @@
   "ModalEmailSection": {
     "title": "RestartUs is now available in Portugal.",
     "description": "Join our waitlist if you are in an Asian or English-speaking country.",
-    "description2": "Or click here and discover the Portuguese version",
-    "placeholder": "Enter your email.",
+    "description2": "Or <important>click here</important> and discover the Portuguese version",
+    "placeholder": "Enter your email",
     "thanks": "Thank you for your registration"
   },
   "SocialImpactSection": {

@@ -12,8 +12,8 @@
   "ModalEmailSection": {
     "title": "RestartUs ya está disponible en Portugal.",
     "description": "Únete a nuestra lista de espera si estás en un país asiático o de habla inglesa.",
-    "description2": "O haz clic aquí y descubre la versión en portugués",
-    "placeholder": "Introduce tu correo electrónico.",
+    "description2": "O haz <important>clic aquí</important> y descubre la versión en portugués",
+    "placeholder": "Introduce tu correo electrónico",
     "thanks": "Gracias por tu inscripción"
   },
   "heroSection": {
@@ -28,7 +28,7 @@
     "button2": "Regístrate gratis"
   },
   "carouselSection": {
-    "title": "¿Cómo podemos ayudarte en Portugal?",
+    "title": "¿Cómo podemos ayudarte?",
     "itemTitle1": "Currículums",
     "itemTitle2": "Ingreso Extra",
     "itemTitle3": "Certificados y formación",

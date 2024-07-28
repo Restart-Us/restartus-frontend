@@ -25,13 +25,13 @@ const Job = () => {
 
                 <div className="max-w-[1140px] m-auto py-[25px]">
                     <ul className="flex flex-wrap justify-center md:justify-evenly items-center basis-auto grow shrink self-auto gap-[0px] md:gap-[15px]">
-                        <JobItem title={t('offers')} numbers={58.000} sum />
+                        <JobItem title={t('offers')} numbers={110.000} sum />
 
-                        <JobItem title={t('employers')} numbers={11.500} sum />
+                        <JobItem title={t('employers')} numbers={14.500} sum />
 
-                        <JobItem title={t('remoteJobs')} numbers={370} sum />
+                        <JobItem title={t('remoteJobs')} numbers={580} sum />
 
-                        <JobItem title={t('inPersonJobs')} numbers={57.700} sum />
+                        <JobItem title={t('inPersonJobs')} numbers={109.000} sum />
 
                         <li className="max-w-full text-center text-[#ffffff]  text-xl font-[normal] leading-[1.3em] md:w-[var(--container-widget-width,50%_)]">
                             <p className={`${plus_jakarta_sans.className} h-full text-center text-[#ffffff] text-lg md:text-xl font-light leading-[1.3em] pt-[30px]  md:pt-10 pb-0 px-0`}>

@@ -22,7 +22,7 @@ const Header = () => {
                             <ul className="menu menu-horizontal text-gray-50">
                                 {/* Navbar menu content here */}
                                 <li><a href='https://restartus.org/cv-tools/'>{t('menu1')}</a></li>
-                                <li><a href='#!'>{t('menu2')}</a></li>
+                                <li><a className="trigger-modal" href='#!'>{t('menu2')}</a></li>
                                 <li><a href='https://restartus.org/shop/'>{t('menu3')}</a></li>
                             </ul>
                         </div>
@@ -36,7 +36,7 @@ const Header = () => {
                             {/* <span>PT</span> */}
                         </Link>}
 
-                        <div className={`h-[40px] w-full flex-1  flex justify-center items-center  ${locale === "en" ? "pr-6" : ""}`}>
+                        <div className={`h-[40px] w-full flex-1  flex justify-center items-center`}>
                             <span className='md:hidden'><img className='w-[150px]' src='./assets/logo.svg' /></span>
                         </div>
                         <div className="inline-flex items-center absolute right-2 md:right-4 md:min-w-[286px] justify-end">
@@ -60,7 +60,7 @@ const Header = () => {
                             </label>
                         </li>
                         <li className='text-2xl'><a href='https://restartus.org/cv-tools/'>{t('menu1')}</a></li>
-                        <li className='text-2xl'><a href='#!'>{t('menu2')}</a></li>
+                        <li className='text-2xl'><a className="trigger-modal" href='#!'>{t('menu2')}</a></li>
                         <li className='text-2xl'><a href='https://restartus.org/shop/'>{t('menu3')}</a></li>
                         <li className="flex flex-row mt-2">
                             {locale === 'en' &&

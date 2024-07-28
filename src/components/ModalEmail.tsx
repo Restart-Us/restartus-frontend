@@ -7,7 +7,7 @@ import Link from "next/link";
 
 const ModalEmail = ({ isOpen, label }: any) => {
 
-    const [t, locale] = [useTranslations('ModalEmailSection'), useLocale()];
+    const [t, locale,] = [useTranslations('ModalEmailSection'), useLocale()];
     const [email, setEmail] = useState('');
     const [showThanks, setShowTanks] = useState<boolean>(false);
 
@@ -51,8 +51,14 @@ const ModalEmail = ({ isOpen, label }: any) => {
                             </form>
                         </>
                     }
-                    {locale !== 'pt' && <p className="mt-6"><Link locale="pt" href="/pt">{t('description2')}</Link></p>}
-                    <button role="button" aria-label="Close" className="absolute text-xs font-bold right-5 top-5" onClick={() => isOpen(false)}>
+                    {locale !== 'pt' &&
+                        <p className="mt-6"><Link locale="pt" href="/pt">{
+                            t.rich('description2', {
+                                important: (chunks) => <b>{chunks}</b>
+                            })}</Link>
+                        </p>
+                    }
+                    <button role="button" aria-label="Close" className="absolute text-2xl font-bold right-5 top-5" onClick={() => isOpen(false)}>
                         X
                     </button>
                 </div>
