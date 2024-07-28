@@ -1,13 +1,13 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { plus_jakarta_sans } from "@/app/fonts";
 
-const JobItem = ({ title, numbers, sum = false }: any) => {
+const JobItem = ({ title, numbers, sum = false, forceDecimal = false }: any) => {
   const counterElementRef = useRef(null);
   const [isVisible, setIsVisible] = useState(false);
   const [currentValue, setCurrentValue] = useState(numbers);
 
   const isDeciamal = () => {
-    return numbers?.toString()?.length === 3
+    return forceDecimal || numbers < 1
   }
 
   useEffect(() => {
