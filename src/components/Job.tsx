@@ -25,7 +25,7 @@ const Job = () => {
 
                 <div className="max-w-[1140px] m-auto py-[25px]">
                     <ul className="flex flex-wrap justify-center md:justify-evenly items-center basis-auto grow shrink self-auto gap-[0px] md:gap-[15px]">
-                        <JobItem title={t('offers')} numbers={Number(110.000)} sum />
+                        <JobItem title={t('offers')} numbers={110.000} sum />
 
                         <JobItem title={t('employers')} numbers={14.500} sum />
 
