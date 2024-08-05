@@ -118,7 +118,9 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
 
           <Popover>
             <PopoverTrigger asChild>
-              <Button className="hidden min-[1150px]:block">{t('contact')}</Button>
+              <Button className="text-[white] bg-[#1E1E20] hover:bg-[##1E1E20] hover:opacity-95 min-[1150px]:block">
+                {t('contact')}
+              </Button>
             </PopoverTrigger>
             <PopoverContent className="w-fit">
               <div className="flex items-center gap-2">
