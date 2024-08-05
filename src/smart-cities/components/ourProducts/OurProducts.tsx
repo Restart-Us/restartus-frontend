@@ -39,7 +39,10 @@ export function OurProducts() {
         <Dialog>
           <DialogTrigger asChild>
             <div className="md:w-9/12 md:mt-8 flex items-center">
-              <Button className="font-bold" size="lg">
+              <Button
+                className="bg-[#1E1E20] text-[white] hover:bg-[##1E1E20] hover:opacity-95 font-bold"
+                size="lg"
+              >
                 {t('learnAbout')}
               </Button>
             </div>
