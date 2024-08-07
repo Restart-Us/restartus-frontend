@@ -70,7 +70,12 @@ export function LanguageSheet({ buttonProps }: LanguageSheetProps) {
             <Link key={language.value} href="/smartcities" locale={language.value}>
               <Button
                 variant={language.value === locale ? 'default' : 'ghost'}
-                className="h-[56px] w-full lg:w-[254px] text-lg justify-start"
+                className={cn(
+                  'h-[56px] w-full lg:w-[254px] text-lg justify-start',
+                  language.value === locale
+                    ? 'bg-[#18181B] text-[white] hover:opacity-90 hover:bg-[#18181B]'
+                    : 'hover:bg-[#F4F4F5]'
+                )}
               >
                 {language.label}
               </Button>

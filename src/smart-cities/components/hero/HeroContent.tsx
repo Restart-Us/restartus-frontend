@@ -19,10 +19,10 @@ export function HeroContent({ videoRef, ...props }: HeroContentProps) {
     >
       <div className="w-full flex flex-col gap-8 md:gap-16">
         <div className="flex flex-col gap-4 xl:mx-48">
-          <h1 className="text-secondary text-4xl md:text-7xl pointer-events-auto md:font-medium md:max-w-screen-lg">
+          <h1 className="text-[white] text-4xl md:text-7xl pointer-events-auto md:font-medium md:max-w-screen-lg">
             {t('title')}
           </h1>
-          <h2 className="hidden sm:block text-secondary text-3xl pointer-events-auto max-w-screen-lg">
+          <h2 className="hidden sm:block text-[white] text-3xl pointer-events-auto max-w-screen-lg">
             {t('subtitle')}
           </h2>
         </div>
@@ -31,7 +31,7 @@ export function HeroContent({ videoRef, ...props }: HeroContentProps) {
             <DialogTrigger asChild>
               <Button
                 variant="outline"
-                className="w-fit bg-transparent text-[white] font-bold md:text-md xl:ml-48"
+                className="w-fit bg-transparent text-[white] font-bold md:text-md xl:ml-48 hover:bg-white hover:text-[#1E1E20]"
               >
                 {t('learnAbout')}
               </Button>

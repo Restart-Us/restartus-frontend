@@ -30,7 +30,10 @@ export function VideoControls({ videoRef, className, ...props }: VideoControlPro
     <Button
       {...props}
       onClick={togglePlay}
-      className={cn('text-md flex items-center gap-2', className)}
+      className={cn(
+        'bg-[#1E1E20] text-[white] hover:bg-[##1E1E20] hover:opacity-95 text-md flex items-center gap-2',
+        className
+      )}
     >
       {isPlaying ? (
         <Fragment>
