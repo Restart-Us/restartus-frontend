@@ -11,7 +11,7 @@
   },
   "heroSection": {
     "title": "Pesquise em todos os sites de emprego com apenas um clique",
-    "inputPlaceholder": "Digite função ou localidade",
+    "inputPlaceholder": "Escreva função ou localidade",
     "carouselTitle": "Como te podemos ajudar em Portugal?",
     "description1": "Não importa a sua área ou formação.",
     "description2": "Faça a sua inscrição gratuita abaixo!",
@@ -28,13 +28,13 @@
   "carouselSection": {
     "title": "Como te podemos ajudar em Portugal?",
     "itemTitle1": "Currículos",
-    "itemTitle2": "Renda Extra",
+    "itemTitle2": "Rendimento Extra",
     "itemTitle3": "Certificados e formação",
     "itemTitle4": "Mentorias exclusivas",
-    "description1": "Atualize, crie e armazene seus currículos com rapidez e segurança",
-    "description2": "Ganhe recompensas e aumente seu poder de compra connosco",
-    "description3": "Desenvolva suas habilidades e alcance salários melhores",
-    "description4": "Participe de sessões interativas e alcance seus objetivos profissionais"
+    "description1": "Atualize, crie e armazene o seu currículo com rapidez e segurança",
+    "description2": "Conquiste recompensas e aumente seu poder de compra",
+    "description3": "Aprimore as suas competências e impulsione os seus rendimentos",
+    "description4": "Aproveite as nossas aulas dinâmicas para alcançar os seus objetivos profissionais"
   },
   "jobSection": {
     "offers": "Ofertas de Emprego",
