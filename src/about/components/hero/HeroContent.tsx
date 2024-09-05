@@ -1,0 +1,55 @@
+'use client'
+import { useTranslations } from 'next-intl'
+import { HtmlHTMLAttributes, RefObject } from 'react'
+import { Button } from '../ui/button'
+import { Dialog, DialogContent, DialogTrigger } from '../ui/dialog'
+import { VideoControls } from '../video'
+
+type HeroContentProps = HtmlHTMLAttributes<HTMLDivElement> & {
+  videoRef: RefObject<HTMLVideoElement>
+}
+
+export function HeroContent({ videoRef, ...props }: HeroContentProps) {
+  const t = useTranslations('Hero')
+
+  return (
+    <div
+      {...props}
+      className="absolute bottom-[15%] md:bottom-8 left-1/2 transform -translate-x-1/2 w-full px-4 md:px-8"
+    >
+      <div className="w-full flex flex-col gap-8 md:gap-16">
+        <div className="flex flex-col gap-4 xl:mx-48">
+          <h1 className="text-[white] text-4xl md:text-7xl pointer-events-auto md:font-medium md:max-w-screen-lg">
+            {t('title')}
+          </h1>
+          <h2 className="hidden sm:block text-[white] text-3xl pointer-events-auto max-w-screen-lg">
+            {t('subtitle')}
+          </h2>
+        </div>
+        <div className="flex items-center justify-end w-full">
+          {/* <Dialog>
+            <DialogTrigger asChild>
+              <Button
+                variant="outline"
+                className="w-fit bg-transparent text-[white] font-bold md:text-md xl:ml-48 hover:bg-white hover:text-[#1E1E20]"
+              >
+                {t('learnAbout')}
+              </Button>
+            </DialogTrigger>
+
+            <DialogContent className="h-[50vh] w-[100vw] p-2 rounded">
+              <iframe
+                src="https://www.youtube.com/embed/dheWQodzAZY"
+                className="w-full h-full"
+                allowFullScreen
+                title="RestartUs - Futuro do Trabalho para Smart Cities | Work Tech AI"
+              />
+            </DialogContent>
+          </Dialog> */}
+
+          <VideoControls videoRef={videoRef} className="xl:mr-12" />
+        </div>
+      </div>
+    </div>
+  )
+}

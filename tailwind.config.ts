@@ -26,9 +26,9 @@ const config: Config = {
       },
       colors: {
         primaryColor: '#F4B457'
-      },
+      }
     }
   },
-  plugins: [require('tailwindcss-animate'), require('daisyui'),]
+  plugins: [require('tailwindcss-animate'), require('daisyui')]
 }
 export default config

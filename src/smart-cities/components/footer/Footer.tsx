@@ -30,12 +30,12 @@ export const Footer = () => {
 
                   <ul>
                     <li>
-                      <a
-                        href=""
+                      <Link
+                        href="/about"
                         className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5"
                       >
                         {t('link1')}
-                      </a>
+                      </Link>
                     </li>
 
                     <li>

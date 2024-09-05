@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "contact": "Contacto",
+    "phone": "Telefone",
+    "close": "Fechar",
+    "academy": "Academy",
+    "differentiates": "Diferenciais",
+    "smartCities": "Smart Cities",
+    "values": "Valores",
+    "preferenceLanguage": "Selecione o idioma de sua preferência",
+    "menu": "Menu"
+  },
+  "Hero": {
+    "videoIsNotSupported": "O seu navegador não suporta o elemento de vídeo.",
+    "title": "O Futuro do Trabalho ao Alcance de Todos",
+    "subtitle": "Democratizamos o acesso através de uma plataforma all-in-one adaptada às necessidades de qualquer trabalhador inserido na nova economia global."
+  },
+  "Academy": {
+    "topic": "NOSSA PLATAFORMA",
+    "title": "RestartUs Academy",
+    "description": "Na RestartUs, as oportunidades de trabalho concretizam-se de maneira rápida e facilitada. Somos uma plataforma dedicada a conectar trabalhadores de todos os níveis de formação com oportunidades dinâmicas num mercado em constante evolução. A nossa missão é impulsionar carreiras e fomentar o crescimento pessoal e profissional através de soluções tecnológicas inovadoras. Descubra como estamos a transformar a forma como as pessoas encontram emprego e desenvolvem as suas habilidades para o sucesso no desafiador cenário de um mercado de trabalho em transformação.",
+    "learnAbout": "Saiba mais"
+  },
+  "Differentiates": {
+    "title": "O que nos diferencia?",
+    "digitalizationAI": "Pesquisa de emprego com IA",
+    "tokens": "Recompensas com Tokens",
+    "smes": "Plataforma all-in-one",
+    "professionalTraining": "Rendimento Extra e Capacitação"
+  },
+  "SmartCities": {
+    "topic": "SOLUÇÃO PARA MUNICÍPIOS",
+    "title": "Smart Cities",
+    "description": "A nossa abordagem inovadora não se limita apenas aos indivíduos. Também estamos comprometidos em contribuir para o desenvolvimento de Smart Cities. Através de parcerias com governos locais, implementamos soluções SaaS e Govtech que melhoram a eficiência dos serviços públicos. Utilizando tecnologias de IA e Machine Learning, facilitamos o processo de procura e oferta de emprego em setores críticos, maximizando a recolocação profissional nas economias locais e PMEs. Não pretendemos apenas capacitar indivíduos, mas também impulsionar o avanço das cidades inteligentes, onde o trabalho e a inovação se encontram.",
+    "learnAbout": "Saiba mais"
+  },
+  "Values": {
+    "title": "Os Nossos Valores",
+    "titleStep1": "Inovação Social:",
+    "titleStep2": "Máxima Democratização:",
+    "titleStep3": "Emancipação Ética:",
+    "step1": "Na RestartUs, acreditamos na procura constante de novas soluções e abordagens inovadoras para enfrentar os desafios do mercado de trabalho. Estamos comprometidos em utilizar tecnologia de ponta e práticas modernas para oferecer serviços e ferramentas que respondam às necessidades em constante evolução dos trabalhadores que servimos.",
+    "step2": "Valorizamos o poder da capacitação e do desenvolvimento pessoal e profissional com igualdade de oportunidades. O nosso objetivo é capacitar os profissionais, democratizando o acesso às ferramentas, recursos e oportunidades necessárias para que alcancem o seu pleno potencial no mercado de trabalho. Através do acesso à informação, educação e apoio, ajudamos os profissionais a assumir o controlo das suas carreiras e a alcançar o sucesso.",
+    "step3": "Na RestartUs, priorizamos a emancipação ética que implica promover a autonomia e o desenvolvimento das pessoas, assegurando que essas práticas respeitem valores como a justiça, a transparência e o respeito pelos direitos humanos. Tratamos com o máximo respeito os dados obtidos em todas as interações com os nossos utilizadores. Entendemos que este processo é crucial para o desenvolvimento de tecnologias que atendam às demandas sociais e respeitem a soberania de cada região em que operamos. Trabalhamos para construir o futuro do trabalho que emancipa todos os trabalhadores que o fazem existir."
+  },
+  "footer": {
+    "title1": "Projeto",
+    "title2": "Comunidade",
+    "title3": "Contato",
+    "title4": "Quer começar já a melhorar o seu futuro profissional? Faça já o seu registo no Portal!",
+    "link1": "Sobre nós",
+    "link2": "Economy Shop",
+    "link3": "Whitepaper RTCash",
+    "link4": "Parcerias de Impacto",
+    "link5": "Prémios",
+    "link6": "Renda Básica",
+
+    "link7": "Perguntas Frequentes",
+    "link8": "Mentoria",
+    "link9": "Termos de Utilização",
+    "link10": "Política de Privacidade",
+    "link11": "Política de Cookies",
+
+    "link12": "Contato Europa",
+    "link13": "Compartilhe suas ideias",
+
+    "copyright": "©2024 RestartUs. Todos os direitos reservados."
+  },
+  "Components": {
+    "Video": {
+      "play": "Reproduzir vídeo",
+      "pause": "Pausar vídeo"
+    }
+  }
+}

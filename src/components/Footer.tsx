@@ -80,12 +80,12 @@ const Footer = () => {
 
                   <ul>
                     <li>
-                      <a
-                        href=""
+                      <Link
+                        href="/about"
                         className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5"
                       >
                         {t('link1')}
-                      </a>
+                      </Link>
                     </li>
 
                     <li>
@@ -141,16 +141,18 @@ const Footer = () => {
                   <h2 className="md:text-[22px] font-semibold pb-[14px] text-sm">{t('title2')}</h2>
 
                   <ul>
-                    {locale === "pt" ? <li>
-                      <Link
-                        href="https://restartus.org/vagas-de-emprego-portugal/"
-                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5"
-                      >
-                        Vagas por localidade
-                      </Link>
-                    </li>
-                      : <></>
-                    }
+                    {locale === 'pt' ? (
+                      <li>
+                        <Link
+                          href="https://restartus.org/vagas-de-emprego-portugal/"
+                          className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5"
+                        >
+                          Vagas por localidade
+                        </Link>
+                      </li>
+                    ) : (
+                      <></>
+                    )}
                     <li>
                       <Link
                         href=""

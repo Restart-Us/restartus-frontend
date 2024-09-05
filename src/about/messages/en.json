@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "contact": "Contact",
+    "phone": "Phone",
+    "close": "Close",
+    "academy": "Academy",
+    "differentiates": "Differentiates",
+    "smartCities": "Smart Cities",
+    "values": "Values",
+    "preferenceLanguage": "Select your preferred language",
+    "menu": "Menu"
+  },
+  "Hero": {
+    "videoIsNotSupported": "Your browser does not support the video element.",
+    "title": "The Future of Work Within Everyone's Reach",
+    "subtitle": "We democratize access through an all-in-one platform adapted to the needs of any worker in the new global economy."
+  },
+  "Academy": {
+    "topic": "OUR PLATFORM",
+    "title": "RestartUs Academy",
+    "description": "At RestartUs, job opportunities are quickly and easily realized. We are a platform dedicated to connecting workers of all skill levels with dynamic opportunities in an ever-evolving market. Our mission is to boost careers and foster personal and professional growth through innovative technological solutions. Discover how we are transforming the way people find jobs and develop their skills for success in the challenging landscape of a shifting job market.",
+    "learnAbout": "Learn more"
+  },
+  "Differentiates": {
+    "title": "What sets us apart?",
+    "digitalizationAI": "Job search with AI",
+    "tokens": "Rewards with Tokens",
+    "smes": "All-in-one platform",
+    "professionalTraining": "Extra Income and Training"
+  },
+  "SmartCities": {
+    "topic": "SOLUTION FOR MUNICIPALITIES",
+    "title": "Smart Cities",
+    "description": "Our innovative approach is not limited to individuals. We are also committed to contributing to the development of Smart Cities. Through partnerships with local governments, we implement SaaS and Govtech solutions that enhance the efficiency of public services. Using AI and Machine Learning technologies, we streamline the job search and offer processes in critical sectors, maximizing professional relocation in local economies and SMEs. Our goal is not only to empower individuals but also to drive the advancement of smart cities where work and innovation intersect.",
+    "learnAbout": "Learn more"
+  },
+  "Values": {
+    "title": "Our Values",
+    "titleStep1": "Social Innovation:",
+    "titleStep2": "Maximum Democratization:",
+    "titleStep3": "Ethical Empowerment:",
+    "step1": "At RestartUs, we believe in constantly seeking new solutions and innovative approaches to address the challenges of the job market. We are committed to using cutting-edge technology and modern practices to offer services and tools that meet the evolving needs of the workers we serve.",
+    "step2": "We value the power of empowerment and personal and professional development with equal opportunities. Our goal is to empower professionals by democratizing access to the tools, resources, and opportunities needed to reach their full potential in the job market. Through access to information, education, and support, we help professionals take control of their careers and achieve success.",
+    "step3": "At RestartUs, we prioritize ethical empowerment, which involves promoting people's autonomy and development while ensuring that these practices respect values such as justice, transparency, and respect for human rights. We treat with the utmost respect the data obtained in all interactions with our users. We understand that this process is crucial for developing technologies that meet social demands and respect the sovereignty of each region in which we operate. We work to build a future of work that empowers all workers who make it possible."
+  },
+  "footer": {
+    "title1": "Project",
+    "title2": "Community",
+    "title3": "Contact",
+    "title4": "Want to start improving your professional future now? Register on the Portal today!",
+    "link1": "About us",
+    "link2": "Economy Shop",
+    "link3": "Whitepaper RTCash",
+    "link4": "Impact Partnerships",
+    "link5": "Awards",
+    "link6": "Basic Income",
+
+    "link7": "Frequently Asked Questions",
+    "link8": "Mentorship",
+    "link9": "Terms of Use",
+    "link10": "Privacy Policy",
+    "link11": "Cookie Policy",
+
+    "link12": "Europe Contact",
+    "link13": "Share your ideas",
+
+    "copyright": "©2024 RestartUs. All rights reserved."
+  },
+  "Components": {
+    "Video": {
+      "play": "Play video",
+      "pause": "Pause video"
+    }
+  }
+}
