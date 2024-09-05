@@ -15,7 +15,7 @@ export function generateStaticParams() {
 
 export const metadata = {
   icons: {
-    icon: '/assets/favicon.png'
+    icon: '/assets/favicon.ico'
   }
 }
 
