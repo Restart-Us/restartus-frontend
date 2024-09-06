@@ -1,7 +1,7 @@
 'use client'
 import { useLocale, useTranslations } from 'next-intl'
 import Image from 'next/image'
-import Link from 'next/link'
+import Link from 'next-intl/link'
 
 export const Footer = () => {
   const [locale, t] = [useLocale(), useTranslations('footer')]

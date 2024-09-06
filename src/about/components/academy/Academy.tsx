@@ -55,7 +55,7 @@ export function Academy() {
             alt="RestartUs Academy"
             className={cn(
               'absolute inset-0 m-auto w-[50vw] max-w-[200px] sm:max-w-[400px] min-[768px]:max-w-[200px] lg:max-w-[300px]',
-              isVisible ? 'animate-fade-in' : 'invisible'
+              isVisible ? 'animate-fade-in-slow' : 'invisible'
             )}
             width={300}
             height={280}

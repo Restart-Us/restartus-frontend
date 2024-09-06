@@ -107,7 +107,8 @@ const config = {
         'slide-in-up': 'slide-in-up 1.25s',
         'slide-in-left': 'slide-in-left 1.25s',
         'slide-in-right': 'slide-in-right 1.25s',
-        'fade-in': 'fade-in 1.25s'
+        'fade-in': 'fade-in 1.25s',
+        'fade-in-slow': 'fade-in 2s cubic-bezier(0.7, 0, 0.3, 1)'
       }
     }
   },
