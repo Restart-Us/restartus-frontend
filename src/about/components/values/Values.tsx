@@ -53,7 +53,11 @@ export function Values() {
           </div>
         </div>
 
-        <div className="pl-10 lg:pl-0 pb-10 relative before:bg-[black] content-none before:block before:w-[9px] before:h-[9px] before:absolute before:left-[1px] lg:before:left-[40%]">
+        <div
+          className="pl-10 lg:pl-0 pb-10 relative before:bg-[black] content-none before:block before:w-[9px] before:h-[9px] before:absolute before:left-[1px] lg:before:left-[40%]
+        after:bg-[black] after:block after:w-[1px] after:h-[102.5%] after:absolute after:left-[5px] lg:after:left-[40.4%] after:top-[11px]
+        "
+        >
           <div className="grid grid-cols-1 lg:grid-cols-2">
             <Image
               className="rounded-md"
@@ -66,6 +70,23 @@ export function Values() {
             <p className="text-[black] pl-2 pt-2 lg:pl-0 lg:pt-0 lg:text-lg font-semibold">
               <b>{t('titleStep3')} </b>
               {t('step3')}
+            </p>
+          </div>
+        </div>
+
+        <div className="pl-10 lg:pl-0 relative before:bg-[black] content-none before:block before:w-[9px] before:h-[9px] before:absolute before:left-[1px] lg:before:left-[40%]">
+          <div className="grid grid-cols-1 lg:grid-cols-2">
+            <Image
+              className="rounded-md"
+              src="/assets/howItWorks4.jpg"
+              alt=""
+              width={360}
+              height={200}
+            />
+
+            <p className="text-[black] pl-2 pt-2 lg:pl-0 lg:pt-0 lg:text-lg font-semibold">
+              <b>{t('titleStep4')} </b>
+              {t('step4')}
             </p>
           </div>
         </div>

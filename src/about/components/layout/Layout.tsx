@@ -75,10 +75,10 @@ export function Layout({ children }: PropsWithChildren) {
             className="text-[black] text-left font-bold px-4 py-4 text-3xl"
             onClick={() => {
               toggleMobileMenu()
-              scrollToElementById('academy')
+              scrollToElementById('restartus')
             }}
           >
-            {t('academy')}
+            {t('restartus')}
           </button>
 
           <button
@@ -95,20 +95,40 @@ export function Layout({ children }: PropsWithChildren) {
             className="text-[black] text-left font-bold px-4 py-4 text-3xl"
             onClick={() => {
               toggleMobileMenu()
-              scrollToElementById('smartCities')
+              scrollToElementById('ourProducts')
             }}
           >
-            {t('smartCities')}
+            {t('ourProducts')}
           </button>
 
           <button
             className="text-[black] text-left font-bold px-4 py-4 text-3xl"
             onClick={() => {
               toggleMobileMenu()
-              scrollToElementById('values')
+              scrollToElementById('techSolution')
             }}
           >
-            {t('values')}
+            {t('techSolution')}
+          </button>
+
+          <button
+            className="text-[black] text-left font-bold px-4 py-4 text-3xl"
+            onClick={() => {
+              toggleMobileMenu()
+              scrollToElementById('academy')
+            }}
+          >
+            {t('academy')}
+          </button>
+
+          <button
+            className="text-[black] text-left font-bold px-4 py-4 text-3xl"
+            onClick={() => {
+              toggleMobileMenu()
+              scrollToElementById('smartCities')
+            }}
+          >
+            {t('smartCities')}
           </button>
 
           <Accordion type="single" collapsible>

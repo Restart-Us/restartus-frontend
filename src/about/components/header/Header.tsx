@@ -8,7 +8,6 @@ import { HtmlHTMLAttributes, useContext } from 'react'
 import { LanguageSheet } from '../language'
 import { Button } from '../ui/button'
 import { Popover, PopoverContent, PopoverTrigger } from '../ui/popover'
-import Link from 'next/link'
 
 export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>) {
   const [locale, t] = [useLocale(), useTranslations('Header')]
@@ -27,24 +26,22 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
     >
       <nav className="w-full flex items-center justify-between xl:mx-12">
         <div className="flex items-center gap-4">
-          <Link href="/">
-            <Image
-              src="/assets/logo.svg"
-              alt="RestartUs"
-              className="w-[28vw] h-[38px] md:max-[218px] md:max-w-[230px] pb-2 md:ml-[-20px]"
-              width={218}
-              height={38}
-            />
-          </Link>
+          <Image
+            src="/assets/logo.svg"
+            alt="RestartUs"
+            className="w-[28vw] h-[38px] md:max-[218px] md:max-w-[230px] pb-2 md:ml-[-20px]"
+            width={218}
+            height={38}
+          />
 
           <Button
             variant="link"
             className={`text-[white] hover:underline hidden min-[1150px]:flex ${plus_jakarta_sans.className}`}
             onClick={() => {
-              scrollToElementById('academy')
+              scrollToElementById('restartus')
             }}
           >
-            {t('academy')}
+            {t('restartus')}
           </Button>
 
           <Button
@@ -61,20 +58,40 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
             variant="link"
             className="text-[white] hover:underline hidden min-[1150px]:flex"
             onClick={() => {
-              scrollToElementById('smartCities')
+              scrollToElementById('ourProducts')
             }}
           >
-            {t('smartCities')}
+            {t('ourProducts')}
           </Button>
 
           <Button
             variant="link"
             className="text-[white] hover:underline hidden min-[1150px]:flex"
             onClick={() => {
-              scrollToElementById('values')
+              scrollToElementById('techSolution')
             }}
           >
-            {t('values')}
+            {t('techSolution')}
+          </Button>
+
+          <Button
+            variant="link"
+            className="text-[white] hover:underline hidden min-[1150px]:flex"
+            onClick={() => {
+              scrollToElementById('academy')
+            }}
+          >
+            {t('academy')}
+          </Button>
+
+          <Button
+            variant="link"
+            className="text-[white] hover:underline hidden min-[1150px]:flex"
+            onClick={() => {
+              scrollToElementById('smartCities')
+            }}
+          >
+            {t('smartCities')}
           </Button>
         </div>
 

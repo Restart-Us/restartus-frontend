@@ -3,8 +3,11 @@
     "contact": "Contacto",
     "phone": "Telefone",
     "close": "Fechar",
-    "academy": "Academy",
+    "restartus": "Plataforma",
     "differentiates": "Diferenciais",
+    "ourProducts": "Produtos",
+    "techSolution": "Soluções",
+    "academy": "Academy",
     "smartCities": "Smart Cities",
     "values": "Valores",
     "preferenceLanguage": "Selecione o idioma de sua preferência",
@@ -15,10 +18,15 @@
     "title": "O Futuro do Trabalho ao Alcance de Todos",
     "subtitle": "Democratizamos o acesso através de uma plataforma all-in-one adaptada às necessidades de qualquer trabalhador inserido na nova economia global."
   },
-  "Academy": {
+  "Restartus": {
     "topic": "NOSSA PLATAFORMA",
+    "title": "Trabalhadores com qualquer nível de formação",
+    "description": "Na RestartUs, as oportunidades de trabalho concretizam-se de maneira rápida e facilitada. Somos uma plataforma dedicada a conectar trabalhadores de todos os níveis de formação com oportunidades dinâmicas num mercado em constante evolução. A nossa missão é impulsionar carreiras e fomentar o crescimento pessoal e profissional através de soluções tecnológicas inovadoras. Descubra como estamos a transformar a forma como as pessoas encontram emprego e desenvolvem as suas habilidades para o sucesso no desafiador cenário de um mercado de trabalho em transformação."
+  },
+  "Academy": {
+    "topic": "SOLUÇÃO PARA EMPRESAS",
     "title": "RestartUs Academy",
-    "description": "Na RestartUs, as oportunidades de trabalho concretizam-se de maneira rápida e facilitada. Somos uma plataforma dedicada a conectar trabalhadores de todos os níveis de formação com oportunidades dinâmicas num mercado em constante evolução. A nossa missão é impulsionar carreiras e fomentar o crescimento pessoal e profissional através de soluções tecnológicas inovadoras. Descubra como estamos a transformar a forma como as pessoas encontram emprego e desenvolvem as suas habilidades para o sucesso no desafiador cenário de um mercado de trabalho em transformação.",
+    "description": "Na RestartUs Academy, estamos comprometidos em fornecer uma solução inovadora e diferenciadora para as necessidades de formação profissional das empresas. Combinamos benefícios exclusivos de aprendizagem com custos acessíveis, adaptando às necessidades individuais de cada funcionário. Com milhares de profissionais que beneficiam da nossa plataforma, estamos orgulhosos de oferecer um ambiente de aprendizagem que impulsiona o crescimento e o desenvolvimento profissional. Na RestartUs Academy, capacitamos profissionais e equipas a alcançarem o seu potencial máximo, preparando-os para os desafios e oportunidades do mercado atual.",
     "learnAbout": "Saiba mais"
   },
   "Differentiates": {
@@ -27,6 +35,33 @@
     "tokens": "Recompensas com Tokens",
     "smes": "Plataforma all-in-one",
     "professionalTraining": "Rendimento Extra e Capacitação"
+  },
+  "OurProducts": {
+    "topic": "OS NOSSOS PRODUTOS",
+    "title": "Análise preditiva: uma forma de se adiantar ao futuro através da nossa tecnologia",
+    "strategicData": "Dados estratégicos para tomada de decisão",
+    "sectoralAnalysis": "Gráficos com análise sectorial regional",
+    "reportAnalysis": "Análise Inteligente de relatórios",
+    "learnAbout": "Saiba mais"
+  },
+  "TechSolution": {
+    "topic": "SOLUÇÃO TECNOLÓGICA DE TRABALHO",
+    "title": "Tecnologia e Performance para Smart Cities",
+    "practical": "mais prático comparado ao Linkedin e outras plataformas",
+    "faster": "mais rápido do que outras ferramentas de oferta de trabalho online",
+    "deliver": "para entrega de resultados gerados na procura de emprego",
+    "second": "segundo"
+  },
+  "Beneficiaries": {
+    "title": "Principais Beneficiários",
+    "workers": "Trabalhadores",
+    "companies": "Empresas",
+    "municipalities": "Municípios"
+  },
+  "Municipalities": {
+    "topic": "BENEFÍCIOS",
+    "title": "Municípios totalmente integrados com o futuro do trabalho",
+    "description": "Através da RestartUs, o município resolve um dos principais desafios sociais e económicos: a colocação e recolocação profissional. Fornecemos dados estratégicos sobre a atividade on-demand de trabalhadores e empresas de cada região, incluindo informações socioeconómicas em tempo real, como interesses, necessidades de habilidades e nível educacional. O nosso SaaS oferece um painel de controlo completo com informações para decisões estratégicas municipais baseadas em dados atualizados. Estas informações são entregues em dashboards ou relatórios específicos, sem necessidade de integração com total segurança."
   },
   "SmartCities": {
     "topic": "SOLUÇÃO PARA MUNICÍPIOS",
@@ -39,9 +74,11 @@
     "titleStep1": "Inovação Social:",
     "titleStep2": "Máxima Democratização:",
     "titleStep3": "Emancipação Ética:",
+    "titleStep4": "Transformação Digital:",
     "step1": "Na RestartUs, acreditamos na procura constante de novas soluções e abordagens inovadoras para enfrentar os desafios do mercado de trabalho. Estamos comprometidos em utilizar tecnologia de ponta e práticas modernas para oferecer serviços e ferramentas que respondam às necessidades em constante evolução dos trabalhadores que servimos.",
     "step2": "Valorizamos o poder da capacitação e do desenvolvimento pessoal e profissional com igualdade de oportunidades. O nosso objetivo é capacitar os profissionais, democratizando o acesso às ferramentas, recursos e oportunidades necessárias para que alcancem o seu pleno potencial no mercado de trabalho. Através do acesso à informação, educação e apoio, ajudamos os profissionais a assumir o controlo das suas carreiras e a alcançar o sucesso.",
-    "step3": "Na RestartUs, priorizamos a emancipação ética que implica promover a autonomia e o desenvolvimento das pessoas, assegurando que essas práticas respeitem valores como a justiça, a transparência e o respeito pelos direitos humanos. Tratamos com o máximo respeito os dados obtidos em todas as interações com os nossos utilizadores. Entendemos que este processo é crucial para o desenvolvimento de tecnologias que atendam às demandas sociais e respeitem a soberania de cada região em que operamos. Trabalhamos para construir o futuro do trabalho que emancipa todos os trabalhadores que o fazem existir."
+    "step3": "Na RestartUs, priorizamos a emancipação ética que implica promover a autonomia e o desenvolvimento das pessoas, assegurando que essas práticas respeitem valores como a justiça, a transparência e o respeito pelos direitos humanos. Tratamos com o máximo respeito os dados obtidos em todas as interações com os nossos utilizadores. Entendemos que este processo é crucial para o desenvolvimento de tecnologias que atendam às demandas sociais e respeitem a soberania de cada região em que operamos. Trabalhamos para construir o futuro do trabalho que emancipa todos os trabalhadores que o fazem existir.",
+    "step4": "Oferecemos uma plataforma integrada para facilitar a procura de recursos humanos e ampliação dos negócios."
   },
   "footer": {
     "title1": "Projeto",

@@ -5,6 +5,12 @@ import { Hero } from '@/about/components/hero'
 import { Values } from '@/about/components/values'
 import { Academy } from '@/about/components/academy'
 import { Metadata, ResolvingMetadata } from 'next'
+import { OurProducts } from '@/about/components/ourProducts'
+import { TechSolution } from '@/about/components/techSolution'
+import { Beneficiaries } from '@/about/components/beneficiaries'
+
+import { Restartus } from '@/about/components/restartus'
+import { Municipalities } from '@/about/components/municipalities'
 
 type Props = {
   params?: { locale: string }
@@ -33,9 +39,14 @@ export default function Index({ params, searchParams }: Props) {
   return (
     <>
       <Hero />
-      <Academy />
+      <Restartus />
       <Differentiates />
+      <OurProducts />
+      <TechSolution />
+      <Beneficiaries />
+      <Academy />
       <SmartCities />
+      <Municipalities />
       <Values />
       <Footer />
     </>

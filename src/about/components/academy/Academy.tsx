@@ -44,7 +44,7 @@ export function Academy() {
         <div className="w-full h-min max-h-[383.84px] relative">
           <SectionImage
             src={'/assets/restartus-academy.jpg'}
-            className={isVisible ? 'animate-slide-in-left' : 'invisible'}
+            className={isVisible ? 'animate-slide-in-right' : 'invisible'}
             width="560"
             height="360"
             alt=""
