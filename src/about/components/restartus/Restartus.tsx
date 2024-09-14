@@ -32,7 +32,7 @@ export function Restartus() {
 
       <SectionImageArea>
         <SectionImage
-          src={'/assets/product.jpg'}
+          src={'/assets/workersArt.png'}
           className={isVisible ? 'animate-slide-in-left' : 'invisible'}
           width="560"
           height="360"

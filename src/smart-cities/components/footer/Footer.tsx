@@ -32,7 +32,7 @@ export const Footer = () => {
                     <li>
                       <Link
                         href="/about"
-                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5"
+                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex items-center px-0 py-1.5"
                       >
                         {t('link1')}
                       </Link>
@@ -41,7 +41,7 @@ export const Footer = () => {
                     <li>
                       <a
                         href="https://shop.restartus.org/"
-                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5"
+                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex items-center px-0 py-1.5"
                       >
                         {t('link2')}
                       </a>
@@ -50,7 +50,7 @@ export const Footer = () => {
                     <li>
                       <a
                         href="https://restartus.org/wp-content/uploads/2023/06/RCTWhitepaper.pdf"
-                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5"
+                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex items-center px-0 py-1.5"
                       >
                         {t('link3')}
                       </a>
@@ -59,7 +59,7 @@ export const Footer = () => {
                     <li>
                       <a
                         href="https://restartus.org/parcerias-de-impacto/"
-                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5"
+                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex items-center px-0 py-1.5"
                       >
                         {t('link4')}
                       </a>
@@ -68,7 +68,7 @@ export const Footer = () => {
                     <li>
                       <a
                         href="https://restartus.org/premios/"
-                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5"
+                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex items-center px-0 py-1.5"
                       >
                         {t('link5')}
                       </a>
@@ -79,7 +79,7 @@ export const Footer = () => {
                         <a
                           href="https://www.youtube.com/watch?v=vtLHcoj5_yA"
                           target="_blank"
-                          className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5"
+                          className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex items-center px-0 py-1.5"
                         >
                           {t('link6')}
                         </a>
@@ -94,7 +94,7 @@ export const Footer = () => {
                     <li>
                       <Link
                         href=""
-                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5"
+                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex items-center px-0 py-1.5"
                       >
                         {t('link7')}
                       </Link>
@@ -103,7 +103,7 @@ export const Footer = () => {
                     <li>
                       <Link
                         href=""
-                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5"
+                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex items-center px-0 py-1.5"
                       >
                         {t('link8')}
                       </Link>
@@ -112,7 +112,7 @@ export const Footer = () => {
                     <li>
                       <Link
                         href="https://restartus.org/termos-de-uso/"
-                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5"
+                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex items-center px-0 py-1.5"
                       >
                         {t('link9')}
                       </Link>
@@ -121,7 +121,7 @@ export const Footer = () => {
                     <li>
                       <Link
                         href="https://restartus.org/politica-de-privacidade/"
-                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5"
+                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex items-center px-0 py-1.5"
                       >
                         {t('link10')}
                       </Link>
@@ -130,7 +130,7 @@ export const Footer = () => {
                     <li>
                       <Link
                         href="https://restartus.org/cookies/"
-                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5"
+                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex items-center px-0 py-1.5"
                       >
                         {t('link11')}
                       </Link>
@@ -148,7 +148,7 @@ export const Footer = () => {
                             ? 'https://restartus.org/contato-europa-en/'
                             : 'https://restartus.org/contato-europa/'
                         }
-                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5"
+                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex items-center px-0 py-1.5"
                       >
                         {t('link12')}
                       </Link>
@@ -157,7 +157,7 @@ export const Footer = () => {
                     <li>
                       <Link
                         href=""
-                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex hover:text-[#F4B457] hover:fill-[#F4B457] items-center px-0 py-1.5"
+                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex items-center px-0 py-1.5"
                       >
                         {t('link13')}
                       </Link>
