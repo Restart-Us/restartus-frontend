@@ -85,6 +85,7 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
             </PopoverTrigger>
             <PopoverContent className="p-0 flex flex-col bg-[black]">
               <Button
+                className="bg-[#18181B] text-[#fff] hover:opacity-75 border-none hover:bg-[#18181b]"
                 onClick={e => {
                   scrollToElementById('workers')
                 }}
@@ -92,6 +93,7 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
                 {t('workers')}
               </Button>
               <Button
+                className="bg-[#18181B] text-[#fff] hover:opacity-75 border-none hover:bg-[#18181b]"
                 onClick={e => {
                   scrollToElementById('companies')
                 }}
@@ -99,6 +101,7 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
                 {t('companies')}
               </Button>
               <Button
+                className="bg-[#18181B] text-[#fff] hover:opacity-75 border-none hover:bg-[#18181b]"
                 onClick={e => {
                   scrollToElementById('municipalities')
                 }}
