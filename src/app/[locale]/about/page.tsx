@@ -62,12 +62,12 @@ export default function Index({ params, searchParams }: Props) {
       <Hero />
       <Restartus />
       <Differentiates />
-      <OurProducts />
+      {/* <OurProducts /> */}
       <TechSolution />
       <Beneficiaries />
       <Academy />
       <SmartCities />
-      <Municipalities />
+      {/* <Municipalities /> */}
       <Values />
       <Footer />
     </>

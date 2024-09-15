@@ -91,7 +91,7 @@ export function Layout({ children }: PropsWithChildren) {
             {t('differentiates')}
           </button>
 
-          <button
+          {/* <button
             className="text-[black] text-left font-bold px-4 py-4 text-3xl"
             onClick={() => {
               toggleMobileMenu()
@@ -99,7 +99,7 @@ export function Layout({ children }: PropsWithChildren) {
             }}
           >
             {t('ourProducts')}
-          </button>
+          </button> */}
 
           <button
             className="text-[black] text-left font-bold px-4 py-4 text-3xl"

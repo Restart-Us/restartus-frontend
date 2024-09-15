@@ -54,7 +54,7 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
             {t('differentiates')}
           </Button>
 
-          <Button
+          {/* <Button
             variant="link"
             className="text-[white] hover:underline hidden min-[1150px]:flex"
             onClick={() => {
@@ -62,7 +62,7 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
             }}
           >
             {t('ourProducts')}
-          </Button>
+          </Button> */}
 
           <Button
             variant="link"
