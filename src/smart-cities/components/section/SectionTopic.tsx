@@ -7,7 +7,7 @@ export function SectionTopic({ className, ...props }: SectionTopicProps) {
   return (
     <h2
       {...props}
-      className={cn('text-xs tracking-[2px] text-[#F8A63D] md:text-sm md:font-medium', className)}
+      className={cn('text-sm tracking-[2px] text-[#DF9537] md:text-base font-semibold', className)}
     />
   )
 }
