@@ -6,6 +6,7 @@ import { cn } from '@/about/lib/utils'
 import { LayoutProvider } from '@/about/contexts'
 import { Layout } from '@/about/components/layout'
 import { Analytics } from '@/about/components/analytics'
+import { plus_jakarta_sans } from '@/app/fonts'
 
 const fontSans = FontSans({
   subsets: ['latin'],
@@ -47,7 +48,13 @@ export default async function LocaleLayout({
         <Analytics />
       </head>
 
-      <body className={cn('min-h-screen bg-background font-sans antialiased', fontSans.className)}>
+      <body
+        className={cn(
+          'min-h-screen bg-background font-sans antialiased',
+          fontSans.className,
+          plus_jakarta_sans.className
+        )}
+      >
         <NextIntlClientProvider locale={locale} messages={messages}>
           <LayoutProvider>
             <Layout>{children}</Layout>
