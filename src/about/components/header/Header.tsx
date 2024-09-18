@@ -22,7 +22,11 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
   return (
     <header
       {...props}
-      className={cn('w-full py-4 px-4 md:px-8 flex items-center justify-center', className)}
+      className={cn(
+        'w-full py-4 px-4 md:px-8 flex items-center justify-center',
+        className,
+        plus_jakarta_sans.className
+      )}
     >
       <nav className="w-full flex items-center justify-between xl:mx-12">
         <div className="flex items-center gap-4">
@@ -114,7 +118,7 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
               <div className="flex items-center gap-2">
                 <p className={`font-semibold ${plus_jakarta_sans.className}`}>Email:</p>
 
-                <p className="">info@restartus.org</p>
+                <p className={plus_jakarta_sans.className}>info@restartus.org</p>
               </div>
               <div className="flex items-center gap-2">
                 <p className={`font-semibold ${plus_jakarta_sans.className}`}>{t('phone')}:</p>

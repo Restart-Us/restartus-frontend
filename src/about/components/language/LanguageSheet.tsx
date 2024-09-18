@@ -6,6 +6,7 @@ import { Globe } from 'lucide-react'
 import { useLocale, useTranslations } from 'next-intl'
 import Link from 'next-intl/link'
 import { cn } from '@/about/lib/utils'
+import { plus_jakarta_sans } from '@/app/fonts'
 
 type LanguageSheetProps = {
   buttonProps?: ButtonProps
@@ -51,15 +52,16 @@ export function LanguageSheet({ buttonProps }: LanguageSheetProps) {
           variant="ghost"
           className={cn(
             'items-center gap-2 flex hover:bg-[#66666680] rounded-full',
-            buttonProps?.className
+            buttonProps?.className,
+            plus_jakarta_sans.className
           )}
         >
           <Globe size={20} color="#fff" />
 
-          <p className="text-[white] text-sm">{language}</p>
+          <p className={`text-[white] text-sm ${plus_jakarta_sans.className}`}>{language}</p>
         </Button>
       </SheetTrigger>
-      <SheetContent side="top" className="h-full md:p-20 lg:p-40">
+      <SheetContent side="top" className={`h-full md:p-20 lg:p-40 ${plus_jakarta_sans.className}`}>
         <SheetHeader>
           <SheetTitle className="text-3xl lg:text-4xl font-bold">
             {t('preferenceLanguage')}
