@@ -1,17 +1,11 @@
 import { NextIntlClientProvider } from 'next-intl'
 import { notFound } from 'next/navigation'
 import '../../globalsSmartCities.css'
-import { Plus_Jakarta_Sans as FontSans } from 'next/font/google'
 import { cn } from '@/about/lib/utils'
 import { LayoutProvider } from '@/about/contexts'
 import { Layout } from '@/about/components/layout'
 import { Analytics } from '@/about/components/analytics'
 import { plus_jakarta_sans } from '@/app/fonts'
-
-const fontSans = FontSans({
-  subsets: ['latin'],
-  variable: '--font-sans'
-})
 
 export function generateStaticParams() {
   return [{ locale: 'en' }, { locale: 'pt' }, { locale: 'es' }, { locale: 'zh' }]
@@ -51,7 +45,6 @@ export default async function LocaleLayout({
       <body
         className={cn(
           'min-h-screen bg-background font-sans antialiased',
-          fontSans.className,
           plus_jakarta_sans.className
         )}
       >
