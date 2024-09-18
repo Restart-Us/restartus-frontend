@@ -9,6 +9,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '..
 import { Button } from '../ui/button'
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '../ui/sheet'
 import { cn } from '@/about/lib/utils'
+import { plus_jakarta_sans } from '@/app/fonts'
 
 export function Layout({ children }: PropsWithChildren) {
   const { mobileMenu, toggleMobileMenu } = useContext(LayoutContext)
@@ -50,7 +51,11 @@ export function Layout({ children }: PropsWithChildren) {
   ]
 
   return (
-    <div className={`${mobileMenu ? 'overflow-hidden' : 'overflow-auto'} h-screen`}>
+    <div
+      className={`${mobileMenu ? 'overflow-hidden' : 'overflow-auto'} h-screen ${
+        plus_jakarta_sans.className
+      }`}
+    >
       <div
         className={`${
           mobileMenu ? 'flex flex-col' : 'hidden'

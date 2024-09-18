@@ -4,6 +4,7 @@ import { HtmlHTMLAttributes, RefObject } from 'react'
 import { Button } from '../ui/button'
 import { Dialog, DialogContent, DialogTrigger } from '../ui/dialog'
 import { VideoControls } from '../video'
+import { plus_jakarta_sans } from '@/app/fonts'
 
 type HeroContentProps = HtmlHTMLAttributes<HTMLDivElement> & {
   videoRef: RefObject<HTMLVideoElement>
@@ -15,7 +16,7 @@ export function HeroContent({ videoRef, ...props }: HeroContentProps) {
   return (
     <div
       {...props}
-      className="absolute bottom-[15%] md:bottom-8 left-1/2 transform -translate-x-1/2 w-full px-4 md:px-8"
+      className={`absolute bottom-[15%] md:bottom-8 left-1/2 transform -translate-x-1/2 w-full px-4 md:px-8 ${plus_jakarta_sans.className}`}
     >
       <div className="w-full flex flex-col gap-8 md:gap-16">
         <div className="flex flex-col gap-4 xl:mx-48">

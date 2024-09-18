@@ -3,9 +3,8 @@ import React, { useState } from 'react'
 import Image from 'next/image'
 import { plus_jakarta_sans } from '@/app/fonts'
 import { useLocale, useTranslations } from 'next-intl'
-
+import Link from 'next-intl/link'
 import { createContact } from '@/services/contactService'
-import Link from 'next/link'
 
 const Footer = () => {
   const [locale, t] = [useLocale(), useTranslations('footer')]

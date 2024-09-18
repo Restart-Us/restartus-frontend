@@ -1,3 +1,4 @@
+import { plus_jakarta_sans } from '@/app/fonts'
 import { cn } from '@/smart-cities/lib/utils'
 import { HtmlHTMLAttributes } from 'react'
 
@@ -9,7 +10,8 @@ export function SectionTitle({ className, ...props }: SectionTitleProps) {
       {...props}
       className={cn(
         'text-4xl leading-[1.2em] font-bold md:leading-[38px] md:max-w-[432px]',
-        className
+        className,
+        plus_jakarta_sans.className
       )}
     />
   )
