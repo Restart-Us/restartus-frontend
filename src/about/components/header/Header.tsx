@@ -22,7 +22,11 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
   return (
     <header
       {...props}
-      className={cn('w-full py-4 px-4 md:px-8 flex items-center justify-center', className)}
+      className={cn(
+        'w-full py-4 px-4 md:px-8 flex items-center justify-center',
+        className,
+        plus_jakarta_sans.className
+      )}
     >
       <nav className="w-full flex items-center justify-between xl:mx-12">
         <div className="flex items-center gap-4">
@@ -46,7 +50,7 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
 
           <Button
             variant="link"
-            className="text-[white] hover:underline hidden min-[1150px]:flex"
+            className={`text-[white] hover:underline hidden min-[1150px]:flex ${plus_jakarta_sans.className}`}
             onClick={() => {
               scrollToElementById('differentiates')
             }}
@@ -66,7 +70,7 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
 
           <Button
             variant="link"
-            className="text-[white] hover:underline hidden min-[1150px]:flex"
+            className={`text-[white] hover:underline hidden min-[1150px]:flex ${plus_jakarta_sans.className}`}
             onClick={() => {
               scrollToElementById('techSolution')
             }}
@@ -76,7 +80,7 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
 
           <Button
             variant="link"
-            className="text-[white] hover:underline hidden min-[1150px]:flex"
+            className={`text-[white] hover:underline hidden min-[1150px]:flex ${plus_jakarta_sans.className}`}
             onClick={() => {
               scrollToElementById('academy')
             }}
@@ -86,7 +90,7 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
 
           <Button
             variant="link"
-            className="text-[white] hover:underline hidden min-[1150px]:flex"
+            className={`text-[white] hover:underline hidden min-[1150px]:flex ${plus_jakarta_sans.className}`}
             onClick={() => {
               scrollToElementById('smartCities')
             }}
@@ -98,32 +102,37 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
         <div className="flex items-center gap-4">
           <LanguageSheet
             buttonProps={{
-              className: 'hidden min-[1150px]:flex text-[white] text-sm'
+              className: `hidden min-[1150px]:flex text-[white] text-sm ${plus_jakarta_sans.className}`
             }}
           />
 
           <Popover>
             <PopoverTrigger asChild>
-              <Button className="hidden text-[white] bg-[#1E1E20] hover:bg-[##1E1E20] hover:opacity-95 min-[1150px]:block">
+              <Button
+                className={`hidden text-[white] bg-[#1E1E20] hover:bg-[##1E1E20] hover:opacity-95 min-[1150px]:block ${plus_jakarta_sans.className}`}
+              >
                 {t('contact')}
               </Button>
             </PopoverTrigger>
             <PopoverContent className="w-fit">
               <div className="flex items-center gap-2">
-                <p className="font-semibold">Email:</p>
+                <p className={`font-semibold ${plus_jakarta_sans.className}`}>Email:</p>
 
-                <p className="">info@restartus.org</p>
+                <p className={plus_jakarta_sans.className}>info@restartus.org</p>
               </div>
               <div className="flex items-center gap-2">
-                <p className=" font-semibold">{t('phone')}:</p>
+                <p className={`font-semibold ${plus_jakarta_sans.className}`}>{t('phone')}:</p>
 
-                <p className="">+351 913 867 906</p>
+                <p className={plus_jakarta_sans.className}>+351 913 867 906</p>
               </div>
             </PopoverContent>
           </Popover>
         </div>
 
-        <button className="min-[1150px]:hidden text-sm text-[white]" onClick={toggleMobileMenu}>
+        <button
+          className={`min-[1150px]:hidden text-sm text-[white] ${plus_jakarta_sans.className}`}
+          onClick={toggleMobileMenu}
+        >
           {t('menu')}
         </button>
       </nav>
