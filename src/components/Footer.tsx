@@ -82,7 +82,7 @@ const Footer = () => {
                     <li>
                       <Link
                         href="/about"
-                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex items-center px-0 py-1.5"
+                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex items-center px-0 py-1.5 no-popup"
                       >
                         {t('link1')}
                       </Link>
