@@ -41,7 +41,10 @@ export function Academy() {
       </SectionContentArea>
 
       <SectionImageArea>
-        <div className="w-full h-min max-h-[383.84px] relative">
+        <div
+          className="w-full h-min max-h-[383.84px] relative"
+          onClick={() => window.open('https://www.restartusacademy.org/', '_blank')}
+        >
           <SectionImage
             src={'/assets/restartus-academy.jpg'}
             className={isVisible ? 'animate-slide-in-right' : 'invisible'}

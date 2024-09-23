@@ -19,7 +19,10 @@ export function SmartCities() {
   return (
     <Section id="smartCities" className="flex-col-reverse">
       <SectionImageArea>
-        <div className="w-full h-min max-h-[383.84px] relative">
+        <div
+          className="w-full h-min max-h-[383.84px] relative"
+          onClick={() => window.open('https://app.restartus.org/smartcities', '_blank')}
+        >
           <SectionImage src={'/assets/smart-cities.jpg'} width="560" height="360" alt="" />
 
           <Image
@@ -47,7 +50,7 @@ export function SmartCities() {
           <Button
             className="bg-[#1E1E20] text-[white] hover:bg-[##1E1E20] hover:opacity-95 font-bold"
             size="lg"
-            onClick={() => window.open('https://app.restartus.org/pt/smartcities', '_blank')}
+            onClick={() => window.open('https://app.restartus.org/smartcities', '_blank')}
           >
             {t('learnAbout')}
           </Button>
