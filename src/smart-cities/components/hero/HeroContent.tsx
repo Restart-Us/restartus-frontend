@@ -2,8 +2,8 @@
 import { HtmlHTMLAttributes, RefObject } from 'react'
 import { Button } from '../ui/button'
 import { VideoControls } from '../video'
-import { useTranslations } from 'next-intl'
 import { Dialog, DialogContent, DialogHeader, DialogTrigger } from '../ui/dialog'
+import { useLocale, useTranslations } from 'next-intl'
 
 type HeroContentProps = HtmlHTMLAttributes<HTMLDivElement> & {
   videoRef: RefObject<HTMLVideoElement>
@@ -11,6 +11,7 @@ type HeroContentProps = HtmlHTMLAttributes<HTMLDivElement> & {
 
 export function HeroContent({ videoRef, ...props }: HeroContentProps) {
   const t = useTranslations('Hero')
+  const locale = useLocale()
 
   return (
     <div
@@ -39,7 +40,11 @@ export function HeroContent({ videoRef, ...props }: HeroContentProps) {
 
             <DialogContent className="h-[50vh] w-[100vw] p-2 rounded">
               <iframe
-                src="https://www.youtube.com/embed/dheWQodzAZY"
+                src={
+                  locale === 'pt'
+                    ? 'https://www.youtube.com/embed/LbFO1Hv7K0c'
+                    : 'https://www.youtube.com/embed/5wCQGr4XN7A'
+                }
                 className="w-full h-full"
                 allowFullScreen
                 title="RestartUs - Futuro do Trabalho para Smart Cities | Work Tech AI"

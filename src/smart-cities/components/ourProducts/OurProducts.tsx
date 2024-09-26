@@ -1,5 +1,5 @@
 'use client'
-import { useTranslations } from 'next-intl'
+import { useLocale, useTranslations } from 'next-intl'
 import {
   Section,
   SectionContentArea,
@@ -14,6 +14,7 @@ import { Button } from '../ui/button'
 
 export function OurProducts() {
   const t = useTranslations('OurProducts')
+  const locale = useLocale()
 
   return (
     <Section id="ourProducts" className="flex-col-reverse">
@@ -50,7 +51,11 @@ export function OurProducts() {
 
           <DialogContent className="h-[50vh] w-[100vw] p-2 rounded">
             <iframe
-              src="https://www.youtube.com/embed/dheWQodzAZY"
+              src={
+                locale === 'pt'
+                  ? 'https://www.youtube.com/embed/LbFO1Hv7K0c'
+                  : 'https://www.youtube.com/embed/5wCQGr4XN7A'
+              }
               className="w-full h-full"
               allowFullScreen
               title="RestartUs - Futuro do Trabalho para Smart Cities | Work Tech AI"
