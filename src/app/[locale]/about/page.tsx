@@ -1,16 +1,13 @@
-import { SmartCities } from '@/about/components/smart-cities'
+import { Academy } from '@/about/components/academy'
+import { Beneficiaries } from '@/about/components/beneficiaries'
 import { Differentiates } from '@/about/components/differentiates'
 import { Footer } from '@/about/components/footer'
 import { Hero } from '@/about/components/hero'
-import { Values } from '@/about/components/values'
-import { Academy } from '@/about/components/academy'
-import { Metadata, ResolvingMetadata } from 'next'
-import { OurProducts } from '@/about/components/ourProducts'
+import { SmartCities } from '@/about/components/smart-cities'
 import { TechSolution } from '@/about/components/techSolution'
-import { Beneficiaries } from '@/about/components/beneficiaries'
-
+import { Values } from '@/about/components/values'
+import { Metadata, ResolvingMetadata } from 'next'
 import { Restartus } from '@/about/components/restartus'
-import { Municipalities } from '@/about/components/municipalities'
 
 type Props = {
   params?: { locale: string }
@@ -62,12 +59,10 @@ export default function Index({ params, searchParams }: Props) {
       <Hero />
       <Restartus />
       <Differentiates />
-      {/* <OurProducts /> */}
       <TechSolution />
       <Beneficiaries />
       <Academy />
       <SmartCities />
-      {/* <Municipalities /> */}
       <Values />
       <Footer />
     </>

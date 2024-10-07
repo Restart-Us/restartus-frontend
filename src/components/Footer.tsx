@@ -89,6 +89,24 @@ const Footer = () => {
                     </li>
 
                     <li>
+                      <Link
+                        href="/smartcities"
+                        className="no-popup text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex items-center px-0 py-1.5"
+                      >
+                        Smart Cities
+                      </Link>
+                    </li>
+
+                    <li>
+                      <Link
+                        href="https://www.restartusacademy.org/"
+                        className="no-popup text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex items-center px-0 py-1.5"
+                      >
+                        RestartUs Academy
+                      </Link>
+                    </li>
+
+                    <li>
                       <a
                         href="https://shop.restartus.org/"
                         className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex items-center px-0 py-1.5"
