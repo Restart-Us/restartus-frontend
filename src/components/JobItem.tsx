@@ -60,6 +60,7 @@ const JobItem = ({ title, numbers, sum = false, forceDecimal = false }: any) => 
 
   }, [isVisible]);
 
+
   return (
     <li
       ref={counterElementRef}
