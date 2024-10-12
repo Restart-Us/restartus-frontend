@@ -42,7 +42,7 @@ export function Academy() {
 
       <SectionImageArea>
         <div
-          className="w-full h-min max-h-[383.84px] relative"
+          className="w-full h-min max-h-[383.84px] relative cursor-pointer"
           onClick={() => window.open('https://www.restartusacademy.org/', '_blank')}
         >
           <SectionImage
