@@ -20,7 +20,7 @@ export function SmartCities() {
     <Section id="smartCities" className="flex-col-reverse">
       <SectionImageArea>
         <div
-          className="w-full h-min max-h-[383.84px] relative"
+          className="w-full h-min max-h-[383.84px] relative cursor-pointer"
           onClick={() => window.open('https://app.restartus.org/smartcities', '_blank')}
         >
           <SectionImage src={'/assets/smart-cities.jpg'} width="560" height="360" alt="" />
