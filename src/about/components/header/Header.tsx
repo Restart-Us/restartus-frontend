@@ -1,13 +1,13 @@
 'use client'
 import { plus_jakarta_sans } from '@/app/fonts'
 import { LayoutContext } from '@/about/contexts'
-import { cn } from '@/about/lib/utils'
+import { cn } from '@/shared/lib/utils'
 import { useLocale, useTranslations } from 'next-intl'
 import Image from 'next/image'
 import { HtmlHTMLAttributes, useContext } from 'react'
-import { LanguageSheet } from '../language'
-import { Button } from '../ui/button'
-import { Popover, PopoverContent, PopoverTrigger } from '../ui/popover'
+import { LanguageSheet } from '../../../shared/components/language'
+import { Button } from '../../../shared/components/ui/button'
+import { Popover, PopoverContent, PopoverTrigger } from '../../../shared/components/ui/popover'
 
 export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>) {
   const [locale, t] = [useLocale(), useTranslations('Header')]

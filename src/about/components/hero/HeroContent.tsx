@@ -1,9 +1,9 @@
 'use client'
 import { useTranslations } from 'next-intl'
 import { HtmlHTMLAttributes, RefObject } from 'react'
-import { Button } from '../ui/button'
-import { Dialog, DialogContent, DialogTrigger } from '../ui/dialog'
-import { VideoControls } from '../video'
+import { Button } from '../../../shared/components/ui/button'
+import { Dialog, DialogContent, DialogTrigger } from '../../../shared/components/ui/dialog'
+import { VideoControls } from '../../../shared/components/video'
 import { plus_jakarta_sans } from '@/app/fonts'
 
 type HeroContentProps = HtmlHTMLAttributes<HTMLDivElement> & {

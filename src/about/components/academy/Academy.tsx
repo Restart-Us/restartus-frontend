@@ -1,7 +1,7 @@
 'use client'
-import { useObserver } from '@/about/hooks'
+import { useObserver } from '@/shared/hooks'
 import { useTranslations } from 'next-intl'
-import { Button } from '../ui/button'
+import { Button } from '../../../shared/components/ui/button'
 import { useRef } from 'react'
 import {
   Section,
@@ -11,9 +11,9 @@ import {
   SectionImageArea,
   SectionTitle,
   SectionTopic
-} from '../section'
+} from '../../../shared/components/section'
 import Image from 'next/image'
-import { cn } from '@/about/lib/utils'
+import { cn } from '@/shared/lib/utils'
 
 export function Academy() {
   const t = useTranslations('Academy')

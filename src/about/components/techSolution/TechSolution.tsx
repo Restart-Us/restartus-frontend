@@ -1,6 +1,6 @@
 'use client'
 import { useTranslations } from 'next-intl'
-import { Section, SectionTitle, SectionTopic } from '../section'
+import { Section, SectionTitle, SectionTopic } from '../../../shared/components/section'
 
 export function TechSolution() {
   const t = useTranslations('TechSolution')

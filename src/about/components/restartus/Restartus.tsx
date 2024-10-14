@@ -1,7 +1,6 @@
 'use client'
-import { useObserver } from '@/about/hooks'
+import { useObserver } from '@/shared/hooks'
 import { useTranslations } from 'next-intl'
-import { Button } from '../ui/button'
 import { useRef } from 'react'
 import {
   Section,
@@ -11,9 +10,7 @@ import {
   SectionImageArea,
   SectionTitle,
   SectionTopic
-} from '../section'
-import Image from 'next/image'
-import { cn } from '@/about/lib/utils'
+} from '../../../shared/components/section'
 
 export function Restartus() {
   const t = useTranslations('Restartus')

@@ -8,7 +8,7 @@ import {
   SectionImageArea,
   SectionTitle,
   SectionTopic
-} from '../section'
+} from '@/shared/components/section'
 
 export function Companies() {
   const t = useTranslations('Companies')

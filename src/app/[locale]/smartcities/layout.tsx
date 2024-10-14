@@ -2,10 +2,10 @@ import { NextIntlClientProvider } from 'next-intl'
 import { notFound } from 'next/navigation'
 import '../../globalsSmartCities.css'
 import { Plus_Jakarta_Sans as FontSans } from 'next/font/google'
-import { cn } from '@/smart-cities/lib/utils'
+import { cn } from '@/shared/lib/utils'
 import { LayoutProvider } from '@/smart-cities/contexts'
 import { Layout } from '@/smart-cities/components/layout'
-import { Analytics } from '@/smart-cities/components/analytics'
+import { Analytics } from '@/shared/components/analytics'
 
 const fontSans = FontSans({
   subsets: ['latin'],

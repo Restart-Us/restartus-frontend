@@ -12,6 +12,6 @@
   },
   "aliases": {
     "components": "@/smart-cities/components",
-    "utils": "@/smart-cities/lib/utils"
+    "utils": "@/shared/lib/utils"
   }
 }

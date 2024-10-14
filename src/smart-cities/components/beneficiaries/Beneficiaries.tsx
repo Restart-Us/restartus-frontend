@@ -1,6 +1,6 @@
 'use client'
+import { Section, SectionTitle } from '@/shared/components/section'
 import { useTranslations } from 'next-intl'
-import { Section, SectionTitle } from '../section'
 import Image from 'next/image'
 
 export function Beneficiaries() {

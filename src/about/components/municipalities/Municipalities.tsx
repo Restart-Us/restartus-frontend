@@ -10,7 +10,7 @@ import {
   SectionImageArea,
   SectionTitle,
   SectionTopic
-} from '../section'
+} from '../../../shared/components/section'
 
 export function Municipalities() {
   const t = useTranslations('Municipalities')

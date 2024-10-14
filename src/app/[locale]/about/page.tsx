@@ -1,7 +1,7 @@
 import { Academy } from '@/about/components/academy'
 import { Beneficiaries } from '@/about/components/beneficiaries'
 import { Differentiates } from '@/about/components/differentiates'
-import { Footer } from '@/about/components/footer'
+import { Footer } from '@/shared/components/footer'
 import { Hero } from '@/about/components/hero'
 import { SmartCities } from '@/about/components/smart-cities'
 import { TechSolution } from '@/about/components/techSolution'

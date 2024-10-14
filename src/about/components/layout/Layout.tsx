@@ -5,10 +5,21 @@ import { useLocale, useTranslations } from 'next-intl'
 import Link from 'next-intl/link'
 import Image from 'next/image'
 import { PropsWithChildren, useContext, useMemo, useState } from 'react'
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '../ui/accordion'
-import { Button } from '../ui/button'
-import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '../ui/sheet'
-import { cn } from '@/about/lib/utils'
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger
+} from '@/shared/components/ui/accordion'
+import { Button } from '@/shared/components/ui/button'
+import {
+  Sheet,
+  SheetContent,
+  SheetHeader,
+  SheetTitle,
+  SheetTrigger
+} from '@/shared/components/ui/sheet'
+import { cn } from '@/shared/lib/utils'
 import { plus_jakarta_sans } from '@/app/fonts'
 
 export function Layout({ children }: PropsWithChildren) {

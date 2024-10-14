@@ -8,9 +8,9 @@ import {
   SectionImageArea,
   SectionTitle,
   SectionTopic
-} from '../section'
-import { Dialog, DialogContent, DialogTrigger } from '../ui/dialog'
-import { Button } from '../ui/button'
+} from '@/shared/components/section'
+import { Dialog, DialogContent, DialogTrigger } from '@/shared/components/ui/dialog'
+import { Button } from '@/shared/components/ui/button'
 
 export function OurProducts() {
   const t = useTranslations('OurProducts')
