@@ -1,11 +1,9 @@
+import { plus_jakarta_sans } from '@/app/fonts'
+import { Analytics } from '@/shared/components/analytics'
+import { cn } from '@/shared/lib/utils'
 import { NextIntlClientProvider } from 'next-intl'
 import { notFound } from 'next/navigation'
 import '../../globalsSmartCities.css'
-import { cn } from '@/shared/lib/utils'
-import { LayoutProvider } from '@/shared/contexts'
-import { Layout } from '@/shared/components/layout'
-import { Analytics } from '@/shared/components/analytics'
-import { plus_jakarta_sans } from '@/app/fonts'
 
 export function generateStaticParams() {
   return [{ locale: 'en' }, { locale: 'pt' }, { locale: 'es' }, { locale: 'zh' }]
@@ -49,9 +47,7 @@ export default async function LocaleLayout({
         )}
       >
         <NextIntlClientProvider locale={locale} messages={messages}>
-          <LayoutProvider>
-            <Layout>{children}</Layout>
-          </LayoutProvider>
+          {children}
         </NextIntlClientProvider>
       </body>
     </html>

@@ -1,13 +1,7 @@
-import { Academy } from '@/about/components/academy'
-import { Beneficiaries } from '@/about/components/beneficiaries'
-import { Differentiates } from '@/about/components/differentiates'
+import Header from '@/contact/components/Header'
+import { Main } from '@/contact/components/main/Main'
 import { Footer } from '@/shared/components/footer'
-import { Hero } from '@/about/components/hero'
-import { SmartCities } from '@/about/components/smart-cities'
-import { TechSolution } from '@/about/components/techSolution'
-import { Values } from '@/about/components/values'
 import { Metadata, ResolvingMetadata } from 'next'
-import { Restartus } from '@/about/components/restartus'
 
 type Props = {
   params?: { locale: string }
@@ -56,14 +50,8 @@ export async function generateMetadata(
 export default function Index({ params, searchParams }: Props) {
   return (
     <>
-      <Hero />
-      <Restartus />
-      <Differentiates />
-      <TechSolution />
-      <Beneficiaries />
-      <Academy />
-      <SmartCities />
-      <Values />
+      <Header />
+      <Main />
       <Footer />
     </>
   )

@@ -1,112 +1,39 @@
 {
-  "Header": {
-    "contact": "Contact",
-    "phone": "Phone",
-    "close": "Close",
-    "restartus": "Platform",
-    "differentiates": "Differentials",
-    "ourProducts": "Products",
-    "techSolution": "Solutions",
-    "academy": "Academy",
-    "smartCities": "Smart Cities",
-    "values": "Values",
-    "preferenceLanguage": "Select your preferred language",
-    "menu": "Menu"
+  "header": {
+    "button1": "Login",
+    "button2": "Already a member",
+    "menu1": "Resume",
+    "menu2": "Business",
+    "menu3": "Shop"
   },
-  "Hero": {
-    "videoIsNotSupported": "Your browser does not support the video element.",
-    "title": "The Next-Gen Work Technology Platform",
-    "subtitle": "We democratize access through an all-in-one platform adapted to the needs of any worker in the new global economy."
-  },
-  "Restartus": {
-    "topic": "OUR PLATFORM",
-    "title": "The future of work within everyone’s reach",
-    "description": "At RestartUs, job opportunities materialize quickly and easily. We are a platform dedicated to connecting workers of all skill levels with dynamic opportunities in an ever-evolving market. Our mission is to drive careers and foster personal and professional growth through innovative technological solutions. Discover how we are transforming the way people find jobs and develop the skills for success in the challenging landscape of a changing job market."
-  },
-  "Academy": {
-    "topic": "SOLUTION FOR COMPANIES",
-    "title": "RestartUs Academy",
-    "description": "At RestartUs Academy, we are committed to providing an innovative and differentiating solution for companies' professional training needs. We combine exclusive learning benefits with affordable costs, tailoring them to the individual needs of each employee. With thousands of professionals benefiting from our platform, we are proud to offer a learning environment that drives growth and professional development. At RestartUs Academy, we empower professionals and teams to reach their full potential, preparing them for the challenges and opportunities of today’s market.",
-    "learnAbout": "Learn more"
-  },
-  "Differentiates": {
-    "title": "What sets us apart?",
-    "digitalizationAI": "AI Job Search",
-    "tokens": "Token Rewards",
-    "smes": "All-in-one platform",
-    "professionalTraining": "Extra Income and Training"
-  },
-  "OurProducts": {
-    "topic": "OUR PRODUCTS",
-    "title": "Predictive analysis: a way to get ahead of the future through our technology",
-    "strategicData": "Strategic data for decision making",
-    "sectoralAnalysis": "Graphs with regional sectoral analysis",
-    "reportAnalysis": "Intelligent report analysis",
-    "learnAbout": "Learn more"
-  },
-  "TechSolution": {
-    "topic": "TECHNOLOGICAL WORK SOLUTION",
-    "title": "Technology and Performance",
-    "practical": "more practical compared to LinkedIn and other platforms",
-    "faster": "faster than other online job offering tools",
-    "deliver": "to deliver results generated in job searches",
-    "second": "second"
-  },
-  "Beneficiaries": {
-    "title": "Main Beneficiaries",
-    "workers": "Workers",
-    "companies": "Companies",
-    "municipalities": "Municipalities"
-  },
-  "Municipalities": {
-    "topic": "BENEFITS",
-    "title": "Municipalities fully integrated with the future of work",
-    "description": "Through RestartUs, municipalities solve one of the main social and economic challenges: professional placement and relocation. We provide strategic data on the on-demand activity of workers and companies in each region, including real-time socioeconomic information such as interests, skill needs, and educational level. Our SaaS offers a complete control panel with information for strategic municipal decisions based on updated data. This information is delivered in dashboards or specific reports, with no need for integration, ensuring total security."
-  },
-  "SmartCities": {
-    "topic": "SOLUTION FOR MUNICIPALITIES",
-    "title": "Smart Cities",
-    "description": "Our innovative approach is not limited to individuals. We are also committed to contributing to the development of Smart Cities. Through partnerships with local governments, we implement SaaS and Govtech solutions that improve the efficiency of public services. Using AI and Machine Learning technologies, we facilitate the job search and offer processes in critical sectors, maximizing professional relocation in local economies and SMEs. We aim not only to empower individuals but also to drive the advancement of smart cities, where work and innovation intersect.",
-    "learnAbout": "Learn more"
-  },
-  "Values": {
-    "title": "Our Values",
-    "titleStep1": "Social Innovation:",
-    "titleStep2": "Maximum Democratization:",
-    "titleStep3": "Ethical Emancipation:",
-    "titleStep4": "Digital Transformation:",
-    "step1": "At RestartUs, we believe in constantly seeking new solutions and innovative approaches to meet the challenges of the job market. We are committed to using cutting-edge technology and modern practices to offer services and tools that respond to the ever-evolving needs of the workers we serve.",
-    "step2": "We value the power of empowerment and personal and professional development with equal opportunities. Our goal is to empower professionals by democratizing access to the tools, resources, and opportunities needed for them to reach their full potential in the job market. Through access to information, education, and support, we help professionals take control of their careers and achieve success.",
-    "step3": "At RestartUs, we prioritize ethical emancipation, which involves promoting autonomy and development for people, ensuring that these practices respect values such as justice, transparency, and respect for human rights. We treat with the utmost respect the data obtained in all interactions with our users. We understand that this process is crucial for developing technologies that address social demands while respecting the sovereignty of each region we operate in. Our goal is to shape the future of work, empowering all the workers who bring it to life.",
-    "step4": "We offer an integrated platform to facilitate human resource search and business expansion."
+  "Main": {
+    "title": "Contact Sales",
+    "description1": "Zoom keeps you and your team connected wherever you are, so you can get more done, together.",
+    "description2": "Fill out the form to get in touch with one of our representatives.",
+    "country": "Your country",
+    "cardTitle": "Please enter your information",
+    "cardDescription": "* Required Information",
+    "message": "Message",
+    "maxCharacters": "You have entered {length} out of {maxLength} characters."
   },
   "footer": {
     "title1": "Project",
     "title2": "Community",
     "title3": "Contact",
-    "title4": "Want to start improving your professional future right now? Register now on the Portal!",
+    "title4": "Want to start improving your professional future right away? Register on the Portal now!",
     "link1": "About us",
     "link2": "Economy Shop",
-    "link3": "RTCash Whitepaper",
+    "link3": "Whitepaper RTCash",
     "link4": "Impact Partnerships",
     "link5": "Awards",
     "link6": "Basic Income",
-
-    "link7": "FAQ",
+    "link7": "Frequently Asked Questions",
     "link8": "Mentorship",
     "link9": "Terms of Use",
     "link10": "Privacy Policy",
     "link11": "Cookie Policy",
-
     "link12": "Contact",
     "link13": "Share your ideas",
-
     "copyright": "@2023–2024 RestartUs. All rights reserved."
-  },
-  "Components": {
-    "Video": {
-      "play": "Play video",
-      "pause": "Pause video"
-    }
   }
 }
