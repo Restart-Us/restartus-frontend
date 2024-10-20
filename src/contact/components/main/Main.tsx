@@ -31,16 +31,23 @@ import {
 import { Textarea } from '@/shared/components/ui/textarea'
 import { cn } from '@/shared/lib/utils'
 
-const contactFormSchema = z.object({
-  country: z.string().min(1),
-  email: z.string().email(),
-  message: z.string().max(400)
-})
-
-type ContactForm = z.infer<typeof contactFormSchema>
+type ContactForm = {
+  country: string
+  email: string
+  message: string
+}
 
 export function Main() {
   const t = useTranslations('Main')
+
+  const contactFormSchema = z.object({
+    country: z.string().min(1, { message: t('countryMinError') }),
+    email: z.string().email({ message: t('emailError') }),
+    message: z
+      .string()
+      .min(1, { message: t('messageMinError') })
+      .max(400, { message: t('messageMaxError') })
+  })
 
   const form = useForm<ContactForm>({
     resolver: zodResolver(contactFormSchema),
@@ -54,41 +61,45 @@ export function Main() {
   const onSubmit = () => {}
 
   return (
-    <Section className="mt-12">
-      <SectionContentArea>
-        <h1 className="text-[32px] text- font-semibold">{t('title')}</h1>
-        <p>{t('description1')}</p>
-        <p>{t('description2')}</p>
+    <Section className="mt-12 md:px-10 mx-0 max-w-none lg:px-16">
+      <Form {...form}>
+        <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-8 w-full">
+          <SectionContentArea className="md:flex-row md:gap-10 md:max-w-none">
+            <div className="flex flex-col gap-4 md:w-6/12">
+              <h1 className="text-[32px] lg:text-5xl font-semibold">{t('title')}</h1>
+              <p className="lg:text-xl">{t('description1')}</p>
+              <p className="lg:text-xl">{t('description2')}</p>
 
-        <Form {...form}>
-          <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-8">
-            <FormField
-              control={form.control}
-              name="country"
-              render={({ field }) => (
-                <FormItem>
-                  <FormControl>
-                    <Input placeholder={t('country')} {...field} />
-                  </FormControl>
-                  <FormMessage />
-                </FormItem>
-              )}
-            />
-
-            <SectionImageArea>
-              <SectionImage
-                src="/images/contact.jpg"
-                alt=""
-                height={200}
-                width={200}
-                className="rounded-2xl"
+              <FormField
+                control={form.control}
+                name="country"
+                render={({ field }) => (
+                  <FormItem>
+                    <FormControl>
+                      <Input placeholder={t('country')} {...field} />
+                    </FormControl>
+                    <FormMessage />
+                  </FormItem>
+                )}
               />
-            </SectionImageArea>
 
-            <Card className="border-4 rounded-xl border-[#00ff8e]">
-              <CardHeader>
-                <CardTitle className="text-md leading-[19.2px]">{t('cardTitle')}</CardTitle>
-                <CardDescription>{t('cardDescription')}</CardDescription>
+              <SectionImageArea className="md:max-w-none lg:mt-4">
+                <SectionImage
+                  src="/images/contact.jpg"
+                  alt=""
+                  height={400}
+                  width={400}
+                  className="rounded-2xl"
+                />
+              </SectionImageArea>
+            </div>
+
+            <Card className="border-4 rounded-xl border-[#00ff8e] md:w-6/12 h-fit">
+              <CardHeader className="lg:flex-row lg:justify-between">
+                <CardTitle className="text-md leading-[19.2px] lg:text-2xl">
+                  {t('cardTitle')}
+                </CardTitle>
+                <CardDescription className="min-w-fit">{t('cardDescription')}</CardDescription>
               </CardHeader>
               <CardContent className="flex flex-col gap-4">
                 <FormField
@@ -112,7 +123,9 @@ export function Main() {
                       <FormControl>
                         <Textarea placeholder={t('message')} maxLength={400} {...field} />
                       </FormControl>
-                      <FormDescription className={cn(field.value.length >= 400 && 'text-red-600')}>
+                      <FormDescription
+                        className={cn('text-xs', field.value.length >= 400 && 'text-red-600')}
+                      >
                         {t('maxCharacters', {
                           maxLength: 400,
                           length: field.value.length
@@ -122,11 +135,25 @@ export function Main() {
                     </FormItem>
                   )}
                 />
+
+                <p className="text-sm lg:text-[16px]">
+                  By submitting the form, I agree to the{' '}
+                  <a href="#" className="text-blue-600">
+                    Privacy Policy
+                  </a>
+                </p>
+
+                <Button
+                  className="self-end w-fit rounded-full text-white font-semibold text-[16px]"
+                  size="lg"
+                >
+                  {t('submit')}
+                </Button>
               </CardContent>
             </Card>
-          </form>
-        </Form>
-      </SectionContentArea>
+          </SectionContentArea>
+        </form>
+      </Form>
     </Section>
   )
 }

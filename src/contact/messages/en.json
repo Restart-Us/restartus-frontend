@@ -14,7 +14,13 @@
     "cardTitle": "Please enter your information",
     "cardDescription": "* Required Information",
     "message": "Message",
-    "maxCharacters": "You have entered {length} out of {maxLength} characters."
+    "maxCharacters": "You have entered {length} out of {maxLength} characters.",
+    "policy": "By submitting the form, I agree to the Privacy Policy",
+    "submit": "Submit",
+    "countryMinError": "This field is required.",
+    "emailError": "Please enter a valid email.",
+    "messageMinError": "This field is required.",
+    "messageMaxError": "Maximum character limit reached."
   },
   "footer": {
     "title1": "Project",
