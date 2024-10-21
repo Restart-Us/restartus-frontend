@@ -223,12 +223,8 @@ const Footer = () => {
                   <ul>
                     <li>
                       <Link
-                        href={
-                          locale === 'en'
-                            ? 'https://restartus.org/contato-europa-en/'
-                            : 'https://restartus.org/contato-europa/'
-                        }
-                        className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex items-center px-0 py-1.5"
+                        href="/contact"
+                        className="no-popup text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex items-center px-0 py-1.5"
                       >
                         {t('link12')}
                       </Link>
