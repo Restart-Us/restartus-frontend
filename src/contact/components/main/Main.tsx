@@ -1,26 +1,12 @@
 'use client'
-import {
-  Form,
-  FormControl,
-  FormDescription,
-  FormField,
-  FormItem,
-  FormLabel,
-  FormMessage
-} from '@/shared/components/ui/form'
-import { useTranslations } from 'next-intl'
-import { Input } from '@/shared/components/ui/input'
-import { Button } from '@/shared/components/ui/button'
-import { z } from 'zod'
-import { useForm } from 'react-hook-form'
-import { zodResolver } from '@hookform/resolvers/zod'
-import Image from 'next/image'
+import { useSendEmail } from '@/mutations/smtp'
 import {
   Section,
   SectionContentArea,
   SectionImage,
   SectionImageArea
 } from '@/shared/components/section'
+import { Button } from '@/shared/components/ui/button'
 import {
   Card,
   CardContent,
@@ -28,8 +14,21 @@ import {
   CardHeader,
   CardTitle
 } from '@/shared/components/ui/card'
+import {
+  Form,
+  FormControl,
+  FormDescription,
+  FormField,
+  FormItem,
+  FormMessage
+} from '@/shared/components/ui/form'
+import { Input } from '@/shared/components/ui/input'
 import { Textarea } from '@/shared/components/ui/textarea'
 import { cn } from '@/shared/lib/utils'
+import { zodResolver } from '@hookform/resolvers/zod'
+import { useTranslations } from 'next-intl'
+import { useForm } from 'react-hook-form'
+import { z } from 'zod'
 
 type ContactForm = {
   country: string
@@ -39,6 +38,8 @@ type ContactForm = {
 
 export function Main() {
   const t = useTranslations('Main')
+
+  const { mutateAsync: sendEmail, isPending } = useSendEmail()
 
   const contactFormSchema = z.object({
     country: z.string().min(1, { message: t('countryMinError') }),
@@ -58,12 +59,33 @@ export function Main() {
     }
   })
 
-  const onSubmit = () => {}
-
   return (
     <Section className="mt-12 md:px-10 mx-0 max-w-none lg:px-16">
       <Form {...form}>
-        <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-8 w-full">
+        <form
+          onSubmit={form.handleSubmit(data =>
+            sendEmail({
+              sender: {
+                email: data.email
+              },
+              to: [
+                {
+                  email: 'teste@gmail.com'
+                }
+              ],
+              subject: 'Assunto do Email',
+              htmlContent: `
+              <html>
+                <body>
+                  <p>País: ${data.country}</p>
+                  <p>Mensagem: ${data.message}</p>
+                </body>
+              </html>
+            `
+            })
+          )}
+          className="space-y-8 w-full"
+        >
           <SectionContentArea className="md:flex-row md:gap-10 md:max-w-none">
             <div className="flex flex-col gap-4 md:w-6/12">
               <h1 className="text-[32px] lg:text-5xl font-semibold">{t('title')}</h1>
@@ -94,7 +116,7 @@ export function Main() {
               </SectionImageArea>
             </div>
 
-            <Card className="border-4 rounded-xl border-[#00ff8e] md:w-6/12 h-fit">
+            <Card className="border-4 rounded-xl border-[#FFCA2C] md:w-6/12 h-fit bg-[#202124] text-white">
               <CardHeader className="lg:flex-row lg:justify-between">
                 <CardTitle className="text-md leading-[19.2px] lg:text-2xl">
                   {t('cardTitle')}
@@ -121,7 +143,12 @@ export function Main() {
                   render={({ field }) => (
                     <FormItem>
                       <FormControl>
-                        <Textarea placeholder={t('message')} maxLength={400} {...field} />
+                        <Textarea
+                          placeholder={t('message')}
+                          maxLength={400}
+                          className="text-black"
+                          {...field}
+                        />
                       </FormControl>
                       <FormDescription
                         className={cn('text-xs', field.value.length >= 400 && 'text-red-600')}
@@ -144,6 +171,7 @@ export function Main() {
                 </p>
 
                 <Button
+                  disabled={isPending}
                   className="self-end w-fit rounded-full text-white font-semibold text-[16px]"
                   size="lg"
                 >

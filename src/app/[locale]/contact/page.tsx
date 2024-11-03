@@ -49,10 +49,10 @@ export async function generateMetadata(
 
 export default function Index({ params, searchParams }: Props) {
   return (
-    <>
+    <main className="bg-[#202124] text-white">
       <Header />
       <Main />
       <Footer />
-    </>
+    </main>
   )
 }
