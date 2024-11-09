@@ -1,5 +1,5 @@
 'use client'
-import { useObserver } from '@/smart-cities/hooks'
+import { useObserver } from '@/shared/hooks'
 import { useTranslations } from 'next-intl'
 import { useRef } from 'react'
 import {
