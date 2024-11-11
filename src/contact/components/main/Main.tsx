@@ -165,14 +165,14 @@ export function Main() {
 
                 <p className="text-sm lg:text-[16px]">
                   By submitting the form, I agree to the{' '}
-                  <a href="#" className="text-blue-600">
+                  <a href="#" className="text-white font-bold underline">
                     Privacy Policy
                   </a>
                 </p>
 
                 <Button
                   disabled={isPending}
-                  className="self-end w-fit rounded-full text-white font-semibold text-[16px]"
+                  className="self-end w-fit rounded-full font-semibold text-[16px] bg-[#FFCA2C] text-black hover:bg-[#FFCA2C]"
                   size="lg"
                 >
                   {t('submit')}
