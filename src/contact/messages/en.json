@@ -17,6 +17,8 @@
     "maxCharacters": "You have entered {length} out of {maxLength} characters.",
     "policy": "By submitting the form, I agree to the",
     "policy-anchor": "Privacy Policy",
+    "toast-success-title": "Message sent successfully",
+    "toast-success-description": "We will respond as soon as possible",
     "submit": "Submit",
     "countryMinError": "This field is required.",
     "emailError": "Please enter a valid email.",

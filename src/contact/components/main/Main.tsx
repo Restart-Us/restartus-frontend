@@ -24,6 +24,7 @@ import {
 } from '@/shared/components/ui/form'
 import { Input } from '@/shared/components/ui/input'
 import { Textarea } from '@/shared/components/ui/textarea'
+import { useToast } from '@/shared/hooks/use-toast'
 import { cn } from '@/shared/lib/utils'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { useTranslations } from 'next-intl'
@@ -39,7 +40,7 @@ type ContactForm = {
 export function Main() {
   const t = useTranslations('Main')
 
-  const { mutateAsync: sendEmail, isPending } = useSendEmail()
+  const { toast } = useToast()
 
   const contactFormSchema = z.object({
     country: z.string().min(1, { message: t('countryMinError') }),
@@ -59,6 +60,17 @@ export function Main() {
     }
   })
 
+  const { mutateAsync: sendEmail, isPending } = useSendEmail({
+    onSuccess() {
+      toast({
+        title: t('toast-success-title'),
+        description: t('toast-success-description')
+      })
+
+      form.reset()
+    }
+  })
+
   return (
     <Section className="mt-12 md:px-10 mx-0 max-w-none lg:px-16">
       <Form {...form}>
@@ -75,22 +87,27 @@ export function Main() {
               ],
               subject: 'User contact / RestartUs platform',
               htmlContent: `
-                <html>
-                  <body style="font-family: Arial, sans-serif; line-height: 1.6; color: #333;">
-                    <div style="padding: 20px; border: 1px solid #ddd; border-radius: 5px; max-width: 600px; margin: auto;">
-                      <div style="text-align: center; margin-bottom: 20px;">
-                        <h2 style="color: #555;">Novo contato recebido</h2>
-                      </div>
-                      <div style="padding: 10px; background-color: #f9f9f9; border-radius: 5px;">
-                        <p style="font-size: 1.1em; font-weight: bold; color: #444;">${data.country}</p>
-                      </div>
-                      <div style="margin-top: 20px; padding: 10px; background-color: #f2f2f2; border-radius: 5px;">
-                        <p style="font-size: 1.1em; color: #333; white-space: pre-wrap;">${data.message}</p>
-                      </div>
-                    </div>
-                  </body>
-                </html>
-              `
+  <html>
+    <body style="font-family: Arial, sans-serif; color: #ddd; background-color: #202124; padding: 20px; margin: 0;">
+      <div style="max-width: 600px; margin: auto; background-color: #333; border-radius: 8px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); overflow: hidden;">
+        
+        <div style="background-color: #4CAF50; padding: 20px; text-align: center;">
+          <h2 style="color: #fff; font-size: 24px; margin: 0;">Novo Contato Recebido</h2>
+        </div>
+        
+        <div style="padding: 20px;">
+          <p style="font-size: 1.1em; margin: 0 0 15px; color: #ddd;"><strong>País:</strong> ${data.country}</p>
+          <p style="font-size: 1.1em; margin: 0 0 15px; color: #ddd;"><strong>E-mail:</strong> ${data.email}</p>
+        </div>
+        
+        <div style="background-color: #444; padding: 20px; border-top: 1px solid #555;">
+          <p style="font-size: 1.1em; color: #ccc; white-space: pre-wrap; margin: 0;">${data.message}</p>
+        </div>
+        
+      </div>
+    </body>
+  </html>
+`
             })
           )}
           className="space-y-8 w-full"
