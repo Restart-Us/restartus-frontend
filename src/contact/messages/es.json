@@ -17,6 +17,8 @@
     "maxCharacters": "Ha ingresado {length} de {maxLength} caracteres.",
     "policy": "Al enviar el formulario, acepto la",
     "policy-anchor": "Política de Privacidad",
+    "toast-success-title": "Mensaje enviado con éxito",
+    "toast-success-description": "Le responderemos lo antes posible",
     "submit": "Enviar",
     "countryMinError": "Este campo es obligatorio.",
     "emailError": "Por favor, ingrese un correo electrónico válido.",

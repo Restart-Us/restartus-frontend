@@ -21,7 +21,9 @@
     "countryMinError": "此字段为必填项。",
     "emailError": "请输入有效的电子邮箱。",
     "messageMinError": "此字段为必填项。",
-    "messageMaxError": "已达到字符上限。"
+    "messageMaxError": "已达到字符上限。",
+    "toast-success-title": "消息发送成功",
+    "toast-success-description": "我们会尽快回复您"
   },
   "footer": {
     "title1": "项目",
