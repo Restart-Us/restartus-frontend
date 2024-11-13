@@ -70,18 +70,27 @@ export function Main() {
               },
               to: [
                 {
-                  email: 'teste@gmail.com'
+                  email: 'info@restartus.org'
                 }
               ],
-              subject: 'Assunto do Email',
+              subject: 'User contact / RestartUs platform',
               htmlContent: `
-              <html>
-                <body>
-                  <p>País: ${data.country}</p>
-                  <p>Mensagem: ${data.message}</p>
-                </body>
-              </html>
-            `
+                <html>
+                  <body style="font-family: Arial, sans-serif; line-height: 1.6; color: #333;">
+                    <div style="padding: 20px; border: 1px solid #ddd; border-radius: 5px; max-width: 600px; margin: auto;">
+                      <div style="text-align: center; margin-bottom: 20px;">
+                        <h2 style="color: #555;">Novo contato recebido</h2>
+                      </div>
+                      <div style="padding: 10px; background-color: #f9f9f9; border-radius: 5px;">
+                        <p style="font-size: 1.1em; font-weight: bold; color: #444;">${data.country}</p>
+                      </div>
+                      <div style="margin-top: 20px; padding: 10px; background-color: #f2f2f2; border-radius: 5px;">
+                        <p style="font-size: 1.1em; color: #333; white-space: pre-wrap;">${data.message}</p>
+                      </div>
+                    </div>
+                  </body>
+                </html>
+              `
             })
           )}
           className="space-y-8 w-full"
@@ -164,7 +173,7 @@ export function Main() {
                 />
 
                 <p className="text-sm lg:text-[16px]">
-                  {t('policy')}
+                  {t('policy')}{' '}
                   <a href="#" className="text-white font-bold underline">
                     {t('policy-anchor')}
                   </a>
