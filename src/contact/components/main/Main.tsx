@@ -164,9 +164,9 @@ export function Main() {
                 />
 
                 <p className="text-sm lg:text-[16px]">
-                  By submitting the form, I agree to the{' '}
+                  {t('policy')}
                   <a href="#" className="text-white font-bold underline">
-                    Privacy Policy
+                    {t('policy-anchor')}
                   </a>
                 </p>
 
