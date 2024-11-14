@@ -191,7 +191,11 @@ export function Main() {
 
                 <p className="text-sm lg:text-[16px]">
                   {t('policy')}{' '}
-                  <a href="#" className="text-white font-bold underline">
+                  <a
+                    target="_blank"
+                    href="https://restartus.org/politica-de-privacidade-2/"
+                    className="text-white font-bold underline"
+                  >
                     {t('policy-anchor')}
                   </a>
                 </p>
