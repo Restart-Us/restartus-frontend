@@ -1,10 +1,10 @@
 import { NextIntlClientProvider } from 'next-intl'
 import { notFound } from 'next/navigation'
 import '../../globalsSmartCities.css'
-import { cn } from '@/about/lib/utils'
+import { cn } from '@/shared/lib/utils'
 import { LayoutProvider } from '@/about/contexts'
 import { Layout } from '@/about/components/layout'
-import { Analytics } from '@/about/components/analytics'
+import { Analytics } from '@/shared/components/analytics'
 import { plus_jakarta_sans } from '@/app/fonts'
 
 export function generateStaticParams() {

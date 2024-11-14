@@ -1,5 +1,5 @@
 'use client'
-import { useObserver } from '@/smart-cities/hooks'
+import { useObserver } from '@/shared/hooks'
 import { useTranslations } from 'next-intl'
 import { useRef } from 'react'
 import {
@@ -10,7 +10,7 @@ import {
   SectionImageArea,
   SectionTitle,
   SectionTopic
-} from '../section'
+} from '@/shared/components/section'
 
 export function Product() {
   const t = useTranslations('Product')

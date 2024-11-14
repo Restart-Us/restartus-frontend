@@ -8,10 +8,10 @@ import {
   SectionImageArea,
   SectionTitle,
   SectionTopic
-} from '../section'
-import { Button } from '../ui/button'
+} from '../../../shared/components/section'
+import { Button } from '../../../shared/components/ui/button'
 import Image from 'next/image'
-import { cn } from '@/about/lib/utils'
+import { cn } from '@/shared/lib/utils'
 
 export function SmartCities() {
   const t = useTranslations('SmartCities')

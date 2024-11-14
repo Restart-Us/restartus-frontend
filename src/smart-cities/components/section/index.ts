@@ -1,7 +1,0 @@
-export * from './Section'
-export * from './SectionContentArea'
-export * from './SectionDescription'
-export * from './SectionImage'
-export * from './SectionImageArea'
-export * from './SectionTitle'
-export * from './SectionTopic'

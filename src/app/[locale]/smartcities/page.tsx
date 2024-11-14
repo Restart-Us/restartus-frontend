@@ -1,7 +1,7 @@
 import { Beneficiaries } from '@/smart-cities/components/beneficiaries'
 import { Companies } from '@/smart-cities/components/companies'
 import { Differentiates } from '@/smart-cities/components/differentiates'
-import { Footer } from '@/smart-cities/components/footer'
+import { Footer } from '@/shared/components/footer'
 import { Hero } from '@/smart-cities/components/hero'
 import { HowItWorks } from '@/smart-cities/components/howItWorks'
 import { Municipalities } from '@/smart-cities/components/municipalities'

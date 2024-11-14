@@ -5,9 +5,21 @@ import { useLocale, useTranslations } from 'next-intl'
 import Link from 'next-intl/link'
 import Image from 'next/image'
 import { PropsWithChildren, useContext, useMemo, useState } from 'react'
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '../ui/accordion'
-import { Button } from '../ui/button'
-import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '../ui/sheet'
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger
+} from '@/shared/components/ui/accordion'
+import { Button } from '@/shared/components/ui/button'
+import {
+  Sheet,
+  SheetContent,
+  SheetHeader,
+  SheetTitle,
+  SheetTrigger
+} from '@/shared/components/ui/sheet'
+import { cn } from '@/shared/lib/utils'
 
 export function Layout({ children }: PropsWithChildren) {
   const { mobileMenu, toggleMobileMenu } = useContext(LayoutContext)
@@ -191,7 +203,12 @@ export function Layout({ children }: PropsWithChildren) {
                   <Link key={language.value} href="/smartcities" locale={language.value}>
                     <Button
                       variant={language.value === locale ? 'default' : 'ghost'}
-                      className="h-[56px] w-full lg:w-[254px] text-lg justify-start"
+                      className={cn(
+                        'h-[56px] w-full lg:w-[254px] text-lg justify-start',
+                        language.value === locale
+                          ? 'bg-[#18181b] text-[#fff] hover:bg-[#18181b] hover:opacity-90'
+                          : 'hover:bg-[#F4F4F5]'
+                      )}
                     >
                       {language.label}
                     </Button>

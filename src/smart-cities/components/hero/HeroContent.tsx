@@ -1,8 +1,8 @@
 'use client'
 import { HtmlHTMLAttributes, RefObject } from 'react'
-import { Button } from '../ui/button'
-import { VideoControls } from '../video'
-import { Dialog, DialogContent, DialogHeader, DialogTrigger } from '../ui/dialog'
+import { Button } from '@/shared/components/ui/button'
+import { VideoControls } from '@/shared/components/video'
+import { Dialog, DialogContent, DialogHeader, DialogTrigger } from '@/shared/components/ui/dialog'
 import { useLocale, useTranslations } from 'next-intl'
 
 type HeroContentProps = HtmlHTMLAttributes<HTMLDivElement> & {
