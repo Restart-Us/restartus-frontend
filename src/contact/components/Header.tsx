@@ -1,11 +1,10 @@
 'use client'
-import React from 'react'
-import Image from 'next/image'
 import { plus_jakarta_sans } from '@/app/fonts'
+import { cn } from '@/shared/lib/utils'
 import { useLocale, useTranslations } from 'next-intl'
 import Link from 'next-intl/link'
+import Image from 'next/image'
 import { IoClose } from 'react-icons/io5'
-import { handleLoginFlow } from '@/lib/utils'
 import '../../styles/theme.css'
 
 const Header = () => {
@@ -22,15 +21,19 @@ const Header = () => {
               <ul className="menu menu-horizontal text-gray-50">
                 {/* Navbar menu content here */}
                 <li>
-                  <a href="https://restartus.org/cv-tools/">{t('menu1')}</a>
+                  <a className={plus_jakarta_sans.className} href="https://restartus.org/cv-tools/">
+                    {t('menu1')}
+                  </a>
                 </li>
                 <li>
-                  <a className="trigger-modal" href="#!">
+                  <a className={cn('trigger-modal', plus_jakarta_sans.className)} href="#!">
                     {t('menu2')}
                   </a>
                 </li>
                 <li>
-                  <a href="https://restartus.org/shop/">{t('menu3')}</a>
+                  <a href="https://restartus.org/shop/" className={plus_jakarta_sans.className}>
+                    {t('menu3')}
+                  </a>
                 </li>
               </ul>
             </div>
@@ -98,7 +101,9 @@ const Header = () => {
                 onClick={() => {}}
                 className={`btn-cta-login ${
                   locale !== 'pt' && ' !p-2 md:p-[10px] '
-                } max-w-[106px] md:max-w-none text-black top-[14px] bg-[#FFCA2C]`}
+                } max-w-[106px] md:max-w-none text-black top-[14px] bg-[#FFCA2C] ${
+                  plus_jakarta_sans.className
+                }`}
               >
                 {t('button1')}
               </button>

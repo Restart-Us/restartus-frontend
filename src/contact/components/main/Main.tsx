@@ -124,7 +124,7 @@ export function Main() {
                 render={({ field }) => (
                   <FormItem>
                     <FormControl>
-                      <Input placeholder={t('country')} {...field} />
+                      <Input className="text-black" placeholder={t('country')} {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>
@@ -156,7 +156,7 @@ export function Main() {
                   render={({ field }) => (
                     <FormItem>
                       <FormControl>
-                        <Input placeholder="Email *" {...field} />
+                        <Input className="text-black" placeholder="Email *" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
