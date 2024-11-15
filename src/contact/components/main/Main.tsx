@@ -68,6 +68,13 @@ export function Main() {
       })
 
       form.reset()
+    },
+    onError() {
+      toast({
+        title: t('toast-error-title'),
+        description: t('toast-error-description'),
+        variant: 'destructive'
+      })
     }
   })
 

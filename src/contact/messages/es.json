@@ -19,6 +19,8 @@
     "policy-anchor": "Política de Privacidad",
     "toast-success-title": "Mensaje enviado con éxito",
     "toast-success-description": "Le responderemos lo antes posible",
+    "toast-error-title": "Ocurrió un error",
+    "toast-error-description": "Por favor, inténtalo de nuevo más tarde o contacta con soporte.",
     "submit": "Enviar",
     "countryMinError": "Este campo es obligatorio.",
     "emailError": "Por favor, ingrese un correo electrónico válido.",
