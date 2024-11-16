@@ -18,7 +18,6 @@ export function createSmtpService() {
       }
 
       const data = await response.json()
-      console.log('Email enviado com sucesso:', data)
     } catch (error: any) {
       console.error(error?.message)
     }
