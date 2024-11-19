@@ -1,8 +1,6 @@
 import type { SendEmailRequest } from './types'
 
 export function createSmtpService() {
-  const endpoint = 'smtp'
-
   const sendEmail = async (emailData: SendEmailRequest) => {
     try {
       const response = await fetch('/api/sendEmail', {
