@@ -121,7 +121,7 @@ export function Main() {
         >
           <SectionContentArea className="md:flex-row md:gap-10 md:max-w-none">
             <div className="flex flex-col gap-4 md:w-6/12">
-              <h1 className="text-[32px] lg:text-5xl font-semibold">{t('title')}</h1>
+              <h1 className="text-2xl lg:text-3xl xl:text-5xl font-semibold">{t('title')}</h1>
               <p className="lg:text-xl">{t('description1')}</p>
               <p className="lg:text-xl">{t('description2')}</p>
 
@@ -150,8 +150,8 @@ export function Main() {
             </div>
 
             <Card className="border-4 rounded-xl border-[#FFCA2C] md:w-6/12 h-fit bg-[#202124] text-white">
-              <CardHeader className="lg:flex-row lg:justify-between">
-                <CardTitle className="text-md leading-[19.2px] lg:text-2xl">
+              <CardHeader className="xl:flex-row xl:justify-between">
+                <CardTitle className="text-md leading-[19.2px] lg:text-xl xl:text-2xl">
                   {t('cardTitle')}
                 </CardTitle>
                 <CardDescription className="min-w-fit">{t('cardDescription')}</CardDescription>
