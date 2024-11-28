@@ -13,26 +13,26 @@ export async function generateMetadata(
   parent: ResolvingMetadata
 ): Promise<Metadata> {
   const en = {
-    title: 'The Future of Work Within Everyone’s Reach',
+    title: 'We Appreciate Your Interest',
     description:
-      'We democratize access through an all-in-one platform adapted to the needs of any worker in the new global economy.'
+      'At RestartUs, we value your interest in our platform and the innovative solutions we offer.'
   }
 
   const pt = {
-    title: 'O Futuro do Trabalho ao Alcance de Todos',
+    title: 'Apreciamos o Seu Interesse',
     description:
-      'Democratizamos o acesso através de uma plataforma all-in-one adaptada às necessidades de qualquer trabalhador inserido na nova economia global.'
+      'Na RestartUs, valorizamos o seu interesse na nossa plataforma e nas soluções inovadoras que oferecemos.'
   }
 
   const es = {
-    title: 'El Futuro del Trabajo al Alcance de Todos',
+    title: 'Apreciamos Tu Interés',
     description:
-      'Democratizamos el acceso a través de una plataforma todo en uno adaptada a las necesidades de cualquier trabajador en la nueva economía global.'
+      'En RestartUs, valoramos tu interés en nuestra plataforma y en las soluciones innovadoras que ofrecemos.'
   }
 
   const zh = {
-    title: '未来的工作人人可及',
-    description: '我们通过一体化平台，满足全球新经济中每位劳动者的需求，民主化了获取途径。'
+    title: '感谢您的兴趣',
+    description: '在 RestartUs，我们重视您对我们平台和我们提供的创新解决方案的兴趣。'
   }
 
   switch (params?.locale) {

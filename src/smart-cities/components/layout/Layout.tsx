@@ -204,7 +204,7 @@ export function Layout({ children }: PropsWithChildren) {
                     <Button
                       variant={language.value === locale ? 'default' : 'ghost'}
                       className={cn(
-                        'h-[56px] w-full lg:w-[254px] text-lg justify-start',
+                        'h-[56px] w-full lg:w-[254px] text-lg justify-start text-[#000]',
                         language.value === locale
                           ? 'bg-[#18181b] text-[#fff] hover:bg-[#18181b] hover:opacity-90'
                           : 'hover:bg-[#F4F4F5]'
