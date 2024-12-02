@@ -58,7 +58,7 @@ const Header = () => {
                 </svg>
               </label>
             </div>
-            {locale === 'en' && (
+            {locale !== 'pt' && (
               <Link
                 href="/contact"
                 locale="pt"
