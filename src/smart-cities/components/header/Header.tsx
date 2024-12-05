@@ -8,6 +8,7 @@ import { HtmlHTMLAttributes, useContext } from 'react'
 import { LanguageSheet } from '@/shared/components/language'
 import { Button } from '@/shared/components/ui/button'
 import { Popover, PopoverContent, PopoverTrigger } from '@/shared/components/ui/popover'
+import Link from 'next/link'
 
 export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>) {
   const [locale, t] = [useLocale(), useTranslations('Header')]
@@ -120,25 +121,13 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
             }}
           />
 
-          <Popover>
-            <PopoverTrigger asChild>
-              <Button className="hidden text-[white] bg-[#1E1E20] hover:bg-[##1E1E20] hover:opacity-95 min-[1150px]:block">
-                {t('contact')}
-              </Button>
-            </PopoverTrigger>
-            <PopoverContent className="w-fit">
-              <div className="flex items-center gap-2">
-                <p className="font-semibold">Email:</p>
-
-                <p className="">info@restartus.org</p>
-              </div>
-              <div className="flex items-center gap-2">
-                <p className=" font-semibold">{t('phone')}:</p>
-
-                <p className="">+351 913 867 906</p>
-              </div>
-            </PopoverContent>
-          </Popover>
+          <Link href="/contact">
+            <Button
+              className={`hidden text-[white] bg-[#1E1E20] hover:bg-[##1E1E20] hover:opacity-95 min-[1150px]:block ${plus_jakarta_sans.className}`}
+            >
+              {t('contact')}
+            </Button>
+          </Link>
         </div>
 
         <button className="min-[1150px]:hidden text-sm text-[white]" onClick={toggleMobileMenu}>
