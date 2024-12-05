@@ -9,10 +9,11 @@ import { cn } from '@/shared/lib/utils'
 import { plus_jakarta_sans } from '@/app/fonts'
 
 type LanguageSheetProps = {
+  to: string
   buttonProps?: ButtonProps
 }
 
-export function LanguageSheet({ buttonProps }: LanguageSheetProps) {
+export function LanguageSheet({ buttonProps, to }: LanguageSheetProps) {
   const [locale, t] = [useLocale(), useTranslations('Header')]
 
   const language = useMemo(() => {
@@ -69,7 +70,7 @@ export function LanguageSheet({ buttonProps }: LanguageSheetProps) {
         </SheetHeader>
         <div className="mt-16 grid sm:grid-cols-2 xl:grid-cols-4 gap-8">
           {languages.map(language => (
-            <Link key={language.value} href="/about" locale={language.value}>
+            <Link key={language.value} href={to} locale={language.value}>
               <Button
                 variant={language.value === locale ? 'default' : 'ghost'}
                 className={cn(
