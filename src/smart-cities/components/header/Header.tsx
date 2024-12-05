@@ -114,6 +114,7 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
 
         <div className="flex items-center gap-4">
           <LanguageSheet
+            to="/smartcities"
             buttonProps={{
               className: 'hidden min-[1150px]:flex text-[white] text-sm'
             }}
