@@ -1,13 +1,13 @@
 'use client'
-import { plus_jakarta_sans } from '@/app/fonts'
 import { LayoutContext } from '@/about/contexts'
+import { plus_jakarta_sans } from '@/app/fonts'
 import { cn } from '@/shared/lib/utils'
 import { useLocale, useTranslations } from 'next-intl'
 import Image from 'next/image'
+import Link from 'next/link'
 import { HtmlHTMLAttributes, useContext } from 'react'
 import { LanguageSheet } from '../../../shared/components/language'
 import { Button } from '../../../shared/components/ui/button'
-import { Popover, PopoverContent, PopoverTrigger } from '../../../shared/components/ui/popover'
 
 export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>) {
   const [locale, t] = [useLocale(), useTranslations('Header')]
@@ -58,16 +58,6 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
             {t('differentiates')}
           </Button>
 
-          {/* <Button
-            variant="link"
-            className="text-[white] hover:underline hidden min-[1150px]:flex"
-            onClick={() => {
-              scrollToElementById('ourProducts')
-            }}
-          >
-            {t('ourProducts')}
-          </Button> */}
-
           <Button
             variant="link"
             className={`text-[white] hover:underline hidden min-[1150px]:flex ${plus_jakarta_sans.className}`}
@@ -107,27 +97,13 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
             }}
           />
 
-          <Popover>
-            <PopoverTrigger asChild>
-              <Button
-                className={`hidden text-[white] bg-[#1E1E20] hover:bg-[##1E1E20] hover:opacity-95 min-[1150px]:block ${plus_jakarta_sans.className}`}
-              >
-                {t('contact')}
-              </Button>
-            </PopoverTrigger>
-            <PopoverContent className="w-fit">
-              <div className="flex items-center gap-2">
-                <p className={`font-semibold ${plus_jakarta_sans.className}`}>Email:</p>
-
-                <p className={plus_jakarta_sans.className}>info@restartus.org</p>
-              </div>
-              <div className="flex items-center gap-2">
-                <p className={`font-semibold ${plus_jakarta_sans.className}`}>{t('phone')}:</p>
-
-                <p className={plus_jakarta_sans.className}>+351 913 867 906</p>
-              </div>
-            </PopoverContent>
-          </Popover>
+          <Link href="/contact">
+            <Button
+              className={`hidden text-[white] bg-[#1E1E20] hover:bg-[##1E1E20] hover:opacity-95 min-[1150px]:block ${plus_jakarta_sans.className}`}
+            >
+              {t('contact')}
+            </Button>
+          </Link>
         </div>
 
         <button
