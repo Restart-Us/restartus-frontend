@@ -1,10 +1,4 @@
 'use client'
-import { LayoutContext } from '@/smart-cities/contexts/LayoutContext'
-import { Globe, X } from 'lucide-react'
-import { useLocale, useTranslations } from 'next-intl'
-import Link from 'next-intl/link'
-import Image from 'next/image'
-import { PropsWithChildren, useContext, useMemo, useState } from 'react'
 import {
   Accordion,
   AccordionContent,
@@ -20,6 +14,12 @@ import {
   SheetTrigger
 } from '@/shared/components/ui/sheet'
 import { cn } from '@/shared/lib/utils'
+import { LayoutContext } from '@/smart-cities/contexts/LayoutContext'
+import { Globe, X } from 'lucide-react'
+import { useLocale, useTranslations } from 'next-intl'
+import Link from 'next-intl/link'
+import Image from 'next/image'
+import { PropsWithChildren, useContext, useMemo, useState } from 'react'
 
 export function Layout({ children }: PropsWithChildren) {
   const { mobileMenu, toggleMobileMenu } = useContext(LayoutContext)
@@ -160,23 +160,11 @@ export function Layout({ children }: PropsWithChildren) {
               </AccordionContent>
             </AccordionItem>
 
-            <AccordionItem value="contact">
-              <AccordionTrigger className="text-[black] text-left font-bold px-4 py-4 text-3xl">
+            <Link href="/contact">
+              <button className="text-[black] text-left font-bold px-4 py-4 text-3xl">
                 {t('contact')}
-              </AccordionTrigger>
-              <AccordionContent className="flex flex-col px-8 py-1">
-                <div className="flex items-center gap-2">
-                  <p className="text-[black] font-semibold">Email:</p>
-
-                  <p className="text-[black]">info@restartus.org</p>
-                </div>
-                <div className="flex items-center gap-2">
-                  <p className="text-[black] font-semibold">{t('phone')}:</p>
-
-                  <p className="text-[black]">+351 913 867 906</p>
-                </div>
-              </AccordionContent>
-            </AccordionItem>
+              </button>
+            </Link>
           </Accordion>
         </div>
 
