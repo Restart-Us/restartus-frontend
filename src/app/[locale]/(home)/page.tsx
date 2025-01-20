@@ -38,7 +38,16 @@ export async function generateMetadata(
 export default function Index({ params, searchParams }: Props) {
   return (
     <>
-
+      <Header />
+      <Hero />
+      <Job />
+      <TheFutureOfWork />
+      <WelcomeToSeasonOne />
+      <SocialImpact />
+      <InclusiveEconomy />
+      <EconomyShop />
+      <Footer />
+      <ShowPopup />
     </>
   )
 }
