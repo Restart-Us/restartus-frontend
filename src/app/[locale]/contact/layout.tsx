@@ -6,6 +6,8 @@ import { notFound } from 'next/navigation'
 import '../../globalsSmartCities.css'
 import { Toaster } from '@/shared/components/ui/toaster'
 
+export const runtime = 'edge';
+
 export function generateStaticParams() {
   return [{ locale: 'en' }, { locale: 'pt' }, { locale: 'es' }, { locale: 'zh' }]
 }

@@ -9,6 +9,8 @@ const fontSans = FontSans({
   variable: '--font-sans'
 })
 
+export const runtime = 'edge';
+
 export function generateStaticParams() {
   return [{ locale: 'en' }, { locale: 'pt' }]
 }
