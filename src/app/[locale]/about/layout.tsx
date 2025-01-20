@@ -7,6 +7,8 @@ import { Layout } from '@/about/components/layout'
 import { Analytics } from '@/shared/components/analytics'
 import { plus_jakarta_sans } from '@/app/fonts'
 
+export const runtime = 'edge';
+
 export function generateStaticParams() {
   return [{ locale: 'en' }, { locale: 'pt' }, { locale: 'es' }, { locale: 'zh' }]
 }

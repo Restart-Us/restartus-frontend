@@ -11,6 +11,8 @@ import { TechSolution } from '@/smart-cities/components/techSolution'
 import { Workers } from '@/smart-cities/components/workers'
 import { Metadata, ResolvingMetadata } from 'next'
 
+export const runtime = 'edge';
+
 type Props = {
   params?: { locale: string }
   searchParams?: { [key: string]: string | string[] | undefined }

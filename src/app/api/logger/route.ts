@@ -1,5 +1,7 @@
 import { NextResponse } from "next/server";
 export const dynamic = 'force-dynamic' // defaults to auto
+export const runtime = 'edge';
+
 var hasher = require('wordpress-hash-node');
 export async function GET(request: Request, { params }: any) {
     if (params?.email) {

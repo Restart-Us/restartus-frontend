@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { instance } from './instance'
+export const runtime = 'edge';
 
 export async function POST(req: NextRequest): Promise<NextResponse> {
   try {

@@ -8,6 +8,7 @@ export default function Index() {
 
       <meta name="theme-color" content="black" />
       <title>RestartUS - Signup</title>
+      <meta name="robots" content="noindex" />
       <main className="form-signin">
         <FormSignUp />
       </main>

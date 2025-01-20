@@ -40,6 +40,7 @@ export default async function LocaleLayout({
   return (
     <html lang={locale}>
       <head>
+        <meta name="robots" content="noindex" />
         <meta property="og:image" content="https://app.restartus.org/restartus_share_image.png" />
         <meta property="og:image:type" content="image/png" />
         <meta property="og:image:width" content="1200" />

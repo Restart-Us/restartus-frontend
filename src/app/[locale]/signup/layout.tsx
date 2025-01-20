@@ -4,6 +4,8 @@ import { NextIntlClientProvider } from 'next-intl'
 import { notFound } from 'next/navigation'
 import Script from 'next/script'
 
+export const runtime = 'edge';
+
 export function generateStaticParams() {
   return [{ locale: 'en' }, { locale: 'pt' }, { locale: 'es' }, { locale: 'zh' }]
 }
@@ -32,6 +34,7 @@ export default async function LocaleLayout({
   return (
     <html lang={locale}>
       <head>
+        <meta name="robots" content="noindex" />
         <meta property="og:image" content="https://app.restartus.org/restartus_share_image.png" />
         <meta property="og:image:type" content="image/png" />
         <meta property="og:image:width" content="1200" />
