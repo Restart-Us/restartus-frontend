@@ -187,6 +187,7 @@ const SearchInput = memo(({
                                 id='search-form-input'
                                 value={currentState.searchQuery}
                                 onChange={handleInputChange('searchQuery')}
+                                required
                                 className="w-full text-base text-gray-700 bg-transparent placeholder-gray-400 focus:outline-none"
                                 placeholder="Qual função procura?"
                             />
@@ -322,7 +323,7 @@ const SearchForm = () => {
                 url += `/portugal/${normalizedJob}`;
             } else if (normalizedLocation) {
                 // Apenas localização
-                url += `/${normalizedLocation}`;
+                url += `/portugal/${normalizedLocation}`;
             }
         } else if (!currentState.searchQuery.length && normalizedLocation) {
             url += `/${normalizedLocation}`;
