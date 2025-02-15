@@ -31,7 +31,7 @@ const Header = () => {
                                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" className="inline-block w-6 h-6 text-gray-100 stroke-current"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
                             </label>
                         </div>
-                        {locale === 'en' && <Link href="/" locale="pt" className="inline-flex absolute md:hidden md:left-[none] left-14 top-[30%] h-10 w-1/2 py-0.5">
+                        {locale != 'pt' && <Link href="/" locale="pt" className="inline-flex absolute md:hidden md:left-[none] left-14 top-[30%] h-10 w-1/2 py-0.5">
                             <Image src="/assets/artPortugal.webp" alt="Portugal" className="rounded-full border-[#fff] height-[auto] w-6 h-6 " width={50} height={34} />
                             {/* <span>PT</span> */}
                         </Link>}
@@ -40,7 +40,7 @@ const Header = () => {
                             <span className='md:hidden'><img className='w-[150px]' src='./assets/logo.svg' /></span>
                         </div>
                         <div className="inline-flex items-center absolute right-2 md:right-4 md:min-w-[286px] justify-end">
-                            {locale === 'en' && <Link href="/" locale="pt" className="md:inline-flex hidden justify-end mr-4  h-10 py-0.5">
+                            {locale != 'pt' && <Link href="/" locale="pt" className="md:inline-flex hidden justify-end mr-4  h-10 py-0.5">
                                 <Image src="/assets/artPortugal.webp" alt="Portugal" className="rounded-full border-[#fff] height-[auto] w-8 h-8  " width={50} height={34} />
                             </Link>}
 
@@ -63,7 +63,7 @@ const Header = () => {
                         <li className='text-2xl'><a className="trigger-modal" href='#!'>{t('menu2')}</a></li>
                         <li className='text-2xl'><a href='https://restartus.org/shop/'>{t('menu3')}</a></li>
                         <li className="flex flex-row mt-2">
-                            {locale === 'en' &&
+                            {locale != 'pt' &&
                                 <>
                                     <Link href="/" locale="pt" className="inline-flex h-10 w-1/2 py-0.5">
                                         <Image src="/assets/artPortugal.webp" alt="Portugal" className="border border-solid border-[#fff] height-[auto] w-6 h-6 rounded-full md:w-auto" width={50} height={34} />

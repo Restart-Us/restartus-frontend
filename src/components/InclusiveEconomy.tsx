@@ -82,10 +82,8 @@ const InclusiveEconomy = () => {
                 setSlideMob((prev) => (prev === 2 ? 0 : prev + 1));
             }
 
-
-
-
-            slideMobRef.current.style.transform = `transform: translateX(-${slideMobRef.current.offsetWidth * (slideMob + 1)}px);`
+            if (slideMobRef.current)
+                slideMobRef.current.style.transform = `transform: translateX(-${slideMobRef.current.offsetWidth * (slideMob + 1)}px);`
         }, 3000); // Autoplay a cada 2 segundos
 
         return () => {

@@ -13,8 +13,7 @@ const ShowPopup = () => {
   useEffect(() => {
     // Seletor com elementos que não incluem o botão com a classe 'no-popup'
     const triggers = document.querySelectorAll(
-      `button:not(.submit):not(.no-popup), .carousel-item, .job-item${
-        locale !== 'pt' ? ' , ul li a' : ' , .trigger-modal'
+      `button:not(.submit):not(.no-popup), .carousel-item, .job-item${locale !== 'pt' ? ' , ul li a' : ' , .trigger-modal'
       }`
     )
 
@@ -40,7 +39,7 @@ const ShowPopup = () => {
     // Cleanup: remover os event listeners ao desmontar o componente
     return () => {
       triggers.forEach(el => {
-        el.removeEventListener('click', () => {})
+        el.removeEventListener('click', () => { })
       })
     }
   }, [locale])
