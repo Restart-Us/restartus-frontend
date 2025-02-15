@@ -317,7 +317,7 @@ const SearchForm = () => {
             // Para trabalhos da lista de sugestões
             if (normalizedLocation && normalizedJob) {
                 // Ambos os campos preenchidos
-                url += `/${normalizedLocation}/${normalizedJob}`;
+                url += `/portugal/${normalizedLocation}/${normalizedJob}`;
             } else if (normalizedJob) {
                 // Apenas profissão
                 url += `/portugal/${normalizedJob}`;
@@ -326,7 +326,7 @@ const SearchForm = () => {
                 url += `/portugal/${normalizedLocation}`;
             }
         } else if (!currentState.searchQuery.length && normalizedLocation) {
-            url += `/${normalizedLocation}`;
+            url += `/portugal/${normalizedLocation}`;
         }
         else {
             // Para busca genérica
