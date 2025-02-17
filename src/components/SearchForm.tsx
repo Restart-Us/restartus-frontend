@@ -3,7 +3,7 @@ import React, { useState, useEffect, useRef, useCallback, memo } from 'react';
 import { IoSearch, IoLocation, IoClose } from "react-icons/io5";
 import JobSources from './JobSources';
 import { portugueseCities } from '@/lib/utils';
-import { useLocale } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import ShowPopup from './ShowPopup';
 import ModalEmail from './ModalEmail';
 
@@ -95,7 +95,8 @@ const SearchInput = memo(({
     const [filteredJobs, setFilteredJobs] = useState<string[]>([]);
     const [isLocationDropdownVisible, setIsLocationDropdownVisible] = useState(false);
     const [isJobDropdownVisible, setIsJobDropdownVisible] = useState(false);
-    const locale = useLocale();
+    const [locale, t] = [useLocale(), useTranslations('searchForm')];
+
 
     const handleInputChange = useCallback((field: keyof typeof currentState) => (e: React.ChangeEvent<HTMLInputElement>) => {
         const value = e.target.value;
@@ -189,7 +190,7 @@ const SearchInput = memo(({
                                 onChange={handleInputChange('searchQuery')}
                                 required
                                 className="w-full text-base text-gray-700 bg-transparent placeholder-gray-400 focus:outline-none"
-                                placeholder="Qual função procura?"
+                                placeholder={t("placeholder")}
                             />
                             {isJobDropdownVisible && filteredJobs.length > 0 && (
                                 <div className="absolute top-[94%] rounded-b-xl left-0 w-full mt-1 bg-white border-gray-200 rounded-lg shadow-lg z-50 max-h-60 overflow-y-auto">
@@ -217,12 +218,12 @@ const SearchInput = memo(({
                                 value={locationQuery}
                                 onChange={handleLocationChange}
                                 className="w-full text-base text-gray-700 bg-transparent placeholder-gray-400 focus:outline-none"
-                                placeholder="Onde?"
+                                placeholder={t('locationPlaceholder')}
                             />
                             {isLocationDropdownVisible && (
                                 <div className="absolute top-[94%] rounded-b-xl left-0 w-full mt-1 bg-white border-gray-200 rounded-lg shadow-lg z-50 max-h-60 overflow-y-auto">
                                     {filteredCities.length === 0 ? (
-                                        <div className="p-2 text-gray-500">Nenhuma cidade encontrada</div>
+                                        <div className="p-2 text-gray-500">{t('notFoundLocation')}</div>
                                     ) : (
                                         filteredCities.map((city) => (
                                             <div
@@ -243,7 +244,7 @@ const SearchInput = memo(({
                         type="submit"
                         className={`hidden  ${locale === 'pt' && 'submit'} md:block bg-[#ffca2c] text-black font-bold px-8 py-3.5 rounded-r-xl whitespace-nowrap hover:bg-[#ffd75e] transition-colors`}
                     >
-                        Pesquisar
+                        {t("searchButton")}
                     </button>
                 </div>
             </div>
@@ -251,7 +252,7 @@ const SearchInput = memo(({
                 type="submit"
                 className="md:hidden submit w-full bg-[#ffca2c] text-black font-bold px-8 py-3.5 rounded-xl mt-2.5 hover:bg-[#ffd75e] transition-colors"
             >
-                Pesquisar
+                {t("searchButton")}
             </button>
         </form>
     );
@@ -276,7 +277,8 @@ const SearchForm = () => {
     const [isMobile, setIsMobile] = useState(false);
     const [isOpenModalEmail, setIsOpenModalEmail] = useState(false);
 
-    const locale = useLocale();
+    const [locale, t] = [useLocale(), useTranslations('searchForm')];
+
 
     const checkIsMobile = useCallback(() => {
         setIsMobile(window.innerWidth <= 768);
@@ -365,7 +367,7 @@ const SearchForm = () => {
             <div className="rounded-xl bg-transparent">
                 <div className="flex items-center gap-3 px-4 py-3.5 bg-white rounded-[50px]">
                     <IoSearch className="text-gray-400 min-w-5" size={20} />
-                    <div className="text-gray-400 text-[1.12rem] leading-6 ">Qual função procura?</div>
+                    <div className="text-gray-400 text-[1.12rem] leading-6 ">{t('placeholder')}</div>
                 </div>
             </div>
         </div>

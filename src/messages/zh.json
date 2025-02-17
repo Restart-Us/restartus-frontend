@@ -9,6 +9,16 @@
     "menu2": "商务",
     "menu3": "商店"
   },
+  "searchForm": {
+    "placeholder": "您在找什么功能？",
+    "notFoundLocation": "未找到城市",
+    "locationPlaceholder": "在哪里？",
+    "searchButton": "搜索"
+  },
+  "jobSources": {
+    "description": "我们使用人工智能同时搜索多个网站：",
+    "descriptionEnd": "还有更多..."
+  },
   "heroSection": {
     "title": "只需点击一次，搜索所有招聘网站",
     "subtitle": "找到今天所有更新的职位。",

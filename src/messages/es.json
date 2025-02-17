@@ -28,6 +28,16 @@
     "button1": "Iniciar sesión",
     "button2": "Regístrate gratis"
   },
+  "jobSources": {
+    "description": "Usamos inteligencia artificial para buscar en múltiples sitios a la vez:",
+    "descriptionEnd": "y mucho más..."
+  },
+  "searchForm": {
+    "placeholder": "¿Qué función buscas?",
+    "notFoundLocation": "Ninguna ciudad encontrada",
+    "locationPlaceholder": "¿Dónde?",
+    "searchButton": "Buscar"
+  },
   "carouselSection": {
     "title": "¿Cómo podemos ayudarte?",
     "itemTitle1": "Currículums",

@@ -21,6 +21,16 @@
     "button1": "Entrar",
     "button2": "Registe-se grátis"
   },
+  "jobSources": {
+    "description": "Usamos inteligência artificial para pesquisar em múltiplos sites de uma só vez:",
+    "descriptionEnd": "e muito mais..."
+  },
+  "searchForm": {
+    "placeholder": "Qual função procura?",
+    "notFoundLocation": "Nenhuma cidade encontrada",
+    "locationPlaceholder": "Onde?",
+    "searchButton": "Pesquisar"
+  },
   "ModalEmailSection": {
     "title": "Para pesquisar empregos usando nossa Inteligência Artificial é preciso ser membro.",
     "description": "Insira o seu email",

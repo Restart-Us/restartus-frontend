@@ -21,6 +21,16 @@
     "button1": "Log In",
     "button2": "Register for free"
   },
+  "searchForm": {
+    "placeholder": "What job position are you looking for?",
+    "notFoundLocation": "No city found",
+    "locationPlaceholder": "Where?",
+    "searchButton": "Search"
+  },
+  "jobSources": {
+    "description": "We use artificial intelligence to search multiple sites at once:",
+    "descriptionEnd": "and much more..."
+  },
   "carouselSection": {
     "title": "How can we help you?",
     "itemTitle1": "Resumes",

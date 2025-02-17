@@ -1,6 +1,9 @@
+import { useLocale, useTranslations } from 'next-intl';
 import Image from 'next/image';
 
 const JobSources = () => {
+    const [locale, t] = [useLocale(), useTranslations('jobSources')];
+
     const sources = [
         { name: 'LinkedIn', logo: '/images/job-sources/linkedin.png', height: 25 },
         { name: 'Careejet', logo: '/images/job-sources/careejet.png', height: 25 },
@@ -17,7 +20,7 @@ const JobSources = () => {
     return (
         <div className="w-full">
             <p className="mb-1 font-bold text-xl text-white opacity-90">
-                <small>Usamos inteligência artificial para pesquisar em múltiplos sites de uma só vez:</small>
+                <small>{t('description')}</small>
             </p>
             <div className="flex flex-wrap items-center gap-2">
                 {sources.map((source) => (
@@ -38,7 +41,7 @@ const JobSources = () => {
                     </div>
                 ))}
                 <p className='text-xl font-bold'>
-                    <small className="text-white opacity-90">e muito mais...</small>
+                    <small className="text-white opacity-90">{t('descriptionEnd')}</small>
                 </p>
             </div>
         </div>
