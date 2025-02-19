@@ -189,7 +189,7 @@ const SearchInput = memo(({
                                 value={currentState.searchQuery}
                                 onChange={handleInputChange('searchQuery')}
                                 required
-                                className="w-full text-base text-gray-700 bg-transparent placeholder-gray-400 focus:outline-none"
+                                className="w-full text-base text-gray-700 bg-transparent placeholder-gray-500 focus:outline-none"
                                 placeholder={t("placeholder")}
                             />
                             {isJobDropdownVisible && filteredJobs.length > 0 && (
@@ -211,13 +211,13 @@ const SearchInput = memo(({
                     <div className="hidden md:block w-[2px] bg-gray-200 h-auto" />
 
                     <div className="flex1 md:w-[45%] relative flex items-center gap-3 px-4 py-3 bg-white mt-2.5 md:mt-0 rounded-xl md:rounded-none relative">
-                        <IoLocation className="text-gray-400 min-w-5" size={20} />
+                        <IoLocation className="text-gray-500 min-w-5" size={20} />
                         <div className="w-full" ref={locationRef}>
                             <input
                                 type="text"
                                 value={locationQuery}
                                 onChange={handleLocationChange}
-                                className="w-full text-base text-gray-700 bg-transparent placeholder-gray-400 focus:outline-none"
+                                className="w-full text-base text-gray-700 bg-transparent placeholder-gray-500 focus:outline-none"
                                 placeholder={t('locationPlaceholder')}
                             />
                             {isLocationDropdownVisible && (
@@ -366,8 +366,8 @@ const SearchForm = () => {
         >
             <div className="rounded-xl bg-transparent">
                 <div className="flex items-center gap-3 px-4 py-3.5 bg-white rounded-[50px]">
-                    <IoSearch className="text-gray-400 min-w-5" size={20} />
-                    <div className="text-gray-400 text-[1.12rem] leading-6 ">{t('placeholder')}</div>
+                    <IoSearch className="text-gray-500 min-w-5" size={20} />
+                    <div className="text-gray-500 text-[1.12rem] leading-6 ">{t('placeholder')}</div>
                 </div>
             </div>
         </div>
