@@ -22,7 +22,7 @@
     "button2": "Register for free"
   },
   "searchForm": {
-    "placeholder": "What job position are you looking for?",
+    "placeholder": "What position are you looking for?",
     "notFoundLocation": "No city found",
     "locationPlaceholder": "Where?",
     "searchButton": "Search"

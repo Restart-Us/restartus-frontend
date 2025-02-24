@@ -4,65 +4,23 @@ import { IoSearch, IoLocation, IoClose } from "react-icons/io5";
 import JobSources from './JobSources';
 import { portugueseCities } from '@/lib/utils';
 import { useLocale, useTranslations } from 'next-intl';
-import ShowPopup from './ShowPopup';
 import ModalEmail from './ModalEmail';
-
 
 const remoteTerms = ['remoto', 'home-office', 'home office', 'homeoffice', 'remote'];
 
-const popularJobs = [
-    'Desenvolvedor Frontend',
-    'Desenvolvedor Backend',
-    'Full Stack Developer',
-    'DevOps Engineer',
-    'Product Manager',
-    'UX Designer',
-    'Data Scientist',
-    'Marketing Digital',
-    'Gestor de Projeto',
-    'Consultor SAP',
-    'Contabilista',
-    'Engenheiro Civil',
-    'Enfermeiro',
-    'Vendedor',
-    'Customer Success',
-    'Recursos Humanos',
-    'Médico',
-    'Professor',
-    'Advogado',
-    'Chef de Cozinha',
-    'Técnico de Informática',
-    'Electricista',
-    'Canalizador',
-    'Farmacêutico',
-    'Assistente Social',
-    'Engenheiro Mecânico',
-    'Arquitecto',
-    'Psicólogo',
-    'Dentista',
-    'Veterinário',
-    'Gerente de Loja',
-    'Jornalista',
-    'Motorista',
-    'Designer Gráfico',
-    'Motorista de Camião',
-    'Agricultor',
-    'Pescador',
-    'Rececionista de Hotel',
-    'Guia Turístico',
-    'Técnico de Manutenção',
-    'Operador de Call Center',
-    'Esteticista',
-    'Fisioterapeuta',
-    'Engenheiro de Segurança no Trabalho',
-    'Consultor Financeiro',
-    'Analista de Sistemas',
-    'Técnico de Energias Renováveis',
-    'Segurança',
-    'Bombeiro',
-    'Consultor Imobiliário',
-    'Cabeleireiro'
-];
+interface JobSuggestion {
+    title: string;
+    isExactMatch: boolean;
+    isUserQuery?: boolean;
+    similarity?: number;
+}
+
+interface JobSearchResponse {
+    suggestions: JobSuggestion[];
+    isPopularJob: boolean;
+    originalQuery?: string;
+}
+
 interface SearchInputProps {
     isModal?: boolean;
     currentState: {
@@ -92,28 +50,72 @@ const SearchInput = memo(({
     const locationRef = useRef<HTMLDivElement>(null);
     const searchRef = useRef<HTMLDivElement>(null);
     const [filteredCities, setFilteredCities] = useState<string[]>([]);
-    const [filteredJobs, setFilteredJobs] = useState<string[]>([]);
+    const [jobSuggestions, setJobSuggestions] = useState<JobSuggestion[]>([]);
     const [isLocationDropdownVisible, setIsLocationDropdownVisible] = useState(false);
     const [isJobDropdownVisible, setIsJobDropdownVisible] = useState(false);
+    const [isLoading, setIsLoading] = useState(false);
     const [locale, t] = [useLocale(), useTranslations('searchForm')];
 
+    // Debounce function to prevent too many API calls
+    const debounce = (func: Function, delay: number) => {
+        let timeoutId: NodeJS.Timeout;
+        return function (...args: any[]) {
+            clearTimeout(timeoutId);
+            timeoutId = setTimeout(() => func(...args), delay);
+        };
+    };
+
+    // Fetch job suggestions from unified API
+    const fetchJobData = useCallback(async (query: string) => {
+        if (!query || query.length < 2) {
+            setJobSuggestions([]);
+            setIsJobDropdownVisible(false);
+            return;
+        }
+
+        setIsLoading(true);
+        try {
+            const response = await fetch(`/api/job-suggestions?query=${encodeURIComponent(query)}`);
+            const data: JobSearchResponse = await response.json();
+
+            setJobSuggestions(data.suggestions);
+            setIsJobDropdownVisible(data.suggestions.length > 0);
+
+            // Update isPopularJob status based on API response
+            setCurrentState(prev => ({
+                ...prev,
+                isPopularJob: data.isPopularJob
+            }));
+
+        } catch (error) {
+            console.error('Error fetching job suggestions:', error);
+        } finally {
+            setIsLoading(false);
+        }
+    }, [setCurrentState]);
+
+    // Create debounced version of the fetch function
+    const debouncedFetchJobData = useCallback(
+        debounce((query: string) => fetchJobData(query), 300),
+        [fetchJobData]
+    );
 
     const handleInputChange = useCallback((field: keyof typeof currentState) => (e: React.ChangeEvent<HTMLInputElement>) => {
         const value = e.target.value;
+
         setCurrentState(prev => ({
             ...prev,
             [field]: value,
-            isPopularJob: false // Reset quando o usuário digita
+            isPopularJob: jobSuggestions.length > 0 && (jobSuggestions.map(value => value.title.toLowerCase())).includes(value.toLowerCase())
         }));
 
-        if (field === 'searchQuery') {
-            const filtered = popularJobs.filter(job =>
-                job.toLowerCase().includes(value.toLowerCase())
-            );
-            setFilteredJobs(filtered);
-            setIsJobDropdownVisible(value.length > 0);
+        if (field === 'searchQuery' && value.length >= 2) {
+            debouncedFetchJobData(value);
+        } else if (field === 'searchQuery') {
+            setJobSuggestions([]);
+            setIsJobDropdownVisible(false);
         }
-    }, [setCurrentState]);
+    }, [setCurrentState, debouncedFetchJobData]);
 
     const filterCities = useCallback((searchText: string) => {
         const searchLower = searchText.toLowerCase();
@@ -141,12 +143,21 @@ const SearchInput = memo(({
         setIsLocationDropdownVisible(false);
     };
 
-    const handleSelectJob = (job: string) => {
-        setCurrentState(prev => ({
-            ...prev,
-            searchQuery: job,
-            isPopularJob: true // Marca que é um trabalho da lista de sugestões
-        }));
+    const handleSelectJob = (suggestion: JobSuggestion) => {
+        if (suggestion.isUserQuery) {
+            // If the user selects "Pesquisar por X", we keep their original query
+            // but don't mark it as a popular job
+            setCurrentState(prev => ({
+                ...prev,
+                isPopularJob: false
+            }));
+        } else {
+            setCurrentState(prev => ({
+                ...prev,
+                searchQuery: suggestion.title,
+                isPopularJob: suggestion.isExactMatch // Only mark as popular if it's an exact match
+            }));
+        }
         setIsJobDropdownVisible(false);
     };
 
@@ -192,15 +203,20 @@ const SearchInput = memo(({
                                 className="w-full text-base text-gray-700 bg-transparent placeholder-gray-500 focus:outline-none"
                                 placeholder={t("placeholder")}
                             />
-                            {isJobDropdownVisible && filteredJobs.length > 0 && (
+                            {isLoading && (
+                                <div className="absolute right-0 top-1/2 transform -translate-y-1/2 mr-2">
+                                    <div className="w-4 h-4 border-2 border-gray-300 border-t-[#ffca2c] rounded-full animate-spin"></div>
+                                </div>
+                            )}
+                            {isJobDropdownVisible && jobSuggestions.length > 0 && (
                                 <div className="absolute top-[94%] rounded-b-xl left-0 w-full mt-1 bg-white border-gray-200 rounded-lg shadow-lg z-50 max-h-60 overflow-y-auto">
-                                    {filteredJobs.map((job) => (
+                                    {jobSuggestions.map((suggestion, index) => (
                                         <div
-                                            key={job}
-                                            className="p-2 hover:bg-gray-100 text-black cursor-pointer"
-                                            onClick={() => handleSelectJob(job)}
+                                            key={`${suggestion.title}-${index}`}
+                                            className={`p-2 hover:bg-gray-100 text-black cursor-pointer ${suggestion.isUserQuery ? 'border-t border-gray-200 text-gray-600 italic' : ''}`}
+                                            onClick={() => handleSelectJob(suggestion)}
                                         >
-                                            {job}
+                                            {suggestion.title}
                                         </div>
                                     ))}
                                 </div>
@@ -242,7 +258,7 @@ const SearchInput = memo(({
 
                     <button
                         type="submit"
-                        className={`hidden  ${locale === 'pt' && 'submit'} md:block bg-[#ffca2c] text-black font-bold px-8 py-3.5 rounded-r-xl whitespace-nowrap hover:bg-[#ffd75e] transition-colors`}
+                        className={`hidden ${locale === 'pt' && 'submit'} md:block bg-[#ffca2c] text-black font-bold px-8 py-3.5 rounded-r-xl whitespace-nowrap hover:bg-[#ffd75e] transition-colors`}
                     >
                         {t("searchButton")}
                     </button>
@@ -312,26 +328,25 @@ const SearchForm = () => {
         const normalizedLocation = locationQuery ? normalizePlaceName(locationQuery) : '';
         const normalizedJob = currentState.searchQuery ? normalizeJobTitle(currentState.searchQuery) : '';
 
-
+        // Build the URL based on state information
         let url = 'https://restartus.org/emprego';
 
         if (currentState.isPopularJob) {
-            // Para trabalhos da lista de sugestões
+            // For jobs from the suggestion list
             if (normalizedLocation && normalizedJob) {
-                // Ambos os campos preenchidos
+                // Both fields filled
                 url += `/portugal/${normalizedLocation}/${normalizedJob}`;
             } else if (normalizedJob) {
-                // Apenas profissão
+                // Only profession
                 url += `/portugal/${normalizedJob}`;
             } else if (normalizedLocation) {
-                // Apenas localização
+                // Only location
                 url += `/portugal/${normalizedLocation}`;
             }
         } else if (!currentState.searchQuery.length && normalizedLocation) {
             url += `/portugal/${normalizedLocation}`;
-        }
-        else {
-            // Para busca genérica
+        } else {
+            // For generic search
             url += '/ofertas';
             const params = new URLSearchParams();
 
@@ -343,7 +358,7 @@ const SearchForm = () => {
                 params.append('filter_place', normalizedLocation);
             }
 
-            // Adiciona os parâmetros apenas se houver algum
+            // Add parameters only if there are any
             const queryString = params.toString();
             if (queryString) {
                 url += `?${queryString}`;
@@ -351,23 +366,21 @@ const SearchForm = () => {
         }
 
         if (locale !== 'pt') {
-            setIsOpenModalEmail(true)
-        }
-        else
+            setIsOpenModalEmail(true);
+        } else {
             window.location.href = url;
-    }, [desktopState, mobileState, locationQuery]);
-
-    normalizePlaceName(locationQuery)
+        }
+    }, [desktopState, mobileState, locationQuery, locale]);
 
     const MobileSearchTrigger = memo(() => {
         return <div
             className="w-full cursor-pointer px-1"
-            onClick={() => handleOpenModal()}
+            onClick={() => locale === "pt" ? handleOpenModal() : setIsOpenModalEmail(true)}
         >
             <div className="rounded-xl bg-transparent">
                 <div className="flex items-center gap-3 px-4 py-3.5 bg-white rounded-[50px]">
                     <IoSearch className="text-gray-500 min-w-5" size={20} />
-                    <div className="text-gray-500 text-[1.12rem] leading-6 ">{t('placeholder')}</div>
+                    <div className={`text-gray-500 ${locale === 'pt' ? "text-[1.12rem]" : "text-[1rem] whitespace-nowrap text-ellipsis overflow-hidden"} leading-6 `}>{t('placeholder')}</div>
                 </div>
             </div>
         </div>
@@ -401,10 +414,6 @@ const SearchForm = () => {
         }
 
     }, [isModalOpen]);
-
-    // const handleCloseModal = () => {
-    //     setIsModalOpen(false);
-    // };
 
     return (
         <>
