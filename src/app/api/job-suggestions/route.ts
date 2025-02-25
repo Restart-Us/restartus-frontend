@@ -6,6 +6,8 @@ interface JobSuggestion {
     title: string;
     isExactMatch: boolean;
     isUserQuery?: boolean;
+    isPrefixMatch?: boolean;
+    similarityScore?: number;
 }
 
 type ApiResponse = {
@@ -15,7 +17,7 @@ type ApiResponse = {
 
 function calculateSimilarity(str1: string, str2: string): number {
     const maxLength = Math.max(str1.length, str2.length);
-    if (maxLength === 0) return 1.0; // Ambas as strings estão vazias
+    if (maxLength === 0) return 1.0;
 
     const distance = levenshteinDistance(str1, str2);
 
@@ -33,22 +35,28 @@ export async function GET(request: NextRequest): Promise<NextResponse<ApiRespons
     const results: JobSuggestion[] = [];
     let exactMatch = false;
 
-    let isPopularJob = false;
     jobTitles.forEach(jobTitle => {
         const jobTitleLower = jobTitle.toLowerCase().trim();
 
         if (jobTitleLower === query) {
-            results.unshift({
+            results.push({
                 title: jobTitle,
                 isExactMatch: true
             });
             exactMatch = true;
-            isPopularJob = true;
+        }
+        else if (jobTitleLower.startsWith(query)) {
+            results.push({
+                title: jobTitle,
+                isExactMatch: false,
+                isPrefixMatch: true
+            });
         }
         else if (jobTitleLower.includes(query)) {
             results.push({
                 title: jobTitle,
-                isExactMatch: false
+                isExactMatch: false,
+                isPrefixMatch: false
             });
         }
         else {
@@ -56,7 +64,9 @@ export async function GET(request: NextRequest): Promise<NextResponse<ApiRespons
             if (similarity > 0.7) {
                 results.push({
                     title: jobTitle,
-                    isExactMatch: false
+                    isExactMatch: false,
+                    isPrefixMatch: false,
+                    similarityScore: similarity
                 });
             }
         }
@@ -66,13 +76,27 @@ export async function GET(request: NextRequest): Promise<NextResponse<ApiRespons
         if (a.isExactMatch && !b.isExactMatch) return -1;
         if (!a.isExactMatch && b.isExactMatch) return 1;
 
-        const aSimilarity = calculateSimilarity(query, a.title.toLowerCase());
-        const bSimilarity = calculateSimilarity(query, b.title.toLowerCase());
+        if ((a as any).isPrefixMatch && !(b as any).isPrefixMatch) return -1;
+        if (!(a as any).isPrefixMatch && (b as any).isPrefixMatch) return 1;
+
+        if ((a as any).isPrefixMatch && (b as any).isPrefixMatch) {
+            return a.title.length - b.title.length;
+        }
+
+        if (a.title.toLowerCase().includes(query) && b.title.toLowerCase().includes(query)) {
+            return a.title.toLowerCase().indexOf(query) - b.title.toLowerCase().indexOf(query);
+        }
+
+        const aSimilarity = (a as any).similarityScore || calculateSimilarity(query, a.title.toLowerCase());
+        const bSimilarity = (b as any).similarityScore || calculateSimilarity(query, b.title.toLowerCase());
 
         return bSimilarity - aSimilarity;
     });
 
     const limitedResults = results.slice(0, 10);
 
-    return NextResponse.json({ suggestions: limitedResults, isPopularJob });
+    return NextResponse.json({
+        suggestions: limitedResults,
+        isPopularJob: exactMatch
+    });
 }
