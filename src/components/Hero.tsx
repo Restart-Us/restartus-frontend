@@ -28,7 +28,7 @@ const Hero = () => {
             </div>
             <Carousel />
             <dialog id="login-modal" className="modal sm:flex sm:items-center sm:justify-center">
-                <div className="modal-box absolute sm:bottom-auto p-0 w-full sm:p-4 bg-[#000000] bottom-1">
+                <div className="modal-box border-2 border-[#3a3a3a] absolute sm:bottom-auto p-0 w-full sm:p-4 bg-[#000000] bottom-1">
                     <h3 className="font-bold text-lg"></h3>
                     <p className="py-4 text-[1.125rem] leading-7 px-8 pt-4 text-center text-white">{t('modalTitle')}</p>
                     <div className="modal-action flex flex-col gap-3 px-1">
