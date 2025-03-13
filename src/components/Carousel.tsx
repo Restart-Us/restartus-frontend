@@ -5,7 +5,7 @@ const Carousel = () => {
     const [locale, t] = [useLocale(), useTranslations('carouselSection')];
 
     return (
-        <div className='w-full my-4'>
+        <div className='w-full my-4 max-w-[1650px] mx-auto'>
             <h2 className='font-normal text-[1.1rem] leading-6 md:pl-7 text-gray-200 mb px-5'>{t('title')}</h2>
             <div className="carousel carousel-center w-full p-4 mx-auto md:pl-7 space-x-4  rounded-box">
                 <div className="carousel-item cursor-pointer">

@@ -25,7 +25,8 @@
     "placeholder": "What position are you looking for?",
     "notFoundLocation": "No city found",
     "locationPlaceholder": "Where?",
-    "searchButton": "Search"
+    "searchButton": "Search",
+    "typeLabel": "Type?"
   },
   "jobSources": {
     "description": "We use artificial intelligence to search multiple sites at once:",

@@ -12,7 +12,7 @@
   "heroSection": {
     "title": "Pesquise em todos os sites de emprego com apenas um clique",
     "subtitle": "Encontre todas as vagas atualizadas hoje em Portugal.",
-    "inputPlaceholder": "Escreva função ou localidade",
+    "inputPlaceholder": "Que emprego procuras?",
     "carouselTitle": "Como te podemos ajudar em Portugal?",
     "description1": "Não importa a sua área ou formação.",
     "description2": "Faça a sua inscrição gratuita abaixo!",
@@ -26,10 +26,11 @@
     "descriptionEnd": "e muito mais..."
   },
   "searchForm": {
-    "placeholder": "Qual função procura?",
+    "placeholder": "Que emprego procuras?",
     "notFoundLocation": "Nenhuma cidade encontrada",
     "locationPlaceholder": "Onde?",
-    "searchButton": "Pesquisar"
+    "searchButton": "Pesquisar",
+    "typeLabel": "Tipo?"
   },
   "ModalEmailSection": {
     "title": "Para pesquisar empregos usando nossa Inteligência Artificial é preciso ser membro.",

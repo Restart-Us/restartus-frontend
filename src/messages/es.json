@@ -36,7 +36,8 @@
     "placeholder": "¿Qué función buscas?",
     "notFoundLocation": "Ninguna ciudad encontrada",
     "locationPlaceholder": "¿Dónde?",
-    "searchButton": "Buscar"
+    "searchButton": "Buscar",
+    "typeLabel": "Tipo?"
   },
   "carouselSection": {
     "title": "¿Cómo podemos ayudarte?",

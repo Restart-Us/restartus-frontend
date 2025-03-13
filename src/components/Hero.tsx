@@ -32,8 +32,8 @@ const Hero = () => {
                     <h3 className="font-bold text-lg"></h3>
                     <p className="py-4 text-[1.125rem] leading-7 px-8 pt-4 text-center text-white">{t('modalTitle')}</p>
                     <div className="modal-action flex flex-col gap-3 px-1">
-                        <a href='https://restartus.org/restartus_login' className='btn btn-cta-login border !text-base !m-0'>{t('button1')}</a>
-                        <a href='https://restartus.org/restartus-signup.php' className='btn gtm-signup-btn btn-cta-login !text-base !m-0 border-transparent bg-[#FFCA2C]'>{t('button2')}</a>
+                        <a href='https://restartus.org/restartus_login' className='btn bg-[#f2f2f2] text-[#1f2937] btn-cta-login border !text-base !m-0'>{t('button1')}</a>
+                        <a href='https://restartus.org/restartus-signup.php' className='btn gtm-signup-btn text-[#1f2937] btn-cta-login !text-base !m-0 border-transparent bg-[#FFCA2C]'>{t('button2')}</a>
                     </div>
                 </div>
             </dialog>
