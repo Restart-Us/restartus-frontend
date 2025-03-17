@@ -162,7 +162,7 @@ const Footer = () => {
                     {locale === 'pt' ? (
                       <li>
                         <Link
-                          href="https://restartus.org/vagas-de-emprego-portugal/"
+                          href="https://restartus.org/emprego/"
                           className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex items-center px-0 py-1.5"
                         >
                           Vagas por localidade
