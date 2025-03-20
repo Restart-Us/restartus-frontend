@@ -5,6 +5,7 @@ import JobSources from './JobSources';
 import { portugueseCities } from '@/lib/utils';
 import { useLocale, useTranslations } from 'next-intl';
 import ModalEmail from './ModalEmail';
+import Image from 'next/image';
 
 const remoteTerms = ['remoto', 'home-office', 'home office', 'homeoffice', 'remote'];
 
@@ -784,7 +785,14 @@ const SearchForm = () => {
                         <div className="flex h-20 mb-2 p-2 justify-between items-center">
                             <div className='w-11/12 flex justify-center'>
                                 <span className='flex justify-center mr-[-9%] align-top w-full'>
-                                    <img className='w-[150px]' src='/assets/logo.svg' alt="Logo" />
+                                    <Image
+                                        src='/assets/logo.svg'
+                                        alt='Logo'
+                                        width={150}
+                                        height={45}
+                                        className='w-[150px]'
+                                        priority
+                                    />
                                 </span>
                             </div>
                             <button

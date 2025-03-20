@@ -77,7 +77,14 @@ const Header = () => {
 
             <div className={`h-[40px] w-full flex-1  flex justify-center items-center`}>
               <span className="md:hidden">
-                <img className="w-[150px]" src="/assets/logo.svg" />
+                <Image
+                  src="/assets/logo.svg"
+                  alt="Logo"
+                  width={150}
+                  height={45}
+                  className="w-[150px]"
+                  priority
+                />
               </span>
             </div>
             <div className="inline-flex items-center absolute right-2 md:right-4 md:min-w-[286px] justify-end">
@@ -98,12 +105,10 @@ const Header = () => {
               )}
 
               <button
-                onClick={() => {}}
-                className={`btn-cta-login ${
-                  locale !== 'pt' && ' !p-2 md:p-[10px] '
-                } max-w-[106px] md:max-w-none text-black top-[14px] bg-[#FFCA2C] ${
-                  plus_jakarta_sans.className
-                }`}
+                onClick={() => { }}
+                className={`btn-cta-login ${locale !== 'pt' && ' !p-2 md:p-[10px] '
+                  } max-w-[106px] md:max-w-none text-black top-[14px] bg-[#FFCA2C] ${plus_jakarta_sans.className
+                  }`}
               >
                 {t('button1')}
               </button>

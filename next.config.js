@@ -77,6 +77,8 @@ const nextConfig = {
         hostname: "app.restartus.org",
       },
     ],
+    loader: 'custom',
+    loaderFile: './src/utils/imageLoader.js',
     path: `${urlServeName}/_next/image`,
   },
 };

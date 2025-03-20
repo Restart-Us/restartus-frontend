@@ -37,7 +37,16 @@ const Header = () => {
                         </Link>}
 
                         <div className={`h-[40px] w-full flex-1  flex justify-center items-center`}>
-                            <span className='md:hidden'><img className='w-[150px]' src='/assets/logo.svg' /></span>
+                            <span className='md:hidden'>
+                                <Image
+                                    src='/assets/logo.svg'
+                                    alt='Logo'
+                                    width={150}
+                                    height={50}
+                                    className='w-[150px]'
+                                    priority
+                                />
+                            </span>
                         </div>
                         <div className="inline-flex items-center absolute right-2 md:right-4 md:min-w-[286px] justify-end">
                             {locale != 'pt' && <Link href="/" locale="pt" className="md:inline-flex hidden justify-end mr-4  h-10 py-0.5">

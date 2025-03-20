@@ -1,3 +1,4 @@
+import { videoSource } from '@/lib/utils'
 import { useTranslations } from 'next-intl'
 import { HtmlHTMLAttributes, RefObject } from 'react'
 
@@ -18,7 +19,7 @@ export function HeroWrapper({ children, videoRef, ...props }: HeroWrapperProps) 
         muted
         playsInline
       >
-        <source src={`/videos/hero.mp4`} type="video/mp4" />
+        <source src={`${videoSource}/videos/hero.mp4`} type="video/mp4" />
         {t('videoIsNotSupported')}
       </video>
 
