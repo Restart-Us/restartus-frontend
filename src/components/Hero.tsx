@@ -18,7 +18,7 @@ const Hero = () => {
         <div className="bg-[#000000]">
             <div className="h-[79.8vh] md:min-h-[88vh] bg-[--restartus-bg-color] justify-center items-center flex flex-col w-full px-5">
                 <div className='flex md:relative flex-col w-full max-w-[850px]'>
-                    <span className='md:flex hidden mb-10 absolute -top-[100px] justify-center align-top w-full'><img className='w-[290px]' src='./assets/logo.svg' /></span>
+                    <span className='md:flex hidden mb-10 absolute -top-[100px] justify-center align-top w-full'><img className='w-[290px]' src='/assets/logo.svg' /></span>
 
                     <h1 className='text-[1.85rem] leading-9 md:text-4xl mb-4 w-full text-gray-200 text-center font-semibold'>{t('title')}</h1>
                     <p className='text-base mb-12 lg:text-xl w-full text-gray-200 text-center font-normal'>{t('subtitle')}</p>

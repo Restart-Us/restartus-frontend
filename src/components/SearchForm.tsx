@@ -1,6 +1,6 @@
 "use client"
 import React, { useState, useEffect, useRef, useCallback, memo } from 'react';
-import { IoSearch, IoLocation, IoClose } from "react-icons/io5";
+import { IoSearch, IoLocation, IoClose, IoFilter, IoChevronDown } from "react-icons/io5";
 import JobSources from './JobSources';
 import { portugueseCities } from '@/lib/utils';
 import { useLocale, useTranslations } from 'next-intl';
@@ -25,7 +25,6 @@ interface JobTypeFilter {
     efetivo: boolean;
     temporario: boolean;
     estagio: boolean;
-    remoto: boolean;
 }
 
 interface SearchState {
@@ -42,7 +41,25 @@ interface SearchInputProps {
     handleSubmit: (e: React.FormEvent, isModalForm?: boolean) => void;
     locationQuery: string;
     setLocationQuery: React.Dispatch<React.SetStateAction<string>>;
-    handleModalEmail?: (e: boolean) => void
+    handleModalEmail?: (e: boolean) => void;
+}
+
+// Interface for SearchPopup props
+interface SearchPopupProps {
+    isOpen: boolean;
+    onClose: () => void;
+    currentState: SearchState;
+    setCurrentState: React.Dispatch<React.SetStateAction<SearchState>>;
+    handleSubmit: (e: React.FormEvent, isModalForm?: boolean) => void;
+    locationQuery: string;
+    setLocationQuery: React.Dispatch<React.SetStateAction<string>>;
+    handleModalEmail?: (e: boolean) => void;
+}
+
+// Interface for DesktopSearchTrigger props
+interface DesktopSearchTriggerProps {
+    onClick: () => void;
+    t: (key: string) => string;
 }
 
 const SearchInput = memo(({
@@ -55,18 +72,24 @@ const SearchInput = memo(({
     handleModalEmail
 }: SearchInputProps) => {
     const modalInputRef = useRef<HTMLInputElement>(null);
+    const locationInputRef = useRef<HTMLInputElement>(null); // Nova ref para o input de localização
     const locationRef = useRef<HTMLDivElement>(null);
     const searchRef = useRef<HTMLDivElement>(null);
-    const formRef = useRef<HTMLFormElement>(null);
+    const typeRef = useRef<HTMLDivElement>(null);
     const [filteredCities, setFilteredCities] = useState<string[]>([]);
     const [jobSuggestions, setJobSuggestions] = useState<JobSuggestion[]>([]);
     const [isLocationDropdownVisible, setIsLocationDropdownVisible] = useState(false);
     const [isJobDropdownVisible, setIsJobDropdownVisible] = useState(false);
+    const [isTypeDropdownVisible, setIsTypeDropdownVisible] = useState(false);
     const [isLoading, setIsLoading] = useState(false);
-    const [isTypeFilterVisible, setIsTypeFilterVisible] = useState(false);
-    const [mouseOverForm, setMouseOverForm] = useState(false);
-    const typeFilterTimeoutRef = useRef<NodeJS.Timeout | null>(null);
     const [locale, t] = [useLocale(), useTranslations('searchForm')];
+
+    // Função para obter as cidades padrão com Remoto e Portugal no topo
+    const getDefaultCities = useCallback(() => {
+        return ['Remoto', 'Portugal', ...portugueseCities.filter(city =>
+            city !== 'Remoto' && city !== 'Portugal'
+        )];
+    }, []);
 
     // Debounce function to prevent too many API calls
     const debounce = (func: Function, delay: number) => {
@@ -118,7 +141,7 @@ const SearchInput = memo(({
         setCurrentState(prev => ({
             ...prev,
             [field]: value,
-            isPopularJob: jobSuggestions.length > 0 && (jobSuggestions.map(value => value.title.toLowerCase())).includes(value.toLowerCase())
+            isPopularJob: jobSuggestions.length > 0 && (jobSuggestions.map(suggestion => suggestion.title.toLowerCase())).includes(value.toLowerCase())
         }));
 
         if (field === 'searchQuery' && value.length >= 2) {
@@ -129,7 +152,6 @@ const SearchInput = memo(({
         }
     }, [setCurrentState, debouncedFetchJobData, jobSuggestions]);
 
-    // Handler para alteração nos tipos de trabalho
     const handleJobTypeChange = (type: keyof JobTypeFilter) => {
         setCurrentState(prev => ({
             ...prev,
@@ -140,19 +162,35 @@ const SearchInput = memo(({
         }));
     };
 
+    // Modificada para manter Remoto e Portugal no topo
     const filterCities = useCallback((searchText: string) => {
+        if (!searchText.trim()) {
+            return getDefaultCities();
+        }
+
         const searchLower = searchText.toLowerCase();
         const isRemoteSearch = remoteTerms.some(term => term.includes(searchLower));
 
+        // Filtrar as cidades que correspondem à busca
         const filtered = portugueseCities.filter(city =>
             city.toLowerCase().includes(searchLower)
         );
 
-        if (isRemoteSearch) {
-            return ['Remoto', ...filtered];
-        }
-        return filtered;
-    }, []);
+        // Certificar que Remoto e Portugal aparecem primeiro se corresponderem à busca
+        const hasRemoto = filtered.includes('Remoto') || isRemoteSearch;
+        const hasPortugal = filtered.includes('Portugal') || 'portugal'.includes(searchLower);
+
+        // Remover Remoto e Portugal do array filtrado para evitar duplicações
+        const filteredWithoutSpecial = filtered.filter(city =>
+            city !== 'Remoto' && city !== 'Portugal'
+        );
+
+        // Construir o array final com a ordem correta
+        const result = [];
+        if (hasRemoto) result.push('Remoto');
+        if (hasPortugal) result.push('Portugal');
+        return [...result, ...filteredWithoutSpecial];
+    }, [getDefaultCities]);
 
     const handleLocationChange = (e: React.ChangeEvent<HTMLInputElement>) => {
         const value = e.target.value;
@@ -191,44 +229,18 @@ const SearchInput = memo(({
         if (searchRef.current && !searchRef.current.contains(e.target as Node)) {
             setIsJobDropdownVisible(false);
         }
+        if (typeRef.current && !typeRef.current.contains(e.target as Node)) {
+            setIsTypeDropdownVisible(false);
+        }
     }, []);
 
     const handleKeyDown = useCallback((e: KeyboardEvent) => {
         if (e.key === 'Escape') {
             setIsLocationDropdownVisible(false);
             setIsJobDropdownVisible(false);
+            setIsTypeDropdownVisible(false);
         }
     }, []);
-
-    // Função para controlar a visibilidade do filtro de tipo
-    const handleInputFocus = (e: React.FocusEvent<HTMLInputElement, Element>) => {
-        setIsTypeFilterVisible(true);
-
-        if (e.target.id === 'job-location') {
-            setIsLocationDropdownVisible(true);
-            setFilteredCities(filterCities(''))
-        }
-    };
-
-    // Handler para mouse entrando no formulário
-    const handleMouseEnter = () => {
-        setMouseOverForm(true);
-        if (typeFilterTimeoutRef.current) {
-            clearTimeout(typeFilterTimeoutRef.current);
-            typeFilterTimeoutRef.current = null;
-        }
-    };
-
-    // Handler para mouse saindo do formulário
-    const handleMouseLeave = () => {
-        setMouseOverForm(false);
-        if (typeFilterTimeoutRef.current) {
-            clearTimeout(typeFilterTimeoutRef.current);
-        }
-        typeFilterTimeoutRef.current = setTimeout(() => {
-            setIsTypeFilterVisible(false);
-        }, 1500); // Recolhe 3 segundos depois do mouse sair
-    };
 
     useEffect(() => {
         document.addEventListener('mousedown', handleClickOutside);
@@ -236,23 +248,33 @@ const SearchInput = memo(({
         return () => {
             document.removeEventListener('mousedown', handleClickOutside);
             document.removeEventListener('keydown', handleKeyDown);
-            if (typeFilterTimeoutRef.current) {
-                clearTimeout(typeFilterTimeoutRef.current);
-            }
         };
     }, [handleClickOutside, handleKeyDown]);
 
+    // Get the selected job types as a formatted string
+    const getSelectedTypesText = () => {
+        const selectedTypes = [];
+        if (currentState.jobTypeFilter.efetivo) selectedTypes.push('Efetivo');
+        if (currentState.jobTypeFilter.temporario) selectedTypes.push('Temporário');
+        if (currentState.jobTypeFilter.estagio) selectedTypes.push('Estágio');
+
+        if (selectedTypes.length === 0) return t('typeLabel') || 'Tipo?';
+        return selectedTypes.join(', ');
+    };
+
+    // Toggle type dropdown
+    const toggleTypeDropdown = () => {
+        setIsTypeDropdownVisible(!isTypeDropdownVisible);
+        setIsLocationDropdownVisible(false);
+        setIsJobDropdownVisible(false);
+    };
+
     return (
-        <form
-            ref={formRef}
-            onSubmit={(e) => handleSubmit(e, isModal)}
-            className="w-full max-w-6xl mx-auto px-1 relative"
-            onMouseEnter={handleMouseEnter}
-            onMouseLeave={handleMouseLeave}
-        >
+        <form onSubmit={(e) => handleSubmit(e, isModal)} className="w-full max-w-6xl mx-auto px-1">
             <div className={`rounded-xl bg-transparent ${!isModal && 'bg-white'}`}>
                 <div className="flex md:flex-row flex-col">
-                    <div className="flex1 md:w-[65%] flex items-center gap-3 px-4 bg-white rounded-xl md:rounded-l-xl md:rounded-r-none">
+                    {/* Job Search Input */}
+                    <div className="flex-1 md:flex-auto md:w-[45%] flex items-center gap-3 px-4 py-3 bg-white rounded-xl md:rounded-l-xl md:rounded-r-none">
                         <IoSearch className="text-gray-400 min-w-5" size={20} />
                         <div className="w-full relative" ref={searchRef}>
                             <input
@@ -261,15 +283,14 @@ const SearchInput = memo(({
                                 id='search-form-input'
                                 value={currentState.searchQuery}
                                 onChange={handleInputChange('searchQuery')}
-                                onFocus={handleInputFocus}
+                                required
+                                className="w-full text-base text-gray-700 bg-transparent placeholder-gray-500 focus:outline-none"
+                                placeholder={t("placeholder")}
                                 onClick={() => {
                                     if (locale !== 'pt') {
                                         handleModalEmail?.(true);
                                     }
                                 }}
-                                required
-                                className="w-full text-base text-gray-700 bg-transparent py-3 placeholder-gray-500 focus:outline-none"
-                                placeholder={t("placeholder")}
                             />
                             {isLoading && (
                                 <div className="absolute right-0 top-1/2 transform -translate-y-1/2 mr-2">
@@ -292,22 +313,28 @@ const SearchInput = memo(({
                         </div>
                     </div>
 
-                    <div className="hidden md:block w-[2px] bg-gray-200 h-auto" />
+                    <div className="hidden md:block w-[1px] bg-gray-200 h-auto" />
 
-                    <div className="flex1 md:w-[45%] relative flex items-center gap-3 px-4 p-0 bg-white mt-2.5 md:mt-0 rounded-xl md:rounded-none md:rounded-r-none ">
+                    {/* Location Input - Corrigido */}
+                    <div className="flex-1 md:flex-auto md:w-[35%] relative flex items-center gap-3 px-4 py-3 bg-white mt-2.5 md:mt-0 rounded-xl md:rounded-none">
                         <IoLocation className="text-gray-500 min-w-5" size={20} />
                         <div className="w-full" ref={locationRef}>
                             <input
-                                id='job-location'
                                 type="text"
+                                ref={locationInputRef}
                                 value={locationQuery}
                                 onChange={handleLocationChange}
-                                onFocus={handleInputFocus}
-                                className="w-full text-base text-gray-700 bg-transparent placeholder-gray-500 py-3 focus:outline-none"
+                                className="w-full text-base text-gray-700 bg-transparent placeholder-gray-500 focus:outline-none"
                                 placeholder={t('locationPlaceholder')}
                                 onClick={() => {
                                     if (locale !== 'pt') {
                                         handleModalEmail?.(true);
+                                    } else {
+                                        // Mostrar sugestões ao clicar, mesmo sem digitar
+                                        setFilteredCities(getDefaultCities());
+                                        setIsLocationDropdownVisible(true);
+                                        setIsTypeDropdownVisible(false);
+                                        setIsJobDropdownVisible(false);
                                     }
                                 }}
                             />
@@ -331,6 +358,54 @@ const SearchInput = memo(({
                         </div>
                     </div>
 
+                    <div className="hidden md:block w-[1px] bg-gray-200 h-auto" />
+
+                    {/* Type Filter Dropdown */}
+                    <div className="flex-1 md:w-[20%] md:flex-auto relative flex items-center gap-3 px-4 py-3 bg-white mt-2.5 md:mt-0 rounded-xl md:rounded-none" ref={typeRef}>
+                        <IoFilter className="text-gray-500 min-w-5" size={20} />
+                        <div
+                            className="w-full flex items-center justify-between cursor-pointer"
+                            onClick={toggleTypeDropdown}
+                        >
+                            <div className="text-gray-700 truncate">{getSelectedTypesText()}</div>
+                            <IoChevronDown className="text-gray-500" size={16} />
+                        </div>
+
+                        {isTypeDropdownVisible && (
+                            <div className="absolute top-[94%] rounded-b-xl left-0 w-full mt-1 bg-white text-black border-gray-200 rounded-lg shadow-lg z-50">
+                                <div className="p-3">
+                                    <label className="flex items-center mb-2 cursor-pointer">
+                                        <input
+                                            type="checkbox"
+                                            checked={currentState.jobTypeFilter.efetivo}
+                                            onChange={() => handleJobTypeChange('efetivo')}
+                                            className="w-4 h-4 mr-2 accent-[#ffca2c]"
+                                        />
+                                        <span>Efetivo</span>
+                                    </label>
+                                    <label className="flex items-center mb-2 cursor-pointer">
+                                        <input
+                                            type="checkbox"
+                                            checked={currentState.jobTypeFilter.temporario}
+                                            onChange={() => handleJobTypeChange('temporario')}
+                                            className="w-4 h-4 mr-2 accent-[#ffca2c]"
+                                        />
+                                        <span>Temporário</span>
+                                    </label>
+                                    <label className="flex items-center cursor-pointer">
+                                        <input
+                                            type="checkbox"
+                                            checked={currentState.jobTypeFilter.estagio}
+                                            onChange={() => handleJobTypeChange('estagio')}
+                                            className="w-4 h-4 mr-2 accent-[#ffca2c]"
+                                        />
+                                        <span>Estágio</span>
+                                    </label>
+                                </div>
+                            </div>
+                        )}
+                    </div>
+                    {/* Search Button */}
                     <button
                         type="submit"
                         className={`hidden ${locale === 'pt' && 'submit'} md:block bg-[#ffca2c] text-black font-bold px-8 py-3.5 rounded-r-xl whitespace-nowrap hover:bg-[#ffd75e] transition-colors`}
@@ -340,97 +415,7 @@ const SearchInput = memo(({
                 </div>
             </div>
 
-            {/* Versão fixa para mobile */}
-            <div className="md:hidden mt-4 bg-white text-black p-4 rounded-xl">
-                <div className="font-medium mb-2">{t('typeLabel') || 'Tipo?'}</div>
-                <div className="flex flex-wrap gap-4">
-                    <label className="flex items-center cursor-pointer">
-                        <input
-                            type="checkbox"
-                            checked={currentState.jobTypeFilter.efetivo}
-                            onChange={() => handleJobTypeChange('efetivo')}
-                            className="w-4 h-4 mr-2 accent-[#ffca2c]"
-                        />
-                        <span>Efetivo</span>
-                    </label>
-                    <label className="flex items-center cursor-pointer">
-                        <input
-                            type="checkbox"
-                            checked={currentState.jobTypeFilter.temporario}
-                            onChange={() => handleJobTypeChange('temporario')}
-                            className="w-4 h-4 mr-2 accent-[#ffca2c]"
-                        />
-                        <span>Temporário</span>
-                    </label>
-                    <label className="flex items-center cursor-pointer">
-                        <input
-                            type="checkbox"
-                            checked={currentState.jobTypeFilter.estagio}
-                            onChange={() => handleJobTypeChange('estagio')}
-                            className="w-4 h-4 mr-2 accent-[#ffca2c]"
-                        />
-                        <span>Estágio</span>
-                    </label>
-                    {/* <label className="flex items-center cursor-pointer">
-                        <input
-                            type="checkbox"
-                            checked={currentState.jobTypeFilter.remoto}
-                            onChange={() => handleJobTypeChange('remoto')}
-                            className="w-4 h-4 mr-2 accent-[#ffca2c]"
-                        />
-                        <span>Remoto</span>
-                    </label> */}
-                </div>
-            </div>
-
-            {/* Componente de filtro de tipo colapsável para desktop */}
-            {locale === 'pt' && <div
-                className={`hidden md:block absolute w-full bg-white text-black p-4 rounded-xl shadow-md mt-2 z-40 transition-all duration-300 ease-in-out ${isTypeFilterVisible
-                    ? 'opacity-100 max-h-96 translate-y-0'
-                    : 'opacity-0 max-h-0 translate-y-[-10px] pointer-events-none overflow-hidden'
-                    }`}
-            >
-                <div className="font-medium mb-2">{t('typeLabel') || 'Tipo?'}</div>
-                <div className="flex flex-wrap gap-4">
-                    <label className="flex items-center cursor-pointer">
-                        <input
-                            type="checkbox"
-                            checked={currentState.jobTypeFilter.efetivo}
-                            onChange={() => handleJobTypeChange('efetivo')}
-                            className="w-4 h-4 mr-2 accent-[#ffca2c]"
-                        />
-                        <span>Efetivo</span>
-                    </label>
-                    <label className="flex items-center cursor-pointer">
-                        <input
-                            type="checkbox"
-                            checked={currentState.jobTypeFilter.temporario}
-                            onChange={() => handleJobTypeChange('temporario')}
-                            className="w-4 h-4 mr-2 accent-[#ffca2c]"
-                        />
-                        <span>Temporário</span>
-                    </label>
-                    <label className="flex items-center cursor-pointer">
-                        <input
-                            type="checkbox"
-                            checked={currentState.jobTypeFilter.estagio}
-                            onChange={() => handleJobTypeChange('estagio')}
-                            className="w-4 h-4 mr-2 accent-[#ffca2c]"
-                        />
-                        <span>Estágio</span>
-                    </label>
-                    {/* <label className="flex items-center cursor-pointer">
-                        <input
-                            type="checkbox"
-                            checked={currentState.jobTypeFilter.remoto}
-                            onChange={() => handleJobTypeChange('remoto')}
-                            className="w-4 h-4 mr-2 accent-[#ffca2c]"
-                        />
-                        <span>Remoto</span>
-                    </label> */}
-                </div>
-            </div>
-            }
+            {/* Mobile Submit Button */}
             <button
                 type="submit"
                 className="md:hidden submit w-full bg-[#ffca2c] text-black font-bold px-8 py-3.5 rounded-xl mt-2.5 hover:bg-[#ffd75e] transition-colors"
@@ -443,8 +428,139 @@ const SearchInput = memo(({
 
 SearchInput.displayName = 'SearchInput';
 
+// Search Popup Component for Desktop - Com animações adicionadas
+const SearchPopup = ({
+    isOpen,
+    onClose,
+    currentState,
+    setCurrentState,
+    handleSubmit,
+    locationQuery,
+    setLocationQuery,
+    handleModalEmail
+}: SearchPopupProps) => {
+    const t = useTranslations('searchForm');
+    const popupRef = useRef<HTMLDivElement>(null);
+
+    useEffect(() => {
+        const handleClickOutside = (e: MouseEvent) => {
+            if (popupRef.current && !popupRef.current.contains(e.target as Node)) {
+                onClose();
+            }
+        };
+
+        if (isOpen) {
+            document.addEventListener('mousedown', handleClickOutside);
+            setTimeout(() => {
+                document.getElementById('search-form-input')?.focus();
+            }, 100);
+        }
+
+        return () => {
+            document.removeEventListener('mousedown', handleClickOutside);
+        };
+    }, [isOpen, onClose]);
+
+    if (!isOpen) return null;
+
+    return (
+        <div className="fixed inset-0 z-50 flex items-center justify-center">
+            <div
+                className="absolute inset-0 bg-black/50 transition-opacity duration-300 ease-in-out"
+                onClick={onClose}
+                style={{
+                    opacity: 1,
+                    animation: 'fadeIn 0.1s ease-in-out'
+                }}
+            ></div>
+            <div
+                ref={popupRef}
+                className="relative bg-black border-2 border-[#454545] rounded-xl shadow-lg w-full max-w-6xl mx-4"
+                style={{
+                    opacity: 1,
+                    transform: 'scale(1)',
+                    animation: 'scaleIn 0.3s ease-in-out'
+                }}
+            >
+                <div className="p-6">
+                    <div className="flex justify-between items-center mb-4">
+                        <h2 className="text-xl font-bold text-white">{t('searchButton') || 'Pesquisa Avançada'}</h2>
+                        <button
+                            onClick={onClose}
+                            className="text-gray-400 hover:text-white"
+                        >
+                            <IoClose size={24} />
+                        </button>
+                    </div>
+                    <SearchInput
+                        currentState={currentState}
+                        setCurrentState={setCurrentState}
+                        handleSubmit={handleSubmit}
+                        locationQuery={locationQuery}
+                        setLocationQuery={setLocationQuery}
+                        handleModalEmail={handleModalEmail}
+                    />
+                </div>
+            </div>
+        </div>
+    );
+};
+
+// Desktop Search Trigger
+const DesktopSearchTrigger = memo(({ onClick, t }: DesktopSearchTriggerProps) => {
+    return (
+        <div
+            className="w-full cursor-pointer px-1 max-w-6xl mx-auto"
+            onClick={onClick}
+        >
+            <div className="rounded-xl bg-transparent">
+                <div className="flex items-center gap-3 pl-4 pr-0 bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                    <IoSearch className="text-gray-500 min-w-5" size={20} />
+                    <div className="flex-1 text-gray-500 text-base leading-6 py-3.5">{t('placeholder')}</div>
+                    {/* <div className="hidden md:flex items-center px-4 border-l border-gray-200">
+                        <IoLocation className="text-gray-500 mr-2" size={18} />
+                        <span className="text-gray-500">{t('locationPlaceholder')}</span>
+                    </div>
+                    <div className="hidden md:flex items-center px-4 border-l border-gray-200">
+                        <IoFilter className="text-gray-500 mr-2" size={18} />
+                        <span className="text-gray-500">{t('typeLabel') || 'Tipo?'}</span>
+                    </div> */}
+                    <button
+                        type="submit"
+                        className={`bg-[#ffca2c] text-black font-bold px-8 py-3.5 rounded-r-xl whitespace-nowrap hover:bg-[#ffd75e] transition-colors`}
+                    >
+                        {t("searchButton")}
+                    </button>
+                </div>
+            </div>
+        </div>
+    );
+});
+
+DesktopSearchTrigger.displayName = 'DesktopSearchTrigger';
+
+// Mobile Search Trigger
+const MobileSearchTrigger = memo(({ onClick, t }: { onClick: () => void; t: (key: string) => string }) => {
+    return (
+        <div
+            className="w-full cursor-pointer px-1"
+            onClick={onClick}
+        >
+            <div className="rounded-xl bg-transparent">
+                <div className="flex items-center gap-3 px-4 py-3.5 bg-white rounded-[50px]">
+                    <IoSearch className="text-gray-500 min-w-5" size={20} />
+                    <div className="text-gray-500 text-base leading-6 flex-1">{t('placeholder')}</div>
+                </div>
+            </div>
+        </div>
+    );
+});
+
+MobileSearchTrigger.displayName = 'MobileSearchTrigger';
+
 const SearchForm = () => {
     const [isModalOpen, setIsModalOpen] = useState(false);
+    const [isDesktopPopupOpen, setIsDesktopPopupOpen] = useState(false);
     const [locationQuery, setLocationQuery] = useState('');
     const [isModalMounted, setIsModalMounted] = useState(false);
     const [desktopState, setDesktopState] = useState<SearchState>({
@@ -454,8 +570,7 @@ const SearchForm = () => {
         jobTypeFilter: {
             efetivo: false,
             temporario: false,
-            estagio: false,
-            remoto: false
+            estagio: false
         }
     });
     const [mobileState, setMobileState] = useState<SearchState>({
@@ -465,8 +580,7 @@ const SearchForm = () => {
         jobTypeFilter: {
             efetivo: false,
             temporario: false,
-            estagio: false,
-            remoto: false
+            estagio: false
         }
     });
     const [isMobile, setIsMobile] = useState(false);
@@ -500,10 +614,14 @@ const SearchForm = () => {
             .replace(/\s+/g, '-');
     }
 
+    // Modificado para não incluir 'portugal' na URL quando locationQuery for 'Portugal'
     const handleSubmit = useCallback((e: React.FormEvent, isModalForm = false) => {
         e.preventDefault();
         const currentState = isModalForm ? mobileState : desktopState;
-        const normalizedLocation = locationQuery ? normalizePlaceName(locationQuery) : '';
+        // Não incluir 'portugal' na URL quando o locationQuery for 'Portugal'
+        const normalizedLocation = locationQuery && locationQuery !== 'Portugal'
+            ? normalizePlaceName(locationQuery)
+            : '';
         const normalizedJob = currentState.searchQuery ? normalizeJobTitle(currentState.searchQuery) : '';
 
         // Build the URL based on state information
@@ -570,24 +688,12 @@ const SearchForm = () => {
         } else {
             window.location.href = url;
         }
-    }, [desktopState, mobileState, locationQuery, locale]);
 
-    const MobileSearchTrigger = memo(() => {
-        return <div
-            className="w-full cursor-pointer px-1"
-            onClick={() => locale === "pt" ? handleOpenModal() : setIsOpenModalEmail(true)}
-        >
-            <div className="rounded-xl bg-transparent">
-                <div className="flex items-center gap-3 px-4 py-3.5 bg-white rounded-[50px]">
-                    <IoSearch className="text-gray-500 min-w-5" size={20} />
-                    <div className={`text-gray-500 ${locale === 'pt' ? "text-[1.12rem]" : "text-[1rem] whitespace-nowrap text-ellipsis overflow-hidden"} leading-6 `}>{t('placeholder')}</div>
-                </div>
-            </div>
-        </div>
+        // Close any open modals/popups
+        // if (isDesktopPopupOpen) setIsDesktopPopupOpen(false);
+        if (isModalOpen) handleCloseModal();
 
-    });
-
-    MobileSearchTrigger.displayName = 'MobileSearchTrigger';
+    }, [desktopState, mobileState, locationQuery, locale, isDesktopPopupOpen, isModalOpen]);
 
     const handleOpenModal = () => {
         setIsModalMounted(true);
@@ -605,28 +711,59 @@ const SearchForm = () => {
         }, 300);
     };
 
-    useEffect(() => {
-        if (isModalOpen) {
-            setTimeout(() => {
-                document.getElementById('search-form-input')?.focus();
-            }, 100);
-        }
-    }, [isModalOpen]);
+    // Handler for desktop popup
+    const handleOpenDesktopPopup = () => {
+        setIsDesktopPopupOpen(true);
+    };
 
     return (
         <>
-            {isMobile ? <MobileSearchTrigger /> : (
-                <SearchInput
-                    isModal={false}
-                    currentState={desktopState}
-                    setCurrentState={setDesktopState}
-                    handleSubmit={handleSubmit}
-                    locationQuery={locationQuery}
-                    setLocationQuery={setLocationQuery}
-                    handleModalEmail={setIsOpenModalEmail}
+            {/* Adicionar estilos CSS para animações */}
+            <style jsx global>{`
+                @keyframes fadeIn {
+                    from { opacity: 0; }
+                    to { opacity: 1; }
+                }
+
+                @keyframes scaleIn {
+                    from { 
+                        opacity: 0; 
+                        transform: scale(0.95);
+                    }
+                    to { 
+                        opacity: 1;
+                        transform: scale(1);
+                    }
+                }
+            `}</style>
+
+            {isMobile ? (
+                <MobileSearchTrigger
+                    onClick={locale === "pt" ? handleOpenModal : () => setIsOpenModalEmail(true)}
+                    t={t}
+                />
+            ) : (
+                <DesktopSearchTrigger
+                    onClick={locale === "pt" ? handleOpenDesktopPopup : () => setIsOpenModalEmail(true)}
+                    t={t}
                 />
             )}
+
+            {/* Desktop Popup */}
+            <SearchPopup
+                isOpen={isDesktopPopupOpen && !isMobile}
+                onClose={() => setIsDesktopPopupOpen(false)}
+                currentState={desktopState}
+                setCurrentState={setDesktopState}
+                handleSubmit={handleSubmit}
+                locationQuery={locationQuery}
+                setLocationQuery={setLocationQuery}
+                handleModalEmail={setIsOpenModalEmail}
+            />
+
             {isOpenModalEmail && <ModalEmail isOpen={setIsOpenModalEmail} />}
+
+            {/* Mobile Modal */}
             {isModalMounted && (
                 <div
                     className={`fixed inset-0 z-50 transition-all duration-300 ease-in-out
@@ -647,7 +784,7 @@ const SearchForm = () => {
                         <div className="flex h-20 mb-2 p-2 justify-between items-center">
                             <div className='w-11/12 flex justify-center'>
                                 <span className='flex justify-center mr-[-9%] align-top w-full'>
-                                    <img className='w-[150px]' src='./assets/logo.svg' alt="Logo" />
+                                    <img className='w-[150px]' src='/assets/logo.svg' alt="Logo" />
                                 </span>
                             </div>
                             <button
@@ -665,6 +802,7 @@ const SearchForm = () => {
                                 handleSubmit={handleSubmit}
                                 locationQuery={locationQuery}
                                 setLocationQuery={setLocationQuery}
+                                handleModalEmail={setIsOpenModalEmail}
                             />
                         </div>
                         <div className='w-full mt-[10px] px-4'>
