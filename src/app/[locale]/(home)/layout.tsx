@@ -3,6 +3,7 @@ import { NextIntlClientProvider } from 'next-intl'
 import { Plus_Jakarta_Sans as FontSans } from 'next/font/google'
 import { notFound } from 'next/navigation'
 import '../../../styles/theme.css'
+import { baseSource } from '@/lib/utils'
 
 const fontSans = FontSans({
   subsets: ['latin'],
@@ -15,7 +16,7 @@ export function generateStaticParams() {
 
 export const metadata = {
   icons: {
-    icon: '/assets/favicon.ico'
+    icon: baseSource + '/assets/favicon.ico'
   }
 }
 

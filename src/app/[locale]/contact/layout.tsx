@@ -5,6 +5,7 @@ import { NextIntlClientProvider } from 'next-intl'
 import { notFound } from 'next/navigation'
 import '../../globalsSmartCities.css'
 import { Toaster } from '@/shared/components/ui/toaster'
+import { baseSource } from '@/lib/utils'
 
 export function generateStaticParams() {
   return [{ locale: 'en' }, { locale: 'pt' }, { locale: 'es' }, { locale: 'zh' }]
@@ -12,7 +13,7 @@ export function generateStaticParams() {
 
 export const metadata = {
   icons: {
-    icon: '/assets/favicon.png'
+    icon: baseSource + '/assets/favicon.png'
   }
 }
 

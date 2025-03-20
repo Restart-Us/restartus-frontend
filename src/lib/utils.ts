@@ -1,4 +1,6 @@
-export const videoSource = process.env.NODE_ENV === 'production' ? 'https://app.restartus.org' : '';
+//Prevent error 404 in proxy for restartus.org 
+export const baseSource = process.env.NODE_ENV === 'production' ? 'https://app.restartus.org' : '';
+
 export function rangeDays(): string[] {
   return Array.from({ length: 31 }, (_, index) => String(index + 1).padStart(2, '0'));
 }

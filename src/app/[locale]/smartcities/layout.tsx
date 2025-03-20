@@ -6,6 +6,7 @@ import { cn } from '@/shared/lib/utils'
 import { LayoutProvider } from '@/smart-cities/contexts'
 import { Layout } from '@/smart-cities/components/layout'
 import { Analytics } from '@/shared/components/analytics'
+import { baseSource } from '@/lib/utils'
 
 const fontSans = FontSans({
   subsets: ['latin'],
@@ -18,7 +19,7 @@ export function generateStaticParams() {
 
 export const metadata = {
   icons: {
-    icon: '/assets/favicon.png'
+    icon: baseSource + '/assets/favicon.png'
   }
 }
 

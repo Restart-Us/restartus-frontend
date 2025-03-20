@@ -6,6 +6,7 @@ import { LayoutProvider } from '@/about/contexts'
 import { Layout } from '@/about/components/layout'
 import { Analytics } from '@/shared/components/analytics'
 import { plus_jakarta_sans } from '@/app/fonts'
+import { baseSource } from '@/lib/utils'
 
 export function generateStaticParams() {
   return [{ locale: 'en' }, { locale: 'pt' }, { locale: 'es' }, { locale: 'zh' }]
@@ -13,7 +14,7 @@ export function generateStaticParams() {
 
 export const metadata = {
   icons: {
-    icon: '/assets/favicon.png'
+    icon: baseSource + '/assets/favicon.png'
   }
 }
 
