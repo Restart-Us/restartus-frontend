@@ -279,6 +279,7 @@ const SearchInput = memo(({
                         <IoSearch className="text-gray-400 min-w-5" size={20} />
                         <div className="w-full relative" ref={searchRef}>
                             <input
+                                autoFocus
                                 ref={isModal ? modalInputRef : null}
                                 type="text"
                                 id='search-form-input'
@@ -452,9 +453,10 @@ const SearchPopup = ({
 
         if (isOpen) {
             document.addEventListener('mousedown', handleClickOutside);
-            setTimeout(() => {
-                document.getElementById('search-form-input')?.focus();
-            }, 100);
+            // setTimeout(() => {
+            //     console.log('focus')
+            //     document.getElementById('search-form-input')?.focus();
+            // }, 100);
         }
 
         return () => {
