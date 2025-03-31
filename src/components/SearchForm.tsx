@@ -6,6 +6,7 @@ import { portugueseCities } from '@/lib/utils';
 import { useLocale, useTranslations } from 'next-intl';
 import ModalEmail from './ModalEmail';
 import Image from 'next/image';
+import { jobTitles } from '@/lib/data/job-titles';
 
 const remoteTerms = ['remoto', 'home-office', 'home office', 'homeoffice', 'remote'];
 
@@ -369,7 +370,7 @@ const SearchInput = memo(({
                             className="w-full flex items-center justify-between cursor-pointer"
                             onClick={toggleTypeDropdown}
                         >
-                            <div className="text-gray-700 truncate">{getSelectedTypesText()}</div>
+                            <div className="text-gray-500 truncate">{getSelectedTypesText()}</div>
                             <IoChevronDown className="text-gray-500" size={16} />
                         </div>
 
@@ -383,7 +384,7 @@ const SearchInput = memo(({
                                             onChange={() => handleJobTypeChange('efetivo')}
                                             className="w-4 h-4 mr-2 accent-[#ffca2c]"
                                         />
-                                        <span>Efetivo</span>
+                                        <span>Full-time / Inteiro / Efetivo</span>
                                     </label>
                                     <label className="flex items-center mb-2 cursor-pointer">
                                         <input
@@ -392,7 +393,7 @@ const SearchInput = memo(({
                                             onChange={() => handleJobTypeChange('temporario')}
                                             className="w-4 h-4 mr-2 accent-[#ffca2c]"
                                         />
-                                        <span>Temporário</span>
+                                        <span>Part-time / Parcial / Temporário</span>
                                     </label>
                                     <label className="flex items-center cursor-pointer">
                                         <input
@@ -520,14 +521,6 @@ const DesktopSearchTrigger = memo(({ onClick, t }: DesktopSearchTriggerProps) =>
                 <div className="flex items-center gap-3 pl-4 pr-0 bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow">
                     <IoSearch className="text-gray-500 min-w-5" size={20} />
                     <div className="flex-1 text-gray-500 text-base leading-6 py-3.5">{t('placeholder')}</div>
-                    {/* <div className="hidden md:flex items-center px-4 border-l border-gray-200">
-                        <IoLocation className="text-gray-500 mr-2" size={18} />
-                        <span className="text-gray-500">{t('locationPlaceholder')}</span>
-                    </div>
-                    <div className="hidden md:flex items-center px-4 border-l border-gray-200">
-                        <IoFilter className="text-gray-500 mr-2" size={18} />
-                        <span className="text-gray-500">{t('typeLabel') || 'Tipo?'}</span>
-                    </div> */}
                     <button
                         type="submit"
                         className={`bg-[#ffca2c] text-black font-bold px-8 py-3.5 rounded-r-xl whitespace-nowrap hover:bg-[#ffd75e] transition-colors`}
@@ -617,69 +610,74 @@ const SearchForm = () => {
             .replace(/\s+/g, '-');
     }
 
-    // Modificado para não incluir 'portugal' na URL quando locationQuery for 'Portugal'
     const handleSubmit = useCallback((e: React.FormEvent, isModalForm = false) => {
         e.preventDefault();
         const currentState = isModalForm ? mobileState : desktopState;
-        // Não incluir 'portugal' na URL quando o locationQuery for 'Portugal'
+        const searchQuery = currentState.searchQuery.trim().toLowerCase();
+
+        const isActuallyPopularJob = jobTitles.some(
+            job => job.toLowerCase().trim() === searchQuery
+        );
+
         const normalizedLocation = locationQuery && locationQuery !== 'Portugal'
             ? normalizePlaceName(locationQuery)
             : '';
-        const normalizedJob = currentState.searchQuery ? normalizeJobTitle(currentState.searchQuery) : '';
+        const normalizedJob = searchQuery ? normalizeJobTitle(searchQuery) : '';
 
         // Build the URL based on state information
         let url = 'https://restartus.org/emprego';
 
         // Prepare job type params
         const selectedTypes: string[] = [];
-        if (currentState.jobTypeFilter.efetivo) selectedTypes.push('efetivo');
-        if (currentState.jobTypeFilter.temporario) selectedTypes.push('temporario');
+        if (currentState.jobTypeFilter.efetivo) selectedTypes.push('efetivo', 'inteiro', 'full-time');
+        if (currentState.jobTypeFilter.temporario) selectedTypes.push('temporario', 'parcial', 'part-time');
         if (currentState.jobTypeFilter.estagio) selectedTypes.push('estagio');
         const typeParams = selectedTypes.length > 0 ? selectedTypes.join('&') : '';
 
-        if (currentState.isPopularJob) {
-            // For jobs from the suggestion list
+        // Usamos isActuallyPopularJob em vez de currentState.isPopularJob
+        if (isActuallyPopularJob) {
+            // Para vagas populares
             if (normalizedLocation && normalizedJob) {
-                // Both fields filled
+                // Ambos campos preenchidos
                 url += `/portugal/${normalizedLocation}/${normalizedJob}`;
             } else if (normalizedJob) {
-                // Only profession
+                // Apenas profissão
                 url += `/portugal/${normalizedJob}`;
             } else if (normalizedLocation) {
-                // Only location
+                // Apenas localização
                 url += `/portugal/${normalizedLocation}`;
             }
 
-            // Add job type filters if any are selected
+            // Adicionar filtros de tipo de trabalho se houver
             if (typeParams) {
                 url += `?${typeParams}`;
             }
-        } else if (!currentState.searchQuery.length && normalizedLocation) {
+        } else if (!searchQuery.length && normalizedLocation) {
             url += `/portugal/${normalizedLocation}`;
 
-            // Add job type filters if any are selected
+            // Adicionar filtros de tipo de trabalho se houver
             if (typeParams) {
                 url += `?${typeParams}`;
             }
         } else {
-            // For generic search
+            // Para busca genérica
             url += '/ofertas';
             const params = new URLSearchParams();
 
-            if (currentState.searchQuery) {
-                params.append('q', currentState.searchQuery);
+            if (searchQuery) {
+                params.append('q', searchQuery);
             }
 
             if (normalizedLocation) {
                 params.append('filter_place', normalizedLocation);
             }
 
-            // Add job type parameters
+            // Adicionar parâmetros de tipo de trabalho
             if (selectedTypes.length > 0) {
                 params.append('tipo', selectedTypes.join(','));
             }
 
-            // Add parameters only if there are any
+            // Adicionar parâmetros apenas se houver algum
             const queryString = params.toString();
             if (queryString) {
                 url += `?${queryString}`;
@@ -692,12 +690,11 @@ const SearchForm = () => {
             window.location.href = url;
         }
 
-        // Close any open modals/popups
-        // if (isDesktopPopupOpen) setIsDesktopPopupOpen(false);
+        // Fechar modais/popups abertos
+        if (isDesktopPopupOpen) setIsDesktopPopupOpen(false);
         if (isModalOpen) handleCloseModal();
 
     }, [desktopState, mobileState, locationQuery, locale, isDesktopPopupOpen, isModalOpen]);
-
     const handleOpenModal = () => {
         setIsModalMounted(true);
         document.body.style.overflow = 'hidden';
