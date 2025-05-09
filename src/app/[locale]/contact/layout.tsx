@@ -6,15 +6,19 @@ import { notFound } from 'next/navigation'
 import '../../globalsSmartCities.css'
 import { Toaster } from '@/shared/components/ui/toaster'
 import { baseSource } from '@/lib/utils'
+import { Metadata } from 'next'
+import { generateHreflangAlternates } from '@/lib/hreflang'
 
 export function generateStaticParams() {
   return [{ locale: 'en' }, { locale: 'pt' }, { locale: 'es' }, { locale: 'zh' }]
 }
+const hreflangData = generateHreflangAlternates('/contact')
 
-export const metadata = {
+export const metadata: Metadata = {
   icons: {
     icon: baseSource + '/assets/favicon.png'
-  }
+  },
+  alternates: hreflangData.alternates
 }
 
 export default async function LocaleLayout({

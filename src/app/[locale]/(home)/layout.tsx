@@ -4,6 +4,8 @@ import { Plus_Jakarta_Sans as FontSans } from 'next/font/google'
 import { notFound } from 'next/navigation'
 import '../../../styles/theme.css'
 import { baseSource } from '@/lib/utils'
+import { generateHreflangAlternates } from '@/lib/hreflang'
+import { Metadata } from 'next'
 
 const fontSans = FontSans({
   subsets: ['latin'],
@@ -14,10 +16,14 @@ export function generateStaticParams() {
   return [{ locale: 'en' }, { locale: 'pt' }]
 }
 
-export const metadata = {
+// Generate hreflang alternates for the homepage
+const hreflangData = generateHreflangAlternates('/')
+
+export const metadata: Metadata = {
   icons: {
     icon: baseSource + '/assets/favicon.ico'
-  }
+  },
+  alternates: hreflangData.alternates
 }
 
 export default async function LocaleLayout({

@@ -4,15 +4,20 @@ import { NextIntlClientProvider } from 'next-intl'
 import { notFound } from 'next/navigation'
 import Script from 'next/script'
 import { baseSource } from '@/lib/utils'
+import { Metadata } from 'next'
+import { generateHreflangAlternates } from '@/lib/hreflang'
 
 export function generateStaticParams() {
   return [{ locale: 'en' }, { locale: 'pt' }, { locale: 'es' }, { locale: 'zh' }]
 }
 
-export const metadata = {
+const hreflangData = generateHreflangAlternates('/signup')
+
+export const metadata: Metadata = {
   icons: {
     icon: baseSource + '/assets/favicon.ico'
-  }
+  },
+  alternates: hreflangData.alternates
 }
 
 export default async function LocaleLayout({

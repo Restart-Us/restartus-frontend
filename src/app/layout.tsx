@@ -4,14 +4,20 @@ import { Inter } from 'next/font/google'
 import Script from 'next/script'
 import './globals.css'
 import { AppProviders } from '@/components/app-providers'
+import { generateHreflangAlternates } from '@/lib/hreflang'
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
+
+// Generate hreflang alternates for homepage
+const hreflangData = generateHreflangAlternates('/')
 
 export const metadata: Metadata = {
   title:
     'RestartUs: The One-Stop Solution Portal &#8211; RestartUs Portugal: entre e comece a evoluir',
-  description: ''
+  description: '',
+  alternates: hreflangData.alternates
 }
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">

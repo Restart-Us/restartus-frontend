@@ -7,6 +7,8 @@ import { LayoutProvider } from '@/smart-cities/contexts'
 import { Layout } from '@/smart-cities/components/layout'
 import { Analytics } from '@/shared/components/analytics'
 import { baseSource } from '@/lib/utils'
+import { generateHreflangAlternates } from '@/lib/hreflang'
+import { Metadata } from 'next'
 
 const fontSans = FontSans({
   subsets: ['latin'],
@@ -17,10 +19,13 @@ export function generateStaticParams() {
   return [{ locale: 'en' }, { locale: 'pt' }, { locale: 'es' }, { locale: 'zh' }]
 }
 
-export const metadata = {
+const hreflangData = generateHreflangAlternates('/smartcities')
+
+export const metadata: Metadata = {
   icons: {
     icon: baseSource + '/assets/favicon.png'
-  }
+  },
+  alternates: hreflangData.alternates
 }
 
 export default async function LocaleLayout({

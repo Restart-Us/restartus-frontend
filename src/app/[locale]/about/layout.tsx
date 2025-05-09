@@ -7,15 +7,21 @@ import { Layout } from '@/about/components/layout'
 import { Analytics } from '@/shared/components/analytics'
 import { plus_jakarta_sans } from '@/app/fonts'
 import { baseSource } from '@/lib/utils'
+import { generateHreflangAlternates } from '@/lib/hreflang'
+import { Metadata } from 'next'
 
 export function generateStaticParams() {
   return [{ locale: 'en' }, { locale: 'pt' }, { locale: 'es' }, { locale: 'zh' }]
 }
 
-export const metadata = {
+// Generate hreflang alternates for the about page
+const hreflangData = generateHreflangAlternates('/about')
+
+export const metadata: Metadata = {
   icons: {
     icon: baseSource + '/assets/favicon.png'
-  }
+  },
+  alternates: hreflangData.alternates
 }
 
 export default async function LocaleLayout({
