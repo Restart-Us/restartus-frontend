@@ -17,13 +17,17 @@ export function generateStaticParams() {
 }
 
 // Generate hreflang alternates for the homepage
-const hreflangData = generateHreflangAlternates('/')
+const alternates = generateHreflangAlternates('/')
 
 export const metadata: Metadata = {
   icons: {
     icon: baseSource + '/assets/favicon.ico'
   },
-  alternates: hreflangData.alternates
+  metadataBase: new URL('https://restartus.org'),
+  alternates: {
+    canonical: alternates.canonical,
+    languages: alternates.languages
+  }
 }
 
 export default async function LocaleLayout({

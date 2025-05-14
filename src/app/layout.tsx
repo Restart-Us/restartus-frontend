@@ -9,13 +9,17 @@ import { generateHreflangAlternates } from '@/lib/hreflang'
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
 
 // Generate hreflang alternates for homepage
-const hreflangData = generateHreflangAlternates('/')
+const alternates = generateHreflangAlternates('/')
 
 export const metadata: Metadata = {
   title:
     'RestartUs: The One-Stop Solution Portal &#8211; RestartUs Portugal: entre e comece a evoluir',
   description: '',
-  alternates: hreflangData.alternates
+  metadataBase: new URL('https://restartus.org'),
+  alternates: {
+    canonical: alternates.canonical,
+    languages: alternates.languages
+  }
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

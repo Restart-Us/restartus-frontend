@@ -12,13 +12,17 @@ import { generateHreflangAlternates } from '@/lib/hreflang'
 export function generateStaticParams() {
   return [{ locale: 'en' }, { locale: 'pt' }, { locale: 'es' }, { locale: 'zh' }]
 }
-const hreflangData = generateHreflangAlternates('/contact')
+const alternates = generateHreflangAlternates('/contact')
 
 export const metadata: Metadata = {
   icons: {
     icon: baseSource + '/assets/favicon.png'
   },
-  alternates: hreflangData.alternates
+  metadataBase: new URL('https://restartus.org'),
+  alternates: {
+    canonical: alternates.canonical,
+    languages: alternates.languages
+  }
 }
 
 export default async function LocaleLayout({
