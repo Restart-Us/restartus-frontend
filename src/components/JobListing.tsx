@@ -41,6 +41,7 @@ const JobListings = () => {
                 <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
                     {cities.slice(0, 8).map((city, index) => (
                         <Link
+                            target='_blank'
                             href={`https://restartus.org/emprego/portugal/${formatUrlString(city.name)}`}
                             key={index}
                             className="block"

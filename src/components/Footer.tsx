@@ -160,14 +160,26 @@ const Footer = () => {
 
                   <ul>
                     {locale === 'pt' ? (
-                      <li>
-                        <Link
-                          href="https://restartus.org/emprego/"
-                          className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex items-center px-0 py-1.5"
-                        >
-                          Vagas por localidade
-                        </Link>
-                      </li>
+                      <>
+                        <li>
+                          <Link
+                            target='_blank'
+                            href="https://restartus.org/emprego/"
+                            className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex items-center px-0 py-1.5"
+                          >
+                            Vagas por localidade
+                          </Link>
+                        </li>
+                        <li>
+                          <Link
+                            target='_blank'
+                            href="https://restartus.org/emprego/portugal"
+                            className="text-[#AAADB3] fill-[#AAADB3] text-sm font-normal leading-5 transition-[0.4s] flex items-center px-0 py-1.5"
+                          >
+                            Todas as Vagas
+                          </Link>
+                        </li>
+                      </>
                     ) : (
                       <></>
                     )}

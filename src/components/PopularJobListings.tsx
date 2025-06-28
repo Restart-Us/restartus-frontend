@@ -134,6 +134,7 @@ const PopularJobListings = () => {
                     <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
                         {jobs.map((job, index) => (
                             <Link
+                                target='_blank'
                                 href={`https://restartus.org/emprego/portugal/${formatUrlString(job.title)}`}
                                 key={index}
                                 className={`block ${index >= visibleCount ? 'hidden md:hidden lg:hidden' : ''}`}
