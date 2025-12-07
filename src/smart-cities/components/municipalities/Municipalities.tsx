@@ -30,7 +30,7 @@ export function Municipalities() {
       <SectionImageArea>
         <SectionImage
           src={'/assets/municipalitiesArt.jpg'}
-          className={isVisible ? 'animate-fade-in' : 'opacity-0'}
+          className={`${isVisible ? 'animate-fade-in' : 'opacity-0'} rounded-none`}
           width="560"
           height="360"
           alt=""

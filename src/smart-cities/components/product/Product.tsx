@@ -30,7 +30,7 @@ export function Product() {
       <SectionImageArea>
         <SectionImage
           src={'/assets/product.jpg'}
-          className={isVisible ? 'animate-slide-in-left' : 'invisible'}
+          className={`${isVisible ? 'animate-slide-in-left' : 'invisible'} rounded-none`}
           width="560"
           height="360"
           alt=""

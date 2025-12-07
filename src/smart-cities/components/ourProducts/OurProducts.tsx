@@ -20,11 +20,11 @@ export function OurProducts() {
     <Section id="ourProducts" className="flex-col-reverse">
       <div className="flex flex-col gap-8">
         <SectionImageArea>
-          <SectionImage src={'/assets/panel.jpg'} width="560" height="360" alt="" />
+          <SectionImage className="rounded-none" src={'/assets/panel.jpg'} width="560" height="360" alt="" />
         </SectionImageArea>
 
         <SectionImageArea>
-          <SectionImage src={'/assets/graphics.png'} width="560" height="360" alt="" />
+          <SectionImage className="rounded-none" src={'/assets/graphics.png'} width="560" height="360" alt="" />
         </SectionImageArea>
       </div>
 
@@ -41,7 +41,7 @@ export function OurProducts() {
           <DialogTrigger asChild>
             <div className="md:w-9/12 md:mt-8 flex items-center">
               <Button
-                className="bg-[#1E1E20] text-[white] hover:bg-[##1E1E20] hover:opacity-95 font-bold"
+                className="bg-[#1E1E20] text-[white] hover:bg-[##1E1E20] hover:opacity-95 font-bold rounded-none"
                 size="lg"
               >
                 {t('learnAbout')}
@@ -49,7 +49,7 @@ export function OurProducts() {
             </div>
           </DialogTrigger>
 
-          <DialogContent className="h-[50vh] w-[100vw] p-2 rounded">
+          <DialogContent className="h-[50vh] w-[100vw] p-2">
             <iframe
               src={
                 locale === 'pt'

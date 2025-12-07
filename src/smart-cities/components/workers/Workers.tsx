@@ -30,7 +30,7 @@ export function Workers() {
       <SectionImageArea>
         <SectionImage
           src={'/assets/workersArt.png'}
-          className={isVisible ? 'animate-slide-in-right' : 'opacity-0'}
+          className={`${isVisible ? 'animate-slide-in-right' : 'opacity-0'} rounded-none`}
           width="560"
           height="360"
           alt=""

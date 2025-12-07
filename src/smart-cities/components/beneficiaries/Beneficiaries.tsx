@@ -13,19 +13,19 @@ export function Beneficiaries() {
 
         <div className="flex flex-col w-full items-center gap-16 md:flex-row md:justify-between">
           <div className="flex flex-col gap-4 items-center">
-            <Image src="/assets/workers.png" alt="" height={64} width={64} />
+            <Image className="rounded-none" src="/assets/workers.png" alt="" height={64} width={64} />
 
             <p className="text-[black] text-xl font-semibold">{t('workers')}</p>
           </div>
 
           <div className="flex flex-col gap-4 items-center">
-            <Image src="/assets/companies.png" alt="" height={64} width={64} />
+            <Image className="rounded-none" src="/assets/companies.png" alt="" height={64} width={64} />
 
             <p className="text-[black] text-xl font-semibold">{t('companies')}</p>
           </div>
 
           <div className="flex flex-col gap-4 items-center">
-            <Image src="/assets/municipalities.png" alt="" height={64} width={64} />
+            <Image className="rounded-none" src="/assets/municipalities.png" alt="" height={64} width={64} />
 
             <p className="text-[black] text-xl font-semibold">{t('municipalities')}</p>
           </div>

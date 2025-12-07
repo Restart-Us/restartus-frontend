@@ -16,7 +16,7 @@ export function Companies() {
   return (
     <Section id="companies" className="flex-col-reverse">
       <SectionImageArea>
-        <SectionImage src={'/assets/companiesArt.jpg'} width="560" height="360" alt="" />
+        <SectionImage className="rounded-none" src={'/assets/companiesArt.jpg'} width="560" height="360" alt="" />
       </SectionImageArea>
 
       <SectionContentArea>

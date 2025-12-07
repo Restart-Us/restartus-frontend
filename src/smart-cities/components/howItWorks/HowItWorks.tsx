@@ -18,7 +18,7 @@ export function HowItWorks() {
         >
           <div className="grid grid-cols-1 lg:grid-cols-2">
             <Image
-              className="rounded-md"
+              className="rounded-none"
               src="/assets/howItWorks1.jpg"
               alt=""
               width={360}
@@ -39,7 +39,7 @@ export function HowItWorks() {
         >
           <div className="grid grid-cols-1 lg:grid-cols-2">
             <Image
-              className="rounded-md"
+              className="rounded-none"
               src="/assets/howItWorks2.jpg"
               alt=""
               width={360}
@@ -60,7 +60,7 @@ export function HowItWorks() {
         >
           <div className="grid grid-cols-1 lg:grid-cols-2">
             <Image
-              className="rounded-md"
+              className="rounded-none"
               src="/assets/howItWorks3.jpg"
               alt=""
               width={360}
@@ -77,7 +77,7 @@ export function HowItWorks() {
         <div className="pl-10 lg:pl-0 relative before:bg-[black] content-none before:block before:w-[9px] before:h-[9px] before:absolute before:left-[1px] lg:before:left-[40%]">
           <div className="grid grid-cols-1 lg:grid-cols-2">
             <Image
-              className="rounded-md"
+              className="rounded-none"
               src="/assets/howItWorks4.jpg"
               alt=""
               width={360}

@@ -32,7 +32,7 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
           <Image
             src="/assets/logo.svg"
             alt="RestartUs"
-            className="w-[28vw] h-[38px] md:max-[218px] md:max-w-[230px] pb-2 md:ml-[-20px]"
+            className="w-[28vw] h-[38px] md:max-[218px] md:max-w-[230px] pb-2 md:ml-[-20px] rounded-none"
             width={218}
             height={38}
           />
@@ -86,9 +86,9 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
                 {t('beneficiaries')}
               </Button>
             </PopoverTrigger>
-            <PopoverContent className="p-0 flex flex-col bg-[black]">
+            <PopoverContent className="p-0 flex flex-col bg-[black] rounded-none">
               <Button
-                className="bg-[#18181B] text-[#fff] hover:opacity-75 border-none hover:bg-[#18181b]"
+                className="bg-[#18181B] text-[#fff] hover:opacity-75 border-none hover:bg-[#18181b] rounded-none"
                 onClick={e => {
                   scrollToElementById('workers')
                 }}
@@ -96,7 +96,7 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
                 {t('workers')}
               </Button>
               <Button
-                className="bg-[#18181B] text-[#fff] hover:opacity-75 border-none hover:bg-[#18181b]"
+                className="bg-[#18181B] text-[#fff] hover:opacity-75 border-none hover:bg-[#18181b] rounded-none"
                 onClick={e => {
                   scrollToElementById('companies')
                 }}
@@ -104,7 +104,7 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
                 {t('companies')}
               </Button>
               <Button
-                className="bg-[#18181B] text-[#fff] hover:opacity-75 border-none hover:bg-[#18181b]"
+                className="bg-[#18181B] text-[#fff] hover:opacity-75 border-none hover:bg-[#18181b] rounded-none"
                 onClick={e => {
                   scrollToElementById('municipalities')
                 }}
@@ -125,7 +125,7 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
 
           <Link href="/contact">
             <Button
-              className={`hidden text-[white] bg-[#1E1E20] hover:bg-[##1E1E20] hover:opacity-95 min-[1150px]:block ${plus_jakarta_sans.className}`}
+              className={`hidden text-[white] bg-[#1E1E20] hover:bg-[##1E1E20] hover:opacity-95 min-[1150px]:block rounded-none ${plus_jakarta_sans.className}`}
             >
               {t('contact')}
             </Button>

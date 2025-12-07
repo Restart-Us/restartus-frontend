@@ -63,15 +63,14 @@ export function Layout({ children }: PropsWithChildren) {
   return (
     <div className={`${mobileMenu ? 'overflow-hidden' : 'overflow-auto'} h-screen`}>
       <div
-        className={`${
-          mobileMenu ? 'flex flex-col' : 'hidden'
-        } min-[1150px]:hidden h-full w-screen bg-[white] `}
+        className={`${mobileMenu ? 'flex flex-col' : 'hidden'
+          } min-[1150px]:hidden h-full w-screen bg-[white] `}
       >
         <div className="flex items-center justify-between bg-[black] px-4 py-4">
           <Image
             src="/assets/logo.svg"
             alt="RestartUs"
-            className="w-[28vw] h-[38px] md:max-[218px] md:max-w-[230px] pb-2"
+            className="w-[28vw] h-[38px] md:max-[218px] md:max-w-[230px] pb-2 rounded-none"
             width={218}
             height={38}
           />
@@ -173,14 +172,14 @@ export function Layout({ children }: PropsWithChildren) {
             <SheetTrigger asChild>
               <Button
                 variant="ghost"
-                className="items-center gap-2 flex hover:bg-[#66666680] rounded-full"
+                className="items-center gap-2 flex hover:bg-[#66666680] rounded-none"
               >
                 <Globe size={20} color="#000" />
 
                 <p className="text-[black] text-sm">{language}</p>
               </Button>
             </SheetTrigger>
-            <SheetContent side="top" className="h-full md:p-20 lg:p-40">
+            <SheetContent side="top" className="h-full md:p-20 lg:p-40 rounded-none">
               <SheetHeader>
                 <SheetTitle className="text-3xl lg:text-4xl font-bold">
                   {t('preferenceLanguage')}
@@ -192,7 +191,7 @@ export function Layout({ children }: PropsWithChildren) {
                     <Button
                       variant={language.value === locale ? 'default' : 'ghost'}
                       className={cn(
-                        'h-[56px] w-full lg:w-[254px] text-lg justify-start text-[#000]',
+                        'h-[56px] w-full lg:w-[254px] text-lg justify-start text-[#000] rounded-none',
                         language.value === locale
                           ? 'bg-[#18181b] text-[#fff] hover:bg-[#18181b] hover:opacity-90'
                           : 'hover:bg-[#F4F4F5]'

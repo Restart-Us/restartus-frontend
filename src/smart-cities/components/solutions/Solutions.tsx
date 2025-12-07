@@ -92,7 +92,7 @@ export function Solutions() {
                 {CARDS.map((card) => (
                     <div
                         key={card.id}
-                        className="relative flex-none w-[85vw] md:w-[400px] h-[400px] rounded-[4px] overflow-hidden snap-center cursor-pointer transition-transform duration-300 hover:scale-[1.03]"
+                        className="relative flex-none w-[85vw] md:w-[400px] h-[400px] rounded-none overflow-hidden snap-center cursor-pointer transition-transform duration-300 hover:scale-[1.03]"
                     >
                         <Image
                             src={card.image}

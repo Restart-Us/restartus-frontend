@@ -27,7 +27,7 @@ export function HeroContent({ videoRef, ...props }: HeroContentProps) {
         <div className="flex items-center justify-between w-full">
           <div></div>
 
-          <VideoControls videoRef={videoRef} className="xl:mr-12" />
+          <VideoControls videoRef={videoRef} className="xl:mr-12 rounded-none" />
         </div>
       </div>
     </div>
