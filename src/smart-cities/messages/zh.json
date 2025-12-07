@@ -17,8 +17,8 @@
   "Hero": {
     "videoIsNotSupported": "您的浏览器不支持视频元素。",
     "learnAbout": "了解更多关于项目的信息",
-    "title": "智慧城市的工作技术",
-    "subtitle": "我们推动城市工作的未来转型，提供战略数据访问、就业机会和基于人工智能的工具。"
+    "title": "通过自主人工智能劳动力智能推动下一代劳动力市场基础设施",
+    "subtitle": ""
   },
   "Product": {
     "topic": "我们提供什么",
@@ -92,16 +92,13 @@
     "link4": "影响合作伙伴",
     "link5": "奖项",
     "link6": "基本收入",
-
     "link7": "常见问题",
     "link8": "导师",
     "link9": "使用条款",
     "link10": "隐私政策",
     "link11": "Cookie 政策",
-
     "link12": "联系",
     "link13": "分享你的想法",
-
     "copyright": "@2023–2024 RestartUs。保留所有权利。"
   },
   "Components": {

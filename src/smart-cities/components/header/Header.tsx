@@ -3,6 +3,7 @@ import { plus_jakarta_sans } from '@/app/fonts'
 import { LayoutContext } from '@/smart-cities/contexts'
 import { cn } from '@/shared/lib/utils'
 import { useLocale, useTranslations } from 'next-intl'
+import { usePathname } from 'next-intl/client' // Import usePathname
 import Image from 'next/image'
 import { HtmlHTMLAttributes, useContext } from 'react'
 import { LanguageSheet } from '@/shared/components/language'
@@ -12,6 +13,7 @@ import Link from 'next/link'
 
 export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>) {
   const [locale, t] = [useLocale(), useTranslations('Header')]
+  const pathname = usePathname() // Get current pathname
 
   const { toggleMobileMenu } = useContext(LayoutContext)
 
@@ -115,7 +117,7 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
 
         <div className="flex items-center gap-4">
           <LanguageSheet
-            to="/smartcities"
+            to={pathname}
             buttonProps={{
               className: 'hidden min-[1150px]:flex text-[white] text-sm'
             }}

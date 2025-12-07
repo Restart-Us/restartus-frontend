@@ -17,8 +17,8 @@
   "Hero": {
     "videoIsNotSupported": "Tu navegador no admite el elemento de vídeo.",
     "learnAbout": "Aprende más sobre el proyecto",
-    "title": "Tecnología de Trabajo para Ciudades Inteligentes",
-    "subtitle": "Promovemos la transformación del futuro del trabajo en las ciudades, ofreciendo acceso a datos estratégicos, empleabilidad y herramientas basadas en IA."
+    "title": "Impulsando la infraestructura del mercado laboral de próxima generación con Inteligencia Autónoma de Fuerza Laboral con IA",
+    "subtitle": ""
   },
   "Product": {
     "topic": "QUÉ OFRECEMOS",
@@ -92,16 +92,13 @@
     "link4": "Asociaciones de Impacto",
     "link5": "Premios",
     "link6": "Renta Básica",
-
     "link7": "Preguntas Frecuentes",
     "link8": "Mentoría",
     "link9": "Términos de Uso",
     "link10": "Política de Privacidad",
     "link11": "Política de Cookies",
-
     "link12": "Contacto",
     "link13": "Comparte tus ideas",
-
     "copyright": "@2023–2024 RestartUs. Todos los derechos reservados."
   },
   "Components": {

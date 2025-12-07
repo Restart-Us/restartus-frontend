@@ -3,6 +3,7 @@ import { LayoutContext } from '@/about/contexts'
 import { plus_jakarta_sans } from '@/app/fonts'
 import { cn } from '@/shared/lib/utils'
 import { useLocale, useTranslations } from 'next-intl'
+import { usePathname } from 'next-intl/client' // Import usePathname
 import Image from 'next/image'
 import Link from 'next/link'
 import { HtmlHTMLAttributes, useContext } from 'react'
@@ -11,6 +12,7 @@ import { Button } from '../../../shared/components/ui/button'
 
 export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>) {
   const [locale, t] = [useLocale(), useTranslations('Header')]
+  const pathname = usePathname() // Get current pathname
 
   const { toggleMobileMenu } = useContext(LayoutContext)
 
@@ -91,7 +93,7 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
 
         <div className="flex items-center gap-4">
           <LanguageSheet
-            to="/about"
+            to={pathname}
             buttonProps={{
               className: `hidden min-[1150px]:flex text-[white] text-sm ${plus_jakarta_sans.className}`
             }}
