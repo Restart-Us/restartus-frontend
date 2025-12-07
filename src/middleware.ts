@@ -14,6 +14,7 @@ export default function middleware(request: NextRequest) {
     const country = request.headers.get('x-vercel-ip-country')
 
     if (country) {
+      console.log(country)
       const lusophone = ['BR', 'PT', 'AO', 'MZ', 'CV', 'GW', 'ST', 'TL']
 
       const hispanic = [
