@@ -20,6 +20,14 @@
     "title": "Impulsionando a infraestrutura do mercado de trabalho de próxima geração com Inteligência Autônoma de Força de Trabalho por IA",
     "subtitle": ""
   },
+  "Solutions": {
+    "title": "Soluções de Força de Trabalho Inteligente para Governos e Empresas",
+    "card1": "IA como Serviço (AIaaS)",
+    "card2": "Dados como Serviço (DaaS)",
+    "card3": "Painéis de Inteligência da Força de Trabalho com IA",
+    "card4": "Aplicativo Cidadão JobMod (JM1)",
+    "card5": "Terminal de Força de Trabalho Inteligente"
+  },
   "Product": {
     "topic": "O QUE OFERECEMOS",
     "title": "Plataforma RestartUs",

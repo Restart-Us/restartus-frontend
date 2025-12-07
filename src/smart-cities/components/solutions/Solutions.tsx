@@ -1,0 +1,126 @@
+'use client'
+import { useEffect, useRef, useState } from 'react'
+import Image from 'next/image'
+import { useTranslations } from 'next-intl'
+import { ArrowLeft, ArrowRight } from 'lucide-react'
+import { Button } from '@/shared/components/ui/button'
+
+const CARDS = [
+    { id: 'card1', image: '/images/smartcities/ai-as-service.png' },
+    { id: 'card2', image: '/images/smartcities/data-as-service.jpg' },
+    { id: 'card3', image: '/images/smartcities/ai-workforce.jpg' },
+    { id: 'card4', image: '/images/smartcities/image7.png' },
+    { id: 'card5', image: '/images/smartcities/snart-workforce.jpg' }
+]
+
+export function Solutions() {
+    const t = useTranslations('Solutions')
+    const scrollRef = useRef<HTMLDivElement>(null)
+    const [canScrollLeft, setCanScrollLeft] = useState(false)
+    const [canScrollRight, setCanScrollRight] = useState(true)
+
+    const checkScroll = () => {
+        if (scrollRef.current) {
+            const { scrollLeft, scrollWidth, clientWidth } = scrollRef.current
+            setCanScrollLeft(scrollLeft > 0)
+            setCanScrollRight(scrollLeft + clientWidth < scrollWidth - 10) // -10 tolerance
+        }
+    }
+
+    useEffect(() => {
+        const el = scrollRef.current
+        if (el) {
+            el.addEventListener('scroll', checkScroll)
+            // Initial check
+            checkScroll()
+
+            // Start at position 2 (approx 1 card width + gap)
+            // Card width is 400px, gap is 24px (gap-6)
+            // Delay slightly to ensure layout is ready
+            setTimeout(() => {
+                el.scrollTo({ left: 424, behavior: 'instant' }) // 400 + 24
+                checkScroll()
+            }, 100)
+        }
+        return () => el?.removeEventListener('scroll', checkScroll)
+    }, [])
+
+    const scroll = (direction: 'left' | 'right') => {
+        if (scrollRef.current) {
+            const scrollAmount = 424 // card + gap
+            scrollRef.current.scrollBy({
+                left: direction === 'left' ? -scrollAmount : scrollAmount,
+                behavior: 'smooth'
+            })
+        }
+    }
+
+    return (
+        <section className="w-full py-16 md:py-24 px-4 md:px-4 max-w-screen-2xl mx-auto flex flex-col gap-12">
+            <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 xl:mx-20">
+                <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold leading-tight max-w-4xl text-primary-900">
+                    {t('title')}
+                </h2>
+
+                <div className="flex gap-4">
+                    <Button
+                        variant="outline"
+                        size="icon"
+                        className="rounded-full w-12 h-12 border-neutral-300 hover:bg-neutral-100 disabled:opacity-30"
+                        onClick={() => scroll('left')}
+                        disabled={!canScrollLeft}
+                    >
+                        <ArrowLeft className="w-5 h-5" />
+                    </Button>
+                    <Button
+                        variant="outline"
+                        size="icon"
+                        className="rounded-full w-12 h-12 border-neutral-300 hover:bg-neutral-100 disabled:opacity-30"
+                        onClick={() => scroll('right')}
+                        disabled={!canScrollRight}
+                    >
+                        <ArrowRight className="w-5 h-5" />
+                    </Button>
+                </div>
+            </div>
+
+            <div
+                ref={scrollRef}
+                className="flex gap-6 overflow-x-auto pb-12 pt-4 snap-x snap-mandatory scrollbar-hide -mx-4 px-4 md:mx-0 md:px-0"
+                style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+            >
+                {CARDS.map((card) => (
+                    <div
+                        key={card.id}
+                        className="relative flex-none w-[85vw] md:w-[400px] h-[400px] rounded-[4px] overflow-hidden snap-center cursor-pointer transition-transform duration-300 hover:scale-[1.03]"
+                    >
+                        <Image
+                            src={card.image}
+                            alt={t(card.id)}
+                            fill
+                            className="object-cover"
+                        />
+                        {/* Box Shadow Overlay */}
+                        <div
+                            className="absolute inset-0 pointer-events-none"
+                            style={{ boxShadow: 'inset 0 0 100px #000000e6' }}
+                        />
+
+                        {/* Content */}
+                        <div className="absolute inset-0 p-8 flex flex-col justify-between">
+                            <div className="flex justify-between items-start w-full">
+                                <h3 className="text-white text-lg font-medium max-w-[80%] leading-relaxed drop-shadow-md">
+                                    {t(card.id)}
+                                </h3>
+                                {/* Arrow always visible, darker bg, smaller */}
+                                <div className="w-8 h-8 rounded-full bg-black/60 backdrop-blur-sm flex items-center justify-center text-white shrink-0">
+                                    <ArrowRight className="w-4 h-4" />
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                ))}
+            </div>
+        </section>
+    )
+}

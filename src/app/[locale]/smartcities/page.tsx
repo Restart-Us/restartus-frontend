@@ -7,6 +7,7 @@ import { HowItWorks } from '@/smart-cities/components/howItWorks'
 import { Municipalities } from '@/smart-cities/components/municipalities'
 import { OurProducts } from '@/smart-cities/components/ourProducts'
 import { Product } from '@/smart-cities/components/product'
+import { Solutions } from '@/smart-cities/components/solutions'
 import { TechSolution } from '@/smart-cities/components/techSolution'
 import { Workers } from '@/smart-cities/components/workers'
 import { Metadata, ResolvingMetadata } from 'next'
@@ -39,6 +40,7 @@ export default function Index({ params, searchParams }: Props) {
   return (
     <>
       <Hero />
+      <Solutions />
       <Product />
       <Differentiates />
       <OurProducts />

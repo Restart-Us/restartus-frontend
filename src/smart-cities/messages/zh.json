@@ -20,6 +20,14 @@
     "title": "通过自主人工智能劳动力智能推动下一代劳动力市场基础设施",
     "subtitle": ""
   },
+  "Solutions": {
+    "title": "为政府和企业提供的智能劳动力解决方案",
+    "card1": "人工智能即服务 (AIaaS)",
+    "card2": "数据即服务 (DaaS)",
+    "card3": "人工智能劳动力智能仪表板",
+    "card4": "JobMod 公民应用程序 (JM1)",
+    "card5": "智能劳动力终端"
+  },
   "Product": {
     "topic": "我们提供什么",
     "title": "RestartUs 平台",
