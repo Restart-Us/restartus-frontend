@@ -89,6 +89,38 @@
     "step3": "我们的工具管理每个市政府在线招聘的关键数据，以帮助决策和本地战略行动。",
     "step4": "我们提供一体化平台，简化人力资源搜索和业务扩展。"
   },
+  "UseCases": {
+    "title": "已验证的真实用例",
+    "governance": "治理",
+    "enterprise": "企业",
+    "portugal": {
+      "title": "在欧洲建立国家劳动力情报平台：葡萄牙人口规模部署",
+      "products": ["RestartUs 公民应用", "PIDOC 数据编排系统", "DaaS"],
+      "country": "葡萄牙（欧洲）",
+      "population": "约1030万"
+    },
+    "angola": {
+      "title": "非洲跨境劳动力情报：安哥拉国家试点",
+      "products": ["PIDOC 数据编排系统", "RestartUs 公民应用"],
+      "country": "安哥拉（非洲）",
+      "population": "约3500万"
+    },
+    "tokenEconomy": {
+      "title": "通过数字激励推动参与：奖励代币经济用例",
+      "products": ["代币奖励稳定币", "RestartUs 公民应用", "市场"],
+      "achievement": "已发行超过20万稳定代币"
+    },
+    "productsLabel": "产品：",
+    "countryLabel": "国家：",
+    "populationLabel": "人口：",
+    "achievementLabel": "成就："
+  },
+  "JobMod": {
+    "title": "JobMod (JM1)，由自主劳动力AI驱动",
+    "description": "一个AI原生移动助手，通过一个简单、包容的体验，智能地将公民与工作、技能路径和公共劳动力服务连接起来。",
+    "learnMore": "了解更多",
+    "explorePlatform": "探索平台"
+  },
   "footer": {
     "title1": "项目",
     "title2": "社区",

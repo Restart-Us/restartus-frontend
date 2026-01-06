@@ -89,6 +89,38 @@
     "step3": "A nossa ferramenta gerencia os dados essenciais da oferta de emprego online em cada município para auxílio na tomada de decisão e ações estratégicas locais.",
     "step4": "Oferecemos uma plataforma integrada para facilitar a procura de recursos humanos e ampliação dos negócios."
   },
+  "UseCases": {
+    "title": "Casos de Uso Validados no Mundo Real",
+    "governance": "Governança",
+    "enterprise": "Empresa",
+    "portugal": {
+      "title": "Construção de uma Plataforma Nacional de Inteligência da Força de Trabalho na Europa: Implementação em Escala Populacional em Portugal",
+      "products": ["Aplicativo Cidadão RestartUs", "Sistema de Orquestração de Dados PIDOC", "DaaS"],
+      "country": "Portugal (Europa)",
+      "population": "~10.300.000"
+    },
+    "angola": {
+      "title": "Inteligência da Força de Trabalho Transfronteiriça na África: Piloto Nacional em Angola",
+      "products": ["Sistema de Orquestração de Dados PIDOC", "Aplicativo Cidadão RestartUs"],
+      "country": "Angola (África)",
+      "population": "~35.000.000"
+    },
+    "tokenEconomy": {
+      "title": "Impulsionando o Engajamento através de Incentivos Digitais: Caso de Uso da Economia de Tokens de Recompensa",
+      "products": ["Moedas Estáveis de Recompensa com Tokens", "Aplicativo Cidadão RestartUs", "Marketplace"],
+      "achievement": "Mais de 200.000 tokens estáveis emitidos"
+    },
+    "productsLabel": "Produtos:",
+    "countryLabel": "País:",
+    "populationLabel": "População:",
+    "achievementLabel": "Conquista:"
+  },
+  "JobMod": {
+    "title": "JobMod (JM1), alimentado por IA Autônoma de Força de Trabalho",
+    "description": "Um assistente móvel nativo de IA que conecta inteligentemente cidadãos a empregos, caminhos de habilidades e serviços públicos de força de trabalho através de uma experiência simples e inclusiva.",
+    "learnMore": "Saber Mais",
+    "explorePlatform": "Explorar a Plataforma"
+  },
   "footer": {
     "title1": "Projeto",
     "title2": "Comunidade",

@@ -5,11 +5,13 @@ import { Differentiates } from '@/smart-cities/components/differentiates'
 import { Footer } from '@/shared/components/footer'
 import { Hero } from '@/smart-cities/components/hero'
 import { HowItWorks } from '@/smart-cities/components/howItWorks'
+import { JobMod } from '@/smart-cities/components/job-mod'
 import { Municipalities } from '@/smart-cities/components/municipalities'
 import { OurProducts } from '@/smart-cities/components/ourProducts'
 import { Product } from '@/smart-cities/components/product'
 import { Solutions } from '@/smart-cities/components/solutions'
 import { TechSolution } from '@/smart-cities/components/techSolution'
+import { UseCases } from '@/smart-cities/components/use-cases'
 import { Workers } from '@/smart-cities/components/workers'
 import { Metadata, ResolvingMetadata } from 'next'
 
@@ -43,6 +45,8 @@ export default function Index({ params, searchParams }: Props) {
       <Hero />
       <Awards />
       <Solutions />
+      <UseCases />
+      <JobMod />
       <Product />
       <Differentiates />
       <OurProducts />

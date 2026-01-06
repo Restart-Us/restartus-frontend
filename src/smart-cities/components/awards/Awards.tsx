@@ -104,12 +104,12 @@ export function Awards() {
                   <p className="text-xs sm:text-sm md:text-base text-gray-600 leading-relaxed min-h-[60px] sm:min-h-[72px]">
                     {t(`${award.id}.description`)}
                   </p>
-                  <div className="relative w-32 h-12 sm:w-40 sm:h-14 md:w-48 md:h-16 mt-1 sm:mt-2">
+                  <div className="relative w-32 h-12 sm:w-40 sm:h-14 md:w-48 md:h-16 mt-1 sm:mt-2 flex items-center justify-center p-2">
                     <Image
                       src={award.logo}
                       alt={award.logoAlt}
                       fill
-                      className="object-contain grayscale opacity-70"
+                      className="object-contain grayscale opacity-70 p-1"
                     />
                   </div>
                 </div>

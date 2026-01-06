@@ -89,6 +89,38 @@
     "step3": "our tool manages the essential online job offer data in each municipality to aid decision-making and local strategic actions.",
     "step4": "We offer an integrated platform to facilitate the search for human resources and business expansion"
   },
+  "UseCases": {
+    "title": "Validated Real-World Use Cases",
+    "governance": "Governance",
+    "enterprise": "Enterprise",
+    "portugal": {
+      "title": "Building a National Workforce Intelligence Platform in Europe: Portugal Population-Scale Deployment",
+      "products": ["RestartUs Citizen App", "PIDOC Data Orchestration System", "DaaS"],
+      "country": "Portugal (Europe)",
+      "population": "~10,300,000"
+    },
+    "angola": {
+      "title": "Cross-Border Workforce Intelligence in Africa: Angola National Pilot",
+      "products": ["PIDOC Data Orchestration System", "RestartUs Citizen App"],
+      "country": "Angola (Africa)",
+      "population": "~35,000,000"
+    },
+    "tokenEconomy": {
+      "title": "Driving Engagement Through Digital Incentives: Reward Token Economy Use Case",
+      "products": ["Token Rewarding Stable Coins", "RestartUs Citizen App", "Marketplace"],
+      "achievement": "200,000+ stable tokens issued"
+    },
+    "productsLabel": "Products:",
+    "countryLabel": "Country:",
+    "populationLabel": "Population:",
+    "achievementLabel": "Achievement:"
+  },
+  "JobMod": {
+    "title": "JobMod (JM1), powered by Autonomous Workforce AI",
+    "description": "An AI-native mobile assistant that intelligently connects citizens to jobs, skills pathways, and public workforce services through one simple, inclusive experience.",
+    "learnMore": "Learn More",
+    "explorePlatform": "Explore the Platform"
+  },
   "footer": {
     "title1": "Project",
     "title2": "Community",
