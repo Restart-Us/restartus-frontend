@@ -92,10 +92,10 @@ export function Solutions() {
                 </div>
             </div>
 
-            <div className="max-w-screen-2xl w-full ml-auto">
+            <div className="w-full px-4 md:px-4 xl:pl-[calc((100vw-1536px)/2+96px)]">
                 <div
                     ref={scrollRef}
-                    className="flex gap-6 overflow-x-auto pb-12 pt-4 snap-x snap-mandatory scrollbar-hide px-4 md:px-4 xl:pl-20"
+                    className="flex gap-6 overflow-x-auto pb-12 pt-4 snap-x snap-mandatory scrollbar-hide"
                     style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
                 >
                 {CARDS.map((card) => (
