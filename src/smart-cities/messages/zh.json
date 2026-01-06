@@ -17,7 +17,7 @@
   "Hero": {
     "videoIsNotSupported": "您的浏览器不支持视频元素。",
     "learnAbout": "了解更多关于项目的信息",
-    "title": "通过自主人工智能劳动力智能推动下一代劳动力市场基础设施",
+    "title": "通过自主人工智能推动现代劳动力市场",
     "subtitle": ""
   },
   "Solutions": {
@@ -113,6 +113,28 @@
     "Video": {
       "play": "播放视频",
       "pause": "暂停视频"
+    }
+  },
+  "Awards": {
+    "saasies": {
+      "title": "获奖者",
+      "description": "The SaaS-ies 2025年欧洲最佳一体化平台"
+    },
+    "altice": {
+      "title": "国际创新奖 (AIIA)",
+      "description": "Altice电信欧洲颁发的数字社会影响荣誉奖"
+    },
+    "optus": {
+      "title": "Future Makers Challenge 入围",
+      "description": "OPTUS电信大洋洲精选科技公司"
+    },
+    "websummit": {
+      "title": "官方政府选择",
+      "description": "Web Summit 2020 世界领先技术大会"
+    },
+    "singularity": {
+      "title": "全球影响：10亿人",
+      "description": "入选奇点大学澳大利亚挑战赛演讲"
     }
   }
 }

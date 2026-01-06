@@ -67,10 +67,11 @@ const config = {
         'slide-in-up': {
           from: {
             transform: 'translate3d(0, 100%, 0)',
-            visibility: 'visible'
+            opacity: '0'
           },
           to: {
-            transform: 'translate3d(0, 0, 0)'
+            transform: 'translate3d(0, 0, 0)',
+            opacity: '1'
           }
         },
         'slide-in-left': {
@@ -104,7 +105,7 @@ const config = {
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
-        'slide-in-up': 'slide-in-up 1.25s',
+        'slide-in-up': 'slide-in-up 0.8s cubic-bezier(0.16, 1, 0.3, 1)',
         'slide-in-left': 'slide-in-left 1.25s',
         'slide-in-right': 'slide-in-right 1.25s',
         'fade-in': 'fade-in 1.25s',

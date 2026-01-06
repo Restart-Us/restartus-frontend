@@ -63,6 +63,9 @@ export function HeroWrapper({ children, videoRef, ...props }: HeroWrapperProps) 
         </video>
       ))}
 
+      {/* Gradient overlay to indicate scroll */}
+      <div className="absolute bottom-0 left-0 w-full h-[10vh] bg-gradient-to-t from-white to-transparent z-[15] pointer-events-none" />
+
       <div className="relative z-20 w-full h-full">{children}</div>
     </section>
   )

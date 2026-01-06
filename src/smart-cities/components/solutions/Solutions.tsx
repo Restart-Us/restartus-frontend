@@ -9,8 +9,8 @@ const CARDS = [
     { id: 'card1', image: '/images/smartcities/ai-as-service.png' },
     { id: 'card2', image: '/images/smartcities/data-as-service.jpg' },
     { id: 'card3', image: '/images/smartcities/ai-workforce.jpg' },
-    { id: 'card4', image: '/images/smartcities/image7.png' },
-    { id: 'card5', image: '/images/smartcities/snart-workforce.jpg' }
+    { id: 'card4', image: '/images/smartcities/snart-workforce.jpg' },
+    { id: 'card5', image: '/images/smartcities/image7.png' }
 ]
 
 export function Solutions() {
@@ -34,11 +34,9 @@ export function Solutions() {
             // Initial check
             checkScroll()
 
-            // Start at position 2 (approx 1 card width + gap)
-            // Card width is 400px, gap is 24px (gap-6)
-            // Delay slightly to ensure layout is ready
+            // Start at beginning (show first card fully)
             setTimeout(() => {
-                el.scrollTo({ left: 424, behavior: 'instant' }) // 400 + 24
+                el.scrollTo({ left: 0, behavior: 'instant' })
                 checkScroll()
             }, 100)
         }
@@ -47,7 +45,15 @@ export function Solutions() {
 
     const scroll = (direction: 'left' | 'right') => {
         if (scrollRef.current) {
-            const scrollAmount = 424 // card + gap
+            // Get viewport width to determine card size
+            const viewportWidth = window.innerWidth
+            const isMobile = viewportWidth < 768
+
+            // Mobile: card is ~90vw, Desktop: card is variable based on container
+            const scrollAmount = isMobile
+                ? viewportWidth * 0.9 + 24 // 90vw card + gap
+                : scrollRef.current.clientWidth * 0.4 + 24 // ~40% of container (1 card) + gap
+
             scrollRef.current.scrollBy({
                 left: direction === 'left' ? -scrollAmount : scrollAmount,
                 behavior: 'smooth'
@@ -56,43 +62,46 @@ export function Solutions() {
     }
 
     return (
-        <section className="w-full py-16 md:py-24 px-4 md:px-4 max-w-screen-2xl mx-auto flex flex-col gap-12">
-            <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 xl:mx-20">
-                <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold leading-tight max-w-4xl text-primary-900">
-                    {t('title')}
-                </h2>
+        <section className="w-full py-16 md:py-24 flex flex-col gap-12">
+            <div className="px-4 md:px-4 max-w-screen-2xl mx-auto w-full">
+                <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 xl:mx-20">
+                    <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold leading-tight max-w-4xl text-primary-900">
+                        {t('title')}
+                    </h2>
 
-                <div className="flex gap-4">
-                    <Button
-                        variant="outline"
-                        size="icon"
-                        className="rounded-full w-12 h-12 border-neutral-300 hover:bg-neutral-100 disabled:opacity-30"
-                        onClick={() => scroll('left')}
-                        disabled={!canScrollLeft}
-                    >
-                        <ArrowLeft className="w-5 h-5" />
-                    </Button>
-                    <Button
-                        variant="outline"
-                        size="icon"
-                        className="rounded-full w-12 h-12 border-neutral-300 hover:bg-neutral-100 disabled:opacity-30"
-                        onClick={() => scroll('right')}
-                        disabled={!canScrollRight}
-                    >
-                        <ArrowRight className="w-5 h-5" />
-                    </Button>
+                    <div className="flex gap-4">
+                        <Button
+                            variant="outline"
+                            size="icon"
+                            className="rounded-full w-12 h-12 border-neutral-300 hover:bg-neutral-100 disabled:opacity-30"
+                            onClick={() => scroll('left')}
+                            disabled={!canScrollLeft}
+                        >
+                            <ArrowLeft className="w-5 h-5" />
+                        </Button>
+                        <Button
+                            variant="outline"
+                            size="icon"
+                            className="rounded-full w-12 h-12 border-neutral-300 hover:bg-neutral-100 disabled:opacity-30"
+                            onClick={() => scroll('right')}
+                            disabled={!canScrollRight}
+                        >
+                            <ArrowRight className="w-5 h-5" />
+                        </Button>
+                    </div>
                 </div>
             </div>
 
-            <div
-                ref={scrollRef}
-                className="flex gap-6 overflow-x-auto pb-12 pt-4 snap-x snap-mandatory scrollbar-hide -mx-4 px-4 md:mx-0 md:px-0"
-                style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
-            >
+            <div className="max-w-screen-2xl w-full ml-auto">
+                <div
+                    ref={scrollRef}
+                    className="flex gap-6 overflow-x-auto pb-12 pt-4 snap-x snap-mandatory scrollbar-hide px-4 md:px-4 xl:pl-20"
+                    style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+                >
                 {CARDS.map((card) => (
                     <div
                         key={card.id}
-                        className="relative flex-none w-[85vw] md:w-[400px] h-[400px] rounded-none overflow-hidden snap-center cursor-pointer transition-transform duration-300 hover:scale-[1.03]"
+                        className="relative flex-none w-[226px] h-[226px] md:w-[calc(50%-12px)] md:h-[400px] lg:w-[calc(37%-12px)] lg:h-[400px] rounded-none overflow-hidden snap-start cursor-pointer transition-transform duration-300 hover:scale-[1.03]"
                     >
                         <Image
                             src={card.image}
@@ -120,6 +129,7 @@ export function Solutions() {
                         </div>
                     </div>
                 ))}
+                </div>
             </div>
         </section>
     )

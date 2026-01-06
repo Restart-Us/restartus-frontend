@@ -17,7 +17,7 @@
   "Hero": {
     "videoIsNotSupported": "Tu navegador no admite el elemento de vídeo.",
     "learnAbout": "Aprende más sobre el proyecto",
-    "title": "Impulsando la infraestructura del mercado laboral de próxima generación con Inteligencia Autónoma de Fuerza Laboral con IA",
+    "title": "Impulsando mercados laborales modernos con IA autónoma",
     "subtitle": ""
   },
   "Solutions": {
@@ -113,6 +113,28 @@
     "Video": {
       "play": "Reproducir vídeo",
       "pause": "Pausar vídeo"
+    }
+  },
+  "Awards": {
+    "saasies": {
+      "title": "Ganador del Premio",
+      "description": "The SaaS-ies Mejor Plataforma Todo en Uno 2025 Europa"
+    },
+    "altice": {
+      "title": "Premio Internacional a la Innovación (AIIA)",
+      "description": "Mención Honorífica otorgada por Altice Telecom Europa por Impacto Social Digital"
+    },
+    "optus": {
+      "title": "Future Makers Challenge Finalista",
+      "description": "Empresa Tecnológica Destacada Seleccionada por OPTUS Telecom Oceanía"
+    },
+    "websummit": {
+      "title": "Selección Oficial del Gobierno",
+      "description": "Web Summit 2020 Conferencia Tecnológica Líder Mundial"
+    },
+    "singularity": {
+      "title": "Impacto Global: 1 Mil Millones de Personas",
+      "description": "Seleccionado para presentar en el Desafío de Singularity University Australia"
     }
   }
 }

@@ -17,7 +17,7 @@
   "Hero": {
     "videoIsNotSupported": "Your browser does not support the video element.",
     "learnAbout": "Learn more about the project",
-    "title": "Powering next-generation labour market infrastructure with Autonomous AI Workforce Intelligence",
+    "title": "Powering modern labor markets with autonomous AI",
     "subtitle": ""
   },
   "Solutions": {
@@ -113,6 +113,28 @@
     "Video": {
       "play": "Play video",
       "pause": "Pause video"
+    }
+  },
+  "Awards": {
+    "saasies": {
+      "title": "Award Winner",
+      "description": "The SaaS-ies Best All-in-One Platform 2025 Europe"
+    },
+    "altice": {
+      "title": "International Innovation Award (AIIA)",
+      "description": "Honorable Mention awarded by Altice Telecom Europe for Digital Social Impact"
+    },
+    "optus": {
+      "title": "Future Makers Challenge Shortlisted",
+      "description": "Featured Tech Company Selected by OPTUS Telecom Oceania"
+    },
+    "websummit": {
+      "title": "Official Government Selection",
+      "description": "Web Summit 2020 World's Leading Tech Conference"
+    },
+    "singularity": {
+      "title": "Global Impact: 1 Billion People",
+      "description": "Selected to pitch at the Singularity University Australia Challenge"
     }
   }
 }

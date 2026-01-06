@@ -114,5 +114,27 @@
       "play": "Reproduzir vídeo",
       "pause": "Pausar vídeo"
     }
+  },
+  "Awards": {
+    "saasies": {
+      "title": "Vencedor do Prêmio",
+      "description": "The SaaS-ies Melhor Plataforma Tudo-em-Um 2025 Europa"
+    },
+    "altice": {
+      "title": "Prêmio Internacional de Inovação (AIIA)",
+      "description": "Menção Honrosa concedida pela Altice Telecom Europa por Impacto Social Digital"
+    },
+    "optus": {
+      "title": "Future Makers Challenge Finalista",
+      "description": "Empresa de Tecnologia em Destaque Selecionada pela OPTUS Telecom Oceania"
+    },
+    "websummit": {
+      "title": "Seleção Oficial do Governo",
+      "description": "Web Summit 2020 Conferência de Tecnologia Líder Mundial"
+    },
+    "singularity": {
+      "title": "Impacto Global: 1 Bilhão de Pessoas",
+      "description": "Selecionado para apresentar no Desafio da Singularity University Austrália"
+    }
   }
 }

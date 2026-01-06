@@ -1,3 +1,4 @@
+import { Awards } from '@/smart-cities/components/awards'
 import { Beneficiaries } from '@/smart-cities/components/beneficiaries'
 import { Companies } from '@/smart-cities/components/companies'
 import { Differentiates } from '@/smart-cities/components/differentiates'
@@ -40,6 +41,7 @@ export default function Index({ params, searchParams }: Props) {
   return (
     <>
       <Hero />
+      <Awards />
       <Solutions />
       <Product />
       <Differentiates />
