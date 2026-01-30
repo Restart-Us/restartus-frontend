@@ -1,16 +1,17 @@
 'use client'
 import { useEffect, useRef, useState } from 'react'
 import Image from 'next/image'
+import Link from 'next/link'
 import { useTranslations } from 'next-intl'
 import { ArrowLeft, ArrowRight } from 'lucide-react'
 import { Button } from '@/shared/components/ui/button'
 
 const CARDS = [
-    { id: 'card1', image: '/images/smartcities/ai-as-service.png' },
-    { id: 'card2', image: '/images/smartcities/data-as-service.jpg' },
-    { id: 'card3', image: '/images/smartcities/ai-workforce.jpg' },
-    { id: 'card4', image: '/images/smartcities/snart-workforce.jpg' },
-    { id: 'card5', image: '/images/smartcities/image7.png' }
+    { id: 'card1', image: '/images/smartcities/ai-as-service.png', slug: 'ai-as-a-service' },
+    { id: 'card2', image: '/images/smartcities/data-as-service.jpg', slug: 'data-as-a-service' },
+    { id: 'card3', image: '/images/smartcities/ai-workforce.jpg', slug: 'ai-workforce-intel-dashboards' },
+    { id: 'card4', image: '/images/smartcities/snart-workforce.jpg', slug: 'jobmod-citizen-app' },
+    { id: 'card5', image: '/images/smartcities/image7.png', slug: undefined } // No slug for now
 ]
 
 export function Solutions() {
@@ -98,37 +99,38 @@ export function Solutions() {
                     className="flex gap-6 overflow-x-auto pb-12 pt-4 snap-x snap-mandatory scrollbar-hide"
                     style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
                 >
-                {CARDS.map((card) => (
-                    <div
-                        key={card.id}
-                        className="relative flex-none w-[226px] h-[226px] md:w-[calc(50%-12px)] md:h-[400px] lg:w-[calc(37%-12px)] lg:h-[400px] rounded-none overflow-hidden snap-start cursor-pointer transition-transform duration-300 hover:scale-[1.03]"
-                    >
-                        <Image
-                            src={card.image}
-                            alt={t(card.id)}
-                            fill
-                            className="object-cover"
-                        />
-                        {/* Box Shadow Overlay */}
-                        <div
-                            className="absolute inset-0 pointer-events-none"
-                            style={{ boxShadow: 'inset 0 0 100px #000000e6' }}
-                        />
+                    {CARDS.map((card) => (
+                        <Link
+                            key={card.id}
+                            href={card.slug ? `/smartcities/solutions/${card.slug}` : '#'}
+                            className="relative flex-none w-[226px] h-[226px] md:w-[calc(50%-12px)] md:h-[400px] lg:w-[calc(37%-12px)] lg:h-[400px] rounded-none overflow-hidden snap-start cursor-pointer transition-transform duration-300 hover:scale-[1.03] block"
+                        >
+                            <Image
+                                src={card.image}
+                                alt={t(card.id)}
+                                fill
+                                className="object-cover"
+                            />
+                            {/* Box Shadow Overlay */}
+                            <div
+                                className="absolute inset-0 pointer-events-none"
+                                style={{ boxShadow: 'inset 0 0 100px #000000e6' }}
+                            />
 
-                        {/* Content */}
-                        <div className="absolute inset-0 p-8 flex flex-col justify-between">
-                            <div className="flex justify-between items-start w-full">
-                                <h3 className="text-white text-lg font-medium max-w-[80%] leading-relaxed drop-shadow-md">
-                                    {t(card.id)}
-                                </h3>
-                                {/* Arrow always visible, darker bg, smaller */}
-                                <div className="w-8 h-8 rounded-full bg-black/60 backdrop-blur-sm flex items-center justify-center text-white shrink-0">
-                                    <ArrowRight className="w-4 h-4" />
+                            {/* Content */}
+                            <div className="absolute inset-0 p-8 flex flex-col justify-between">
+                                <div className="flex justify-between items-start w-full">
+                                    <h3 className="text-white text-lg font-medium max-w-[80%] leading-relaxed drop-shadow-md">
+                                        {t(card.id)}
+                                    </h3>
+                                    {/* Arrow always visible, darker bg, smaller */}
+                                    <div className="w-8 h-8 rounded-full bg-black/60 backdrop-blur-sm flex items-center justify-center text-white shrink-0">
+                                        <ArrowRight className="w-4 h-4" />
+                                    </div>
                                 </div>
                             </div>
-                        </div>
-                    </div>
-                ))}
+                        </Link>
+                    ))}
                 </div>
             </div>
         </section>
