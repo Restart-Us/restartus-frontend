@@ -1,6 +1,5 @@
 import { ReactNode } from 'react'
 import {
-    FaCogs,
     FaGraduationCap,
     FaChartPie,
     FaShieldAlt,
@@ -14,8 +13,21 @@ import {
     FaMobileAlt,
     FaUsers,
     FaBolt,
-    FaBullseye
+    FaBullseye,
+    FaMapMarkerAlt,
+    FaUniversity,
+    FaIndustry,
+    FaBook,
+    FaGlobe,
+    FaLandmark
 } from 'react-icons/fa'
+import {
+    Fa1,
+    Fa2,
+    Fa3,
+    Fa4,
+    Fa5
+} from 'react-icons/fa6'
 
 export interface Section {
     title: string
@@ -60,7 +72,11 @@ export interface SolutionContent {
     }
     applications?: { // List
         title: string
-        items: { title: string, items: string[] }[]
+        items: {
+            title: string,
+            icon?: ReactNode,
+            items: string[]
+        }[]
     }
     policyOutcomes?: TableSection | { title: string, closing?: string, content?: string } // Union for JobMod
 }
@@ -71,7 +87,7 @@ const SOLUTIONS_DATA: Record<string, SolutionContent> = {
         hero: {
             title: 'A New Class of AI-as-a-Service for Workforce Systems',
             subtitle: 'Autonomous Workforce Intelligence — The AI Core of Next-Generation Labour Systems',
-            image: '/images/smartcities/solutions/image1.jpg'
+            image: '/images/smartcities/solutions/image9.jpg'
         },
         intro: {
             title: 'The AI Infrastructure Advancing the Modernisation of National Workforce Systems Through Unified Data, Analytics, and Automation',
@@ -100,38 +116,38 @@ const SOLUTIONS_DATA: Record<string, SolutionContent> = {
         },
         mainFeatures: {
             title: 'Core Autonomous Intelligence Engines (AIaaS Architecture)',
-            image: '/images/smartcities/solutions/image2.jpg',
+            image: '/images/smartcities/solutions/image11.png',
             description: 'AIaaS is built on continuously operating AI engines, each designed to automate, optimize, and interconnect national labor systems.',
             items: [
                 {
                     id: 1,
-                    title: '1️⃣ AI Labor Market Orchestration Engine',
+                    title: 'AI Labor Market Orchestration Engine',
                     description: 'Automatically matches skills, jobs, and regional needs in real time, optimizing labor flows at scale.',
-                    icon: <FaCogs className="text-red-600" />
+                    icon: <Fa1 className="text-red-600" />
                 },
                 {
                     id: 2,
-                    title: '2️⃣ Skill Pathway Intelligence Engine',
+                    title: 'Skill Pathway Intelligence Engine',
                     description: 'Identifies skill gaps, predicts career transitions, and auto-routes individuals into training and progression pathways.',
-                    icon: <FaGraduationCap className="text-red-600" />
+                    icon: <Fa2 className="text-red-600" />
                 },
                 {
                     id: 3,
-                    title: '3️⃣ Predictive Workforce Simulation Engine',
+                    title: 'Predictive Workforce Simulation Engine',
                     description: 'Simulates talent shortages, migration patterns, automation impacts, training ROI, and sector-level economic alignment. Used for national workforce planning and policy optimization.',
-                    icon: <FaChartPie className="text-red-600" />
+                    icon: <Fa3 className="text-red-600" />
                 },
                 {
                     id: 4,
-                    title: '4️⃣ Credential & Compliance Engine',
+                    title: 'Credential & Compliance Engine',
                     description: 'Verifies identity, qualifications, employment history, and regulatory status through a secure, trusted digital ledger.',
-                    icon: <FaShieldAlt className="text-red-600" />
+                    icon: <Fa4 className="text-red-600" />
                 },
                 {
                     id: 5,
-                    title: '5️⃣ Workforce Data Infrastructure Layer (DaaS)',
+                    title: 'Workforce Data Infrastructure Layer (DaaS)',
                     description: 'A unified labor data fabric integrating government systems, employer datasets, education networks, and national ID systems. AIaaS operates on top of this structured, sovereign data layer.',
-                    icon: <FaDatabase className="text-red-600" />
+                    icon: <Fa5 className="text-red-600" />
                 }
             ]
         },
@@ -139,30 +155,35 @@ const SOLUTIONS_DATA: Record<string, SolutionContent> = {
             title: 'Real-World Applications of AIaaS (Outcome-Driven)',
             items: [
                 {
-                    title: '📍 Government Workforce Agencies',
+                    title: 'Government Workforce Agencies',
+                    icon: <FaMapMarkerAlt className="text-red-600" />,
                     items: ['Autonomous job matching', 'Real-time market intelligence', 'Automated program placement', 'Reduced administrative overhead']
                 },
                 {
-                    title: '🏛 Public Policy & Social Programs',
+                    title: 'Public Policy & Social Programs',
+                    icon: <FaLandmark className="text-red-600" />,
                     items: ['Data-driven reskilling programs', 'Workforce mobility forecasting', 'National productivity dashboards']
                 },
                 {
-                    title: '🏭 Industrial & Economic Zones',
+                    title: 'Industrial & Economic Zones',
+                    icon: <FaIndustry className="text-red-600" />,
                     items: ['AI-built talent pipelines', 'Sector workforce forecasting', 'Labor capacity modeling']
                 },
                 {
-                    title: '📚 Education & Upskilling Systems',
+                    title: 'Education & Upskilling Systems',
+                    icon: <FaBook className="text-red-600" />,
                     items: ['AI-mapped curriculum alignment', 'Verification of credentials', 'Feedback loops on training effectiveness']
                 },
                 {
-                    title: '🌍 Cross-Regional & Cross-Border Mobility',
+                    title: 'Cross-Regional & Cross-Border Mobility',
+                    icon: <FaGlobe className="text-red-600" />,
                     items: ['Portable verified labor identities', 'Regulatory alignment', 'Secure institutional data exchange']
                 }
             ]
         },
         policyOutcomes: {
             title: 'Policy-Level Outcomes Powered by AIaaS',
-            image: '/images/smartcities/solutions/image3.jpg',
+            image: '/images/smartcities/solutions/image10.jpg',
             headers: ['Impact Area', 'Result'],
             closing: 'AIaaS transforms RestartUs from a digital tool into **critical national workforce infrastructure.**',
             rows: [

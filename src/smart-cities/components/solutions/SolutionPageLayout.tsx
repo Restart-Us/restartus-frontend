@@ -73,7 +73,7 @@ const SectionHeader = ({ title, image, description }: { title: string, image?: s
         <div className="flex flex-col gap-8 mb-12">
             {image && (
                 <div className="relative w-full h-[400px] md:h-[500px] mb-8 overflow-hidden rounded-sm">
-                    <Image src={image} alt={title} fill className="object-cover" />
+                    <Image src={image} alt={title} fill className="object-contain" />
                 </div>
             )}
             <h2 className="text-3xl md:text-4xl font-semibold text-neutral-900 leading-tight">
@@ -169,6 +169,11 @@ export function SolutionPageLayout({ content }: SolutionPageLayoutProps) {
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-16">
                         {content.mainFeatures.items.map((item, idx) => (
                             <div key={idx} className="group p-8 border border-neutral-200 hover:border-red-600 transition-colors duration-300 bg-white">
+                                {item.icon && (
+                                    <div className="text-3xl text-red-600 mb-6 group-hover:scale-110 transition-transform duration-300 origin-left">
+                                        {item.icon}
+                                    </div>
+                                )}
                                 <h3 className="text-xl font-bold text-neutral-900 mb-4 group-hover:text-red-600 transition-colors">
                                     {item.title}
                                 </h3>
@@ -228,9 +233,16 @@ export function SolutionPageLayout({ content }: SolutionPageLayoutProps) {
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
                         {content.applications.items.map((app, idx) => (
                             <div key={idx} className="flex flex-col gap-4">
-                                <h3 className="text-xl font-bold text-neutral-900 border-b border-neutral-200 pb-4">
-                                    {app.title}
-                                </h3>
+                                <div className="flex items-center gap-3 border-b border-neutral-200 pb-4">
+                                    {app.icon && (
+                                        <div className="text-2xl text-red-600 shrink-0">
+                                            {app.icon}
+                                        </div>
+                                    )}
+                                    <h3 className="text-xl font-bold text-neutral-900">
+                                        {app.title}
+                                    </h3>
+                                </div>
                                 <ul className="space-y-3">
                                     {app.items.map((item, i) => (
                                         <li key={i} className="flex items-start gap-3 text-neutral-600">
