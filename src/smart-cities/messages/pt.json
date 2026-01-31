@@ -21,7 +21,7 @@
     "subtitle": ""
   },
   "Solutions": {
-    "title": "Soluções de Força de Trabalho Inteligente para Governos e Empresas",
+    "title": "Soluções de Inteligência de Força de Trabalho Orientadas pelo Impacto",
     "card1": "IA como Serviço (AIaaS)",
     "card2": "Dados como Serviço (DaaS)",
     "card3": "Painéis de Inteligência da Força de Trabalho com IA",
@@ -95,19 +95,30 @@
     "enterprise": "Empresa",
     "portugal": {
       "title": "Construção de uma Plataforma Nacional de Inteligência da Força de Trabalho na Europa: Implementação em Escala Populacional em Portugal",
-      "products": ["Aplicativo Cidadão RestartUs", "Sistema de Orquestração de Dados PIDOC", "DaaS"],
+      "products": [
+        "Aplicativo Cidadão RestartUs",
+        "Sistema de Orquestração de Dados PIDOC",
+        "DaaS"
+      ],
       "country": "Portugal (Europa)",
       "population": "~10.300.000"
     },
     "angola": {
       "title": "Inteligência da Força de Trabalho Transfronteiriça na África: Piloto Nacional em Angola",
-      "products": ["Sistema de Orquestração de Dados PIDOC", "Aplicativo Cidadão RestartUs"],
+      "products": [
+        "Sistema de Orquestração de Dados PIDOC",
+        "Aplicativo Cidadão RestartUs"
+      ],
       "country": "Angola (África)",
       "population": "~35.000.000"
     },
     "tokenEconomy": {
       "title": "Impulsionando o Engajamento através de Incentivos Digitais: Caso de Uso da Economia de Tokens de Recompensa",
-      "products": ["Moedas Estáveis de Recompensa com Tokens", "Aplicativo Cidadão RestartUs", "Marketplace"],
+      "products": [
+        "Moedas Estáveis de Recompensa com Tokens",
+        "Aplicativo Cidadão RestartUs",
+        "Marketplace"
+      ],
       "achievement": "Mais de 200.000 tokens estáveis emitidos"
     },
     "productsLabel": "Produtos:",

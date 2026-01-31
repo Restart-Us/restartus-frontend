@@ -21,7 +21,7 @@
     "subtitle": ""
   },
   "Solutions": {
-    "title": "Intelligent Workforce Governance Solutions for Governments and Enterprises",
+    "title": "Impact-Driven Workforce Intelligence Solutions",
     "card1": "AI as a Service (AIaaS)",
     "card2": "Data as a Service (DaaS)",
     "card3": "AI Workforce Intel Dashboards",
@@ -95,19 +95,30 @@
     "enterprise": "Enterprise",
     "portugal": {
       "title": "Building a National Workforce Intelligence Platform in Europe: Portugal Population-Scale Deployment",
-      "products": ["RestartUs Citizen App", "PIDOC Data Orchestration System", "DaaS"],
+      "products": [
+        "RestartUs Citizen App",
+        "PIDOC Data Orchestration System",
+        "DaaS"
+      ],
       "country": "Portugal (Europe)",
       "population": "~10,300,000"
     },
     "angola": {
       "title": "Cross-Border Workforce Intelligence in Africa: Angola National Pilot",
-      "products": ["PIDOC Data Orchestration System", "RestartUs Citizen App"],
+      "products": [
+        "PIDOC Data Orchestration System",
+        "RestartUs Citizen App"
+      ],
       "country": "Angola (Africa)",
       "population": "~35,000,000"
     },
     "tokenEconomy": {
       "title": "Driving Engagement Through Digital Incentives: Reward Token Economy Use Case",
-      "products": ["Token Rewarding Stable Coins", "RestartUs Citizen App", "Marketplace"],
+      "products": [
+        "Token Rewarding Stable Coins",
+        "RestartUs Citizen App",
+        "Marketplace"
+      ],
       "achievement": "200,000+ stable tokens issued"
     },
     "productsLabel": "Products:",

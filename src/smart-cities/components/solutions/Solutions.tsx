@@ -9,8 +9,8 @@ import { Button } from '@/shared/components/ui/button'
 const CARDS = [
     { id: 'card1', image: '/images/smartcities/ai-as-service.png', slug: 'ai-as-a-service' },
     { id: 'card2', image: '/images/smartcities/data-as-service.jpg', slug: 'data-as-a-service' },
-    { id: 'card3', image: '/images/smartcities/ai-workforce.jpg', slug: 'ai-workforce-intel-dashboards' },
     { id: 'card4', image: '/images/smartcities/snart-workforce.jpg', slug: 'jobmod-citizen-app' },
+    { id: 'card3', image: '/images/smartcities/ai-workforce.jpg', slug: 'ai-workforce-intel-dashboards' },
     { id: 'card5', image: '/images/smartcities/image7.png', slug: undefined } // No slug for now
 ]
 

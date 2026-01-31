@@ -21,7 +21,7 @@
     "subtitle": ""
   },
   "Solutions": {
-    "title": "为政府和企业提供的智能劳动力解决方案",
+    "title": "影响力驱动的劳动力智能解决方案",
     "card1": "人工智能即服务 (AIaaS)",
     "card2": "数据即服务 (DaaS)",
     "card3": "人工智能劳动力智能仪表板",
@@ -95,19 +95,30 @@
     "enterprise": "企业",
     "portugal": {
       "title": "在欧洲建立国家劳动力情报平台：葡萄牙人口规模部署",
-      "products": ["RestartUs 公民应用", "PIDOC 数据编排系统", "DaaS"],
+      "products": [
+        "RestartUs 公民应用",
+        "PIDOC 数据编排系统",
+        "DaaS"
+      ],
       "country": "葡萄牙（欧洲）",
       "population": "约1030万"
     },
     "angola": {
       "title": "非洲跨境劳动力情报：安哥拉国家试点",
-      "products": ["PIDOC 数据编排系统", "RestartUs 公民应用"],
+      "products": [
+        "PIDOC 数据编排系统",
+        "RestartUs 公民应用"
+      ],
       "country": "安哥拉（非洲）",
       "population": "约3500万"
     },
     "tokenEconomy": {
       "title": "通过数字激励推动参与：奖励代币经济用例",
-      "products": ["代币奖励稳定币", "RestartUs 公民应用", "市场"],
+      "products": [
+        "代币奖励稳定币",
+        "RestartUs 公民应用",
+        "市场"
+      ],
       "achievement": "已发行超过20万稳定代币"
     },
     "productsLabel": "产品：",
