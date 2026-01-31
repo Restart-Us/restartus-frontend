@@ -176,7 +176,11 @@ const SectionHeader = ({ title, image, description, layout = 'stack' }: { title:
     )
 }
 
+import { useTranslations } from 'next-intl'
+
 export function SolutionPageLayout({ content }: SolutionPageLayoutProps) {
+    const t = useTranslations('Solutions')
+
     return (
         <div className="w-full bg-white animate-fade-in pb-0 flex flex-col min-h-screen">
             {/* 1. HERO SECTION */}
@@ -205,7 +209,7 @@ export function SolutionPageLayout({ content }: SolutionPageLayoutProps) {
                         </div>
 
                         <button className="bg-white text-black px-10 py-4 font-bold text-sm uppercase tracking-widest hover:bg-neutral-200 transition-colors duration-200 mt-8 animate-in slide-in-from-bottom-8 fade-in duration-1000 delay-300">
-                            BOOK A DEMO
+                            {t('bookDemo')}
                         </button>
                     </div>
                 </div>

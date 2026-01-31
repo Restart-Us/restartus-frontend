@@ -108,5 +108,513 @@
     "link12": "Contacto",
     "link13": "Comparte tus ideas",
     "copyright": "@2023–2024 RestartUs. Todos los derechos reservados."
+  },
+  "Solutions": {
+    "bookDemo": "Reservar Demostración",
+    "ai-as-a-service": {
+      "hero": {
+        "title": "Una Nueva Clase de IA como Servicio para Sistemas de Fuerza Laboral",
+        "subtitle": "Inteligencia de Fuerza Laboral Autónoma — El Núcleo de IA de los Sistemas Laborales de Próxima Generación"
+      },
+      "intro": {
+        "title": "La Infraestructura de IA que Avanza la Modernización de los Sistemas Nacionales de Fuerza Laboral a través de Datos Unificados, Análisis y Automatización",
+        "description": "RestartUs ofrece AIaaS — Inteligencia de Fuerza Laboral Autónoma como Servicio — una infraestructura de IA completa que los gobiernos e instituciones públicas pueden implementar como un sistema nacional central.\n\nEsta no es una plataforma de empleo. Es IA entregada como infraestructura soberana de fuerza laboral, proporcionando:",
+        "bullets": [
+          "análisis laboral en tiempo real",
+          "mapeo de habilidades y talentos multicapa",
+          "motores de empleabilidad impulsados por IA",
+          "modelado predictivo y simulación de escenarios",
+          "orquestación automatizada del mercado laboral"
+        ],
+        "closing": "En lugar de simplemente procesar datos de empleo, RestartUs AIaaS gestiona activamente la oferta, la demanda, la movilidad y el desarrollo de habilidades de la fuerza laboral en el gobierno, la industria y la educación.\n\n**AIaaS convierte la gobernanza de la fuerza laboral en un sistema inteligente y auto-optimizado.**"
+      },
+      "comparison": {
+        "title": "Por qué AIaaS es Importante para la Transformación de la Fuerza Laboral",
+        "description": "Los sistemas de fuerza laboral heredados se basan en herramientas fragmentadas: bases de datos desconectadas, listados estáticos, informes lentos, flujos de trabajo de coincidencia manual.\n\nRestartUs reemplaza esto con **inteligencia de IA continua y autónoma.**",
+        "headers": [
+          "Capacidad",
+          "Sistemas Heredados",
+          "RestartUs AIaaS"
+        ],
+        "closing": "**AIaaS eleva la gestión de la fuerza laboral del seguimiento de los mercados laborales → a la orquestación de los sistemas laborales.**",
+        "rows": [
+          [
+            "Datos laborales",
+            "Instantáneas históricas",
+            "Tiempo real + predictivo"
+          ],
+          [
+            "Coincidencia de talentos",
+            "Decisiones manuales",
+            "Autónomo + continuo"
+          ],
+          [
+            "Planificación de la fuerza laboral",
+            "Reactivo",
+            "Simulaciones proactivas"
+          ],
+          [
+            "Mapeo de habilidades",
+            "Genérico",
+            "Dinámico + individualizado"
+          ],
+          [
+            "Modelado de políticas",
+            "Investigación offline",
+            "Simulación de escenarios en vivo"
+          ]
+        ]
+      },
+      "mainFeatures": {
+        "title": "Motores de Inteligencia Autónoma Centrales (Arquitectura AIaaS)",
+        "description": "AIaaS se basa en motores de IA que operan continuamente, cada uno diseñado para automatizar, optimizar e interconectar los sistemas laborales nacionales.",
+        "items": [
+          {
+            "title": "Motor de Orquestación del Mercado Laboral con IA",
+            "description": "Coincide automáticamente habilidades, empleos y necesidades regionales en tiempo real, optimizando los flujos laborales a escala."
+          },
+          {
+            "title": "Motor de Inteligencia de Trayectorias de Habilidades",
+            "description": "Identifica brechas de habilidades, predice transiciones de carrera y enruta automáticamente a las personas hacia trayectorias de formación y progresión."
+          },
+          {
+            "title": "Motor de Simulación Predictiva de la Fuerza Laboral",
+            "description": "Simula escasez de talentos, patrones de migración, impactos de la automatización, ROI de la formación y alineación económica a nivel sectorial. Utilizado para la planificación nacional de la fuerza laboral y la optimización de políticas."
+          },
+          {
+            "title": "Motor de Credenciales y Cumplimiento",
+            "description": "Verifica identidad, cualificaciones, historial de empleo y estado regulatorio a través de un libro mayor digital seguro y confiable."
+          },
+          {
+            "title": "Capa de Infraestructura de Datos de la Fuerza Laboral (DaaS)",
+            "description": "Un tejido de datos laborales unificado que integra sistemas gubernamentales, conjuntos de datos de empleadores, redes educativas y sistemas de identificación nacional. AIaaS opera sobre esta capa de datos estructurada y soberana."
+          }
+        ]
+      },
+      "applications": {
+        "title": "Aplicaciones del Mundo Real de AIaaS (Orientado a Resultados)",
+        "items": [
+          {
+            "title": "Agencias Gubernamentales de Fuerza Laboral",
+            "items": [
+              "Coincidencia de empleo autónoma",
+              "Inteligencia de mercado en tiempo real",
+              "Colocación automatizada en programas",
+              "Reducción de la carga administrativa"
+            ]
+          },
+          {
+            "title": "Políticas Públicas y Programas Sociales",
+            "items": [
+              "Programas de recualificación basados en datos",
+              "Previsión de movilidad de la fuerza laboral",
+              "Paneles de productividad nacional"
+            ]
+          },
+          {
+            "title": "Zonas Industriales y Económicas",
+            "items": [
+              "Tuberías de talento construidas por IA",
+              "Previsión de la fuerza laboral sectorial",
+              "Modelado de capacidad laboral"
+            ]
+          },
+          {
+            "title": "Sistemas de Educación y Mejora de Habilidades",
+            "items": [
+              "Alineación curricular mapeada por IA",
+              "Verificación de credenciales",
+              "Bucles de retroalimentación sobre la efectividad de la formación"
+            ]
+          },
+          {
+            "title": "Movilidad Interregional y Transfronteriza",
+            "items": [
+              "Identidades laborales verificadas portátiles",
+              "Alineación regulatoria",
+              "Intercambio seguro de datos institucionales"
+            ]
+          }
+        ]
+      },
+      "policyOutcomes": {
+        "title": "Resultados a Nivel de Políticas Impulsados por AIaaS",
+        "headers": [
+          "Área de Impacto",
+          "Resultado"
+        ],
+        "closing": "AIaaS transforma RestartUs de una herramienta digital en **infraestructura crítica nacional de fuerza laboral.**",
+        "rows": [
+          [
+            "Eficiencia del Empleo",
+            "Tasas de colocación más altas, fricción reducida"
+          ],
+          [
+            "Planificación Económica",
+            "Fuerza laboral alineada con las prioridades nacionales"
+          ],
+          [
+            "Resultados Sociales",
+            "Menor desempleo, menos desajustes de habilidades"
+          ],
+          [
+            "Soberanía de Datos",
+            "Propiedad nacional de los datos de la fuerza laboral"
+          ],
+          [
+            "Gobierno Digital",
+            "Menor costo administrativo + automatización"
+          ]
+        ]
+      }
+    },
+    "data-as-a-service": {
+      "hero": {
+        "title": "A New Data Infrastructure Layer for Workforce Systems",
+        "subtitle": "Unified Workforce Data — The Foundation of Modern Labour Systems"
+      },
+      "intro": {
+        "title": "DaaS: National Workforce Data Infrastructure",
+        "description": "A unified data backbone powering labor intelligence, employability, and digital governance.\n\n### A Sovereign Data Layer for Workforce Systems\n\nRestartUs provides a Data-as-a-Service (DaaS) infrastructure that integrates workforce, education, employer, and economic datasets into one unified national data fabric.\n\nUnlike fragmented systems built around isolated databases, RestartUs delivers **continuous, validated, and interoperable labor data** supporting real-time intelligence for:",
+        "bullets": [
+          "Citizens and jobseekers",
+          "Government workforce agencies",
+          "National education and training systems",
+          "Employers and industry clusters",
+          "Public service networks (social, housing, migration, mobility)"
+        ],
+        "closing": "The platform functions as a **central data engine** that powers AI-driven decision-making and workforce optimization across institutions and regions."
+      },
+      "comparison": {
+        "title": "Core Data Architecture",
+        "description": "RestartUs structures national workforce data across **five interconnected layers**, ensuring precision, traceability, and policy value.",
+        "closing": "This layered architecture supports **data sovereignty, transparency, and auditability**—required for national systems.",
+        "headers": [
+          "Data Layer",
+          "Description",
+          "Policy & Industry Impact"
+        ],
+        "rows": [
+          [
+            "Identity & Profiles",
+            "Users, credentials, background, verification",
+            "Trust, authentication, fraud prevention"
+          ],
+          [
+            "Skills & Education",
+            "Courses, certifications, pathways, learning outcomes",
+            "Training aligned to labor demand"
+          ],
+          [
+            "Employment & Labor Demand",
+            "Job listings, employer needs, sector demand trends",
+            "Workforce planning & economic clusters"
+          ],
+          [
+            "Mobility & Transitions",
+            "Job changes, migration flows, cross-regional pathways",
+            "Talent movement & resource allocation"
+          ],
+          [
+            "Performance & Outcomes",
+            "Success rates, reskilling ROI, productivity metrics",
+            "Evidence-based social and labor policy"
+          ]
+        ]
+      },
+      "mainFeatures": {
+        "title": "Cross-Linked Strategic Data (USP)",
+        "description": "Most platforms store data. **RestartUs correlates and activates it.**\n\nOur system continuously cross-links:\n\n* Profiles ↔ verified education + credentials\n* Employer demand ↔ sector growth projections\n* Regional needs ↔ service capacity\n* Skill gaps ↔ mapped training pathways\n* Social support ↔ employment outcomes\n\nThis generates **live labor intelligence**, not static reports.\n\n**Example:**\nIf demand increases for healthcare technicians in a region, the platform:\n1. Maps available local talent\n2. Identifies missing skills\n3. Routes users to targeted training providers\n4. Predicts placement success rates\n5. Alerts public agencies to workforce gaps\n\nThis shifts labor policy from **reactive** to **predictive** governance."
+      },
+      "technicalCapabilities": {
+        "title": "Technical Capabilities",
+        "groups": [
+          {
+            "title": "Data Integration & Interoperability",
+            "items": [
+              "API connections to public systems, welfare, education, HR, payroll",
+              "Standardized schemas and structured data models",
+              "Public cloud, private cloud, or sovereign hosting options"
+            ]
+          },
+          {
+            "title": "Real-Time Data Processing",
+            "items": [
+              "Streaming data pipelines instead of periodic uploads",
+              "Continuous enrichment and validation layers",
+              "Fraud-resistant identity and credential verification"
+            ]
+          },
+          {
+            "title": "Sovereign Data Governance",
+            "items": [
+              "Localized hosting aligned to national compliance",
+              "Tier-based access controls for different agencies",
+              "Regulatory audit dashboards with full traceability"
+            ]
+          }
+        ]
+      },
+      "applications": {
+        "title": "Strategic National Applications",
+        "items": [
+          {
+            "title": "Labor Market Governance",
+            "items": [
+              "Live dashboards for ministries and employment agencies",
+              "Unemployment and participation trends",
+              "Sector-level shortages",
+              "Job creation and demand signals"
+            ]
+          },
+          {
+            "title": "Workforce Planning for Economic Zones",
+            "items": [
+              "AI forecasting aligned to national priority sectors",
+              "Logistics and industrial corridors",
+              "Healthcare workforce pipelines",
+              "Tourism, agriculture, energy sectors",
+              "Public service talent demand"
+            ]
+          },
+          {
+            "title": "Education & Training Alignment",
+            "items": [
+              "Maps training supply to real labor demand",
+              "Routes citizens to programs linked to employment outcomes"
+            ]
+          },
+          {
+            "title": "Social and Public Service Integration",
+            "items": [
+              "Connects welfare benefits, subsidies, and mobility programs directly to work pathways"
+            ]
+          }
+        ]
+      },
+      "policyOutcomes": {
+        "title": "Policy-Level Impact",
+        "headers": [
+          "Outcome",
+          "Measurable Result"
+        ],
+        "closing": "DaaS is not a reporting tool—**it is a core component of modern digital government and enterprise infrastructure.**",
+        "rows": [
+          [
+            "Reduced skills mismatch",
+            "Training aligned to economic needs"
+          ],
+          [
+            "Higher labor mobility",
+            "Verified digital work records across regions"
+          ],
+          [
+            "Faster job placements",
+            "Autonomous matching replaces manual workflows"
+          ],
+          [
+            "Optimized public spending",
+            "Data-driven allocation of training funds"
+          ],
+          [
+            "Stronger economic resilience",
+            "Future-skills forecasting for national planning"
+          ]
+        ]
+      }
+    },
+    "ai-workforce-intel-dashboards": {
+      "hero": {
+        "title": "A New AI Analytics Layer for Workforce Systems",
+        "subtitle": "AI Workforce Intel Dashboards — Real-Time Insights for Modern Labour Systems"
+      },
+      "intro": {
+        "title": "Dashboards & Intelligence",
+        "description": "Real-time workforce analytics for digital governance, enterprise strategy, and economic planning.\n\n### A Strategic Intelligence Platform for Labor Systems\n\nRestartUs delivers centralized dashboards and analytics environments designed for **governments, regional authorities, and large enterprises operating in strategic economic sectors**.\n\nThe platform unifies fragmented workforce, education, and employer datasets into **real-time, decision-ready intelligence**, supporting:",
+        "bullets": [
+          "labor market monitoring",
+          "workforce program performance tracking",
+          "predictive skills and economic planning",
+          "regional, sector, and enterprise benchmarking"
+        ],
+        "closing": "This shifts workforce management—from both a **public policy** and **enterprise planning** perspective—from manual reporting cycles to **continuous, intelligence-led execution**."
+      },
+      "comparison": {
+        "title": "Regional, Sector & Enterprise Benchmarking",
+        "description": "A core capability is **real-time comparison** across cities, regions, sectors, and enterprise clusters—enabling both policymakers and industry leaders to identify strengths, risks, and growth opportunities.",
+        "headers": [
+          "Comparison Dimension",
+          "Strategic Purpose"
+        ],
+        "closing": "These insights support **national workforce strategies, enterprise expansion planning, and evidence-based investment decisions**.",
+        "rows": [
+          [
+            "Employment rates",
+            "Identify high-performance regions"
+          ],
+          [
+            "Sector demand trends",
+            "Guide enterprise investment and public incentives"
+          ],
+          [
+            "Skills gaps & training outcomes",
+            "Align education with industry requirements"
+          ],
+          [
+            "Workforce mobility",
+            "Track regional and sectoral labor flows"
+          ],
+          [
+            "Productivity indicators",
+            "Assess economic output and capacity"
+          ]
+        ]
+      },
+      "mainFeatures": {
+        "title": "Core Intelligence Capabilities",
+        "items": [
+          {
+            "title": "Live Workforce Metrics",
+            "description": "Employment/unemployment shifts, sector-specific demand signals, vacancy trends, salary movement, turnover rates."
+          },
+          {
+            "title": "Predictive Economic & Workforce Modeling",
+            "description": "Labor supply and demand forecasting, automation and technology impact modeling, demographic and population flow analysis, risk/resilience scenarios."
+          },
+          {
+            "title": "Program, Policy & Enterprise Initiative Monitoring",
+            "description": "Outcomes of public employment programs, enterprise-led reskilling and talent pipelines, cost-to-impact and ROI evaluation, participation analysis by region/sector."
+          },
+          {
+            "title": "Real-Time Alerts & Decision Support",
+            "description": "Automated alerts notify public authorities and enterprise stakeholders when workforce conditions change, enabling rapid, coordinated response."
+          }
+        ]
+      },
+      "technicalCapabilities": {
+        "title": "Data Sources Powering the Dashboards",
+        "groups": [
+          {
+            "title": "The platform ingests and correlates multi-source data from across the workforce ecosystem:",
+            "items": [
+              "Verified digital workforce identities and employment records",
+              "Employer-submitted demand and hiring signals",
+              "Government administrative and labor databases",
+              "Education, certification, and training systems",
+              "Enterprise HR and workforce planning systems",
+              "Public incentives, benefits, and service utilization"
+            ]
+          },
+          {
+            "title": "Validation",
+            "items": [
+              "All data is **validated, cross-linked, and normalized** into a single analytical fabric, ensuring consistency across public and enterprise decision-making."
+            ]
+          }
+        ]
+      },
+      "applications": {
+        "title": "Smart Cities, Public Services & Enterprise Integration",
+        "description": "The dashboard layer aligns with **smart city infrastructure** and **enterprise workforce systems**, acting as a shared intelligence layer across public and private stakeholders:",
+        "closing": "Rather than functioning as a passive reporting tool, the dashboards serve as an **active operating system**:\n\n* **Public Systems:** Employment becomes a **measurable, real-time economic signal** within smart cities and strategic industries.\n* **Enterprise Systems:** Employers gain **direct visibility** into regional talent pools and skill shifts, allowing them to align hiring with business expansion.",
+        "items": [
+          {
+            "title": "Public Systems",
+            "items": [
+              "Employment and labor bureaus",
+              "Social assistance and mobility services",
+              "Education and training networks",
+              "Regional and national development authorities"
+            ]
+          },
+          {
+            "title": "Enterprise & Strategic Industry Systems",
+            "items": [
+              "Large employers and industry groups",
+              "Industrial zones and special economic zones",
+              "Infrastructure, energy, logistics, and manufacturing operators",
+              "Public–private workforce partnerships"
+            ]
+          }
+        ]
+      },
+      "policyOutcomes": {
+        "title": "Strategic Impact Across Public & Enterprise Domains",
+        "headers": [
+          "Impact Area",
+          "Result"
+        ],
+        "closing": "The platform operates as a **shared intelligence layer** for national workforce strategy and enterprise-scale labor planning.",
+        "rows": [
+          [
+            "Transparency & accountability",
+            "Evidence-based policy and enterprise workforce decisions"
+          ],
+          [
+            "Efficient resource allocation",
+            "Investment directed to high-impact regions and sectors"
+          ],
+          [
+            "Workforce resilience",
+            "Early identification of labor risks and shortages"
+          ],
+          [
+            "Economic competitiveness",
+            "Talent aligned with strategic industries"
+          ],
+          [
+            "Public–private coordination",
+            "Shared intelligence for joint workforce initiatives"
+          ]
+        ]
+      },
+      "technicalAdvantages": {
+        "title": "Technical Advantages",
+        "headers": [
+          "Feature",
+          "Strategic Value"
+        ],
+        "closing": "Built for **interoperability**, **scale**, and **long-term digital governance and enterprise transformation**.\n\nRestartUs Dashboards & Intelligence is not only a policy tool—it is a **national and enterprise workforce intelligence infrastructure**, enabling governments and strategic industries to plan, adapt, and grow together.",
+        "rows": [
+          [
+            "Real-time data streaming",
+            "Eliminates reporting delays"
+          ],
+          [
+            "API-based system integration",
+            "Connects with government and enterprise platforms"
+          ],
+          [
+            "Role-based access control",
+            "Secure, compliant, multi-stakeholder use"
+          ],
+          [
+            "Cloud, sovereign cloud, or on-prem deployment",
+            "Supports national and corporate data sovereignty"
+          ]
+        ]
+      }
+    },
+    "jobmod-citizen-app": {
+      "hero": {
+        "title": "A New Mobile Access Layer for Workforce Inclusion",
+        "subtitle": "JobMod Citizen App (JM1) — Connecting Citizens to Jobs, Skills, and Support"
+      },
+      "intro": {
+        "title": "JobMod (JM1)",
+        "description": "### **The Citizen-Centric Workforce Platform Powered by Autonomous AI**\n\n**A national mobile gateway for employment, skills, and labor mobility—delivered as public digital infrastructure.**\n\nJobMod is the evolution of RestartUs: an **all-in-one, AI-native workforce platform** designed for governments and public institutions. It places advanced workforce intelligence directly in the hands of citizens—without competing with private job boards, and without requiring digital or technical skills.\n\n### A Public Digital Service for Workforce Participation\n\nRestartUs delivers JobMod (JM1) as a **government-deployable mobile platform** for national employment agencies, ministries of labor, and public service institutions.\n\nThe platform functions as a **single citizen-facing workforce interface**, enabling individuals to:",
+        "bullets": [
+          "access employment pathways",
+          "receive AI-guided job and skills recommendations",
+          "manage verified employment records and credentials",
+          "engage with public employment programs and benefits"
+        ],
+        "closing": "Unlike consumer job apps, JobMod is engineered for **population-scale adoption**, supporting low-skilled, blue-collar, and white-collar workers alike—ensuring inclusion without requiring prompts, technical knowledge, or digital expertise.\n\nThis is not a job board.\nIt is a **citizen workforce operating system**."
+      },
+      "mainFeatures": {
+        "title": "Why a Mobile Workforce Platform Matters",
+        "description": "Traditional public employment systems depend on:\n* fragmented portals and disconnected services\n* manual reporting and compliance processes\n* paper-based or semi-digital verification\n* low-engagement, high-friction user journeys\n\nJobMod transforms these limitations into **end-to-end digital workforce workflows**, delivered through a single mobile experience.\n\n### The result\n\n* higher citizen participation\n* reduced administrative burden\n* faster employment activation\n* increased workforce mobility\n\n**Outcome:** broader labor market inclusion and measurable gains in workforce engagement."
+      }
+    }
   }
 }
