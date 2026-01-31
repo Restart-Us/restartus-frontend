@@ -19,7 +19,8 @@ import {
     FaIndustry,
     FaBook,
     FaGlobe,
-    FaLandmark
+    FaLandmark,
+    FaBuilding
 } from 'react-icons/fa'
 import {
     Fa1,
@@ -65,7 +66,7 @@ export interface SolutionContent {
     }
     comparison?: TableSection
     mainFeatures?: FeatureSection
-    technicalCapabilities?: { // Used by DaaS
+    technicalCapabilities?: { // Used by DaaS, Dashboards
         title: string
         image?: string
         groups: { title: string, items: string[] }[]
@@ -73,14 +74,19 @@ export interface SolutionContent {
     applications?: { // List
         title: string
         image?: string
+        description?: string
+        closing?: string
         items: {
             title: string,
             icon?: ReactNode,
             items: string[]
         }[]
     }
+    technicalAdvantages?: TableSection // Added
     policyOutcomes?: TableSection | { title: string, closing?: string, content?: string } // Union for JobMod
 }
+
+
 
 const SOLUTIONS_DATA: Record<string, SolutionContent> = {
     'ai-as-a-service': {
@@ -202,11 +208,11 @@ const SOLUTIONS_DATA: Record<string, SolutionContent> = {
         hero: {
             title: 'A New Data Infrastructure Layer for Workforce Systems',
             subtitle: 'Unified Workforce Data — The Foundation of Modern Labour Systems',
-            image: '/images/smartcities/solutions/image4.jpg'
+            image: '/images/smartcities/solutions/image15.png'
         },
         intro: {
             title: 'DaaS: National Workforce Data Infrastructure',
-            description: `A unified data backbone powering labor intelligence, employability, and digital governance.\n\nRestartUs provides a Data-as-a-Service (DaaS) infrastructure that integrates workforce, education, employer, and economic datasets into one unified national data fabric.`,
+            description: `A unified data backbone powering labor intelligence, employability, and digital governance.\n\n### A Sovereign Data Layer for Workforce Systems\n\nRestartUs provides a Data-as-a-Service (DaaS) infrastructure that integrates workforce, education, employer, and economic datasets into one unified national data fabric.\n\nUnlike fragmented systems built around isolated databases, RestartUs delivers **continuous, validated, and interoperable labor data** supporting real-time intelligence for:`,
             bullets: [
                 'Citizens and jobseekers',
                 'Government workforce agencies',
@@ -218,7 +224,7 @@ const SOLUTIONS_DATA: Record<string, SolutionContent> = {
         },
         comparison: {
             title: 'Core Data Architecture',
-            image: '/images/smartcities/solutions/image5.jpg',
+            image: '/images/smartcities/solutions/image3.png',
             description: 'RestartUs structures national workforce data across **five interconnected layers**, ensuring precision, traceability, and policy value.',
             closing: 'This layered architecture supports **data sovereignty, transparency, and auditability**—required for national systems.',
             headers: ['Data Layer', 'Description', 'Policy & Industry Impact'],
@@ -230,34 +236,90 @@ const SOLUTIONS_DATA: Record<string, SolutionContent> = {
                 ['Performance & Outcomes', 'Success rates, reskilling ROI, productivity metrics', 'Evidence-based social and labor policy']
             ]
         },
-        technicalCapabilities: {
-            title: 'Technical Capabilities',
-            image: '/images/smartcities/solutions/image6.jpg',
-            groups: [
-                { title: 'Data Integration & Interoperability', items: ['API connections to public systems', 'Standardized schemas'] },
-                { title: 'Real-Time Data Processing', items: ['Streaming pipelines'] },
-                { title: 'Sovereign Data Governance', items: ['Localized hosting', 'Tier-based access'] }
-            ]
-        },
         mainFeatures: {
             title: 'Cross-Linked Strategic Data (USP)',
-            description: 'Most platforms store data. **RestartUs correlates and activates it.**',
+            description: 'Most platforms store data. **RestartUs correlates and activates it.**\n\nOur system continuously cross-links:\n\n* Profiles ↔ verified education + credentials\n* Employer demand ↔ sector growth projections\n* Regional needs ↔ service capacity\n* Skill gaps ↔ mapped training pathways\n* Social support ↔ employment outcomes\n\nThis generates **live labor intelligence**, not static reports.\n\n**Example:**\nIf demand increases for healthcare technicians in a region, the platform:\n1. Maps available local talent\n2. Identifies missing skills\n3. Routes users to targeted training providers\n4. Predicts placement success rates\n5. Alerts public agencies to workforce gaps\n\nThis shifts labor policy from **reactive** to **predictive** governance.',
+            items: [] // Intentionally empty as content is better suited for description here or needs custom render
+        },
+        technicalCapabilities: {
+            title: 'Technical Capabilities',
+            image: '/images/smartcities/solutions/image5.jpg',
+            groups: [
+                {
+                    title: 'Data Integration & Interoperability', items: [
+                        'API connections to public systems, welfare, education, HR, payroll',
+                        'Standardized schemas and structured data models',
+                        'Public cloud, private cloud, or sovereign hosting options'
+                    ]
+                },
+                {
+                    title: 'Real-Time Data Processing', items: [
+                        'Streaming data pipelines instead of periodic uploads',
+                        'Continuous enrichment and validation layers',
+                        'Fraud-resistant identity and credential verification'
+                    ]
+                },
+                {
+                    title: 'Sovereign Data Governance', items: [
+                        'Localized hosting aligned to national compliance',
+                        'Tier-based access controls for different agencies',
+                        'Regulatory audit dashboards with full traceability'
+                    ]
+                }
+            ]
+        },
+        applications: {
+            title: 'Strategic National Applications',
+            image: '/images/smartcities/solutions/image12.jpg',
             items: [
-                { id: 1, title: 'Profiles ↔ verified education + credentials', description: 'Generating live labor intelligence', icon: <FaIdCard className="text-red-600" /> },
-                { id: 2, title: 'Employer demand ↔ sector growth projections', description: 'Generating live labor intelligence', icon: <FaChartLine className="text-red-600" /> },
-                { id: 3, title: 'Regional needs ↔ service capacity', description: 'Generating live labor intelligence', icon: <FaCity className="text-red-600" /> },
-                { id: 4, title: 'Skill gaps ↔ mapped training pathways', description: 'Generating live labor intelligence', icon: <FaGraduationCap className="text-red-600" /> },
-                { id: 5, title: 'Social support ↔ employment outcomes', description: 'Generating live labor intelligence', icon: <FaHandshake className="text-red-600" /> }
+                {
+                    title: 'Labor Market Governance',
+                    icon: <FaLandmark className="text-red-600" />,
+                    items: [
+                        'Live dashboards for ministries and employment agencies',
+                        'Unemployment and participation trends',
+                        'Sector-level shortages',
+                        'Job creation and demand signals'
+                    ]
+                },
+                {
+                    title: 'Workforce Planning for Economic Zones',
+                    icon: <FaIndustry className="text-red-600" />,
+                    items: [
+                        'AI forecasting aligned to national priority sectors',
+                        'Logistics and industrial corridors',
+                        'Healthcare workforce pipelines',
+                        'Tourism, agriculture, energy sectors',
+                        'Public service talent demand'
+                    ]
+                },
+                {
+                    title: 'Education & Training Alignment',
+                    icon: <FaBook className="text-red-600" />,
+                    items: [
+                        'Maps training supply to real labor demand',
+                        'Routes citizens to programs linked to employment outcomes'
+                    ]
+                },
+                {
+                    title: 'Social and Public Service Integration',
+                    icon: <FaHandshake className="text-red-600" />,
+                    items: [
+                        'Connects welfare benefits, subsidies, and mobility programs directly to work pathways'
+                    ]
+                }
             ]
         },
         policyOutcomes: {
             title: 'Policy-Level Impact',
-            image: '/images/smartcities/solutions/image7.jpg',
             headers: ['Outcome', 'Measurable Result'],
             closing: 'DaaS is not a reporting tool—**it is a core component of modern digital government and enterprise infrastructure.**',
             rows: [
                 ['Reduced skills mismatch', 'Training aligned to economic needs'],
-                ['Higher labor mobility', 'Verified digital work records across regions']
+                ['Higher labor mobility', 'Verified digital work records across regions'],
+                ['Faster job placements', 'Autonomous matching replaces manual workflows'],
+                ['Optimized public spending', 'Data-driven allocation of training funds'],
+                ['Stronger economic resilience', 'Future-skills forecasting for national planning']
             ]
         }
     },
@@ -266,28 +328,114 @@ const SOLUTIONS_DATA: Record<string, SolutionContent> = {
         slug: 'ai-workforce-intel-dashboards',
         hero: {
             title: 'A New AI Analytics Layer for Workforce Systems',
-            subtitle: 'Real-Time Insights for Modern Labour Systems',
-            image: '/images/smartcities/solutions/image8.png'
+            subtitle: 'AI Workforce Intel Dashboards — Real-Time Insights for Modern Labour Systems',
+            image: '/images/smartcities/solutions/image6.jpg'
         },
         intro: {
             title: 'Dashboards & Intelligence',
-            description: 'Real-time workforce analytics for digital governance, enterprise strategy, and economic planning.',
+            description: 'Real-time workforce analytics for digital governance, enterprise strategy, and economic planning.\n\n### A Strategic Intelligence Platform for Labor Systems\n\nRestartUs delivers centralized dashboards and analytics environments designed for **governments, regional authorities, and large enterprises operating in strategic economic sectors**.\n\nThe platform unifies fragmented workforce, education, and employer datasets into **real-time, decision-ready intelligence**, supporting:',
+            bullets: [
+                'labor market monitoring',
+                'workforce program performance tracking',
+                'predictive skills and economic planning',
+                'regional, sector, and enterprise benchmarking'
+            ],
+            closing: 'This shifts workforce management—from both a **public policy** and **enterprise planning** perspective—from manual reporting cycles to **continuous, intelligence-led execution**.'
         },
         comparison: {
             title: 'Regional, Sector & Enterprise Benchmarking',
+            description: 'A core capability is **real-time comparison** across cities, regions, sectors, and enterprise clusters—enabling both policymakers and industry leaders to identify strengths, risks, and growth opportunities.',
             headers: ['Comparison Dimension', 'Strategic Purpose'],
+            closing: 'These insights support **national workforce strategies, enterprise expansion planning, and evidence-based investment decisions**.',
             rows: [
                 ['Employment rates', 'Identify high-performance regions'],
-                ['Sector demand trends', 'Guide enterprise investment']
+                ['Sector demand trends', 'Guide enterprise investment and public incentives'],
+                ['Skills gaps & training outcomes', 'Align education with industry requirements'],
+                ['Workforce mobility', 'Track regional and sectoral labor flows'],
+                ['Productivity indicators', 'Assess economic output and capacity']
             ]
         },
         mainFeatures: {
             title: 'Core Intelligence Capabilities',
+            image: '/images/smartcities/solutions/image7.jpg',
+            description: '',
             items: [
-                { id: 1, title: 'Live Workforce Metrics', description: 'Employment/unemployment shifts, sector demand signals, vacancy trends.', icon: <FaChartLine className="text-red-600" /> },
-                { id: 2, title: 'Predictive Economic Modeling', description: 'Labor supply forecasts, automation impact, demographic analysis.', icon: <FaLightbulb className="text-red-600" /> },
-                { id: 3, title: 'Program & Policy Monitoring', description: 'Outcomes of public programs, ROI evaluation, participation analysis.', icon: <FaChartPie className="text-red-600" /> },
-                { id: 4, title: 'Real-Time Alerts', description: 'Automated alerts notify stakeholders when workforce conditions change.', icon: <FaBell className="text-red-600" /> }
+                { id: 1, title: 'Live Workforce Metrics', description: 'Employment/unemployment shifts, sector-specific demand signals, vacancy trends, salary movement, turnover rates.', icon: <FaChartLine className="text-red-600" /> },
+                { id: 2, title: 'Predictive Economic & Workforce Modeling', description: 'Labor supply and demand forecasting, automation and technology impact modeling, demographic and population flow analysis, risk/resilience scenarios.', icon: <FaLightbulb className="text-red-600" /> },
+                { id: 3, title: 'Program, Policy & Enterprise Initiative Monitoring', description: 'Outcomes of public employment programs, enterprise-led reskilling and talent pipelines, cost-to-impact and ROI evaluation, participation analysis by region/sector.', icon: <FaChartPie className="text-red-600" /> },
+                { id: 4, title: 'Real-Time Alerts & Decision Support', description: 'Automated alerts notify public authorities and enterprise stakeholders when workforce conditions change, enabling rapid, coordinated response.', icon: <FaBell className="text-red-600" /> }
+            ]
+        },
+        technicalCapabilities: { // Using this slot for Data Sources
+            title: 'Data Sources Powering the Dashboards',
+            image: '/images/smartcities/solutions/image4.jpg',
+            groups: [
+                {
+                    title: 'The platform ingests and correlates multi-source data from across the workforce ecosystem:', items: [
+                        'Verified digital workforce identities and employment records',
+                        'Employer-submitted demand and hiring signals',
+                        'Government administrative and labor databases',
+                        'Education, certification, and training systems',
+                        'Enterprise HR and workforce planning systems',
+                        'Public incentives, benefits, and service utilization'
+                    ]
+                },
+                {
+                    title: 'Validation', items: [
+                        'All data is **validated, cross-linked, and normalized** into a single analytical fabric, ensuring consistency across public and enterprise decision-making.'
+                    ]
+                }
+            ]
+        },
+        applications: {
+            title: 'Smart Cities, Public Services & Enterprise Integration',
+            image: '/images/smartcities/solutions/image14.jpg',
+            description: 'The dashboard layer aligns with **smart city infrastructure** and **enterprise workforce systems**, acting as a shared intelligence layer across public and private stakeholders:',
+            closing: 'Rather than functioning as a passive reporting tool, the dashboards serve as an **active operating system**:\n\n* **Public Systems:** Employment becomes a **measurable, real-time economic signal** within smart cities and strategic industries.\n* **Enterprise Systems:** Employers gain **direct visibility** into regional talent pools and skill shifts, allowing them to align hiring with business expansion.',
+            items: [
+                {
+                    title: 'Public Systems',
+                    icon: <FaCity className="text-red-600" />,
+                    items: [
+                        'Employment and labor bureaus',
+                        'Social assistance and mobility services',
+                        'Education and training networks',
+                        'Regional and national development authorities'
+                    ]
+                },
+                {
+                    title: 'Enterprise & Strategic Industry Systems',
+                    icon: <FaBuilding className="text-red-600" />,
+                    items: [
+                        'Large employers and industry groups',
+                        'Industrial zones and special economic zones',
+                        'Infrastructure, energy, logistics, and manufacturing operators',
+                        'Public–private workforce partnerships'
+                    ]
+                }
+            ]
+        },
+        policyOutcomes: {
+            title: 'Strategic Impact Across Public & Enterprise Domains',
+            headers: ['Impact Area', 'Result'],
+            closing: 'The platform operates as a **shared intelligence layer** for national workforce strategy and enterprise-scale labor planning.',
+            rows: [
+                ['Transparency & accountability', 'Evidence-based policy and enterprise workforce decisions'],
+                ['Efficient resource allocation', 'Investment directed to high-impact regions and sectors'],
+                ['Workforce resilience', 'Early identification of labor risks and shortages'],
+                ['Economic competitiveness', 'Talent aligned with strategic industries'],
+                ['Public–private coordination', 'Shared intelligence for joint workforce initiatives']
+            ]
+        },
+        technicalAdvantages: {
+            title: 'Technical Advantages',
+            headers: ['Feature', 'Strategic Value'],
+            closing: 'Built for **interoperability**, **scale**, and **long-term digital governance and enterprise transformation**.\n\nRestartUs Dashboards & Intelligence is not only a policy tool—it is a **national and enterprise workforce intelligence infrastructure**, enabling governments and strategic industries to plan, adapt, and grow together.',
+            rows: [
+                ['Real-time data streaming', 'Eliminates reporting delays'],
+                ['API-based system integration', 'Connects with government and enterprise platforms'],
+                ['Role-based access control', 'Secure, compliant, multi-stakeholder use'],
+                ['Cloud, sovereign cloud, or on-prem deployment', 'Supports national and corporate data sovereignty']
             ]
         }
     },
@@ -296,26 +444,25 @@ const SOLUTIONS_DATA: Record<string, SolutionContent> = {
         slug: 'jobmod-citizen-app',
         hero: {
             title: 'A New Mobile Access Layer for Workforce Inclusion',
-            subtitle: 'Connecting Citizens to Jobs, Skills, and Support',
-            image: '/images/smartcities/solutions/image12.jpg'
+            subtitle: 'JobMod Citizen App (JM1) — Connecting Citizens to Jobs, Skills, and Support',
+            image: '/images/smartcities/solutions/image13.jpg'
         },
         intro: {
-            title: 'JobMod (JM1): The Citizen-Centric Workforce Platform',
-            description: 'A national mobile gateway.',
-            closing: 'Outcome: broader labor market inclusion and measurable gains in workforce engagement.'
+            title: 'JobMod (JM1)',
+            description: '### **The Citizen-Centric Workforce Platform Powered by Autonomous AI**\n\n**A national mobile gateway for employment, skills, and labor mobility—delivered as public digital infrastructure.**\n\nJobMod is the evolution of RestartUs: an **all-in-one, AI-native workforce platform** designed for governments and public institutions. It places advanced workforce intelligence directly in the hands of citizens—without competing with private job boards, and without requiring digital or technical skills.\n\n### A Public Digital Service for Workforce Participation\n\nRestartUs delivers JobMod (JM1) as a **government-deployable mobile platform** for national employment agencies, ministries of labor, and public service institutions.\n\nThe platform functions as a **single citizen-facing workforce interface**, enabling individuals to:',
+            bullets: [
+                'access employment pathways',
+                'receive AI-guided job and skills recommendations',
+                'manage verified employment records and credentials',
+                'engage with public employment programs and benefits'
+            ],
+            closing: 'Unlike consumer job apps, JobMod is engineered for **population-scale adoption**, supporting low-skilled, blue-collar, and white-collar workers alike—ensuring inclusion without requiring prompts, technical knowledge, or digital expertise.\n\nThis is not a job board.\nIt is a **citizen workforce operating system**.'
         },
         mainFeatures: {
             title: 'Why a Mobile Workforce Platform Matters',
-            items: [
-                { id: 1, title: 'Unified App', description: 'Replaces fragmented portals with a single citizen interface.', icon: <FaMobileAlt className="text-red-600" /> },
-                { id: 2, title: 'Inclusive Design', description: 'No digital skills required; engineered for population-scale adoption.', icon: <FaUsers className="text-red-600" /> },
-                { id: 3, title: 'Digital Workflows', description: 'End-to-end digital verification and compliance.', icon: <FaBolt className="text-red-600" /> },
-                { id: 4, title: 'Higher Engagement', description: 'Increases citizen participation and speeds up employment activation.', icon: <FaBullseye className="text-red-600" /> }
-            ]
-        },
-        policyOutcomes: {
-            title: 'Why a Mobile Workforce Platform Matters',
-            content: 'Higher citizen participation, reduced admin burden, faster employment activation.'
+            image: '/images/smartcities/solutions/image1.jpg',
+            description: 'Traditional public employment systems depend on:\n* fragmented portals and disconnected services\n* manual reporting and compliance processes\n* paper-based or semi-digital verification\n* low-engagement, high-friction user journeys\n\nJobMod transforms these limitations into **end-to-end digital workforce workflows**, delivered through a single mobile experience.\n\n### The result\n\n* higher citizen participation\n* reduced administrative burden\n* faster employment activation\n* increased workforce mobility\n\n**Outcome:** broader labor market inclusion and measurable gains in workforce engagement.',
+            items: []
         }
     }
 }
