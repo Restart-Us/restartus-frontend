@@ -3,7 +3,7 @@ import { plus_jakarta_sans } from '@/app/fonts'
 import { LayoutContext } from '@/smart-cities/contexts'
 import { cn } from '@/shared/lib/utils'
 import { useLocale, useTranslations } from 'next-intl'
-import { usePathname } from 'next-intl/client' // Import usePathname
+import { usePathname, useRouter } from 'next-intl/client' // Import usePathname
 import Image from 'next/image'
 import { HtmlHTMLAttributes, useContext } from 'react'
 import { LanguageSheet } from '@/shared/components/language'
@@ -14,12 +14,21 @@ import Link from 'next/link'
 export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>) {
   const [locale, t] = [useLocale(), useTranslations('Header')]
   const pathname = usePathname() // Get current pathname
+  const router = useRouter()
 
   const { toggleMobileMenu } = useContext(LayoutContext)
 
-  const scrollToElementById = (id: string) => {
-    const solutionElement = window.document.getElementById(id)
-    solutionElement?.scrollIntoView({ behavior: 'smooth' })
+  const handleNavigation = (id: string) => {
+    // Check if we are on the homepage (either root "/" or "/[locale]")
+    // Assuming pathname includes locale, e.g. "/en", "/pt"
+    const isHomePage = pathname === `/${locale}` || pathname === `/${locale}/` || pathname === '/'
+
+    if (isHomePage) {
+      const solutionElement = window.document.getElementById(id)
+      solutionElement?.scrollIntoView({ behavior: 'smooth' })
+    } else {
+      router.push(`/${locale}/#${id}`)
+    }
   }
 
   return (
@@ -29,20 +38,20 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
     >
       <nav className="w-full flex items-center justify-between xl:mx-12">
         <div className="flex items-center gap-4">
-          <Image
-            src="/assets/logo.svg"
-            alt="RestartUs"
-            className="w-[28vw] h-[38px] md:max-[218px] md:max-w-[230px] pb-2 md:ml-[-20px] rounded-none"
-            width={218}
-            height={38}
-          />
+          <Link href={`/${locale}`}>
+            <Image
+              src="/assets/logo.svg"
+              alt="RestartUs"
+              className="w-[28vw] h-[38px] md:max-[218px] md:max-w-[230px] pb-2 md:ml-[-20px] rounded-none cursor-pointer"
+              width={218}
+              height={38}
+            />
+          </Link>
 
           <Button
             variant="link"
             className={`text-[white] hover:underline hidden min-[1150px]:flex ${plus_jakarta_sans.className}`}
-            onClick={() => {
-              scrollToElementById('product')
-            }}
+            onClick={() => handleNavigation('product')}
           >
             {t('product')}
           </Button>
@@ -50,9 +59,7 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
           <Button
             variant="link"
             className="text-[white] hover:underline hidden min-[1150px]:flex"
-            onClick={() => {
-              scrollToElementById('differentiates')
-            }}
+            onClick={() => handleNavigation('differentiates')}
           >
             {t('differentiates')}
           </Button>
@@ -60,9 +67,7 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
           <Button
             variant="link"
             className="text-[white] hover:underline hidden min-[1150px]:flex"
-            onClick={() => {
-              scrollToElementById('ourProducts')
-            }}
+            onClick={() => handleNavigation('ourProducts')}
           >
             {t('ourProducts')}
           </Button>
@@ -70,9 +75,7 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
           <Button
             variant="link"
             className="text-[white] hover:underline hidden min-[1150px]:flex"
-            onClick={() => {
-              scrollToElementById('techSolution')
-            }}
+            onClick={() => handleNavigation('techSolution')}
           >
             {t('techSolution')}
           </Button>
@@ -89,25 +92,19 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
             <PopoverContent className="p-0 flex flex-col bg-[black] rounded-none">
               <Button
                 className="bg-[#18181B] text-[#fff] hover:opacity-75 border-none hover:bg-[#18181b] rounded-none"
-                onClick={e => {
-                  scrollToElementById('workers')
-                }}
+                onClick={() => handleNavigation('workers')}
               >
                 {t('workers')}
               </Button>
               <Button
                 className="bg-[#18181B] text-[#fff] hover:opacity-75 border-none hover:bg-[#18181b] rounded-none"
-                onClick={e => {
-                  scrollToElementById('companies')
-                }}
+                onClick={() => handleNavigation('companies')}
               >
                 {t('companies')}
               </Button>
               <Button
                 className="bg-[#18181B] text-[#fff] hover:opacity-75 border-none hover:bg-[#18181b] rounded-none"
-                onClick={e => {
-                  scrollToElementById('municipalities')
-                }}
+                onClick={() => handleNavigation('municipalities')}
               >
                 {t('municipalities')}
               </Button>

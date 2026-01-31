@@ -2,12 +2,22 @@
   "Index": {
     "title": "Olá Mundo!"
   },
-  "header": {
+  "Header": {
     "button1": "Entrar",
     "button2": "Já sou membro",
     "menu1": "Currículo",
     "menu2": "Negócios",
-    "menu3": "Shop"
+    "menu3": "Shop",
+    "product": "Produto",
+    "differentiates": "Diferenciais",
+    "ourProducts": "Nossos Produtos",
+    "techSolution": "Solução Técnica",
+    "beneficiaries": "Beneficiários",
+    "workers": "Trabalhadores",
+    "companies": "Empresas",
+    "municipalities": "Municípios",
+    "contact": "Contato",
+    "menu": "Menu"
   },
   "heroSection": {
     "title": "Pesquise em todos os sites de emprego com apenas um clique",

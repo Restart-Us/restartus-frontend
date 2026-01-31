@@ -2,12 +2,22 @@
   "Index": {
     "title": "¡Hola Mundo!"
   },
-  "header": {
+  "Header": {
     "button1": "Iniciar sesión",
     "button2": "Ya soy miembro",
     "menu1": "Currículum",
     "menu2": "Negocios",
-    "menu3": "Tienda"
+    "menu3": "Tienda",
+    "product": "Producto",
+    "differentiates": "Diferenciales",
+    "ourProducts": "Nuestros Productos",
+    "techSolution": "Solución Técnica",
+    "beneficiaries": "Beneficiarios",
+    "workers": "Trabajadores",
+    "companies": "Empresas",
+    "municipalities": "Municipios",
+    "contact": "Contacto",
+    "menu": "Menú"
   },
   "ModalEmailSection": {
     "title": "RestartUs ya está disponible en Portugal.",

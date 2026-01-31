@@ -8,7 +8,7 @@ import { IoClose } from 'react-icons/io5'
 import '../../styles/theme.css'
 
 const Header = () => {
-  const [locale, t] = [useLocale(), useTranslations('header')]
+  const [locale, t] = [useLocale(), useTranslations('Header')]
 
   return (
     <>

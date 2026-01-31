@@ -9,7 +9,7 @@ import { handleLoginFlow } from "@/lib/utils";
 
 const Header = () => {
 
-    const [locale, t] = [useLocale(), useTranslations('header')];
+    const [locale, t] = [useLocale(), useTranslations('Header')];
 
     return (
         <>

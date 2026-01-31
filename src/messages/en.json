@@ -2,12 +2,22 @@
   "Index": {
     "title": "Hello World!"
   },
-  "header": {
+  "Header": {
     "button1": "Join Waitlist",
     "button2": "I am already a member",
     "menu1": "Resume",
     "menu2": "Business",
-    "menu3": "Shop"
+    "menu3": "Shop",
+    "product": "Product",
+    "differentiates": "Differentiates",
+    "ourProducts": "Our Products",
+    "techSolution": "Tech Solution",
+    "beneficiaries": "Beneficiaries",
+    "workers": "Workers",
+    "companies": "Companies",
+    "municipalities": "Municipalities",
+    "contact": "Contact",
+    "menu": "Menu"
   },
   "heroSection": {
     "title": "Search all job sites with just one click",

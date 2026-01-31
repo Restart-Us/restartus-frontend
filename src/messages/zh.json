@@ -2,12 +2,22 @@
   "Index": {
     "title": "你好，世界！"
   },
-  "header": {
+  "Header": {
     "button1": "登录",
     "button2": "我是会员",
     "menu1": "简历",
     "menu2": "商务",
-    "menu3": "商店"
+    "menu3": "商店",
+    "product": "产品",
+    "differentiates": "差异",
+    "ourProducts": "我们的产品",
+    "techSolution": "技术解决方案",
+    "beneficiaries": "受益人",
+    "workers": "工人",
+    "companies": "企业",
+    "municipalities": "市政当局",
+    "contact": "联系",
+    "menu": "菜单"
   },
   "searchForm": {
     "placeholder": "您在找什么功能？",
