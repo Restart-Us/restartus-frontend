@@ -118,6 +118,12 @@
     "copyright": "@2023–2024 RestartUs. Todos os direitos reservados."
   },
   "Solutions": {
+    "title": "Um Novo Sistema Operativo para Governação e Impacto da Força de Trabalho",
+    "card1": "IA como Serviço (AIaaS)",
+    "card2": "Dados como Serviço (DaaS)",
+    "card3": "Dashboards de Inteligência da Força de Trabalho IA",
+    "card4": "App Mobile JobMod (JM1)",
+    "card5": "Estrutura de Smart Cities",
     "bookDemo": "Agendar Demonstração",
     "ai-as-a-service": {
       "hero": {
@@ -278,350 +284,350 @@
     },
     "data-as-a-service": {
       "hero": {
-        "title": "A New Data Infrastructure Layer for Workforce Systems",
-        "subtitle": "Unified Workforce Data — The Foundation of Modern Labour Systems"
+        "title": "Uma Nova Camada de Infraestrutura de Dados para Sistemas de Força de Trabalho",
+        "subtitle": "Dados Unificados da Força de Trabalho — A Base dos Modernos Sistemas Laborais"
       },
       "intro": {
-        "title": "DaaS: National Workforce Data Infrastructure",
-        "description": "A unified data backbone powering labor intelligence, employability, and digital governance.\n\n### A Sovereign Data Layer for Workforce Systems\n\nRestartUs provides a Data-as-a-Service (DaaS) infrastructure that integrates workforce, education, employer, and economic datasets into one unified national data fabric.\n\nUnlike fragmented systems built around isolated databases, RestartUs delivers **continuous, validated, and interoperable labor data** supporting real-time intelligence for:",
+        "title": "DaaS: Infraestrutura Nacional de Dados da Força de Trabalho",
+        "description": "Uma espinha dorsal de dados unificada que potencia a inteligência laboral, a empregabilidade e a governação digital.\n\n### Uma Camada de Dados Soberana para Sistemas de Força de Trabalho\n\nA RestartUs fornece uma infraestrutura de Dados como Serviço (DaaS) que integra conjuntos de dados da força de trabalho, educação, empregadores e economia num único tecido de dados nacional unificado.\n\nAo contrário dos sistemas fragmentados construídos em torno de bases de dados isoladas, a RestartUs fornece **dados laborais contínuos, validados e interoperáveis** que suportam inteligência em tempo real para:",
         "bullets": [
-          "Citizens and jobseekers",
-          "Government workforce agencies",
-          "National education and training systems",
-          "Employers and industry clusters",
-          "Public service networks (social, housing, migration, mobility)"
+          "Cidadãos e candidatos a emprego",
+          "Agências governamentais de força de trabalho",
+          "Sistemas nacionais de educação e formação",
+          "Empregadores e clusters industriais",
+          "Redes de serviços públicos (social, habitação, migração, mobilidade)"
         ],
-        "closing": "The platform functions as a **central data engine** that powers AI-driven decision-making and workforce optimization across institutions and regions."
+        "closing": "A plataforma funciona como um **motor de dados central** que potencia a tomada de decisões baseada em IA e a otimização da força de trabalho em instituições e regiões."
       },
       "comparison": {
-        "title": "Core Data Architecture",
-        "description": "RestartUs structures national workforce data across **five interconnected layers**, ensuring precision, traceability, and policy value.",
-        "closing": "This layered architecture supports **data sovereignty, transparency, and auditability**—required for national systems.",
+        "title": "Arquitetura de Dados Central",
+        "description": "A RestartUs estrutura os dados nacionais da força de trabalho em **cinco camadas interligadas**, garantindo precisão, rastreabilidade e valor político.",
+        "closing": "Esta arquitetura em camadas suporta a **soberania, transparência e auditabilidade dos dados** — necessárias para os sistemas nacionais.",
         "headers": [
-          "Data Layer",
-          "Description",
-          "Policy & Industry Impact"
+          "Camada de Dados",
+          "Descrição",
+          "Impacto na Política e Indústria"
         ],
         "rows": [
           [
-            "Identity & Profiles",
-            "Users, credentials, background, verification",
-            "Trust, authentication, fraud prevention"
+            "Identidade e Perfis",
+            "Utilizadores, credenciais, histórico, verificação",
+            "Confiança, autenticação, prevenção de fraude"
           ],
           [
-            "Skills & Education",
-            "Courses, certifications, pathways, learning outcomes",
-            "Training aligned to labor demand"
+            "Competências e Educação",
+            "Cursos, certificações, percursos, resultados de aprendizagem",
+            "Formação alinhada com a procura laboral"
           ],
           [
-            "Employment & Labor Demand",
-            "Job listings, employer needs, sector demand trends",
-            "Workforce planning & economic clusters"
+            "Emprego e Procura Laboral",
+            "Listagens de emprego, necessidades dos empregadores, tendências",
+            "Planeamento da força de trabalho e clusters económicos"
           ],
           [
-            "Mobility & Transitions",
-            "Job changes, migration flows, cross-regional pathways",
-            "Talent movement & resource allocation"
+            "Mobilidade e Transições",
+            "Mudanças de emprego, fluxos migratórios, percursos regionais",
+            "Movimento de talentos e alocação de recursos"
           ],
           [
-            "Performance & Outcomes",
-            "Success rates, reskilling ROI, productivity metrics",
-            "Evidence-based social and labor policy"
+            "Desempenho e Resultados",
+            "Taxas de sucesso, ROI de requalificação, métricas de produtividade",
+            "Política social e laboral baseada em evidências"
           ]
         ]
       },
       "mainFeatures": {
-        "title": "Cross-Linked Strategic Data (USP)",
-        "description": "Most platforms store data. **RestartUs correlates and activates it.**\n\nOur system continuously cross-links:\n\n* Profiles ↔ verified education + credentials\n* Employer demand ↔ sector growth projections\n* Regional needs ↔ service capacity\n* Skill gaps ↔ mapped training pathways\n* Social support ↔ employment outcomes\n\nThis generates **live labor intelligence**, not static reports.\n\n**Example:**\nIf demand increases for healthcare technicians in a region, the platform:\n1. Maps available local talent\n2. Identifies missing skills\n3. Routes users to targeted training providers\n4. Predicts placement success rates\n5. Alerts public agencies to workforce gaps\n\nThis shifts labor policy from **reactive** to **predictive** governance."
+        "title": "Dados Estratégicos Cruzados (USP)",
+        "description": "A maioria das plataformas armazena dados. **A RestartUs correlaciona e ativa-os.**\n\nO nosso sistema cruza continuamente:\n\n* Perfis ↔ educação verificada + credenciais\n* Procura do empregador ↔ projeções de crescimento do setor\n* Necessidades regionais ↔ capacidade de serviço\n* Lacunas de competências ↔ percursos de formação mapeados\n* Apoio social ↔ resultados de emprego\n\nIsto gera **inteligência laboral ao vivo**, não relatórios estáticos.\n\n**Exemplo:**\nSe a procura aumentar para técnicos de saúde numa região, a plataforma:\n1. Mapeia o talento local disponível\n2. Identifica competências em falta\n3. Encaminha os utilizadores para fornecedores de formação direcionada\n4. Prevê taxas de sucesso na colocação\n5. Alerta as agências públicas para as lacunas da força de trabalho\n\nIsto desloca a política laboral da governação **reativa** para a **preditiva**."
       },
       "technicalCapabilities": {
-        "title": "Technical Capabilities",
+        "title": "Capacidades Técnicas",
         "groups": [
           {
-            "title": "Data Integration & Interoperability",
+            "title": "Integração de Dados e Interoperabilidade",
             "items": [
-              "API connections to public systems, welfare, education, HR, payroll",
-              "Standardized schemas and structured data models",
-              "Public cloud, private cloud, or sovereign hosting options"
+              "Ligações API a sistemas públicos, bem-estar social, educação, RH, folha de pagamentos",
+              "Esquemas padronizados e modelos de dados estruturados",
+              "Opções de alojamento em nuvem pública, privada ou soberana"
             ]
           },
           {
-            "title": "Real-Time Data Processing",
+            "title": "Processamento de Dados em Tempo Real",
             "items": [
-              "Streaming data pipelines instead of periodic uploads",
-              "Continuous enrichment and validation layers",
-              "Fraud-resistant identity and credential verification"
+              "Pipelines de dados em streaming em vez de carregamentos periódicos",
+              "Camadas contínuas de enriquecimento e validação",
+              "Verificação de identidade e credenciais resistente a fraude"
             ]
           },
           {
-            "title": "Sovereign Data Governance",
+            "title": "Governação de Dados Soberana",
             "items": [
-              "Localized hosting aligned to national compliance",
-              "Tier-based access controls for different agencies",
-              "Regulatory audit dashboards with full traceability"
+              "Alojamento localizado alinhado com a conformidade nacional",
+              "Controlos de acesso baseados em níveis para diferentes agências",
+              "Dashboards de auditoria regulamentar com total rastreabilidade"
             ]
           }
         ]
       },
       "applications": {
-        "title": "Strategic National Applications",
+        "title": "Aplicações Nacionais Estratégicas",
         "items": [
           {
-            "title": "Labor Market Governance",
+            "title": "Governação do Mercado de Trabalho",
             "items": [
-              "Live dashboards for ministries and employment agencies",
-              "Unemployment and participation trends",
-              "Sector-level shortages",
-              "Job creation and demand signals"
+              "Dashboards ao vivo para ministérios e agências de emprego",
+              "Tendências de desemprego e participação",
+              "Escassez ao nível do setor",
+              "Criação de emprego e sinais de procura"
             ]
           },
           {
-            "title": "Workforce Planning for Economic Zones",
+            "title": "Planeamento da Força de Trabalho para Zonas Económicas",
             "items": [
-              "AI forecasting aligned to national priority sectors",
-              "Logistics and industrial corridors",
-              "Healthcare workforce pipelines",
-              "Tourism, agriculture, energy sectors",
-              "Public service talent demand"
+              "Previsão de IA alinhada com os setores prioritários nacionais",
+              "Logística e corredores industriais",
+              "Pipelines de força de trabalho na saúde",
+              "Setores de turismo, agricultura, energia",
+              "Procura de talentos no serviço público"
             ]
           },
           {
-            "title": "Education & Training Alignment",
+            "title": "Alinhamento de Educação e Formação",
             "items": [
-              "Maps training supply to real labor demand",
-              "Routes citizens to programs linked to employment outcomes"
+              "Mapeia a oferta de formação para a procura real de trabalho",
+              "Encaminha os cidadãos para programas ligados a resultados de emprego"
             ]
           },
           {
-            "title": "Social and Public Service Integration",
+            "title": "Integração de Serviços Sociais e Públicos",
             "items": [
-              "Connects welfare benefits, subsidies, and mobility programs directly to work pathways"
+              "Liga benefícios sociais, subsídios e programas de mobilidade diretamente a percursos de trabalho"
             ]
           }
         ]
       },
       "policyOutcomes": {
-        "title": "Policy-Level Impact",
+        "title": "Impacto ao Nível das Políticas",
         "headers": [
-          "Outcome",
-          "Measurable Result"
+          "Resultado",
+          "Resultado Mensurável"
         ],
-        "closing": "DaaS is not a reporting tool—**it is a core component of modern digital government and enterprise infrastructure.**",
+        "closing": "O DaaS não é uma ferramenta de reporte — **é um componente central do governo digital moderno e da infraestrutura empresarial.**",
         "rows": [
           [
-            "Reduced skills mismatch",
-            "Training aligned to economic needs"
+            "Redução do desajuste de competências",
+            "Formação alinhada com as necessidades económicas"
           ],
           [
-            "Higher labor mobility",
-            "Verified digital work records across regions"
+            "Maior mobilidade laboral",
+            "Registos de trabalho digitais verificados entre regiões"
           ],
           [
-            "Faster job placements",
-            "Autonomous matching replaces manual workflows"
+            "Colocações de emprego mais rápidas",
+            "Correspondência autônoma substitui fluxos manuais"
           ],
           [
-            "Optimized public spending",
-            "Data-driven allocation of training funds"
+            "Investimento público otimizado",
+            "Alocação de fundos de formação baseada em dados"
           ],
           [
-            "Stronger economic resilience",
-            "Future-skills forecasting for national planning"
+            "Maior resiliência económica",
+            "Previsão de competências futuras para o planeamento nacional"
           ]
         ]
       }
     },
     "ai-workforce-intel-dashboards": {
       "hero": {
-        "title": "A New AI Analytics Layer for Workforce Systems",
-        "subtitle": "AI Workforce Intel Dashboards — Real-Time Insights for Modern Labour Systems"
+        "title": "Uma Nova Camada de Análise de IA para Sistemas de Força de Trabalho",
+        "subtitle": "Dashboards de Inteligência da Força de Trabalho IA — Insights em Tempo Real para Modernos Sistemas Laborais"
       },
       "intro": {
-        "title": "Dashboards & Intelligence",
-        "description": "Real-time workforce analytics for digital governance, enterprise strategy, and economic planning.\n\n### A Strategic Intelligence Platform for Labor Systems\n\nRestartUs delivers centralized dashboards and analytics environments designed for **governments, regional authorities, and large enterprises operating in strategic economic sectors**.\n\nThe platform unifies fragmented workforce, education, and employer datasets into **real-time, decision-ready intelligence**, supporting:",
+        "title": "Dashboards e Inteligência",
+        "description": "Análise da força de trabalho em tempo real para governação digital, estratégia empresarial e planeamento económico.\n\n### Uma Plataforma de Inteligência Estratégica para Sistemas Laborais\n\nA RestartUs fornece dashboards centralizados e ambientes analíticos concebidos para **governos, autoridades regionais e grandes empresas que operam em setores económicos estratégicos**.\n\nA plataforma unifica conjuntos de dados fragmentados da força de trabalho, educação e empregadores em **inteligência pronta para decisão em tempo real**, suportando:",
         "bullets": [
-          "labor market monitoring",
-          "workforce program performance tracking",
-          "predictive skills and economic planning",
-          "regional, sector, and enterprise benchmarking"
+          "monitorização do mercado de trabalho",
+          "acompanhamento do desempenho de programas de força de trabalho",
+          "planeamento preditivo de competências e economia",
+          "benchmarking regional, setorial e empresarial"
         ],
-        "closing": "This shifts workforce management—from both a **public policy** and **enterprise planning** perspective—from manual reporting cycles to **continuous, intelligence-led execution**."
+        "closing": "Isto desloca a gestão da força de trabalho — tanto na perspectiva da **política pública** como do **planeamento empresarial** — de ciclos de relatórios manuais para a **execução contínua e orientada por inteligência**."
       },
       "comparison": {
-        "title": "Regional, Sector & Enterprise Benchmarking",
-        "description": "A core capability is **real-time comparison** across cities, regions, sectors, and enterprise clusters—enabling both policymakers and industry leaders to identify strengths, risks, and growth opportunities.",
+        "title": "Benchmarking Regional, Setorial e Empresarial",
+        "description": "Uma capacidade central é a **comparação em tempo real** entre cidades, regiões, setores e clusters de empresas — permitindo que tanto decisores políticos como líderes da indústria identifiquem pontos fortes, riscos e oportunidades de crescimento.",
         "headers": [
-          "Comparison Dimension",
-          "Strategic Purpose"
+          "Dimensão de Comparação",
+          "Propósito Estratégico"
         ],
-        "closing": "These insights support **national workforce strategies, enterprise expansion planning, and evidence-based investment decisions**.",
+        "closing": "Estes insights apoiam **estratégias nacionais de força de trabalho, planeamento de expansão empresarial e decisões de investimento baseadas em evidências**.",
         "rows": [
           [
-            "Employment rates",
-            "Identify high-performance regions"
+            "Taxas de emprego",
+            "Identificar regiões de alto desempenho"
           ],
           [
-            "Sector demand trends",
-            "Guide enterprise investment and public incentives"
+            "Tendências de procura setorial",
+            "Guiar o investimento empresarial e incentivos públicos"
           ],
           [
-            "Skills gaps & training outcomes",
-            "Align education with industry requirements"
+            "Lacunas e resultados de formação",
+            "Alinhar a educação com os requisitos da indústria"
           ],
           [
-            "Workforce mobility",
-            "Track regional and sectoral labor flows"
+            "Mobilidade da força de trabalho",
+            "Rastrear fluxos laborais regionais e setoriais"
           ],
           [
-            "Productivity indicators",
-            "Assess economic output and capacity"
+            "Indicadores de produtividade",
+            "Avaliar a produção e capacidade económica"
           ]
         ]
       },
       "mainFeatures": {
-        "title": "Core Intelligence Capabilities",
+        "title": "Capacidades de Inteligência Central",
         "items": [
           {
-            "title": "Live Workforce Metrics",
-            "description": "Employment/unemployment shifts, sector-specific demand signals, vacancy trends, salary movement, turnover rates."
+            "title": "Métricas da Força de Trabalho ao Vivo",
+            "description": "Mudanças no emprego/desemprego, sinais de procura específicos do setor, tendências de vagas, movimento salarial, taxas de rotatividade."
           },
           {
-            "title": "Predictive Economic & Workforce Modeling",
-            "description": "Labor supply and demand forecasting, automation and technology impact modeling, demographic and population flow analysis, risk/resilience scenarios."
+            "title": "Modelagem Preditiva Económica e da Força de Trabalho",
+            "description": "Previsão de oferta e procura de mão-de-obra, modelagem de impacto da automação e tecnologia, análise demográfica e de fluxos populacionais, cenários de risco/resiliência."
           },
           {
-            "title": "Program, Policy & Enterprise Initiative Monitoring",
-            "description": "Outcomes of public employment programs, enterprise-led reskilling and talent pipelines, cost-to-impact and ROI evaluation, participation analysis by region/sector."
+            "title": "Monitorização de Programas, Políticas e Iniciativas",
+            "description": "Resultados de programas públicos de emprego, requalificação liderada por empresas e pipelines de talentos, avaliação de custo-impacto e ROI, análise de participação por região/setor."
           },
           {
-            "title": "Real-Time Alerts & Decision Support",
-            "description": "Automated alerts notify public authorities and enterprise stakeholders when workforce conditions change, enabling rapid, coordinated response."
+            "title": "Alertas em Tempo Real e Apoio à Decisão",
+            "description": "Alertas automatizados notificam as autoridades públicas e partes interessadas das empresas quando as condições da força de trabalho mudam, permitindo uma resposta rápida e coordenada."
           }
         ]
       },
       "technicalCapabilities": {
-        "title": "Data Sources Powering the Dashboards",
+        "title": "Fontes de Dados que Potenciam os Dashboards",
         "groups": [
           {
-            "title": "The platform ingests and correlates multi-source data from across the workforce ecosystem:",
+            "title": "A plataforma ingere e correlaciona dados de múltiplas fontes de todo o ecossistema da força de trabalho:",
             "items": [
-              "Verified digital workforce identities and employment records",
-              "Employer-submitted demand and hiring signals",
-              "Government administrative and labor databases",
-              "Education, certification, and training systems",
-              "Enterprise HR and workforce planning systems",
-              "Public incentives, benefits, and service utilization"
+              "Identidades laborais digitais verificadas e registos de emprego",
+              "Sinais de procura e contratação submetidos pelos empregadores",
+              "Bases de dados administrativas e laborais governamentais",
+              "Sistemas de educação, certificação e formação",
+              "Sistemas de RH e planeamento da força de trabalho das empresas",
+              "Incentivos públicos, benefícios e utilização de serviços"
             ]
           },
           {
-            "title": "Validation",
+            "title": "Validação",
             "items": [
-              "All data is **validated, cross-linked, and normalized** into a single analytical fabric, ensuring consistency across public and enterprise decision-making."
+              "Todos os dados são **validados, cruzados e normalizados** num único tecido analítico, garantindo a consistência na tomada de decisões públicas e empresariais."
             ]
           }
         ]
       },
       "applications": {
-        "title": "Smart Cities, Public Services & Enterprise Integration",
-        "description": "The dashboard layer aligns with **smart city infrastructure** and **enterprise workforce systems**, acting as a shared intelligence layer across public and private stakeholders:",
-        "closing": "Rather than functioning as a passive reporting tool, the dashboards serve as an **active operating system**:\n\n* **Public Systems:** Employment becomes a **measurable, real-time economic signal** within smart cities and strategic industries.\n* **Enterprise Systems:** Employers gain **direct visibility** into regional talent pools and skill shifts, allowing them to align hiring with business expansion.",
+        "title": "Smart Cities, Serviços Públicos e Integração Empresarial",
+        "description": "A camada de dashboard alinha-se com a **infraestrutura de smart city** e os **sistemas de força de trabalho empresariais**, funcionando como uma camada de inteligência partilhada para todos os stakeholders:",
+        "closing": "Em vez de funcionar como uma ferramenta de relatório passiva, os dashboards servem como um **sistema operativo ativo**:\n\n* **Sistemas Públicos:** O emprego torna-se um **sinal económico em tempo real e mensurável** dentro das smart cities e indústrias estratégicas.\n* **Sistemas Empresariais:** Os empregadores ganham **visibilidade direta** sobre os talentos regionais e as mudanças de competências, permitindo-lhes alinhar a contratação com a expansão do negócio.",
         "items": [
           {
-            "title": "Public Systems",
+            "title": "Sistemas Públicos",
             "items": [
-              "Employment and labor bureaus",
-              "Social assistance and mobility services",
-              "Education and training networks",
-              "Regional and national development authorities"
+              "Gabinetes de emprego e trabalho",
+              "Serviços de assistência social e mobilidade",
+              "Redes de educação e formação",
+              "Autoridades de desenvolvimento regional e nacional"
             ]
           },
           {
-            "title": "Enterprise & Strategic Industry Systems",
+            "title": "Sistemas Empresariais e de Indústrias Estratégicas",
             "items": [
-              "Large employers and industry groups",
-              "Industrial zones and special economic zones",
-              "Infrastructure, energy, logistics, and manufacturing operators",
-              "Public–private workforce partnerships"
+              "Grandes empregadores e grupos industriais",
+              "Zonas industriais e zonas económicas especiais",
+              "Operadores de infraestruturas, energia, logistics e manufatura",
+              "Parcerias público-privadas de força de trabalho"
             ]
           }
         ]
       },
       "policyOutcomes": {
-        "title": "Strategic Impact Across Public & Enterprise Domains",
+        "title": "Impacto Estratégico nos Domínios Público e Empresarial",
         "headers": [
-          "Impact Area",
-          "Result"
+          "Área de Impacto",
+          "Resultado"
         ],
-        "closing": "The platform operates as a **shared intelligence layer** for national workforce strategy and enterprise-scale labor planning.",
+        "closing": "A plataforma funciona como uma **camada de inteligência partilhada** para a estratégia nacional de força de trabalho e o planeamento laboral à escala empresarial.",
         "rows": [
           [
-            "Transparency & accountability",
-            "Evidence-based policy and enterprise workforce decisions"
+            "Transparência e responsabilidade",
+            "Decisões baseadas em evidências para políticas e força de trabalho empresarial"
           ],
           [
-            "Efficient resource allocation",
-            "Investment directed to high-impact regions and sectors"
+            "Alocação eficiente de recursos",
+            "Investimento direcionado para regiões e setores de alto impacto"
           ],
           [
-            "Workforce resilience",
-            "Early identification of labor risks and shortages"
+            "Resiliência da força de trabalho",
+            "Identificação precoce de riscos e escassez de mão-de-obra"
           ],
           [
-            "Economic competitiveness",
-            "Talent aligned with strategic industries"
+            "Competitividade económica",
+            "Talento alinhado com indústrias estratégicas"
           ],
           [
-            "Public–private coordination",
-            "Shared intelligence for joint workforce initiatives"
+            "Coordenação público-privada",
+            "Inteligência partilhada para iniciativas conjuntas de força de trabalho"
           ]
         ]
       },
       "technicalAdvantages": {
-        "title": "Technical Advantages",
+        "title": "Vantagens Técnicas",
         "headers": [
-          "Feature",
-          "Strategic Value"
+          "Funcionalidade",
+          "Valor Estratégico"
         ],
-        "closing": "Built for **interoperability**, **scale**, and **long-term digital governance and enterprise transformation**.\n\nRestartUs Dashboards & Intelligence is not only a policy tool—it is a **national and enterprise workforce intelligence infrastructure**, enabling governments and strategic industries to plan, adapt, and grow together.",
+        "closing": "Construído para **interoperabilidade**, **escala** e **governação digital e transformação empresarial a longo prazo**.\n\nOs Dashboards e Inteligência da RestartUs não são apenas uma ferramenta de política — são uma **infraestrutura nacional de inteligência da força de trabalho**, permitindo que governos e indústrias estratégicas planeiem, se adaptem e cresçam juntos.",
         "rows": [
           [
-            "Real-time data streaming",
-            "Eliminates reporting delays"
+            "Streaming de dados em tempo real",
+            "Elimina atrasos nos relatórios"
           ],
           [
-            "API-based system integration",
-            "Connects with government and enterprise platforms"
+            "Integração de sistemas baseada em API",
+            "Liga-se a plataformas governamentais e empresariais"
           ],
           [
-            "Role-based access control",
-            "Secure, compliant, multi-stakeholder use"
+            "Controlo de acesso baseado em funções",
+            "Utilização segura, em conformidade e por múltiplos stakeholders"
           ],
           [
-            "Cloud, sovereign cloud, or on-prem deployment",
-            "Supports national and corporate data sovereignty"
+            "Nuvem, nuvem soberana ou on-premise",
+            "Suporta a soberania de dados nacional e corporativa"
           ]
         ]
       }
     },
     "jobmod-citizen-app": {
       "hero": {
-        "title": "A New Mobile Access Layer for Workforce Inclusion",
-        "subtitle": "JobMod Citizen App (JM1) — Connecting Citizens to Jobs, Skills, and Support"
+        "title": "Uma Nova Camada de Acesso Móvel para Inclusão de Trabalhadores",
+        "subtitle": "App Mobile JobMod (JM1) — Ligar Cidadãos a Empregos, Competências e Apoio"
       },
       "intro": {
         "title": "JobMod (JM1)",
-        "description": "### **The Citizen-Centric Workforce Platform Powered by Autonomous AI**\n\n**A national mobile gateway for employment, skills, and labor mobility—delivered as public digital infrastructure.**\n\nJobMod is the evolution of RestartUs: an **all-in-one, AI-native workforce platform** designed for governments and public institutions. It places advanced workforce intelligence directly in the hands of citizens—without competing with private job boards, and without requiring digital or technical skills.\n\n### A Public Digital Service for Workforce Participation\n\nRestartUs delivers JobMod (JM1) as a **government-deployable mobile platform** for national employment agencies, ministries of labor, and public service institutions.\n\nThe platform functions as a **single citizen-facing workforce interface**, enabling individuals to:",
+        "description": "### **A Plataforma de Força de Trabalho Centrada no Cidadão Alimentada por IA Autônoma**\n\n**Uma porta de entrada móvel nacional para emprego, competências e mobilidade laboral — entregue como infraestrutura digital pública.**\n\nO JobMod é a evolução da RestartUs: uma **plataforma de força de trabalho nativa de IA e tudo-em-um** concebida para governos e instituições públicas. Coloca a inteligência avançada da força de trabalho diretamente nas mãos dos cidadãos — sem competir com quadros de emprego privados e sem exigir competências digitais ou técnicas.\n\n### Um Serviço Digital Público para a Participação na Força de Trabalho\n\nA RestartUs entrega o JobMod (JM1) como uma **plataforma móvel implementável pelo governo** para agências nacionais de emprego, ministérios do trabalho e instituições de serviço público.\n\nA plataforma funciona como uma **interface única da força de trabalho voltada para o cidadão**, permitindo que os indivíduos:",
         "bullets": [
-          "access employment pathways",
-          "receive AI-guided job and skills recommendations",
-          "manage verified employment records and credentials",
-          "engage with public employment programs and benefits"
+          "acedam a percursos de emprego",
+          "recebam recomendações de emprego e competências guiadas por IA",
+          "gerenciam registos de emprego e credenciais verificadas",
+          "se envolvam com programas e benefícios públicos de emprego"
         ],
-        "closing": "Unlike consumer job apps, JobMod is engineered for **population-scale adoption**, supporting low-skilled, blue-collar, and white-collar workers alike—ensuring inclusion without requiring prompts, technical knowledge, or digital expertise.\n\nThis is not a job board.\nIt is a **citizen workforce operating system**."
+        "closing": "Ao contrário das apps de emprego de consumo, o JobMod foi concebido para a **adoção à escala da população**, apoiando trabalhadores de baixa qualificação, operários e quadros administrativos por igual — garantindo a inclusão sem exigir comandos de texto, conhecimentos técnicos ou experiência digital.\n\nIsto não é um portal de emprego.\nÉ um **sistema operativo para a força de trabalho do cidadão**."
       },
       "mainFeatures": {
-        "title": "Why a Mobile Workforce Platform Matters",
-        "description": "Traditional public employment systems depend on:\n* fragmented portals and disconnected services\n* manual reporting and compliance processes\n* paper-based or semi-digital verification\n* low-engagement, high-friction user journeys\n\nJobMod transforms these limitations into **end-to-end digital workforce workflows**, delivered through a single mobile experience.\n\n### The result\n\n* higher citizen participation\n* reduced administrative burden\n* faster employment activation\n* increased workforce mobility\n\n**Outcome:** broader labor market inclusion and measurable gains in workforce engagement."
+        "title": "Por que uma Plataforma Móvel de Força de Trabalho é Importante",
+        "description": "Os sistemas públicos de emprego tradicionais dependem de:\n* portais fragmentados e serviços desconectados\n* processos manuais de reporte e conformidade\n* verificação em papel ou semi-digital\n* jornadas de utilizador de baixo envolvimento e alto atrito\n\nO JobMod transforma estas limitações em **fluxos de trabalho digitais de ponta a ponta da força de trabalho**, entregues através de uma única experiência móvel.\n\n### O resultado\n\n* maior participação dos cidadãos\n* redução da carga administrativa\n* ativação mais rápida do emprego\n* maior mobilidade da força de trabalho\n\n**Resultado:** maior inclusão no mercado de trabalho e ganhos mensuráveis no envolvimento da força de trabalho."
       }
     }
   }

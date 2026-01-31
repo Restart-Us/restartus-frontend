@@ -9,7 +9,7 @@ import { HtmlHTMLAttributes, useContext } from 'react'
 import { LanguageSheet } from '@/shared/components/language'
 import { Button } from '@/shared/components/ui/button'
 import { Popover, PopoverContent, PopoverTrigger } from '@/shared/components/ui/popover'
-import Link from 'next/link'
+import Link from 'next-intl/link'
 
 export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>) {
   const [locale, t] = [useLocale(), useTranslations('Header')]
@@ -27,7 +27,7 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
       const solutionElement = window.document.getElementById(id)
       solutionElement?.scrollIntoView({ behavior: 'smooth' })
     } else {
-      router.push(`/${locale}/#${id}`)
+      router.push(`/#${id}`)
     }
   }
 
@@ -38,7 +38,7 @@ export function Header({ className, ...props }: HtmlHTMLAttributes<HTMLElement>)
     >
       <nav className="w-full flex items-center justify-between xl:mx-12">
         <div className="flex items-center gap-4">
-          <Link href={`/${locale}`}>
+          <Link href="/">
             <Image
               src="/assets/logo.svg"
               alt="RestartUs"

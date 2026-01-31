@@ -119,6 +119,12 @@
     "copyright": "@2023–2024 RestartUs. 保留所有权利。"
   },
   "Solutions": {
+    "title": "全新的劳动力治理与影响力操作系统",
+    "card1": "人工智能即服务 (AIaaS)",
+    "card2": "数据即服务 (DaaS)",
+    "card3": "AI 劳动力情报仪表板",
+    "card4": "JobMod 公民应用 (JM1)",
+    "card5": "智慧城市框架",
     "bookDemo": "预订演示",
     "ai-as-a-service": {
       "hero": {
@@ -279,350 +285,350 @@
     },
     "data-as-a-service": {
       "hero": {
-        "title": "A New Data Infrastructure Layer for Workforce Systems",
-        "subtitle": "Unified Workforce Data — The Foundation of Modern Labour Systems"
+        "title": "全新的劳动力系统数据基础设施层",
+        "subtitle": "统一劳动力数据 —— 现代劳动力系统的基石"
       },
       "intro": {
-        "title": "DaaS: National Workforce Data Infrastructure",
-        "description": "A unified data backbone powering labor intelligence, employability, and digital governance.\n\n### A Sovereign Data Layer for Workforce Systems\n\nRestartUs provides a Data-as-a-Service (DaaS) infrastructure that integrates workforce, education, employer, and economic datasets into one unified national data fabric.\n\nUnlike fragmented systems built around isolated databases, RestartUs delivers **continuous, validated, and interoperable labor data** supporting real-time intelligence for:",
+        "title": "DaaS：国家劳动力数据基础设施",
+        "description": "统一的数据骨干，为劳动力情报、就业能力和数字治理提供动力。\n\n### 劳动力系统的主权数据层\n\nRestartUs 提供数据即服务 (DaaS) 基础设施，将劳动力、教育、雇主和经济数据集整合到统一的国家数据织网中。\n\n与围绕孤立数据库构建的分散系统不同，RestartUs 提供**持续、经过验证且可互操作的劳动数据**，支持以下方面的实时情报：",
         "bullets": [
-          "Citizens and jobseekers",
-          "Government workforce agencies",
-          "National education and training systems",
-          "Employers and industry clusters",
-          "Public service networks (social, housing, migration, mobility)"
+          "公民和求职者",
+          "政府劳动力机构",
+          "国家教育和培训系统",
+          "雇主和产业集群",
+          "公共服务网络（社会、住房、移民、流动性）"
         ],
-        "closing": "The platform functions as a **central data engine** that powers AI-driven decision-making and workforce optimization across institutions and regions."
+        "closing": "该平台充当**核心数据引擎**，为政府机构和跨地区的人工智能决策以及劳动力优化提供动力。"
       },
       "comparison": {
-        "title": "Core Data Architecture",
-        "description": "RestartUs structures national workforce data across **five interconnected layers**, ensuring precision, traceability, and policy value.",
-        "closing": "This layered architecture supports **data sovereignty, transparency, and auditability**—required for national systems.",
+        "title": "核心数据架构",
+        "description": "RestartUs 将国家劳动力数据结构化为**五个相互关联的层级**，确保精准性、可追溯性和政策价值。",
+        "closing": "这种分层架构支持**数据主权、透明度和可审计性** —— 这是国家系统所必需的。",
         "headers": [
-          "Data Layer",
-          "Description",
-          "Policy & Industry Impact"
+          "数据层",
+          "描述",
+          "政策与行业影响"
         ],
         "rows": [
           [
-            "Identity & Profiles",
-            "Users, credentials, background, verification",
-            "Trust, authentication, fraud prevention"
+            "身份与概况",
+            "用户、凭证、背景、验证",
+            "信任、认证、欺诈预防"
           ],
           [
-            "Skills & Education",
-            "Courses, certifications, pathways, learning outcomes",
-            "Training aligned to labor demand"
+            "技能与教育",
+            "课程、认证、路径、学习成果",
+            "培训与劳动需求对齐"
           ],
           [
-            "Employment & Labor Demand",
-            "Job listings, employer needs, sector demand trends",
-            "Workforce planning & economic clusters"
+            "就业与劳动需求",
+            "职位列表、雇主需求、行业需求趋势",
+            "劳动力规划与经济集群"
           ],
           [
-            "Mobility & Transitions",
-            "Job changes, migration flows, cross-regional pathways",
-            "Talent movement & resource allocation"
+            "流动与转型",
+            "换岗、移民流、跨区域路径",
+            "人才流动与资源分配"
           ],
           [
-            "Performance & Outcomes",
-            "Success rates, reskilling ROI, productivity metrics",
-            "Evidence-based social and labor policy"
+            "绩效与成果",
+            "成功率、再培训投资回报率、生产力指标",
+            "基于证据的社会和劳动政策"
           ]
         ]
       },
       "mainFeatures": {
-        "title": "Cross-Linked Strategic Data (USP)",
-        "description": "Most platforms store data. **RestartUs correlates and activates it.**\n\nOur system continuously cross-links:\n\n* Profiles ↔ verified education + credentials\n* Employer demand ↔ sector growth projections\n* Regional needs ↔ service capacity\n* Skill gaps ↔ mapped training pathways\n* Social support ↔ employment outcomes\n\nThis generates **live labor intelligence**, not static reports.\n\n**Example:**\nIf demand increases for healthcare technicians in a region, the platform:\n1. Maps available local talent\n2. Identifies missing skills\n3. Routes users to targeted training providers\n4. Predicts placement success rates\n5. Alerts public agencies to workforce gaps\n\nThis shifts labor policy from **reactive** to **predictive** governance."
+        "title": "交叉关联的战略数据 (USP)",
+        "description": "大多数平台只存储数据。**RestartUs 关联并激活数据。**\n\n我们的系统持续交叉关联：\n\n* 概况 ↔ 经过验证的教育 + 凭证\n* 雇主需求 ↔ 行业增长预测\n* 区域需求 ↔ 服务能力\n* 技能差距 ↔ 映射的培训路径\n* 社会支持 ↔ 就业成果\n\n这生成的是**实时劳动情报**，而非静态报告。\n\n**示例：**\n如果某地区对医疗技术人员的需求增加，平台会：\n1. 映射可用的本地人才\n2. 识别缺失的技能\n3. 将用户引导至目标培训提供商\n4. 预测安置成功率\n5. 提醒公共机构劳动力缺口\n\n这使劳动政策从**反应式**转变为**预测式**治理。"
       },
       "technicalCapabilities": {
-        "title": "Technical Capabilities",
+        "title": "技术能力",
         "groups": [
           {
-            "title": "Data Integration & Interoperability",
+            "title": "数据集成与互操作性",
             "items": [
-              "API connections to public systems, welfare, education, HR, payroll",
-              "Standardized schemas and structured data models",
-              "Public cloud, private cloud, or sovereign hosting options"
+              "与公共系统、福利、教育、人力资源、工资单的 API 连接",
+              "标准化的 schema 和结构化数据模型",
+              "公共云、私有云或主权托管选项"
             ]
           },
           {
-            "title": "Real-Time Data Processing",
+            "title": "实时数据处理",
             "items": [
-              "Streaming data pipelines instead of periodic uploads",
-              "Continuous enrichment and validation layers",
-              "Fraud-resistant identity and credential verification"
+              "流式数据管道而非定期上传",
+              "持续的丰富和验证层",
+              "防欺诈的身份和凭证验证"
             ]
           },
           {
-            "title": "Sovereign Data Governance",
+            "title": "主权数据治理",
             "items": [
-              "Localized hosting aligned to national compliance",
-              "Tier-based access controls for different agencies",
-              "Regulatory audit dashboards with full traceability"
+              "与国家合规性一致的本地化托管",
+              "针对不同机构的分层访问控制",
+              "具有完整可追溯性的监管审计仪表板"
             ]
           }
         ]
       },
       "applications": {
-        "title": "Strategic National Applications",
+        "title": "战略性国家应用",
         "items": [
           {
-            "title": "Labor Market Governance",
+            "title": "劳动力市场治理",
             "items": [
-              "Live dashboards for ministries and employment agencies",
-              "Unemployment and participation trends",
-              "Sector-level shortages",
-              "Job creation and demand signals"
+              "面向部委和就业机构的实时仪表板",
+              "失业和参与趋势",
+              "行业层面的短缺",
+              "就业创造和需求信号"
             ]
           },
           {
-            "title": "Workforce Planning for Economic Zones",
+            "title": "经济区劳动力规划",
             "items": [
-              "AI forecasting aligned to national priority sectors",
-              "Logistics and industrial corridors",
-              "Healthcare workforce pipelines",
-              "Tourism, agriculture, energy sectors",
-              "Public service talent demand"
+              "与国家重点行业对齐的 AI 预测",
+              "物流和工业走廊",
+              "医疗劳动力管道",
+              "旅游、农业、能源部门",
+              "公共服务人才需求"
             ]
           },
           {
-            "title": "Education & Training Alignment",
+            "title": "教育与培训对齐",
             "items": [
-              "Maps training supply to real labor demand",
-              "Routes citizens to programs linked to employment outcomes"
+              "将培训供应映射到真实劳动需求",
+              "将公民引导至与就业成果挂钩的项目"
             ]
           },
           {
-            "title": "Social and Public Service Integration",
+            "title": "社会和公共服务集成",
             "items": [
-              "Connects welfare benefits, subsidies, and mobility programs directly to work pathways"
+              "将社会福利、补贴和流动项目直接连接到工作路径"
             ]
           }
         ]
       },
       "policyOutcomes": {
-        "title": "Policy-Level Impact",
+        "title": "政策层面的影响",
         "headers": [
-          "Outcome",
-          "Measurable Result"
+          "成果",
+          "可衡量的结果"
         ],
-        "closing": "DaaS is not a reporting tool—**it is a core component of modern digital government and enterprise infrastructure.**",
+        "closing": "DaaS 不仅仅是一个报告工具 —— **它是现代数字政府和企业基础设施的核心组件。**",
         "rows": [
           [
-            "Reduced skills mismatch",
-            "Training aligned to economic needs"
+            "减少技能错配",
+            "培训与经济需求对齐"
           ],
           [
-            "Higher labor mobility",
-            "Verified digital work records across regions"
+            "更高的劳动流动性",
+            "跨区域的验证数字工作记录"
           ],
           [
-            "Faster job placements",
-            "Autonomous matching replaces manual workflows"
+            "更快的职位安置",
+            "自主匹配取代手动工作流程"
           ],
           [
-            "Optimized public spending",
-            "Data-driven allocation of training funds"
+            "优化公共支出",
+            "基于数据的培训资金分配"
           ],
           [
-            "Stronger economic resilience",
-            "Future-skills forecasting for national planning"
+            "更强的经济韧性",
+            "用于国家规划的未来技能预测"
           ]
         ]
       }
     },
     "ai-workforce-intel-dashboards": {
       "hero": {
-        "title": "A New AI Analytics Layer for Workforce Systems",
-        "subtitle": "AI Workforce Intel Dashboards — Real-Time Insights for Modern Labour Systems"
+        "title": "全新的劳动力系统 AI 分析层",
+        "subtitle": "AI 劳动力情报仪表板 —— 现代劳动力系统的实时洞察"
       },
       "intro": {
-        "title": "Dashboards & Intelligence",
-        "description": "Real-time workforce analytics for digital governance, enterprise strategy, and economic planning.\n\n### A Strategic Intelligence Platform for Labor Systems\n\nRestartUs delivers centralized dashboards and analytics environments designed for **governments, regional authorities, and large enterprises operating in strategic economic sectors**.\n\nThe platform unifies fragmented workforce, education, and employer datasets into **real-time, decision-ready intelligence**, supporting:",
+        "title": "仪表板与情报",
+        "description": "为数字治理、企业战略和经济规划提供实时劳动力分析。\n\n### 劳动力系统的战略情报平台\n\nRestartUs 提供集中的仪表板和分析环境，专为**政府、地区当局以及在战略经济部门运营的大型企业**设计。\n\n该平台将分散的劳动力、教育和雇主数据集整合为**实时、可供决策的情报**，支持：",
         "bullets": [
-          "labor market monitoring",
-          "workforce program performance tracking",
-          "predictive skills and economic planning",
-          "regional, sector, and enterprise benchmarking"
+          "劳动力市场监测",
+          "劳动力项目绩效衡量",
+          "预测性技能和经济规划",
+          "区域、行业和企业基准测试"
         ],
-        "closing": "This shifts workforce management—from both a **public policy** and **enterprise planning** perspective—from manual reporting cycles to **continuous, intelligence-led execution**."
+        "closing": "这使劳动力管理 —— 无论是从**公共政策**还是**企业规划**的角度 —— 从手动报告周期转变为**持续的、以情报为导向的执行**。"
       },
       "comparison": {
-        "title": "Regional, Sector & Enterprise Benchmarking",
-        "description": "A core capability is **real-time comparison** across cities, regions, sectors, and enterprise clusters—enabling both policymakers and industry leaders to identify strengths, risks, and growth opportunities.",
+        "title": "区域、行业和企业基准测试",
+        "description": "一项核心能力是跨城市、区域、行业和企业集群的**实时比较** —— 使政策制定者和行业领导者能够识别优势、风险和增长机会。",
         "headers": [
-          "Comparison Dimension",
-          "Strategic Purpose"
+          "比较维度",
+          "战略目标"
         ],
-        "closing": "These insights support **national workforce strategies, enterprise expansion planning, and evidence-based investment decisions**.",
+        "closing": "这些洞察支持**国家劳动力战略、企业扩张计划和基于证据的投资决策**。",
         "rows": [
           [
-            "Employment rates",
-            "Identify high-performance regions"
+            "就业率",
+            "识别高绩效地区"
           ],
           [
-            "Sector demand trends",
-            "Guide enterprise investment and public incentives"
+            "行业需求趋势",
+            "引导企业投资和公共激励"
           ],
           [
-            "Skills gaps & training outcomes",
-            "Align education with industry requirements"
+            "技能差距与培训成果",
+            "使教育与行业要求保持一致"
           ],
           [
-            "Workforce mobility",
-            "Track regional and sectoral labor flows"
+            "劳动力流动性",
+            "跟踪区域和行业劳动力流动"
           ],
           [
-            "Productivity indicators",
-            "Assess economic output and capacity"
+            "生产力指标",
+            "评估经济产出和能力"
           ]
         ]
       },
       "mainFeatures": {
-        "title": "Core Intelligence Capabilities",
+        "title": "核心情报能力",
         "items": [
           {
-            "title": "Live Workforce Metrics",
-            "description": "Employment/unemployment shifts, sector-specific demand signals, vacancy trends, salary movement, turnover rates."
+            "title": "实时劳动力指标",
+            "description": "就业/失业变化、行业特有的需求信号、职位空缺趋势、薪资变动、流失率。"
           },
           {
-            "title": "Predictive Economic & Workforce Modeling",
-            "description": "Labor supply and demand forecasting, automation and technology impact modeling, demographic and population flow analysis, risk/resilience scenarios."
+            "title": "预测性经济与劳动力建模",
+            "description": "劳动力供需预测、自动化和技术影响建模、人口和人口流动分析、风险/韧性场景。"
           },
           {
-            "title": "Program, Policy & Enterprise Initiative Monitoring",
-            "description": "Outcomes of public employment programs, enterprise-led reskilling and talent pipelines, cost-to-impact and ROI evaluation, participation analysis by region/sector."
+            "title": "项目、政策与企业倡议监测",
+            "description": "公共就业项目的成效、企业主导的再培训和人才管道、成本影响和投资回报率评估、按地区/行业划分的参与度分析。"
           },
           {
-            "title": "Real-Time Alerts & Decision Support",
-            "description": "Automated alerts notify public authorities and enterprise stakeholders when workforce conditions change, enabling rapid, coordinated response."
+            "title": "实时警报与决策支持",
+            "description": "自动警报在劳动力条件发生变化时通知公共当局和企业利益相关者，从而实现快速、协调的响应。"
           }
         ]
       },
       "technicalCapabilities": {
-        "title": "Data Sources Powering the Dashboards",
+        "title": "驱动仪表板的数据源",
         "groups": [
           {
-            "title": "The platform ingests and correlates multi-source data from across the workforce ecosystem:",
+            "title": "该平台汇总并关联来自整个劳动力生态系统的多源数据：",
             "items": [
-              "Verified digital workforce identities and employment records",
-              "Employer-submitted demand and hiring signals",
-              "Government administrative and labor databases",
-              "Education, certification, and training systems",
-              "Enterprise HR and workforce planning systems",
-              "Public incentives, benefits, and service utilization"
+              "经过验证的数字劳动力身份和就业记录",
+              "雇主提交的需求和招聘信号",
+              "政府行政和劳动数据库",
+              "教育、认证和培训系统",
+              "企业人力资源和劳动力规划系统",
+              "公共激励、福利和劳动力利用"
             ]
           },
           {
-            "title": "Validation",
+            "title": "验证",
             "items": [
-              "All data is **validated, cross-linked, and normalized** into a single analytical fabric, ensuring consistency across public and enterprise decision-making."
+              "所有数据都经过**验证、交叉关联和归一化**处理，形成统一的分析织网，确保公共和企业决策之间的一致性。"
             ]
           }
         ]
       },
       "applications": {
-        "title": "Smart Cities, Public Services & Enterprise Integration",
-        "description": "The dashboard layer aligns with **smart city infrastructure** and **enterprise workforce systems**, acting as a shared intelligence layer across public and private stakeholders:",
-        "closing": "Rather than functioning as a passive reporting tool, the dashboards serve as an **active operating system**:\n\n* **Public Systems:** Employment becomes a **measurable, real-time economic signal** within smart cities and strategic industries.\n* **Enterprise Systems:** Employers gain **direct visibility** into regional talent pools and skill shifts, allowing them to align hiring with business expansion.",
+        "title": "智慧城市、公共服务与企业集成",
+        "description": "仪表板层与**智慧城市基础设施**和**企业劳动力系统**保持一致，充当公共和私有利益相关者之间的共享情报层：",
+        "closing": "仪表板不仅是作为被动的报告工具，而且是作为**活动的操作系统**：\n\n* **公共系统：** 就业成为智慧城市和战略性行业内**可衡量的实时经济信号**。\n* **企业系统：** 雇主可以直接**了解**区域人才库和技能变化，从而使招聘与业务扩张保持一致。",
         "items": [
           {
-            "title": "Public Systems",
+            "title": "公共系统",
             "items": [
-              "Employment and labor bureaus",
-              "Social assistance and mobility services",
-              "Education and training networks",
-              "Regional and national development authorities"
+              "就业和劳动局",
+              "社会救助和流动服务",
+              "教育和培训网络",
+              "区域和国家发展当局"
             ]
           },
           {
-            "title": "Enterprise & Strategic Industry Systems",
+            "title": "企业与战略行业系统",
             "items": [
-              "Large employers and industry groups",
-              "Industrial zones and special economic zones",
-              "Infrastructure, energy, logistics, and manufacturing operators",
-              "Public–private workforce partnerships"
+              "大型雇主和行业团体",
+              "工业区和特别经济区",
+              "基础设施、能源、物流和制造业运营商",
+              "公私劳动力合作伙伴关系"
             ]
           }
         ]
       },
       "policyOutcomes": {
-        "title": "Strategic Impact Across Public & Enterprise Domains",
+        "title": "跨公共和企业领域的战略影响",
         "headers": [
-          "Impact Area",
-          "Result"
+          "影响领域",
+          "结果"
         ],
-        "closing": "The platform operates as a **shared intelligence layer** for national workforce strategy and enterprise-scale labor planning.",
+        "closing": "该平台作为国家劳动力战略和企业规模劳动力规划的**共享情报层**运行。",
         "rows": [
           [
-            "Transparency & accountability",
-            "Evidence-based policy and enterprise workforce decisions"
+            "透明度与问责制",
+            "基于证据的政策和企业劳动力决策"
           ],
           [
-            "Efficient resource allocation",
-            "Investment directed to high-impact regions and sectors"
+            "高效资源分配",
+            "投资导向高影响力的地区和行业"
           ],
           [
-            "Workforce resilience",
-            "Early identification of labor risks and shortages"
+            "劳动力韧性",
+            "及早发现劳动力风险和短缺"
           ],
           [
-            "Economic competitiveness",
-            "Talent aligned with strategic industries"
+            "经济竞争力",
+            "人才与战略性行业对齐"
           ],
           [
-            "Public–private coordination",
-            "Shared intelligence for joint workforce initiatives"
+            "政企协调",
+            "联合劳动力倡议的共享情报"
           ]
         ]
       },
       "technicalAdvantages": {
-        "title": "Technical Advantages",
+        "title": "技术优势",
         "headers": [
-          "Feature",
-          "Strategic Value"
+          "功能",
+          "战略价值"
         ],
-        "closing": "Built for **interoperability**, **scale**, and **long-term digital governance and enterprise transformation**.\n\nRestartUs Dashboards & Intelligence is not only a policy tool—it is a **national and enterprise workforce intelligence infrastructure**, enabling governments and strategic industries to plan, adapt, and grow together.",
+        "closing": "专为**互操作性**、**规模化**以及**长期数字治理和企业转型**而构建。\n\nRestartUs 仪表板与情报不仅是一个政策工具 —— 它是一个**国家和企业劳动力情报基础设施**，使政府和战略性行业能够共同规划、适应和发展。",
         "rows": [
           [
-            "Real-time data streaming",
-            "Eliminates reporting delays"
+            "实时数据流",
+            "消除报告延迟"
           ],
           [
-            "API-based system integration",
-            "Connects with government and enterprise platforms"
+            "基于 API 的系统集成",
+            "与政府和企业平台连接"
           ],
           [
-            "Role-based access control",
-            "Secure, compliant, multi-stakeholder use"
+            "基于角色的访问控制",
+            "安全、合规的多方利益相关者使用"
           ],
           [
-            "Cloud, sovereign cloud, or on-prem deployment",
-            "Supports national and corporate data sovereignty"
+            "云端、主权云或本地部署",
+            "支持国家和企业数据主权"
           ]
         ]
       }
     },
     "jobmod-citizen-app": {
       "hero": {
-        "title": "A New Mobile Access Layer for Workforce Inclusion",
-        "subtitle": "JobMod Citizen App (JM1) — Connecting Citizens to Jobs, Skills, and Support"
+        "title": "全新的劳动力包容性移动接入层",
+        "subtitle": "JobMod 公民应用 (JM1) —— 将公民连接到工作、技能和支持"
       },
       "intro": {
         "title": "JobMod (JM1)",
-        "description": "### **The Citizen-Centric Workforce Platform Powered by Autonomous AI**\n\n**A national mobile gateway for employment, skills, and labor mobility—delivered as public digital infrastructure.**\n\nJobMod is the evolution of RestartUs: an **all-in-one, AI-native workforce platform** designed for governments and public institutions. It places advanced workforce intelligence directly in the hands of citizens—without competing with private job boards, and without requiring digital or technical skills.\n\n### A Public Digital Service for Workforce Participation\n\nRestartUs delivers JobMod (JM1) as a **government-deployable mobile platform** for national employment agencies, ministries of labor, and public service institutions.\n\nThe platform functions as a **single citizen-facing workforce interface**, enabling individuals to:",
+        "description": "### **以公民为中心、由自主 AI 驱动的劳动力平台**\n\n**一个国家级的就业、技能和劳动流动性移动网关 —— 作为公共数字基础设施交付。**\n\nJobMod 是 RestartUs 的演变：一个为政府和公共机构设计的**全合一、原生 AI 的劳动力平台**。它将先进的劳动力智能直接交付到公民手中 —— 不与私人招聘委员会竞争，且不需要数字或技术技能。\n\n### 用于劳动力参与的公共数字服务\n\nRestartUs 将 JobMod (JM1) 作为**政府可部署的移动平台**交付给国家就业机构、劳动部和公共服务机构。\n\n该平台充当**面向公民的单一劳动力界面**，使个人能够：",
         "bullets": [
-          "access employment pathways",
-          "receive AI-guided job and skills recommendations",
-          "manage verified employment records and credentials",
-          "engage with public employment programs and benefits"
+          "访问就业路径",
+          "接收 AI 引导的工作和技能建议",
+          "管理经过验证的就业记录和凭证",
+          "参与公共就业项目和福利"
         ],
-        "closing": "Unlike consumer job apps, JobMod is engineered for **population-scale adoption**, supporting low-skilled, blue-collar, and white-collar workers alike—ensuring inclusion without requiring prompts, technical knowledge, or digital expertise.\n\nThis is not a job board.\nIt is a **citizen workforce operating system**."
+        "closing": "与消费级工作应用不同，JobMod 专为**人口规模的采用**而设计，支持低技能工人、蓝领和白领阶层 —— 确保包容性，无需提示词、技术知识或数字专长。\n\n这不是一个招聘版。\n它是一个**公民劳动力操作系统**。"
       },
       "mainFeatures": {
-        "title": "Why a Mobile Workforce Platform Matters",
-        "description": "Traditional public employment systems depend on:\n* fragmented portals and disconnected services\n* manual reporting and compliance processes\n* paper-based or semi-digital verification\n* low-engagement, high-friction user journeys\n\nJobMod transforms these limitations into **end-to-end digital workforce workflows**, delivered through a single mobile experience.\n\n### The result\n\n* higher citizen participation\n* reduced administrative burden\n* faster employment activation\n* increased workforce mobility\n\n**Outcome:** broader labor market inclusion and measurable gains in workforce engagement."
+        "title": "为什么移动劳动力平台至关重要",
+        "description": "传统的公共就业系统依赖于：\n* 分散的门户和断开的服务\n* 手动报告和合规流程\n* 基于向导或半数字的验证\n* 低参与度、高摩擦的用户旅程\n\nJobMod 将这些限制转变为**端到端的数字劳动力工作流程**，通过单一的移动体验交付。\n\n### 结果\n\n* 更高的公民参与度\n* 减少管理负担\n* 更快的就业激活\n* 增强的劳动力流动性\n\n**成果：** 更广泛的劳动力市场包容性，以及劳动力参与度方面可衡量的提升。"
       }
     }
   }

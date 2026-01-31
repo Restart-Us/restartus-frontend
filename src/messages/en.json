@@ -120,6 +120,12 @@
     "copyright": "@2023–2024 RestartUs. All rights reserved."
   },
   "Solutions": {
+    "title": "A New Operating System for Workforce Governance & Impact",
+    "card1": "AI-as-a-Service (AIaaS)",
+    "card2": "Data-as-a-Service (DaaS)",
+    "card3": "AI Workforce Intel Dashboards",
+    "card4": "JobMod Citizen App (JM1)",
+    "card5": "Smart Cities Framework",
     "bookDemo": "Book a Demo",
     "ai-as-a-service": {
       "hero": {
