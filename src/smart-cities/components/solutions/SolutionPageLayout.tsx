@@ -4,6 +4,12 @@ import React from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowRight, ChevronRight, Check } from 'lucide-react'
+import {
+    Accordion,
+    AccordionContent,
+    AccordionItem,
+    AccordionTrigger,
+} from '@/shared/components/ui/accordion'
 import { Header } from '../header'
 import { Footer } from '@/shared/components/footer'
 import { SolutionContent } from '../../data/solutions-content'
@@ -68,7 +74,29 @@ const GenericTable = ({ headers, rows }: { headers: string[], rows: string[][] }
     )
 }
 
-const SectionHeader = ({ title, image, description }: { title: string, image?: string, description?: string }) => {
+const SectionHeader = ({ title, image, description, layout = 'stack' }: { title: string, image?: string, description?: string, layout?: 'stack' | 'side-by-side' }) => {
+    if (layout === 'side-by-side' && image) {
+        return (
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center mb-16">
+                <div className="flex flex-col gap-6">
+                    <h2 className="text-3xl md:text-4xl font-semibold text-neutral-900 leading-tight">
+                        {title}
+                    </h2>
+                    <div className="w-24 h-1 bg-red-600" />
+                    <MarkdownText text={description} className="text-lg md:text-xl text-neutral-600 leading-relaxed" />
+                </div>
+                <div className="relative w-full h-[300px] md:h-[400px] lg:h-[500px]">
+                    {/* Decorative Background - Offset from image */}
+                    <div className="absolute top-8 -right-8 w-full h-full bg-neutral-100 z-0" />
+                    <div className="absolute bottom-8 -left-8 w-2/3 h-2/3 bg-red-50/50 z-0" />
+
+                    <Image src={image} alt={title} fill className="object-contain relative z-10" />
+                </div>
+            </div>
+        )
+    }
+
+    // Default Stack Layout
     return (
         <div className="flex flex-col gap-8 mb-12">
             {image && (
@@ -150,7 +178,12 @@ export function SolutionPageLayout({ content }: SolutionPageLayoutProps) {
             {content.comparison && (
                 <div className="w-full bg-neutral-50 py-24 text-black border-b border-neutral-200">
                     <div className="max-w-[1120px] mx-auto px-4 md:px-8">
-                        <SectionHeader title={content.comparison.title} image={content.comparison.image} description={content.comparison.description} />
+                        <SectionHeader
+                            title={content.comparison.title}
+                            image={content.comparison.image}
+                            description={content.comparison.description}
+                            layout="side-by-side"
+                        />
 
                         <GenericTable headers={content.comparison.headers} rows={content.comparison.rows} />
 
@@ -164,7 +197,12 @@ export function SolutionPageLayout({ content }: SolutionPageLayoutProps) {
             {/* 4. MAIN FEATURES / CORE ENGINES */}
             {content.mainFeatures && (
                 <div className="w-full max-w-[1120px] mx-auto px-4 md:px-8 py-24 text-black">
-                    <SectionHeader title={content.mainFeatures.title} image={content.mainFeatures.image} description={content.mainFeatures.description} />
+                    <SectionHeader
+                        title={content.mainFeatures.title}
+                        image={content.mainFeatures.image}
+                        description={content.mainFeatures.description}
+                        layout="side-by-side"
+                    />
 
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-16">
                         {content.mainFeatures.items.map((item, idx) => (
@@ -223,36 +261,65 @@ export function SolutionPageLayout({ content }: SolutionPageLayoutProps) {
                 </div>
             )}
 
-            {/* 6. APPLICATIONS (Optional) */}
+            {/* 6. APPLICATIONS (Accordion + Image Layout) */}
             {content.applications && (
                 <div className="w-full max-w-[1120px] mx-auto px-4 md:px-8 py-24 text-black">
                     <h2 className="text-3xl md:text-4xl font-semibold text-neutral-900 mb-16 text-center">
                         {content.applications.title}
                     </h2>
 
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
-                        {content.applications.items.map((app, idx) => (
-                            <div key={idx} className="flex flex-col gap-4">
-                                <div className="flex items-center gap-3 border-b border-neutral-200 pb-4">
-                                    {app.icon && (
-                                        <div className="text-2xl text-red-600 shrink-0">
-                                            {app.icon}
-                                        </div>
-                                    )}
-                                    <h3 className="text-xl font-bold text-neutral-900">
-                                        {app.title}
-                                    </h3>
+                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-start">
+                        {/* List Column (Accordion) */}
+                        <div className={`w-full ${content.applications.image ? 'order-2 lg:order-1' : ''}`}>
+                            <Accordion type="single" collapsible className="w-full" defaultValue="item-0">
+                                {content.applications.items.map((app, idx) => (
+                                    <AccordionItem key={idx} value={`item-${idx}`} className="border-b border-neutral-200">
+                                        <AccordionTrigger className="hover:no-underline hover:text-red-600 transition-colors py-6 group">
+                                            <div className="flex items-center gap-4 text-left">
+                                                {app.icon && (
+                                                    <div className="text-2xl text-red-600 shrink-0 group-hover:scale-110 transition-transform">
+                                                        {app.icon}
+                                                    </div>
+                                                )}
+                                                <span className="text-xl font-bold text-neutral-900 group-hover:text-red-600 transition-colors">
+                                                    {app.title}
+                                                </span>
+                                            </div>
+                                        </AccordionTrigger>
+                                        <AccordionContent>
+                                            <ul className="space-y-3 pb-6 pl-2">
+                                                {app.items.map((item, i) => (
+                                                    <li key={i} className="flex items-start gap-3 text-neutral-600">
+                                                        <div className="w-1.5 h-1.5 bg-red-600 mt-2 shrink-0 rounded-full" />
+                                                        <span className="text-lg leading-relaxed">{item}</span>
+                                                    </li>
+                                                ))}
+                                            </ul>
+                                        </AccordionContent>
+                                    </AccordionItem>
+                                ))}
+                            </Accordion>
+                        </div>
+
+                        {/* Image Column (if exists) */}
+                        {content.applications.image && (
+                            <div className="order-1 lg:order-2 lg:sticky lg:top-24 h-fit">
+                                <div className="relative w-full h-[400px] lg:h-[600px]">
+                                    {/* Decorative Background - Offset from image */}
+                                    <div className="absolute top-8 -right-8 w-full h-full bg-neutral-100 z-0" />
+                                    <div className="absolute bottom-8 -left-8 w-2/3 h-2/3 bg-red-50/50 z-0" />
+
+                                    {/* Image */}
+                                    <Image
+                                        src={content.applications.image}
+                                        alt={content.applications.title}
+                                        fill
+                                        className="object-contain relative z-10"
+                                        priority
+                                    />
                                 </div>
-                                <ul className="space-y-3">
-                                    {app.items.map((item, i) => (
-                                        <li key={i} className="flex items-start gap-3 text-neutral-600">
-                                            <div className="w-1.5 h-1.5 bg-red-600 mt-2 shrink-0 rounded-none" />
-                                            {item}
-                                        </li>
-                                    ))}
-                                </ul>
                             </div>
-                        ))}
+                        )}
                     </div>
                 </div>
             )}

@@ -72,6 +72,7 @@ export interface SolutionContent {
     }
     applications?: { // List
         title: string
+        image?: string
         items: {
             title: string,
             icon?: ReactNode,
@@ -153,6 +154,7 @@ const SOLUTIONS_DATA: Record<string, SolutionContent> = {
         },
         applications: {
             title: 'Real-World Applications of AIaaS (Outcome-Driven)',
+            image: '/images/smartcities/solutions/image10.jpg',
             items: [
                 {
                     title: 'Government Workforce Agencies',
@@ -183,7 +185,6 @@ const SOLUTIONS_DATA: Record<string, SolutionContent> = {
         },
         policyOutcomes: {
             title: 'Policy-Level Outcomes Powered by AIaaS',
-            image: '/images/smartcities/solutions/image10.jpg',
             headers: ['Impact Area', 'Result'],
             closing: 'AIaaS transforms RestartUs from a digital tool into **critical national workforce infrastructure.**',
             rows: [
