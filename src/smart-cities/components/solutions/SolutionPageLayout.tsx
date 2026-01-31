@@ -432,15 +432,6 @@ export function SolutionPageLayout({ content }: SolutionPageLayoutProps) {
                         <ScrollAnimation>
                             <SectionHeader title={content.policyOutcomes.title} image={'image' in content.policyOutcomes ? content.policyOutcomes.image : undefined} />
                         </ScrollAnimation>
-
-                        {/* If Table */}
-                        {'table' in content.policyOutcomes && (
-                            // @ts-ignore - Guarded check
-                            <ScrollAnimation delay={200}>
-                                <GenericTable headers={content.policyOutcomes.table.headers} rows={content.policyOutcomes.table.rows} />
-                            </ScrollAnimation>
-                        )}
-
                         {/* Generic Table Section check from new interface */}
                         {'headers' in content.policyOutcomes && (
                             // @ts-ignore
