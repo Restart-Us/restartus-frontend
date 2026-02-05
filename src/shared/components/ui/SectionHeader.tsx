@@ -26,22 +26,35 @@ interface SectionHeaderProps {
 export function SectionHeader({ title, image, description, layout = 'stack' }: SectionHeaderProps) {
     if (layout === 'side-by-side' && image) {
         return (
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center mb-8 section-header">
-                <ScrollAnimation className="flex flex-col gap-6">
-                    <h2 className="text-3xl md:text-4xl font-semibold text-neutral-900 leading-tight">
-                        {title}
-                    </h2>
-                    <div className="w-24 h-1 bg-red-600" />
-                    <MarkdownText text={description} className="text-lg md:text-xl text-neutral-600 leading-relaxed" />
-                </ScrollAnimation>
+            <div className="relative w-full h-[500px] md:h-[650px] mb-12 section-header">
+                {/* Background Image - Full Width */}
+                <div className="absolute inset-0 w-full h-full">
+                    <Image
+                        src={image}
+                        alt={title}
+                        fill
+                        className="object-cover"
+                        priority
+                    />
+                    {/* Gradient Overlay for better text readability */}
+                    <div className="absolute inset-0 bg-gradient-to-r from-black/40 to-transparent" />
+                </div>
 
-                <ScrollAnimation delay={200} className="relative w-full h-[300px] md:h-[400px] lg:h-[500px]">
-                    {/* Decorative Background - Offset from image */}
-                    <div className="absolute top-8 -right-8 w-full h-full bg-neutral-100 z-0" />
-                    <div className="absolute bottom-8 -left-8 w-2/3 h-2/3 bg-red-50/50 z-0" />
-
-                    <Image src={image} alt={title} fill className="object-contain relative z-10" />
-                </ScrollAnimation>
+                {/* Content Card - Overlaid on Left */}
+                <div className="relative h-full flex items-center px-4 md:px-8">
+                    <ScrollAnimation className="bg-white/95 backdrop-blur-sm p-8 md:p-12 max-w-xl shadow-2xl">
+                        <h2 className="text-3xl md:text-4xl font-semibold text-neutral-900 leading-tight mb-6">
+                            {title}
+                        </h2>
+                        <div className="w-24 h-1 bg-red-600 mb-6" />
+                        {description && (
+                            <MarkdownText
+                                text={description}
+                                className="text-lg text-neutral-700 leading-relaxed"
+                            />
+                        )}
+                    </ScrollAnimation>
+                </div>
             </div>
         )
     }
