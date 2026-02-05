@@ -51,6 +51,47 @@ export interface FeatureSection extends Section {
     }[]
 }
 
+// JobMod-specific section types
+export interface JobModIntroSection {
+    paragraphs: string[]
+}
+
+export interface JobModAICoreSection {
+    title: string
+    description: string
+    capabilities: string[]
+    closing: string
+}
+
+export interface JobModDesignSection {
+    title: string
+    description: string
+    worksWith: string[]
+    accessibility: string[]
+    closing: string
+}
+
+export interface JobModCapabilitiesSection {
+    title: string
+    subtitle: string
+    items: { title: string; description: string }[]
+    closing: string
+}
+
+export interface JobModScaleSection {
+    title: string
+    description: string
+    features: string[]
+    deployments: string[]
+    closing: string
+}
+
+export interface JobModFutureSection {
+    title: string
+    description: string
+    taglines: string[]
+}
+
 export interface SolutionContent {
     slug: string
     hero: {
@@ -92,6 +133,14 @@ export interface SolutionContent {
     }
     technicalAdvantages?: TableSection // Added
     policyOutcomes?: TableSection | { title: string, closing?: string, content?: string } // Union for JobMod
+
+    // JobMod-specific sections (optional)
+    jobModIntro?: JobModIntroSection
+    jobModAICore?: JobModAICoreSection
+    jobModDesign?: JobModDesignSection
+    jobModCapabilities?: JobModCapabilitiesSection
+    jobModScale?: JobModScaleSection
+    jobModFuture?: JobModFutureSection
 }
 
 const getAiaasContent = (t: any): SolutionContent => ({
@@ -486,84 +535,51 @@ const getJobModContent = (t: any): SolutionContent => ({
         subtitle: t('jobmod-citizen-app.hero.subtitle'),
         image: '/images/smartcities/solutions/image13.jpg'
     },
+    // Dummy intro (required by interface, won't render for JobMod)
     intro: {
-        title: t('jobmod-citizen-app.intro.title'),
-        description: t('jobmod-citizen-app.intro.description'),
-        bullets: [
-            t('jobmod-citizen-app.intro.bullets.0'),
-            t('jobmod-citizen-app.intro.bullets.1'),
-            t('jobmod-citizen-app.intro.bullets.2'),
-            t('jobmod-citizen-app.intro.bullets.3'),
-            t('jobmod-citizen-app.intro.bullets.4')
-        ],
-        closing: t('jobmod-citizen-app.intro.closing')
+        title: '',
+        description: ''
     },
-    technicalCapabilities: {
-        title: t('jobmod-citizen-app.technicalCapabilities.title'),
-        image: '/images/smartcities/solutions/image1.jpg',
-        groups: [
-            {
-                title: t('jobmod-citizen-app.technicalCapabilities.groups.0.title'),
-                items: [
-                    t('jobmod-citizen-app.technicalCapabilities.groups.0.items.0'),
-                    t('jobmod-citizen-app.technicalCapabilities.groups.0.items.1'),
-                    t('jobmod-citizen-app.technicalCapabilities.groups.0.items.2')
-                ]
-            },
-            {
-                title: t('jobmod-citizen-app.technicalCapabilities.groups.1.title'),
-                items: [
-                    t('jobmod-citizen-app.technicalCapabilities.groups.1.items.0'),
-                    t('jobmod-citizen-app.technicalCapabilities.groups.1.items.1'),
-                    t('jobmod-citizen-app.technicalCapabilities.groups.1.items.2'),
-                    t('jobmod-citizen-app.technicalCapabilities.groups.1.items.3'),
-                    t('jobmod-citizen-app.technicalCapabilities.groups.1.items.4')
-                ]
-            }
-        ]
+    // JobMod Custom Sections
+    jobModIntro: {
+        paragraphs: (t.raw('jobmod-citizen-app.intro.paragraphs') as string[])
     },
-    applications: {
-        title: t('jobmod-citizen-app.applications.title'),
-        description: t('jobmod-citizen-app.applications.description'),
-        items: [
-            {
-                title: t('jobmod-citizen-app.applications.items.0.title'),
-                icon: <FaIdCard className="text-red-600" />,
-                items: [t('jobmod-citizen-app.applications.items.0.description')]
-            },
-            {
-                title: t('jobmod-citizen-app.applications.items.1.title'),
-                icon: <FaBullseye className="text-red-600" />,
-                items: [t('jobmod-citizen-app.applications.items.1.description')]
-            },
-            {
-                title: t('jobmod-citizen-app.applications.items.2.title'),
-                icon: <FaGraduationCap className="text-red-600" />,
-                items: [t('jobmod-citizen-app.applications.items.2.description')]
-            },
-            {
-                title: t('jobmod-citizen-app.applications.items.3.title'),
-                icon: <FaHandshake className="text-red-600" />,
-                items: [t('jobmod-citizen-app.applications.items.3.description')]
-            },
-            {
-                title: t('jobmod-citizen-app.applications.items.4.title'),
-                icon: <FaGlobe className="text-red-600" />,
-                items: [t('jobmod-citizen-app.applications.items.4.description')]
-            }
-        ]
+    jobModAICore: {
+        title: t('jobmod-citizen-app.aiCore.title'),
+        description: t('jobmod-citizen-app.aiCore.description'),
+        capabilities: (t.raw('jobmod-citizen-app.aiCore.capabilities') as string[]),
+        closing: t('jobmod-citizen-app.aiCore.closing')
+    },
+    jobModDesign: {
+        title: t('jobmod-citizen-app.design.title'),
+        description: t('jobmod-citizen-app.design.description'),
+        worksWith: (t.raw('jobmod-citizen-app.design.worksWith') as string[]),
+        accessibility: (t.raw('jobmod-citizen-app.design.accessibility') as string[]),
+        closing: t('jobmod-citizen-app.design.closing')
+    },
+    jobModCapabilities: {
+        title: t('jobmod-citizen-app.capabilities.title'),
+        subtitle: t('jobmod-citizen-app.capabilities.subtitle'),
+        items: (t.raw('jobmod-citizen-app.capabilities.items') as { title: string; description: string }[]),
+        closing: t('jobmod-citizen-app.capabilities.closing')
+    },
+    jobModScale: {
+        title: t('jobmod-citizen-app.scale.title'),
+        description: t('jobmod-citizen-app.scale.description'),
+        features: (t.raw('jobmod-citizen-app.scale.features') as string[]),
+        deployments: (t.raw('jobmod-citizen-app.scale.deployments') as string[]),
+        closing: t('jobmod-citizen-app.scale.closing')
     },
     policyOutcomes: {
-        title: t('jobmod-citizen-app.policyOutcomes.title'),
-        headers: [t('jobmod-citizen-app.policyOutcomes.headers.0'), t('jobmod-citizen-app.policyOutcomes.headers.1')],
-        rows: [
-            [t('jobmod-citizen-app.policyOutcomes.rows.0.0'), t('jobmod-citizen-app.policyOutcomes.rows.0.1')],
-            [t('jobmod-citizen-app.policyOutcomes.rows.1.0'), t('jobmod-citizen-app.policyOutcomes.rows.1.1')],
-            [t('jobmod-citizen-app.policyOutcomes.rows.2.0'), t('jobmod-citizen-app.policyOutcomes.rows.2.1')],
-            [t('jobmod-citizen-app.policyOutcomes.rows.3.0'), t('jobmod-citizen-app.policyOutcomes.rows.3.1')],
-            [t('jobmod-citizen-app.policyOutcomes.rows.4.0'), t('jobmod-citizen-app.policyOutcomes.rows.4.1')],
-            [t('jobmod-citizen-app.policyOutcomes.rows.5.0'), t('jobmod-citizen-app.policyOutcomes.rows.5.1')]
-        ]
+        title: t('jobmod-citizen-app.impact.title'),
+        description: t('jobmod-citizen-app.impact.description'),
+        headers: (t.raw('jobmod-citizen-app.impact.headers') as string[]),
+        rows: (t.raw('jobmod-citizen-app.impact.rows') as string[][])
+    },
+    jobModFuture: {
+        title: t('jobmod-citizen-app.future.title'),
+        description: t('jobmod-citizen-app.future.description'),
+        taglines: (t.raw('jobmod-citizen-app.future.taglines') as string[])
     }
 })
 

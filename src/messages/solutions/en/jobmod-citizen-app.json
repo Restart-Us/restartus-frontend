@@ -4,44 +4,44 @@
     "subtitle": "One AI Assistant. Every Job Tool. One Simple Experience."
   },
   "intro": {
+    "paragraphs": [
+      "JobMod (JM1) is the evolution of the RestartUs platform: a **pioneering, all-in-one AI workforce assistant** that brings together everything workers need to find jobs, build skills, and manage their careers—into a single, intelligent experience.",
+      "Today's workforce tools are fragmented across job boards, training platforms, government portals, document apps, and messaging tools. JobMod replaces this complexity with **one autonomous AI assistant**, designed specifically for workers at **any skill level**, from first jobs to career transitions.",
+      "No prompts. No technical setup. No learning curve. JobMod works for you."
+    ]
+  },
+  "aiCore": {
     "title": "A New Kind of AI Assistant — Built for Work, Not Just Tasks",
-    "description": "JobMod (JM1) is the evolution of the RestartUs platform: a **pioneering, all-in-one AI workforce assistant** that brings together everything workers need to find jobs, build skills, and manage their careers—into a single, intelligent experience.\n\nToday’s workforce tools are fragmented across job boards, training platforms, government portals, document apps, and messaging tools. JobMod replaces this complexity with **one autonomous AI assistant**, designed specifically for workers at **any skill level**, from first jobs to career transitions.\n\nNo prompts. No technical setup. No learning curve.\nJobMod works for you.\n\nAt the core of JobMod is **JM1**, a 100% AI-driven, autonomous workforce agent that actively supports users throughout their working lives.",
-    "bullets": [
-      "Understands a user’s skills, goals, and constraints",
+    "description": "At the core of JobMod is **JM1**, a 100% AI-driven, autonomous workforce agent that actively supports users throughout their working lives.",
+    "capabilities": [
+      "Understands a user's skills, goals, and constraints",
       "Identifies relevant job opportunities aligned with real labor demand",
       "Recommends training and upskilling linked to actual employment outcomes",
       "Automates onboarding, profiles, and documentation",
       "Organizes credentials, records, and career history securely"
     ],
-    "closing": "Instead of searching, filtering, and applying across multiple platforms, users interact with **one AI companion** that orchestrates their employability end-to-end.\n\nThis shifts the experience from **job hunting** to **AI-guided career support**."
+    "closing": "Instead of searching, filtering, and applying across multiple platforms, users interact with **one AI companion** that orchestrates their employability end-to-end. This shifts the experience from **job hunting** to **AI-guided career support**."
   },
-  "technicalCapabilities": {
+  "design": {
     "title": "Designed for Real People, Real Conditions",
-    "groups": [
-      {
-        "title": "Accessibility by design",
-        "items": [
-          "Minimal steps to complete tasks",
-          "Visual, icon-based navigation",
-          "Offline caching and data-light syncing",
-          "Voice-assisted and multilingual input",
-          "Adaptive language that adjusts to the user’s profile"
-        ]
-      },
-      {
-        "title": "The experience is designed to work",
-        "items": [
-          "for first-time smartphone users",
-          "in low-bandwidth and rural environments",
-          "across languages, literacy levels, and industries",
-          "Ensures JobMod works just as well in dense cities as it does in remote regions—without excluding anyone."
-        ]
-      }
-    ]
+    "description": "JobMod is built for mass adoption across diverse populations—not just digitally fluent users.",
+    "worksWith": [
+      "for first-time smartphone users",
+      "in low-bandwidth and rural environments",
+      "across languages, literacy levels, and industries"
+    ],
+    "accessibility": [
+      "Minimal steps to complete tasks",
+      "Visual, icon-based navigation",
+      "Offline caching and data-light syncing",
+      "Voice-assisted and multilingual input",
+      "Adaptive language that adjusts to the user's profile"
+    ],
+    "closing": "This ensures JobMod works just as well in dense cities as it does in remote regions—without excluding anyone."
   },
-  "applications": {
+  "capabilities": {
     "title": "What Users Can Do With JobMod",
-    "description": "All delivered through one AI-powered interface.",
+    "subtitle": "Core Capabilities",
     "items": [
       {
         "title": "Digital Workforce Identity",
@@ -63,10 +63,29 @@
         "title": "Regional & Cross-Border Mobility",
         "description": "Portable digital records that support work across regions and countries."
       }
-    ]
+    ],
+    "closing": "All delivered through one AI-powered interface."
   },
-  "policyOutcomes": {
+  "scale": {
+    "title": "A Platform That Scales With Nations and Ecosystems",
+    "description": "While JobMod feels like a personal assistant to the user, it is built as **national-grade digital infrastructure**.",
+    "features": [
+      "White-labeled for governments",
+      "Integrated with national digital ID systems",
+      "Embedded into official public service app ecosystems"
+    ],
+    "deployments": [
+      "National employment or Ministry of Labor apps",
+      "Modern replacements for legacy public job portals",
+      "Workforce wallets linked to digital identity",
+      "Youth employment and first-job initiatives",
+      "Regional labor activation programs"
+    ],
+    "closing": "This allows states to modernize workforce services **without competing with private job platforms**, while citizens benefit from a unified, AI-powered experience."
+  },
+  "impact": {
     "title": "Impact at Scale",
+    "description": "JobMod delivers measurable outcomes across users, institutions, and economies:",
     "headers": [
       "Area",
       "Impact"
@@ -96,6 +115,15 @@
         "Economic efficiency",
         "Better talent allocation"
       ]
+    ]
+  },
+  "future": {
+    "title": "The Future of Workforce Assistance",
+    "description": "JobMod represents a new category: **an autonomous AI assistant for work**, combining the simplicity of consumer AI tools with the reliability and scale of national infrastructure.",
+    "taglines": [
+      "Powered by AI.",
+      "Accessible to everyone.",
+      "Designed for the future of work."
     ]
   }
 }
