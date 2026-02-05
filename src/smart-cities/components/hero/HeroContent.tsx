@@ -19,21 +19,28 @@ export function HeroContent({ videoRef, ...props }: HeroContentProps) {
       className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full px-4 md:px-8"
     >
       <div className="w-full flex flex-col items-center gap-8 md:gap-12">
-        <div className="flex flex-col gap-4 text-center max-w-[95vw] md:max-w-none">
-          <h1 className="text-white text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl pointer-events-auto font-normal leading-tight">
-            {t('title').split(' ').map((word, index) => (
-              <span
-                key={index}
-                className="inline-block animate-slide-in-up opacity-0"
-                style={{
-                  animationDelay: `${index * 0.1}s`,
-                  animationFillMode: 'forwards'
-                }}
-              >
-                {word}
-                {index < t('title').split(' ').length - 1 && '\u00A0'}
-              </span>
-            ))}
+        <div className="flex flex-col gap-4 text-center w-full px-4">
+          <h1 className="text-white text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-[5.5rem] pointer-events-auto font-bold leading-tight">
+            {t('title').split(' ').map((word, index, words) => {
+              // Add line break after 'markets' for English locale
+              const shouldBreak = locale === 'en' && word.toLowerCase() === 'markets'
+
+              return (
+                <span key={index}>
+                  <span
+                    className="inline-block animate-slide-in-up opacity-0"
+                    style={{
+                      animationDelay: `${index * 0.1}s`,
+                      animationFillMode: 'forwards'
+                    }}
+                  >
+                    {word}
+                    {index < words.length - 1 && !shouldBreak && '\u00A0'}
+                  </span>
+                  {shouldBreak && <br />}
+                </span>
+              )
+            })}
           </h1>
         </div>
       </div>
