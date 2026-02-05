@@ -102,14 +102,21 @@ export function Awards() {
                 </div>
 
                 {/* Content */}
-                <div className="relative z-10 flex flex-col items-center gap-3 sm:gap-4 md:gap-6 text-center max-w-sm px-4 sm:px-6 md:px-8">
-                  <h3 className="text-base sm:text-lg md:text-xl font-semibold text-gray-900 leading-tight min-h-[48px] sm:min-h-[56px] flex items-center justify-center">
+                <div className="relative z-10 flex flex-col items-center gap-3 sm:gap-4 md:gap-5 text-center w-full px-2 sm:px-4 md:px-6">
+                  {/* Title - fixed height */}
+                  <h3 className="text-base sm:text-lg md:text-xl font-semibold text-gray-900 leading-tight h-[56px] sm:h-[64px] flex items-center justify-center">
                     {t(`${award.id}.title`)}
                   </h3>
-                  <p className="text-xs sm:text-sm md:text-base text-gray-600 leading-relaxed min-h-[60px] sm:min-h-[72px]">
-                    {t(`${award.id}.description`)}
-                  </p>
-                  <div className="relative w-32 h-12 sm:w-40 sm:h-14 md:w-48 md:h-16 mt-1 sm:mt-2 flex items-center justify-center p-2">
+
+                  {/* Description - fixed height with overflow handling */}
+                  <div className="h-[84px] sm:h-[96px] md:h-[108px] flex items-center justify-center w-full max-w-md px-2">
+                    <p className="text-xs sm:text-sm md:text-base text-gray-600 leading-relaxed line-clamp-4">
+                      {t(`${award.id}.description`)}
+                    </p>
+                  </div>
+
+                  {/* Logo - consistent position */}
+                  <div className="relative w-32 h-12 sm:w-40 sm:h-14 md:w-48 md:h-16 flex items-center justify-center p-2">
                     <Image
                       src={award.logo}
                       alt={award.logoAlt}
