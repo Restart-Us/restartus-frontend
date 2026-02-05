@@ -11,7 +11,7 @@ const CARDS = [
     { id: 'card2', image: '/images/smartcities/data-as-service.jpg', slug: 'data-as-a-service' },
     { id: 'card4', image: '/images/smartcities/snart-workforce.jpg', slug: 'jobmod-citizen-app' },
     { id: 'card3', image: '/images/smartcities/ai-workforce.jpg', slug: 'ai-workforce-intel-dashboards' },
-    { id: 'card5', image: '/images/smartcities/image7.png', slug: undefined } // No slug for now
+    { id: 'card5', image: '/images/smartcities/solutions/terminal.jpg', slug: 'smart-workforce-infrastructure' } // No slug for now
 ]
 
 export function Solutions() {

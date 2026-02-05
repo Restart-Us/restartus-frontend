@@ -611,23 +611,296 @@
     },
     "jobmod-citizen-app": {
       "hero": {
-        "title": "Uma Nova Camada de Acesso Móvel para Inclusão de Trabalhadores",
-        "subtitle": "App Mobile JobMod (JM1) — Ligar Cidadãos a Empregos, Competências e Apoio"
+        "title": "JobMod (JM1) — O Assistente de Força de Trabalho com IA para Todos",
+        "subtitle": "Um Assistente de IA. Todas as Ferramentas de Trabalho. Uma Experiência Simples."
       },
       "intro": {
-        "title": "JobMod (JM1)",
-        "description": "### **A Plataforma de Força de Trabalho Centrada no Cidadão Alimentada por IA Autônoma**\n\n**Uma porta de entrada móvel nacional para emprego, competências e mobilidade laboral — entregue como infraestrutura digital pública.**\n\nO JobMod é a evolução da RestartUs: uma **plataforma de força de trabalho nativa de IA e tudo-em-um** concebida para governos e instituições públicas. Coloca a inteligência avançada da força de trabalho diretamente nas mãos dos cidadãos — sem competir com quadros de emprego privados e sem exigir competências digitais ou técnicas.\n\n### Um Serviço Digital Público para a Participação na Força de Trabalho\n\nA RestartUs entrega o JobMod (JM1) como uma **plataforma móvel implementável pelo governo** para agências nacionais de emprego, ministérios do trabalho e instituições de serviço público.\n\nA plataforma funciona como uma **interface única da força de trabalho voltada para o cidadão**, permitindo que os indivíduos:",
+        "title": "Um Novo Tipo de Assistente de IA — Construído para o Trabalho, Não Apenas Tarefas",
+        "description": "O JobMod (JM1) é a evolução da plataforma RestartUs: um **assistente de força de trabalho pioneiro e tudo-em-um, impulsionado por IA**, que reúne tudo o que os trabalhadores precisam para encontrar empregos, desenvolver habilidades e gerir suas carreiras—numa única experiência inteligente.\n\nAs ferramentas de trabalho atuais estão fragmentadas em quadros de empregos, plataformas de formação, portais governamentais, aplicações de documentos e ferramentas de mensagens. O JobMod substitui essa complexidade por **um assistente de IA autónomo**, concebido especificamente para trabalhadores de **qualquer nível de qualificação**, desde o primeiro emprego até transições de carreira.\n\nSem comandos complexos. Sem configuração técnica. Sem curva de aprendizagem.\nO JobMod trabalha para si.\n\nNo centro do JobMod está o **JM1**, um agente de força de trabalho 100% impulsionado por IA e autónomo que apoia ativamente os utilizadores ao longo da sua vida profissional.",
         "bullets": [
-          "acedam a percursos de emprego",
-          "recebam recomendações de emprego e competências guiadas por IA",
-          "gerenciam registos de emprego e credenciais verificadas",
-          "se envolvam com programas e benefícios públicos de emprego"
+          "Compreende as competências, objetivos e restrições do utilizador",
+          "Identifica oportunidades de emprego relevantes alinhadas com a procura real de trabalho",
+          "Recomenda formação e qualificação ligadas a resultados reais de emprego",
+          "Automatiza a integração, perfis e documentação",
+          "Organiza credenciais, registos e histórico de carreira de forma segura"
         ],
-        "closing": "Ao contrário das apps de emprego de consumo, o JobMod foi concebido para a **adoção à escala da população**, apoiando trabalhadores de baixa qualificação, operários e quadros administrativos por igual — garantindo a inclusão sem exigir comandos de texto, conhecimentos técnicos ou experiência digital.\n\nIsto não é um portal de emprego.\nÉ um **sistema operativo para a força de trabalho do cidadão**."
+        "closing": "Em vez de pesquisar, filtrar e candidatar-se em múltiplas plataformas, os utilizadores interagem com **um companheiro de IA** que orquestra a sua empregabilidade de ponta a ponta.\n\nIsto muda a experiência de **procura de emprego** para **apoio de carreira guiado por IA**."
       },
-      "mainFeatures": {
-        "title": "Por que uma Plataforma Móvel de Força de Trabalho é Importante",
-        "description": "Os sistemas públicos de emprego tradicionais dependem de:\n* portais fragmentados e serviços desconectados\n* processos manuais de reporte e conformidade\n* verificação em papel ou semi-digital\n* jornadas de utilizador de baixo envolvimento e alto atrito\n\nO JobMod transforma estas limitações em **fluxos de trabalho digitais de ponta a ponta da força de trabalho**, entregues através de uma única experiência móvel.\n\n### O resultado\n\n* maior participação dos cidadãos\n* redução da carga administrativa\n* ativação mais rápida do emprego\n* maior mobilidade da força de trabalho\n\n**Resultado:** maior inclusão no mercado de trabalho e ganhos mensuráveis no envolvimento da força de trabalho."
+      "technicalCapabilities": {
+        "title": "Concebido para Pessoas Reais, Condições Reais",
+        "groups": [
+          {
+            "title": "Acessibilidade por design",
+            "items": [
+              "Passos mínimos para completar tarefas",
+              "Navegação visual baseada em ícones",
+              "Cache offline e sincronização leve de dados",
+              "Entrada assistida por voz e multilingue",
+              "Linguagem adaptativa que se ajusta ao perfil do utilizador"
+            ]
+          },
+          {
+            "title": "A experiência é concebida para funcionar",
+            "items": [
+              "para utilizadores de smartphones pela primeira vez",
+              "em ambientes rurais e de baixa largura de banda",
+              "através de línguas, níveis de literacia e indústrias",
+              "Garante que o JobMod funciona tão bem em cidades densas como em regiões remotas—sem excluir ninguém."
+            ]
+          }
+        ]
+      },
+      "applications": {
+        "title": "O Que os Utilizadores Podem Fazer Com o JobMod",
+        "description": "Tudo entregue através de uma interface impulsionada por IA.",
+        "items": [
+          {
+            "title": "Identidade Digital de Força de Trabalho",
+            "description": "Um registo seguro e verificado do histórico de trabalho, credenciais e conformidade."
+          },
+          {
+            "title": "Correspondência de Emprego com IA",
+            "description": "Correspondência contínua baseada em competências reais, experiência e procura de trabalho."
+          },
+          {
+            "title": "Competências e Caminhos de Carreira",
+            "description": "Rotas de aprendizagem guiadas por IA ligadas a empregos reais e necessidades económicas."
+          },
+          {
+            "title": "Serviços de Emprego Integrados",
+            "description": "Acesso a benefícios, programas, subsídios e iniciativas de força de trabalho."
+          },
+          {
+            "title": "Mobilidade Regional e Transfronteiriça",
+            "description": "Registos digitais portáteis que apoiam o trabalho através de regiões e países."
+          }
+        ]
+      },
+      "policyOutcomes": {
+        "title": "Impacto em Escala",
+        "headers": [
+          "Área",
+          "Impacto"
+        ],
+        "rows": [
+          [
+            "Participação da força de trabalho",
+            "Maior registo e envolvimento"
+          ],
+          [
+            "Experiência do utilizador",
+            "Acesso simplificado a empregos e competências"
+          ],
+          [
+            "Serviços públicos",
+            "Menor atrito administrativo"
+          ],
+          [
+            "Transparência laboral",
+            "Um ponto de acesso nacional"
+          ],
+          [
+            "Inclusão social",
+            "Apoio mais forte para grupos vulneráveis"
+          ],
+          [
+            "Eficiência económica",
+            "Melhor alocação de talentos"
+          ]
+        ]
+      }
+    },
+    "smart-workforce-infrastructure": {
+      "hero": {
+        "title": "Uma Nova Camada de Acesso Físico para Sistemas de Força de Trabalho",
+        "subtitle": "Terminal de Força de Trabalho Inteligente — Acesso Público a Empregos, Competências e Serviços Digitais"
+      },
+      "intro": {
+        "title": "Hardware e Sistemas de Força de Trabalho Locais",
+        "description": "Pontos de acesso físico que permitem serviços de emprego em ambientes rurais, remotos e de baixa conectividade.\n\n### Estendendo a Infraestrutura Digital de Força de Trabalho Além das Áreas Urbanas\n\nNem todas as regiões têm internet fiável, dispositivos pessoais ou literacia digital. Para garantir a **participação universal da força de trabalho**, a RestartUs fornece pontos de acesso físico para:",
+        "bullets": [
+          "espaços públicos e escritórios governamentais",
+          "comunidades rurais e zonas industriais",
+          "centros de trabalho de alto tráfego"
+        ],
+        "closing": "Estes sistemas permitem aos cidadãos aceder a caminhos de emprego, formação de competências e identidade digital verificada **sem necessitar de um smartphone ou conectividade constante**.\n\n**Objetivo:** inclusão digital da força de trabalho a nível nacional."
+      },
+      "comparison": {
+        "title": "Duas Soluções de Hardware Principais",
+        "description": "A RestartUs oferece **duas soluções locais complementares** que formam uma rede de força de trabalho híbrida digital-física.",
+        "headers": [
+          "Dispositivo",
+          "Objetivo",
+          "Ambiente"
+        ],
+        "rows": [
+          [
+            "**Quiosque de Emprego**",
+            "Ponto de acesso de força de trabalho totalmente self-service",
+            "Escritórios governamentais, espaços públicos, centros industriais"
+          ],
+          [
+            "**iLearnBox**",
+            "Dispositivo IoT que permite aprendizagem offline e sincronização de dados",
+            "Áreas rurais, remotas e de baixa conectividade"
+          ]
+        ]
+      },
+      "applications": {
+        "title": "",
+        "items": {
+          "0": {
+            "title": "Solução 1 — Quiosque de Emprego: Terminais de Acesso Público à Força de Trabalho",
+            "description": "Uma estação de emprego digital completa e self-service que fornece acesso à plataforma **sem necessitar de dispositivos pessoais**.",
+            "items": {
+              "0": "Identidade digital e verificação biométrica",
+              "1": "Pesquisa e correspondência de emprego impulsionada por IA",
+              "2": "Submissão de candidaturas e integração",
+              "3": "Recomendações de caminhos de competências",
+              "4": "Carregamento, impressão e gestão de documentos",
+              "5": "Inscrição em programas de força de trabalho",
+              "6": "Suporte multilingue e para baixa literacia"
+            },
+            "deployment": {
+              "title": "Ambientes de Implantação",
+              "items": {
+                "0": "Agências de trabalho e emprego",
+                "1": "Escritórios municipais e governamentais",
+                "2": "Centros de transporte",
+                "3": "Zonas industriais e ZEEs",
+                "4": "Centros comunitários e bibliotecas"
+              }
+            },
+            "technical": {
+              "title": "Características Técnicas",
+              "headers": [
+                "Característica",
+                "Benefício"
+              ],
+              "rows": {
+                "0": [
+                  "Ecrã tátil + interface de voz",
+                  "Inclusivo para utilizadores com baixa literacia"
+                ],
+                "1": [
+                  "Módulos biométricos",
+                  "Identidade verificada e prevenção de fraude"
+                ],
+                "2": [
+                  "Sincronização de dados encriptada",
+                  "Ligação segura aos sistemas nacionais"
+                ],
+                "3": [
+                  "Hardware modular",
+                  "Impressoras opcionais, leitores de cartões, scanners"
+                ],
+                "4": [
+                  "Design robusto",
+                  "Durável em espaços públicos de uso intensivo"
+                ]
+              }
+            },
+            "outcome": "**Resultado:** um **portal físico para serviços digitais de força de trabalho**, reduzindo as barreiras de acesso e aumentando a inclusão."
+          },
+          "1": {
+            "title": "Solução 2 — iLearnBox: Acesso à Força de Trabalho Offline e de Baixa Conectividade",
+            "description": "O **iLearnBox** é um ponto de acesso ativado por IoT que apoia a participação da força de trabalho em áreas **sem internet fiável**.",
+            "items": {
+              "0": "Cache local de materiais de formação",
+              "1": "Sincronização de dados encriptada quando a conectividade está disponível",
+              "2": "Integração offline, formação de competências e criação de perfil"
+            },
+            "usecases": {
+              "title": "Casos de Uso",
+              "items": {
+                "0": "Comunidades rurais e de baixo rendimento",
+                "1": "Campos de mineração, petróleo, agricultura e construção",
+                "2": "Locais de força de trabalho transfronteiriça ou transitória",
+                "3": "Recuperação de desastres e implantação de emergência"
+              }
+            },
+            "technical": {
+              "title": "Características Técnicas",
+              "headers": [
+                "Característica",
+                "Benefício"
+              ],
+              "rows": {
+                "0": [
+                  "Servidor de conteúdo local",
+                  "Aceder a formação e integração offline"
+                ],
+                "1": [
+                  "Sincronização de dados distribuída",
+                  "Carregamento gradual quando a conectividade é restaurada"
+                ],
+                "2": [
+                  "Opções de bateria ou energia solar",
+                  "Opera em regiões remotas"
+                ],
+                "3": [
+                  "Capacidade de rede Mesh",
+                  "Suporta múltiplos dispositivos localmente"
+                ]
+              }
+            },
+            "outcome": "Concebido para operar como **infraestrutura nacional de força de trabalho**, mesmo em ambientes desafiadores."
+          }
+        }
+      },
+      "technicalAdvantages": {
+        "title": "Implantação Governamental e no Setor Público",
+        "headers": [
+          "Implantações Típicas"
+        ],
+        "rows": [
+          [
+            "Terminais nacionais de serviço público de emprego"
+          ],
+          [
+            "Centros regionais de recrutamento industrial"
+          ],
+          [
+            "Pontos de verificação de força de trabalho fronteiriça e migratória"
+          ],
+          [
+            "Nós de educação e formação rural"
+          ],
+          [
+            "Programas de força de trabalho apoiados por ONG"
+          ]
+        ],
+        "closing": "**O fornecimento inclui:**\n\n*   Integração completa de software\n*   Governança de dados compatível com soberania\n*   Alojamento na nuvem, nuvem soberana ou local"
+      },
+      "policyOutcomes": {
+        "title": "Impacto Estratégico",
+        "headers": [
+          "Área de Impacto",
+          "Resultado"
+        ],
+        "rows": [
+          [
+            "Inclusão digital",
+            "Cidadãos participam sem dispositivos pessoais"
+          ],
+          [
+            "Mapeamento da força de trabalho rural",
+            "Governo recolhe dados de trabalho em áreas remotas"
+          ],
+          [
+            "Implantação nacional rápida",
+            "Sem necessidade de cobertura total de banda larga"
+          ],
+          [
+            "Qualificação no ponto de necessidade",
+            "Formação no local acessível offline"
+          ],
+          [
+            "Ativação da força de trabalho",
+            "Envolve segmentos de trabalho informais e mal servidos"
+          ]
+        ],
+        "closing": "**Resultado:** o desenvolvimento da força de trabalho muda de centrado no urbano para **cobertura nacional**."
       }
     }
   }

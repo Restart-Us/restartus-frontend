@@ -3,6 +3,7 @@
 import React from 'react'
 import Image from 'next/image'
 import Link from 'next-intl/link'
+import { useTranslations } from 'next-intl'
 import { ArrowRight, ChevronRight, Check } from 'lucide-react'
 import { useInView } from 'react-intersection-observer'
 import {
@@ -137,7 +138,7 @@ const GenericTable = ({ headers, rows }: { headers: string[], rows: string[][] }
 const SectionHeader = ({ title, image, description, layout = 'stack' }: { title: string, image?: string, description?: string, layout?: 'stack' | 'side-by-side' }) => {
     if (layout === 'side-by-side' && image) {
         return (
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center mb-16">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center mb-8 section-header">
                 <ScrollAnimation className="flex flex-col gap-6">
                     <h2 className="text-3xl md:text-4xl font-semibold text-neutral-900 leading-tight">
                         {title}
@@ -176,7 +177,7 @@ const SectionHeader = ({ title, image, description, layout = 'stack' }: { title:
     )
 }
 
-import { useTranslations } from 'next-intl'
+
 
 export function SolutionPageLayout({ content }: SolutionPageLayoutProps) {
     const t = useTranslations('Solutions')
@@ -216,14 +217,14 @@ export function SolutionPageLayout({ content }: SolutionPageLayoutProps) {
             </div>
 
             {/* 2. INTRO SECTION */}
-            <div className="w-full max-w-[1120px] mx-auto px-4 md:px-8 py-20 text-black border-b border-neutral-100">
+            <div className="w-full max-w-[1120px] mx-auto px-4 md:px-8 py-8 text-black border-b border-neutral-100">
                 <ScrollAnimation>
                     <h2 className="text-3xl md:text-4xl font-bold mb-12 leading-tight max-w-4xl">
                         {content.intro.title}
                     </h2>
                 </ScrollAnimation>
 
-                <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 mb-16">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 mb-8 intro-section-content">
                     <ScrollAnimation delay={100}>
                         <MarkdownText text={content.intro.description} className="text-lg text-neutral-700 leading-relaxed" />
                     </ScrollAnimation>
@@ -246,85 +247,14 @@ export function SolutionPageLayout({ content }: SolutionPageLayoutProps) {
 
                 {content.intro.closing && (
                     <ScrollAnimation delay={200}>
-                        <MarkdownText text={content.intro.closing} className="text-lg md:text-xl text-neutral-800 leading-relaxed font-medium mt-12 border-t border-neutral-100 pt-12" />
+                        <MarkdownText text={content.intro.closing} className="text-lg md:text-xl text-neutral-800 leading-relaxed font-medium mt-4 border-t border-neutral-100 pt-4" />
                     </ScrollAnimation>
                 )}
             </div>
 
-            {/* 3. APPLICATIONS (Moved per Markdown Structure) */}
-            {content.applications && (
-                <div className="w-full max-w-[1120px] mx-auto px-4 md:px-8 py-24 text-black border-b border-neutral-100">
-                    <SectionHeader
-                        title={content.applications.title}
-                        description={content.applications.description}
-                        layout="stack"
-                    />
-
-                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-start mt-12">
-                        {/* List Column (Accordion) */}
-                        <ScrollAnimation delay={100} className={`w-full ${content.applications.image ? 'order-2 lg:order-1' : ''}`}>
-                            <Accordion type="single" collapsible className="w-full" defaultValue="item-0">
-                                {content.applications.items.map((app, idx) => (
-                                    <AccordionItem key={idx} value={`item-${idx}`} className="border-b border-neutral-200">
-                                        <AccordionTrigger className="hover:no-underline hover:text-red-600 transition-colors py-6 group">
-                                            <div className="flex items-center gap-4 text-left">
-                                                {app.icon && (
-                                                    <div className="text-2xl text-red-600 shrink-0 group-hover:scale-110 transition-transform">
-                                                        {app.icon}
-                                                    </div>
-                                                )}
-                                                <span className="text-xl font-bold text-neutral-900 group-hover:text-red-600 transition-colors">
-                                                    {app.title}
-                                                </span>
-                                            </div>
-                                        </AccordionTrigger>
-                                        <AccordionContent>
-                                            <ul className="space-y-3 pb-6 pl-2">
-                                                {app.items.map((item, i) => (
-                                                    <li key={i} className="flex items-start gap-3 text-neutral-600">
-                                                        <div className="w-1.5 h-1.5 bg-red-600 mt-2 shrink-0 rounded-full" />
-                                                        <span className="text-lg leading-relaxed">{item}</span>
-                                                    </li>
-                                                ))}
-                                            </ul>
-                                        </AccordionContent>
-                                    </AccordionItem>
-                                ))}
-                            </Accordion>
-                        </ScrollAnimation>
-
-                        {/* Image Column (if exists) */}
-                        {content.applications.image && (
-                            <ScrollAnimation delay={300} className="order-1 lg:order-2 lg:sticky lg:top-24 h-fit">
-                                <div className="relative w-full h-[400px] lg:h-[600px]">
-                                    {/* Decorative Background - Offset from image */}
-                                    <div className="absolute top-8 -right-8 w-full h-full bg-neutral-100 z-0" />
-                                    <div className="absolute bottom-8 -left-8 w-2/3 h-2/3 bg-red-50/50 z-0" />
-
-                                    {/* Image */}
-                                    <Image
-                                        src={content.applications.image}
-                                        alt={content.applications.title}
-                                        fill
-                                        className="object-contain relative z-10"
-                                        priority
-                                    />
-                                </div>
-                            </ScrollAnimation>
-                        )}
-                    </div>
-
-                    {content.applications.closing && (
-                        <ScrollAnimation delay={200}>
-                            <MarkdownText text={content.applications.closing} className="text-xl text-neutral-800 leading-relaxed font-medium mt-16 max-w-4xl" />
-                        </ScrollAnimation>
-                    )}
-                </div>
-            )}
-
-            {/* 4. COMPARISON SECTION */}
+            {/* 4. COMPARISON SECTION (Moved up) */}
             {content.comparison && (
-                <div className="w-full bg-neutral-50 py-24 text-black border-b border-neutral-200">
+                <div className="w-full bg-neutral-50 py-8 text-black border-b border-neutral-200">
                     <div className="max-w-[1120px] mx-auto px-4 md:px-8">
                         {/* Header handles its own animation splits */}
                         <SectionHeader
@@ -347,143 +277,286 @@ export function SolutionPageLayout({ content }: SolutionPageLayoutProps) {
                 </div>
             )}
 
-            {/* 5. MAIN FEATURES / CORE ENGINES */}
-            {content.mainFeatures && (
-                <div className="w-full max-w-[1120px] mx-auto px-4 md:px-8 py-24 text-black">
-                    <SectionHeader
-                        title={content.mainFeatures.title}
-                        image={content.mainFeatures.image}
-                        description={content.mainFeatures.description}
-                        layout="side-by-side"
-                    />
+            {/* 3. APPLICATIONS */}
+            {content.applications && (
+                <div className="w-full max-w-[1120px] mx-auto px-4 md:px-8 py-8 text-black border-b border-neutral-100">
+                    {content.applications.title && (
+                        <SectionHeader
+                            title={content.applications.title}
+                            description={content.applications.description}
+                            layout="stack"
+                        />
+                    )}
 
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-16">
-                        {content.mainFeatures.items.map((item, idx) => (
-                            <ScrollAnimation key={idx} delay={idx * 100}>
-                                <div className="group p-8 border border-neutral-200 hover:border-red-600 transition-colors duration-300 bg-white h-full">
-                                    {item.icon && (
-                                        <div className="text-3xl text-red-600 mb-6 group-hover:scale-110 transition-transform duration-300 origin-left">
-                                            {item.icon}
+                    <div className="flex flex-col w-full applications-content">
+                        {content.applications.items.map((app, idx) => (
+                            <React.Fragment key={idx}>
+                                <ScrollAnimation className="w-full">
+                                    <div className="py-8 md:py-8">
+                                        {/* Header: Icon + Title */}
+                                        <div className="flex items-center gap-6 mb-8">
+                                            {app.icon && (
+                                                <div className="text-3xl text-red-600 shrink-0">
+                                                    {app.icon}
+                                                </div>
+                                            )}
+                                            <h3 className="text-2xl md:text-3xl font-bold text-neutral-900 leading-tight">
+                                                {app.title}
+                                            </h3>
                                         </div>
-                                    )}
-                                    <h3 className="text-xl font-bold text-neutral-900 mb-4 group-hover:text-red-600 transition-colors">
-                                        {item.title}
-                                    </h3>
-                                    <p className="text-neutral-600 leading-relaxed">
-                                        {item.description}
-                                    </p>
-                                </div>
-                            </ScrollAnimation>
+
+                                        {/* Description */}
+                                        {app.description && (
+                                            <MarkdownText text={app.description} className="text-lg text-neutral-700 mb-8 max-w-4xl" />
+                                        )}
+
+                                        {/* Image inside item (if exists) */}
+                                        {app.image && (
+                                            <div className="mb-10 relative w-full h-[300px] md:h-[500px] rounded-sm overflow-hidden shadow-sm">
+                                                <Image
+                                                    src={app.image}
+                                                    alt={app.title}
+                                                    fill
+                                                    className="object-cover"
+                                                />
+                                            </div>
+                                        )}
+
+                                        {/* Primary List (Core Functions) */}
+                                        <div className="mb-8">
+                                            <h4 className="text-lg font-bold text-neutral-900 mb-4 uppercase tracking-wider text-sm text-neutral-500">
+                                                {idx === 0 ? "Core Functions" : "Key Functions"}
+                                            </h4>
+                                            <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4">
+                                                {app.items.map((item, i) => (
+                                                    <li key={i} className="flex items-start gap-3 text-neutral-700">
+                                                        <div className="w-1.5 h-1.5 bg-red-600 mt-2.5 shrink-0 rounded-full" />
+                                                        <span className="text-lg leading-relaxed">{item}</span>
+                                                    </li>
+                                                ))}
+                                            </ul>
+                                        </div>
+
+                                        {/* Secondary List (Deployment/Use Cases) */}
+                                        {app.secondaryList && (
+                                            <div className="mb-10">
+                                                <h4 className="text-lg font-bold text-neutral-900 mb-4 uppercase tracking-wider text-sm text-neutral-500">{app.secondaryList.title}</h4>
+                                                <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4">
+                                                    {app.secondaryList.items.map((item, i) => (
+                                                        <li key={i} className="flex items-start gap-3 text-neutral-700">
+                                                            <div className="w-1.5 h-1.5 bg-red-600 mt-2.5 shrink-0 rounded-full" />
+                                                            <span className="text-lg leading-relaxed">{item}</span>
+                                                        </li>
+                                                    ))}
+                                                </ul>
+                                            </div>
+                                        )}
+
+                                        {/* Table (Technical) - Simpler aesthetics */}
+                                        {app.table && (
+                                            <div className="mb-8 mt-8">
+                                                {app.table.title && (
+                                                    <h4 className="text-lg font-bold text-neutral-900 mb-4">{app.table.title}</h4>
+                                                )}
+                                                <div className="overflow-x-auto border border-neutral-200 rounded-sm">
+                                                    <table className="w-full text-left bg-white">
+                                                        <thead>
+                                                            <tr className="bg-neutral-50 border-b border-neutral-200">
+                                                                {app.table.headers.map((h, i) => (
+                                                                    <th key={i} className="px-6 py-8 text-sm font-semibold text-neutral-900 uppercase tracking-wider">
+                                                                        {h}
+                                                                    </th>
+                                                                ))}
+                                                            </tr>
+                                                        </thead>
+                                                        <tbody className="divide-y divide-neutral-100">
+                                                            {app.table.rows.map((row, rIdx) => (
+                                                                <tr key={rIdx} className="hover:bg-neutral-50/30">
+                                                                    {row.map((cell, cIdx) => (
+                                                                        <td key={cIdx} className={`px-6 py-8 text-neutral-700 ${cIdx === 0 ? 'font-medium text-neutral-900' : ''}`}>
+                                                                            {cell}
+                                                                        </td>
+                                                                    ))}
+                                                                </tr>
+                                                            ))}
+                                                        </tbody>
+                                                    </table>
+                                                </div>
+                                            </div>
+                                        )}
+
+                                        {/* Closing Outcome */}
+                                        {app.closing && (
+                                            <div className="mt-8 pt-4">
+                                                <MarkdownText text={app.closing} className="text-xl font-bold text-neutral-900 leading-relaxed" />
+                                            </div>
+                                        )}
+                                    </div>
+                                </ScrollAnimation>
+
+                                {/* Divider between items */}
+                                {idx < content.applications.items.length - 1 && (
+                                    <div className="w-full h-px bg-neutral-200 my-8" />
+                                )}
+                            </React.Fragment>
                         ))}
                     </div>
-                    {content.mainFeatures.closing && (
+
+
+                    {content.applications.closing && (
                         <ScrollAnimation delay={200}>
-                            <MarkdownText text={content.mainFeatures.closing} className="text-lg font-medium text-neutral-900 mt-12" />
+                            <MarkdownText text={content.applications.closing} className="text-xl text-neutral-800 leading-relaxed font-medium mt-16 max-w-4xl" />
                         </ScrollAnimation>
                     )}
                 </div>
             )}
 
-            {/* 6. TECHNICAL CAPABILITIES (Optional - DaaS) */}
-            {content.technicalCapabilities && (
-                <div className="w-full bg-neutral-900 py-24 text-white">
-                    <div className="max-w-[1120px] mx-auto px-4 md:px-8">
-                        {content.technicalCapabilities.image && (
-                            <ScrollAnimation>
-                                <div className="relative w-full h-[400px] mb-12 overflow-hidden rounded-sm">
-                                    <Image src={content.technicalCapabilities.image} alt={content.technicalCapabilities.title} fill className="object-cover" />
-                                </div>
-                            </ScrollAnimation>
-                        )}
-                        <ScrollAnimation delay={100}>
-                            <h2 className="text-3xl md:text-4xl font-semibold mb-16">
-                                {content.technicalCapabilities.title}
-                            </h2>
-                        </ScrollAnimation>
 
-                        <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
-                            {content.technicalCapabilities.groups.map((group, idx) => (
-                                <ScrollAnimation key={idx} delay={200 + (idx * 100)}>
-                                    <div>
-                                        <h3 className="text-xl font-bold text-white mb-6 flex items-start gap-3">
-                                            <Check className="w-6 h-6 text-red-500 shrink-0 mt-1" />
-                                            {group.title}
+            {/* 5. MAIN FEATURES / CORE ENGINES */}
+            {
+                content.mainFeatures && (
+                    <div className="w-full max-w-[1120px] mx-auto px-4 md:px-8 py-8 main-features text-black">
+                        <SectionHeader
+                            title={content.mainFeatures.title}
+                            image={content.mainFeatures.image}
+                            description={content.mainFeatures.description}
+                            layout="side-by-side"
+                        />
+
+                        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-16">
+                            {content.mainFeatures.items.map((item, idx) => (
+                                <ScrollAnimation key={idx} delay={idx * 100}>
+                                    <div className="group p-8 border border-neutral-200 hover:border-red-600 transition-colors duration-300 bg-white h-full">
+                                        {item.icon && (
+                                            <div className="text-3xl text-red-600 mb-6 group-hover:scale-110 transition-transform duration-300 origin-left">
+                                                {item.icon}
+                                            </div>
+                                        )}
+                                        <h3 className="text-xl font-bold text-neutral-900 mb-4 group-hover:text-red-600 transition-colors">
+                                            {item.title}
                                         </h3>
-                                        <ul className="space-y-4">
-                                            {group.items.map((item, i) => (
-                                                <li key={i} className="text-sm border-l border-neutral-800 pl-4">
-                                                    <MarkdownText text={item} className="text-neutral-400 leading-relaxed" />
-                                                </li>
-                                            ))}
-                                        </ul>
+                                        <p className="text-neutral-600 leading-relaxed">
+                                            {item.description}
+                                        </p>
                                     </div>
                                 </ScrollAnimation>
                             ))}
                         </div>
+                        {content.mainFeatures.closing && (
+                            <ScrollAnimation delay={200}>
+                                <MarkdownText text={content.mainFeatures.closing} className="text-lg font-medium text-neutral-900 mt-12" />
+                            </ScrollAnimation>
+                        )}
                     </div>
-                </div>
-            )}
+                )
+            }
+
+            {/* 6. TECHNICAL CAPABILITIES (Optional - DaaS) */}
+            {
+                content.technicalCapabilities && (
+                    <div className="w-full bg-neutral-900 technical-capabilities py-8 text-white">
+                        <div className="max-w-[1120px] mx-auto px-4 md:px-8">
+                            {content.technicalCapabilities.image && (
+                                <ScrollAnimation>
+                                    <div className="relative w-full h-[400px] mb-12 overflow-hidden rounded-sm">
+                                        <Image src={content.technicalCapabilities.image} alt={content.technicalCapabilities.title} fill className="object-cover" />
+                                    </div>
+                                </ScrollAnimation>
+                            )}
+                            <ScrollAnimation delay={100}>
+                                <h2 className="text-3xl md:text-4xl font-semibold mb-8">
+                                    {content.technicalCapabilities.title}
+                                </h2>
+                            </ScrollAnimation>
+
+                            <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+                                {content.technicalCapabilities.groups.map((group, idx) => (
+                                    <ScrollAnimation key={idx} delay={200 + (idx * 100)}>
+                                        <div>
+                                            <h3 className="text-xl font-bold text-white mb-6 flex items-start gap-3">
+                                                <Check className="w-6 h-6 text-red-500 shrink-0 mt-1" />
+                                                {group.title}
+                                            </h3>
+                                            <ul className="space-y-4">
+                                                {group.items.map((item, i) => (
+                                                    <li key={i} className="text-sm border-l border-neutral-800 pl-4">
+                                                        <MarkdownText text={item} className="text-neutral-400 leading-relaxed" />
+                                                    </li>
+                                                ))}
+                                            </ul>
+                                        </div>
+                                    </ScrollAnimation>
+                                ))}
+                            </div>
+                        </div>
+                    </div>
+                )
+            }
 
             {/* 7. OUTCOMES */}
-            {content.policyOutcomes && (
-                <div className="w-full bg-neutral-50 py-24 border-t border-neutral-200 text-black">
-                    <div className="max-w-[1120px] mx-auto px-4 md:px-8">
-                        {/* Using explicit ScrollAnimation here since we might want distinct delay for table */}
-                        <ScrollAnimation>
-                            <SectionHeader title={content.policyOutcomes.title} image={'image' in content.policyOutcomes ? content.policyOutcomes.image : undefined} />
-                        </ScrollAnimation>
-                        {/* Generic Table Section check from new interface */}
-                        {'headers' in content.policyOutcomes && (
-                            // @ts-ignore
-                            <ScrollAnimation delay={200}>
-                                <GenericTable headers={content.policyOutcomes.headers} rows={content.policyOutcomes.rows} />
+            {
+                content.policyOutcomes && (
+                    <div className="w-full bg-neutral-50 py-8 border-t border-neutral-200 text-black">
+                        <div className="max-w-[1120px] mx-auto px-4 md:px-8">
+                            {/* Using explicit ScrollAnimation here since we might want distinct delay for table */}
+                            <ScrollAnimation>
+                                <SectionHeader title={content.policyOutcomes.title} image={'image' in content.policyOutcomes ? content.policyOutcomes.image : undefined} />
                             </ScrollAnimation>
-                        )}
+                            {/* Generic Table Section check from new interface */}
+                            {'headers' in content.policyOutcomes && (
+                                // @ts-ignore
+                                <ScrollAnimation delay={200}>
+                                    <GenericTable headers={content.policyOutcomes.headers} rows={content.policyOutcomes.rows} />
+                                </ScrollAnimation>
+                            )}
 
-                        {/* If Text Content (JobMod) */}
-                        {'content' in content.policyOutcomes && (
-                            // @ts-ignore
-                            <ScrollAnimation delay={200}>
-                                <MarkdownText text={content.policyOutcomes.content} className="text-xl text-neutral-800 leading-relaxed font-medium text-center max-w-4xl mx-auto" />
-                            </ScrollAnimation>
-                        )}
+                            {/* If Text Content (JobMod) */}
+                            {'content' in content.policyOutcomes && (
+                                // @ts-ignore
+                                <ScrollAnimation delay={200}>
+                                    <MarkdownText text={content.policyOutcomes.content} className="text-xl text-neutral-800 leading-relaxed font-medium text-center max-w-4xl mx-auto" />
+                                </ScrollAnimation>
+                            )}
 
-                        {content.policyOutcomes.closing && (
-                            <ScrollAnimation delay={300}>
-                                <MarkdownText text={content.policyOutcomes.closing} className="text-lg font-bold text-neutral-900 mt-12 text-center" />
-                            </ScrollAnimation>
-                        )}
+                            {content.policyOutcomes.closing && (
+                                <ScrollAnimation delay={300}>
+                                    <MarkdownText text={content.policyOutcomes.closing} className="text-lg font-bold text-neutral-900 mt-12 text-center" />
+                                </ScrollAnimation>
+                            )}
+                        </div>
                     </div>
-                </div>
-            )}
+                )
+            }
 
             {/* 8. TECHNICAL ADVANTAGES (Table) */}
-            {content.technicalAdvantages && (
-                <div className="w-full bg-white py-24 border-t border-neutral-200 text-black">
-                    <div className="max-w-[1120px] mx-auto px-4 md:px-8">
-                        <ScrollAnimation>
-                            <h2 className="text-3xl md:text-4xl font-semibold text-neutral-900 mb-12 text-center">
-                                {content.technicalAdvantages.title}
-                            </h2>
-                        </ScrollAnimation>
-                        <ScrollAnimation delay={200}>
-                            {'headers' in content.technicalAdvantages && (
-                                // @ts-ignore
-                                <GenericTable headers={content.technicalAdvantages.headers} rows={content.technicalAdvantages.rows} />
-                            )}
-                        </ScrollAnimation>
-
-                        {'closing' in content.technicalAdvantages && (
-                            // @ts-ignore
-                            <ScrollAnimation delay={300}>
-                                <MarkdownText text={content.technicalAdvantages.closing} className="text-lg md:text-xl font-medium text-neutral-900 mt-16 text-center max-w-4xl mx-auto" />
+            {
+                content.technicalAdvantages && (
+                    <div className="w-full bg-white py-8 border-t border-neutral-200 text-black">
+                        <div className="max-w-[1120px] mx-auto px-4 md:px-8">
+                            <ScrollAnimation>
+                                <h2 className="text-3xl md:text-4xl font-semibold text-neutral-900 mb-12 text-center">
+                                    {content.technicalAdvantages.title}
+                                </h2>
                             </ScrollAnimation>
-                        )}
+                            <ScrollAnimation delay={200}>
+                                {'headers' in content.technicalAdvantages && (
+                                    // @ts-ignore
+                                    <GenericTable headers={content.technicalAdvantages.headers} rows={content.technicalAdvantages.rows} />
+                                )}
+                            </ScrollAnimation>
+
+                            {'closing' in content.technicalAdvantages && (
+                                // @ts-ignore
+                                <ScrollAnimation delay={300}>
+                                    <MarkdownText text={content.technicalAdvantages.closing} className="text-lg md:text-xl font-medium text-neutral-900 mt-16 text-center max-w-4xl mx-auto" />
+                                </ScrollAnimation>
+                            )}
+                        </div>
                     </div>
-                </div>
-            )}
+                )
+            }
 
             <Footer />
-        </div>
+        </div >
     )
 }

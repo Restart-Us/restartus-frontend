@@ -79,7 +79,15 @@ export interface SolutionContent {
         items: {
             title: string,
             icon?: ReactNode,
-            items: string[]
+            image?: string
+            description?: string // Intro text
+            items: string[] // Primary list (e.g. Core Functions)
+            secondaryList?: {
+                title: string
+                items: string[]
+            }
+            table?: TableSection
+            closing?: string
         }[]
     }
     technicalAdvantages?: TableSection // Added
@@ -485,15 +493,207 @@ const getJobModContent = (t: any): SolutionContent => ({
             t('jobmod-citizen-app.intro.bullets.0'),
             t('jobmod-citizen-app.intro.bullets.1'),
             t('jobmod-citizen-app.intro.bullets.2'),
-            t('jobmod-citizen-app.intro.bullets.3')
+            t('jobmod-citizen-app.intro.bullets.3'),
+            t('jobmod-citizen-app.intro.bullets.4')
         ],
         closing: t('jobmod-citizen-app.intro.closing')
     },
-    mainFeatures: {
-        title: t('jobmod-citizen-app.mainFeatures.title'),
+    technicalCapabilities: {
+        title: t('jobmod-citizen-app.technicalCapabilities.title'),
         image: '/images/smartcities/solutions/image1.jpg',
-        description: t('jobmod-citizen-app.mainFeatures.description'),
-        items: []
+        groups: [
+            {
+                title: t('jobmod-citizen-app.technicalCapabilities.groups.0.title'),
+                items: [
+                    t('jobmod-citizen-app.technicalCapabilities.groups.0.items.0'),
+                    t('jobmod-citizen-app.technicalCapabilities.groups.0.items.1'),
+                    t('jobmod-citizen-app.technicalCapabilities.groups.0.items.2')
+                ]
+            },
+            {
+                title: t('jobmod-citizen-app.technicalCapabilities.groups.1.title'),
+                items: [
+                    t('jobmod-citizen-app.technicalCapabilities.groups.1.items.0'),
+                    t('jobmod-citizen-app.technicalCapabilities.groups.1.items.1'),
+                    t('jobmod-citizen-app.technicalCapabilities.groups.1.items.2'),
+                    t('jobmod-citizen-app.technicalCapabilities.groups.1.items.3'),
+                    t('jobmod-citizen-app.technicalCapabilities.groups.1.items.4')
+                ]
+            }
+        ]
+    },
+    applications: {
+        title: t('jobmod-citizen-app.applications.title'),
+        description: t('jobmod-citizen-app.applications.description'),
+        items: [
+            {
+                title: t('jobmod-citizen-app.applications.items.0.title'),
+                icon: <FaIdCard className="text-red-600" />,
+                items: [t('jobmod-citizen-app.applications.items.0.description')]
+            },
+            {
+                title: t('jobmod-citizen-app.applications.items.1.title'),
+                icon: <FaBullseye className="text-red-600" />,
+                items: [t('jobmod-citizen-app.applications.items.1.description')]
+            },
+            {
+                title: t('jobmod-citizen-app.applications.items.2.title'),
+                icon: <FaGraduationCap className="text-red-600" />,
+                items: [t('jobmod-citizen-app.applications.items.2.description')]
+            },
+            {
+                title: t('jobmod-citizen-app.applications.items.3.title'),
+                icon: <FaHandshake className="text-red-600" />,
+                items: [t('jobmod-citizen-app.applications.items.3.description')]
+            },
+            {
+                title: t('jobmod-citizen-app.applications.items.4.title'),
+                icon: <FaGlobe className="text-red-600" />,
+                items: [t('jobmod-citizen-app.applications.items.4.description')]
+            }
+        ]
+    },
+    policyOutcomes: {
+        title: t('jobmod-citizen-app.policyOutcomes.title'),
+        headers: [t('jobmod-citizen-app.policyOutcomes.headers.0'), t('jobmod-citizen-app.policyOutcomes.headers.1')],
+        rows: [
+            [t('jobmod-citizen-app.policyOutcomes.rows.0.0'), t('jobmod-citizen-app.policyOutcomes.rows.0.1')],
+            [t('jobmod-citizen-app.policyOutcomes.rows.1.0'), t('jobmod-citizen-app.policyOutcomes.rows.1.1')],
+            [t('jobmod-citizen-app.policyOutcomes.rows.2.0'), t('jobmod-citizen-app.policyOutcomes.rows.2.1')],
+            [t('jobmod-citizen-app.policyOutcomes.rows.3.0'), t('jobmod-citizen-app.policyOutcomes.rows.3.1')],
+            [t('jobmod-citizen-app.policyOutcomes.rows.4.0'), t('jobmod-citizen-app.policyOutcomes.rows.4.1')],
+            [t('jobmod-citizen-app.policyOutcomes.rows.5.0'), t('jobmod-citizen-app.policyOutcomes.rows.5.1')]
+        ]
+    }
+})
+
+const getSmartInfrastructureContent = (t: any): SolutionContent => ({
+    slug: 'smart-workforce-infrastructure',
+    hero: {
+        title: t('smart-workforce-infrastructure.hero.title'),
+        subtitle: t('smart-workforce-infrastructure.hero.subtitle'),
+        image: '/images/smartcities/solutions/terminal.jpg'
+    },
+    intro: {
+        title: t('smart-workforce-infrastructure.intro.title'),
+        description: t('smart-workforce-infrastructure.intro.description'),
+        bullets: [
+            t('smart-workforce-infrastructure.intro.bullets.0'),
+            t('smart-workforce-infrastructure.intro.bullets.1'),
+            t('smart-workforce-infrastructure.intro.bullets.2')
+        ],
+        closing: t('smart-workforce-infrastructure.intro.closing')
+    },
+    comparison: {
+        title: t('smart-workforce-infrastructure.comparison.title'),
+        description: t('smart-workforce-infrastructure.comparison.description'),
+        headers: [
+            t('smart-workforce-infrastructure.comparison.headers.0'),
+            t('smart-workforce-infrastructure.comparison.headers.1'),
+            t('smart-workforce-infrastructure.comparison.headers.2')
+        ],
+        rows: [
+            [t('smart-workforce-infrastructure.comparison.rows.0.0'), t('smart-workforce-infrastructure.comparison.rows.0.1'), t('smart-workforce-infrastructure.comparison.rows.0.2')],
+            [t('smart-workforce-infrastructure.comparison.rows.1.0'), t('smart-workforce-infrastructure.comparison.rows.1.1'), t('smart-workforce-infrastructure.comparison.rows.1.2')]
+        ]
+    },
+    applications: {
+        title: t('smart-workforce-infrastructure.applications.title'),
+        items: [
+            {
+                title: t('smart-workforce-infrastructure.applications.items.0.title'),
+                description: t('smart-workforce-infrastructure.applications.items.0.description'),
+                icon: <FaMobileAlt className="text-red-600" />,
+                image: '/images/smartcities/solutions/people-conected.jpg',
+                items: [
+                    t('smart-workforce-infrastructure.applications.items.0.items.0'),
+                    t('smart-workforce-infrastructure.applications.items.0.items.1'),
+                    t('smart-workforce-infrastructure.applications.items.0.items.2'),
+                    t('smart-workforce-infrastructure.applications.items.0.items.3'),
+                    t('smart-workforce-infrastructure.applications.items.0.items.4'),
+                    t('smart-workforce-infrastructure.applications.items.0.items.5'),
+                    t('smart-workforce-infrastructure.applications.items.0.items.6')
+                ],
+                secondaryList: {
+                    title: t('smart-workforce-infrastructure.applications.items.0.deployment.title'),
+                    items: [
+                        t('smart-workforce-infrastructure.applications.items.0.deployment.items.0'),
+                        t('smart-workforce-infrastructure.applications.items.0.deployment.items.1'),
+                        t('smart-workforce-infrastructure.applications.items.0.deployment.items.2'),
+                        t('smart-workforce-infrastructure.applications.items.0.deployment.items.3'),
+                        t('smart-workforce-infrastructure.applications.items.0.deployment.items.4')
+                    ]
+                },
+                table: {
+                    title: t('smart-workforce-infrastructure.applications.items.0.technical.title'),
+                    headers: [t('smart-workforce-infrastructure.applications.items.0.technical.headers.0'), t('smart-workforce-infrastructure.applications.items.0.technical.headers.1')],
+                    rows: [
+                        [t('smart-workforce-infrastructure.applications.items.0.technical.rows.0.0'), t('smart-workforce-infrastructure.applications.items.0.technical.rows.0.1')],
+                        [t('smart-workforce-infrastructure.applications.items.0.technical.rows.1.0'), t('smart-workforce-infrastructure.applications.items.0.technical.rows.1.1')],
+                        [t('smart-workforce-infrastructure.applications.items.0.technical.rows.2.0'), t('smart-workforce-infrastructure.applications.items.0.technical.rows.2.1')],
+                        [t('smart-workforce-infrastructure.applications.items.0.technical.rows.3.0'), t('smart-workforce-infrastructure.applications.items.0.technical.rows.3.1')],
+                        [t('smart-workforce-infrastructure.applications.items.0.technical.rows.4.0'), t('smart-workforce-infrastructure.applications.items.0.technical.rows.4.1')]
+                    ]
+                },
+                closing: t('smart-workforce-infrastructure.applications.items.0.outcome')
+            },
+            {
+                title: t('smart-workforce-infrastructure.applications.items.1.title'),
+                description: t('smart-workforce-infrastructure.applications.items.1.description'),
+                icon: <FaBolt className="text-red-600" />,
+                image: '/images/smartcities/solutions/connectivity.jpg',
+                items: [
+                    t('smart-workforce-infrastructure.applications.items.1.items.0'),
+                    t('smart-workforce-infrastructure.applications.items.1.items.1'),
+                    t('smart-workforce-infrastructure.applications.items.1.items.2')
+                ],
+                secondaryList: {
+                    title: t('smart-workforce-infrastructure.applications.items.1.usecases.title'),
+                    items: [
+                        t('smart-workforce-infrastructure.applications.items.1.usecases.items.0'),
+                        t('smart-workforce-infrastructure.applications.items.1.usecases.items.1'),
+                        t('smart-workforce-infrastructure.applications.items.1.usecases.items.2'),
+                        t('smart-workforce-infrastructure.applications.items.1.usecases.items.3')
+                    ]
+                },
+                table: {
+                    title: t('smart-workforce-infrastructure.applications.items.1.technical.title'),
+                    headers: [t('smart-workforce-infrastructure.applications.items.1.technical.headers.0'), t('smart-workforce-infrastructure.applications.items.1.technical.headers.1')],
+                    rows: [
+                        [t('smart-workforce-infrastructure.applications.items.1.technical.rows.0.0'), t('smart-workforce-infrastructure.applications.items.1.technical.rows.0.1')],
+                        [t('smart-workforce-infrastructure.applications.items.1.technical.rows.1.0'), t('smart-workforce-infrastructure.applications.items.1.technical.rows.1.1')],
+                        [t('smart-workforce-infrastructure.applications.items.1.technical.rows.2.0'), t('smart-workforce-infrastructure.applications.items.1.technical.rows.2.1')],
+                        [t('smart-workforce-infrastructure.applications.items.1.technical.rows.3.0'), t('smart-workforce-infrastructure.applications.items.1.technical.rows.3.1')]
+                    ]
+                },
+                closing: t('smart-workforce-infrastructure.applications.items.1.outcome')
+            }
+        ]
+    },
+    policyOutcomes: {
+        title: t('smart-workforce-infrastructure.policyOutcomes.title'),
+        image: '/images/smartcities/solutions/infra.jpg',
+        headers: [t('smart-workforce-infrastructure.policyOutcomes.headers.0'), t('smart-workforce-infrastructure.policyOutcomes.headers.1')],
+        rows: [
+            [t('smart-workforce-infrastructure.policyOutcomes.rows.0.0'), t('smart-workforce-infrastructure.policyOutcomes.rows.0.1')],
+            [t('smart-workforce-infrastructure.policyOutcomes.rows.1.0'), t('smart-workforce-infrastructure.policyOutcomes.rows.1.1')],
+            [t('smart-workforce-infrastructure.policyOutcomes.rows.2.0'), t('smart-workforce-infrastructure.policyOutcomes.rows.2.1')],
+            [t('smart-workforce-infrastructure.policyOutcomes.rows.3.0'), t('smart-workforce-infrastructure.policyOutcomes.rows.3.1')],
+            [t('smart-workforce-infrastructure.policyOutcomes.rows.4.0'), t('smart-workforce-infrastructure.policyOutcomes.rows.4.1')]
+        ],
+        closing: t('smart-workforce-infrastructure.policyOutcomes.closing')
+    },
+    technicalAdvantages: {
+        title: t('smart-workforce-infrastructure.technicalAdvantages.title'),
+        headers: [t('smart-workforce-infrastructure.technicalAdvantages.headers.0')], // Single column list style
+        rows: [
+            [t('smart-workforce-infrastructure.technicalAdvantages.rows.0.0')],
+            [t('smart-workforce-infrastructure.technicalAdvantages.rows.1.0')],
+            [t('smart-workforce-infrastructure.technicalAdvantages.rows.2.0')],
+            [t('smart-workforce-infrastructure.technicalAdvantages.rows.3.0')],
+            [t('smart-workforce-infrastructure.technicalAdvantages.rows.4.0')]
+        ],
+        closing: t('smart-workforce-infrastructure.technicalAdvantages.closing')
     }
 })
 
@@ -507,6 +707,8 @@ export function getSolutionContent(slug: string, t: any) {
             return getDashboardsContent(t)
         case 'jobmod-citizen-app':
             return getJobModContent(t)
+        case 'smart-workforce-infrastructure':
+            return getSmartInfrastructureContent(t)
         default:
             return null
     }

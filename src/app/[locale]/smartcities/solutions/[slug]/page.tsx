@@ -14,7 +14,6 @@ export default async function SolutionPage({ params }: PageProps) {
     const resolvedParams = await params
     const { slug, locale } = resolvedParams
 
-    console.log(slug, locale)
     const messages = (await import(`../../../../../messages/${locale}.json`)).default
     const t = createTranslator({ locale, messages, namespace: 'Solutions' })
     const content = getSolutionContent(slug, t)
