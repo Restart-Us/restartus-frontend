@@ -1,0 +1,101 @@
+{
+  "hero": {
+    "title": "JobMod (JM1) — The AI Workforce Assistant for Everyone",
+    "subtitle": "One AI Assistant. Every Job Tool. One Simple Experience."
+  },
+  "intro": {
+    "title": "A New Kind of AI Assistant — Built for Work, Not Just Tasks",
+    "description": "JobMod (JM1) is the evolution of the RestartUs platform: a **pioneering, all-in-one AI workforce assistant** that brings together everything workers need to find jobs, build skills, and manage their careers—into a single, intelligent experience.\n\nToday’s workforce tools are fragmented across job boards, training platforms, government portals, document apps, and messaging tools. JobMod replaces this complexity with **one autonomous AI assistant**, designed specifically for workers at **any skill level**, from first jobs to career transitions.\n\nNo prompts. No technical setup. No learning curve.\nJobMod works for you.\n\nAt the core of JobMod is **JM1**, a 100% AI-driven, autonomous workforce agent that actively supports users throughout their working lives.",
+    "bullets": [
+      "Understands a user’s skills, goals, and constraints",
+      "Identifies relevant job opportunities aligned with real labor demand",
+      "Recommends training and upskilling linked to actual employment outcomes",
+      "Automates onboarding, profiles, and documentation",
+      "Organizes credentials, records, and career history securely"
+    ],
+    "closing": "Instead of searching, filtering, and applying across multiple platforms, users interact with **one AI companion** that orchestrates their employability end-to-end.\n\nThis shifts the experience from **job hunting** to **AI-guided career support**."
+  },
+  "technicalCapabilities": {
+    "title": "Designed for Real People, Real Conditions",
+    "groups": [
+      {
+        "title": "Accessibility by design",
+        "items": [
+          "Minimal steps to complete tasks",
+          "Visual, icon-based navigation",
+          "Offline caching and data-light syncing",
+          "Voice-assisted and multilingual input",
+          "Adaptive language that adjusts to the user’s profile"
+        ]
+      },
+      {
+        "title": "The experience is designed to work",
+        "items": [
+          "for first-time smartphone users",
+          "in low-bandwidth and rural environments",
+          "across languages, literacy levels, and industries",
+          "Ensures JobMod works just as well in dense cities as it does in remote regions—without excluding anyone."
+        ]
+      }
+    ]
+  },
+  "applications": {
+    "title": "What Users Can Do With JobMod",
+    "description": "All delivered through one AI-powered interface.",
+    "items": [
+      {
+        "title": "Digital Workforce Identity",
+        "description": "A secure, verified record of work history, credentials, and compliance."
+      },
+      {
+        "title": "AI Job Matching",
+        "description": "Continuous matching based on real skills, experience, and labor demand."
+      },
+      {
+        "title": "Skills & Career Pathways",
+        "description": "AI-guided learning routes connected to real jobs and economic needs."
+      },
+      {
+        "title": "Integrated Employment Services",
+        "description": "Access to benefits, programs, subsidies, and workforce initiatives."
+      },
+      {
+        "title": "Regional & Cross-Border Mobility",
+        "description": "Portable digital records that support work across regions and countries."
+      }
+    ]
+  },
+  "policyOutcomes": {
+    "title": "Impact at Scale",
+    "headers": [
+      "Area",
+      "Impact"
+    ],
+    "rows": [
+      [
+        "Workforce participation",
+        "Higher registration and engagement"
+      ],
+      [
+        "User experience",
+        "Simplified access to jobs and skills"
+      ],
+      [
+        "Public services",
+        "Lower administrative friction"
+      ],
+      [
+        "Labor transparency",
+        "One national access point"
+      ],
+      [
+        "Social inclusion",
+        "Stronger support for vulnerable groups"
+      ],
+      [
+        "Economic efficiency",
+        "Better talent allocation"
+      ]
+    ]
+  }
+}

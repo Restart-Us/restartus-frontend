@@ -1,0 +1,193 @@
+{
+  "hero": {
+    "title": "A New Physical Access Layer for Workforce Systems",
+    "subtitle": "Smart Workforce Terminal — Public Access to Jobs, Skills, and Digital Services"
+  },
+  "intro": {
+    "title": "Hardware & On-Site Workforce Systems",
+    "description": "Physical access points enabling employment services in rural, remote, and low-connectivity environments.\n\n### Extending Digital Workforce Infrastructure Beyond Urban Areas\n\nNot all regions have reliable internet, personal devices, or digital literacy. To ensure **universal workforce participation**, RestartUs provides physical access points for:",
+    "bullets": [
+      "public spaces and government offices",
+      "rural communities and industrial zones",
+      "high-traffic labor hubs"
+    ],
+    "closing": "These systems allow citizens to access employment pathways, skills training, and verified digital identity **without requiring a smartphone or constant connectivity**.\n\n**Objective:** nationwide digital workforce inclusion."
+  },
+  "comparison": {
+    "title": "Two Core Hardware Solutions",
+    "description": "RestartUs offers **two complementary on-site solutions** that form a hybrid digital-physical workforce network.",
+    "headers": [
+      "Device",
+      "Purpose",
+      "Environment"
+    ],
+    "rows": [
+      [
+        "Job Kiosk",
+        "Full self-service workforce access point",
+        "Government offices, public spaces, industry hubs"
+      ],
+      [
+        "iLearnBox",
+        "IoT device enabling offline learning & data sync",
+        "Rural, remote, low-connectivity areas"
+      ]
+    ]
+  },
+  "applications": {
+    "title": "",
+    "items": [
+      {
+        "title": "Solution 1 — Job Kiosk: Public Workforce Access Terminals",
+        "description": "A fully-featured, self-service digital employment station providing access to the platform **without requiring personal devices**.",
+        "items": [
+          "Digital identity & biometric verification",
+          "AI-driven job search and matching",
+          "Application submission and onboarding",
+          "Skills pathway recommendations",
+          "Document upload, printing, and management",
+          "Enrollment in workforce programs",
+          "Multi-language and low-literacy support"
+        ],
+        "deployment": {
+          "title": "Deployment Environments",
+          "items": [
+            "Labor and employment agencies",
+            "Municipal and government offices",
+            "Transportation hubs",
+            "Industrial zones and SEZs",
+            "Community centers and libraries"
+          ]
+        },
+        "technical": {
+          "title": "Technical Features",
+          "headers": [
+            "Feature",
+            "Benefit"
+          ],
+          "rows": [
+            [
+              "Touchscreen + voice interface",
+              "Inclusive for low-literacy users"
+            ],
+            [
+              "Biometric modules",
+              "Verified identity and fraud prevention"
+            ],
+            [
+              "Encrypted data sync",
+              "Secure connection to national systems"
+            ],
+            [
+              "Modular hardware",
+              "Optional printers, card readers, scanners"
+            ],
+            [
+              "Rugged design",
+              "Durable in high-use public spaces"
+            ]
+          ]
+        },
+        "outcome": "**Outcome:** a **physical gateway to digital workforce services**, reducing access barriers and increasing inclusion."
+      },
+      {
+        "title": "Solution 2 — iLearnBox: Offline & Low-Connectivity Workforce Access",
+        "description": "The **iLearnBox** is an IoT-enabled access point that supports workforce participation in areas **without reliable internet**.",
+        "items": [
+          "Local caching of training materials",
+          "Encrypted data sync when connectivity is available",
+          "Offline onboarding, skills training, and profile creation"
+        ],
+        "usecases": {
+          "title": "Use Cases",
+          "items": [
+            "Rural and low-income communities",
+            "Mining, oil, agriculture, and construction camps",
+            "Cross-border or transient workforce sites",
+            "Disaster recovery and emergency deployment"
+          ]
+        },
+        "technical": {
+          "title": "Technical Features",
+          "headers": [
+            "Feature",
+            "Benefit"
+          ],
+          "rows": [
+            [
+              "Local content server",
+              "Access training and onboarding offline"
+            ],
+            [
+              "Distributed data syncing",
+              "Gradual upload when connectivity is restored"
+            ],
+            [
+              "Battery or solar power options",
+              "Operates in remote regions"
+            ],
+            [
+              "Mesh networking capability",
+              "Supports multiple devices locally"
+            ]
+          ]
+        },
+        "outcome": "Designed to operate as **national workforce infrastructure**, even in challenging environments."
+      }
+    ]
+  },
+  "technicalAdvantages": {
+    "title": "Government & Public Sector Deployment",
+    "headers": [
+      "Typical Deployments"
+    ],
+    "rows": [
+      [
+        "National public employment service terminals"
+      ],
+      [
+        "Regional industrial recruitment centers"
+      ],
+      [
+        "Border & migration workforce verification points"
+      ],
+      [
+        "Rural education and training nodes"
+      ],
+      [
+        "NGO-supported workforce programs"
+      ]
+    ],
+    "closing": "**Provisioning includes:**\n\n*   Full software integration\n*   Sovereign-compliant data governance\n*   Cloud, sovereign cloud, or on-prem hosting"
+  },
+  "policyOutcomes": {
+    "title": "Strategic Impact",
+    "headers": [
+      "Impact Area",
+      "Outcome"
+    ],
+    "rows": [
+      [
+        "Digital inclusion",
+        "Citizens participate without personal devices"
+      ],
+      [
+        "Rural workforce mapping",
+        "Government collects labor data in remote areas"
+      ],
+      [
+        "Rapid national deployment",
+        "No need for full broadband coverage"
+      ],
+      [
+        "Upskilling at point of need",
+        "On-site training accessible offline"
+      ],
+      [
+        "Workforce activation",
+        "Engages informal and underserved labor segments"
+      ]
+    ],
+    "closing": "**Result:** workforce development moves from urban-centric to **national coverage**."
+  }
+}

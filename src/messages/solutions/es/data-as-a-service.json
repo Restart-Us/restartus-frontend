@@ -1,0 +1,155 @@
+{
+  "hero": {
+    "title": "Una Nueva Capa de Infraestructura de Datos para Sistemas de Fuerza Laboral",
+    "subtitle": "Datos Unificados de la Fuerza Laboral — La Base de los Sistemas Laborales Modernos"
+  },
+  "intro": {
+    "title": "DaaS: Infraestructura Nacional de Datos de la Fuerza Laboral",
+    "description": "Una columna vertebral de datos unificada que potencia la inteligencia laboral, la empleabilidad y la gobernanza digital.\n\n### Una Capa de Datos Soberana para Sistemas de Fuerza Laboral\n\nRestartUs proporciona una infraestructura de Datos como Servicio (DaaS) que integra conjuntos de datos de la fuerza laboral, educación, empleadores y economía en un único tejido de datos nacional unificado.\n\nA diferencia de los sistemas fragmentados construidos en torno a bases de datos aisladas, RestartUs ofrece **datos laborales continuos, validados e interoperables** que respaldan inteligencia en tiempo real para:",
+    "bullets": [
+      "Ciudadanos y demandantes de empleo",
+      "Agencias gubernamentales de fuerza laboral",
+      "Sistemas nacionales de educación y formación",
+      "Empleadores y clusters industriales",
+      "Redes de servicios públicos (social, vivienda, migración, movilidad)"
+    ],
+    "closing": "La plataforma funciona como un **motor de datos central** que potencia la toma de decisiones basada en IA y la optimización de la fuerza laboral en instituciones y regiones."
+  },
+  "comparison": {
+    "title": "Arquitectura de Datos Central",
+    "description": "RestartUs estructura los datos nacionales de la fuerza laboral en **cinco capas interconectadas**, garantizando precisión, trazabilidad y valor político.",
+    "closing": "Esta arquitectura por capas respalda la **soberanía, transparencia y auditabilidad de los datos**, requisitos necesarios para los sistemas nacionales.",
+    "headers": [
+      "Capa de Datos",
+      "Descripción",
+      "Impacto Político e Industrial"
+    ],
+    "rows": [
+      [
+        "Identidad y Perfiles",
+        "Usuarios, credenciales, antecedentes, verificación",
+        "Confianza, autenticación, prevención de fraude"
+      ],
+      [
+        "Competencias y Educación",
+        "Cursos, certificaciones, trayectorias, resultados de aprendizaje",
+        "Formación alineada con la demanda laboral"
+      ],
+      [
+        "Empleo y Demanda Laboral",
+        "Listas de empleo, necesidades del empleador, tendencias sectoriales",
+        "Planificación de la fuerza laboral y clusters económicos"
+      ],
+      [
+        "Movilidad y Transiciones",
+        "Cambios de empleo, flujos migratorios, trayectorias regionales",
+        "Movimiento de talento y asignación de recursos"
+      ],
+      [
+        "Desempeho y Resultados",
+        "Tasas de éxito, ROI de re-skilling, métricas de productividad",
+        "Política social y laboral basada en evidencia"
+      ]
+    ]
+  },
+  "mainFeatures": {
+    "title": "Datos Estratégicos Cruzados (USP)",
+    "description": "La mayoría de las plataformas almacenan datos. **RestartUs los correlaciona y los activa.**\n\nnuestro sistema cruza continuamente:\n\n* Perfiles ↔ educación verificada + credenciales\n* Demanda del empleador ↔ proyecciones de crecimiento del sector\n* Necesidades regionales ↔ capacidad de servicio\n* Brechas de competencias ↔ trayectorias de formación mapeadas\n* Apoyo social ↔ resultados de empleo\n\nEsto genera **inteligencia laboral en vivo**, no informes estáticos.\n\n**Ejemplo:**\nSi aumenta la demanda de técnicos de salud en una región, la plataforma:\n1. Mapea el talento local disponible\n2. Identifica las competencias faltantes\n3. Dirige a los usuarios a proveedores de formación específicos\n4. Predice las tasas de éxito en la colocación\n5. Alerta a las agencias públicas sobre las brechas en la fuerza laboral\n\nEsto desplaza la política laboral de una gobernanza **reactiva** a una **predictiva**."
+  },
+  "technicalCapabilities": {
+    "title": "Capacidades Técnicas",
+    "groups": [
+      {
+        "title": "Integración de Datos e Interoperabilidad",
+        "items": [
+          "Conexiones API con sistemas públicos, bienestar, educación, RR.HH., nómina",
+          "Esquemas estandarizados y modelos de datos estructurados",
+          "Opciones de alojamiento en nube pública, privada o soberana"
+        ]
+      },
+      {
+        "title": "Procesamiento de Datos en Tiempo Real",
+        "items": [
+          "Pipelines de datos en streaming en lugar de cargas periódicas",
+          "Capas continuas de enriquecimiento y validación",
+          "Verificación de identidad y credenciales resistente al fraude"
+        ]
+      },
+      {
+        "title": "Gobernanza de Datos Soberana",
+        "items": [
+          "Alojamiento localizado alineado con el cumplimiento nacional",
+          "Controles de acceso por niveles para diferentes agencias",
+          "Dashboards de auditoría regulatoria con trazabilidad completa"
+        ]
+      }
+    ]
+  },
+  "applications": {
+    "title": "Aplicaciones Nacionales Estratégicas",
+    "items": [
+      {
+        "title": "Gobernanza del Mercado Laboral",
+        "items": [
+          "Dashboards en vivo para ministerios y agencias de empleo",
+          "Tendencias de desempleo y participación",
+          "Escasez a nivel sectorial",
+          "Creación de empleo y señales de demanda"
+        ]
+      },
+      {
+        "title": "Planificación de la Fuerza Laboral para Zonas Económicas",
+        "items": [
+          "Previsión de IA alineada con los sectores prioritarios nacionales",
+          "Logística y corredores industriales",
+          "Pipelines de fuerza laboral en salud",
+          "Sectores de turismo, agricultura, energía",
+          "Demanda de talento en el servicio público"
+        ]
+      },
+      {
+        "title": "Alineación de Educación y Formación",
+        "items": [
+          "Mapea la oferta de formación con la demanda laboral real",
+          "Dirige a los ciudadanos a programas vinculados a resultados laborales"
+        ]
+      },
+      {
+        "title": "Integración de Servicios Sociales y Públicos",
+        "items": [
+          "Conecta beneficios sociales, subsidios y programas de movilidad directamente con trayectorias laborales"
+        ]
+      }
+    ]
+  },
+  "policyOutcomes": {
+    "title": "Impacto a Nivel de Política",
+    "headers": [
+      "Resultado",
+      "Resultado Medible"
+    ],
+    "closing": "DaaS no es una herramienta de informes — **es un componente central del gobierno digital moderno y de la infraestructura empresarial.**",
+    "rows": [
+      [
+        "Reducción del desajuste de competencias",
+        "Formación alineada con las necesidades económicas"
+      ],
+      [
+        "Mayor movilidad laboral",
+        "Registros de trabajo digitales verificados en todas las regiones"
+      ],
+      [
+        "Colocaciones laborales más rápidas",
+        "El emparejamiento autónomo reemplaza flujos de trabajo manuales"
+      ],
+      [
+        "Optimización del gasto público",
+        "Asignación de fondos de formación basada en datos"
+      ],
+      [
+        "Mayor resiliencia económica",
+        "Previsión de competencias futuras para la planificación nacional"
+      ]
+    ]
+  }
+}

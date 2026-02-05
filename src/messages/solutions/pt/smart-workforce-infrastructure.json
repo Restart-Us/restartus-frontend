@@ -1,0 +1,193 @@
+{
+  "hero": {
+    "title": "Uma Nova Camada de Acesso Físico para Sistemas de Força de Trabalho",
+    "subtitle": "Terminal de Força de Trabalho Inteligente — Acesso Público a Empregos, Competências e Serviços Digitais"
+  },
+  "intro": {
+    "title": "Hardware e Sistemas de Força de Trabalho Locais",
+    "description": "Pontos de acesso físico que permitem serviços de emprego em ambientes rurais, remotos e de baixa conectividade.\n\n### Estendendo a Infraestrutura Digital de Força de Trabalho Além das Áreas Urbanas\n\nNem todas as regiões têm internet fiável, dispositivos pessoais ou literacia digital. Para garantir a **participação universal da força de trabalho**, a RestartUs fornece pontos de acesso físico para:",
+    "bullets": [
+      "espaços públicos e escritórios governamentais",
+      "comunidades rurais e zonas industriais",
+      "centros de trabalho de alto tráfego"
+    ],
+    "closing": "Estes sistemas permitem aos cidadãos aceder a caminhos de emprego, formação de competências e identidade digital verificada **sem necessitar de um smartphone ou conectividade constante**.\n\n**Objetivo:** inclusão digital da força de trabalho a nível nacional."
+  },
+  "comparison": {
+    "title": "Duas Soluções de Hardware Principais",
+    "description": "A RestartUs oferece **duas soluções locais complementares** que formam uma rede de força de trabalho híbrida digital-física.",
+    "headers": [
+      "Dispositivo",
+      "Objetivo",
+      "Ambiente"
+    ],
+    "rows": [
+      [
+        "**Quiosque de Emprego**",
+        "Ponto de acesso de força de trabalho totalmente self-service",
+        "Escritórios governamentais, espaços públicos, centros industriais"
+      ],
+      [
+        "**iLearnBox**",
+        "Dispositivo IoT que permite aprendizagem offline e sincronização de dados",
+        "Áreas rurais, remotas e de baixa conectividade"
+      ]
+    ]
+  },
+  "applications": {
+    "title": "",
+    "items": [
+      {
+        "title": "Solução 1 — Quiosque de Emprego: Terminais de Acesso Público à Força de Trabalho",
+        "description": "Uma estação de emprego digital completa e self-service que fornece acesso à plataforma **sem necessitar de dispositivos pessoais**.",
+        "items": [
+          "Identidade digital e verificação biométrica",
+          "Pesquisa e correspondência de emprego impulsionada por IA",
+          "Submissão de candidaturas e integração",
+          "Recomendações de caminhos de competências",
+          "Carregamento, impressão e gestão de documentos",
+          "Inscrição em programas de força de trabalho",
+          "Suporte multilingue e para baixa literacia"
+        ],
+        "deployment": {
+          "title": "Ambientes de Implantação",
+          "items": [
+            "Agências de trabalho e emprego",
+            "Escritórios municipais e governamentais",
+            "Centros de transporte",
+            "Zonas industriais e ZEEs",
+            "Centros comunitários e bibliotecas"
+          ]
+        },
+        "technical": {
+          "title": "Características Técnicas",
+          "headers": [
+            "Característica",
+            "Benefício"
+          ],
+          "rows": [
+            [
+              "Ecrã tátil + interface de voz",
+              "Inclusivo para utilizadores com baixa literacia"
+            ],
+            [
+              "Módulos biométricos",
+              "Identidade verificada e prevenção de fraude"
+            ],
+            [
+              "Sincronização de dados encriptada",
+              "Ligação segura aos sistemas nacionais"
+            ],
+            [
+              "Hardware modular",
+              "Impressoras opcionais, leitores de cartões, scanners"
+            ],
+            [
+              "Design robusto",
+              "Durável em espaços públicos de uso intensivo"
+            ]
+          ]
+        },
+        "outcome": "**Resultado:** um **portal físico para serviços digitais de força de trabalho**, reduzindo as barreiras de acesso e aumentando a inclusão."
+      },
+      {
+        "title": "Solução 2 — iLearnBox: Acesso à Força de Trabalho Offline e de Baixa Conectividade",
+        "description": "O **iLearnBox** é um ponto de acesso ativado por IoT que apoia a participação da força de trabalho em áreas **sem internet fiável**.",
+        "items": [
+          "Cache local de materiais de formação",
+          "Sincronização de dados encriptada quando a conectividade está disponível",
+          "Integração offline, formação de competências e criação de perfil"
+        ],
+        "usecases": {
+          "title": "Casos de Uso",
+          "items": [
+            "Comunidades rurais e de baixo rendimento",
+            "Campos de mineração, petróleo, agricultura e construção",
+            "Locais de força de trabalho transfronteiriça ou transitória",
+            "Recuperação de desastres e implantação de emergência"
+          ]
+        },
+        "technical": {
+          "title": "Características Técnicas",
+          "headers": [
+            "Característica",
+            "Benefício"
+          ],
+          "rows": [
+            [
+              "Servidor de conteúdo local",
+              "Aceder a formação e integração offline"
+            ],
+            [
+              "Sincronização de dados distribuída",
+              "Carregamento gradual quando a conectividade é restaurada"
+            ],
+            [
+              "Opções de bateria ou energia solar",
+              "Opera em regiões remotas"
+            ],
+            [
+              "Capacidade de rede Mesh",
+              "Suporta múltiplos dispositivos localmente"
+            ]
+          ]
+        },
+        "outcome": "Concebido para operar como **infraestrutura nacional de força de trabalho**, mesmo em ambientes desafiadores."
+      }
+    ]
+  },
+  "technicalAdvantages": {
+    "title": "Implantação Governamental e no Setor Público",
+    "headers": [
+      "Implantações Típicas"
+    ],
+    "rows": [
+      [
+        "Terminais nacionais de serviço público de emprego"
+      ],
+      [
+        "Centros regionais de recrutamento industrial"
+      ],
+      [
+        "Pontos de verificação de força de trabalho fronteiriça e migratória"
+      ],
+      [
+        "Nós de educação e formação rural"
+      ],
+      [
+        "Programas de força de trabalho apoiados por ONG"
+      ]
+    ],
+    "closing": "**O fornecimento inclui:**\n\n*   Integração completa de software\n*   Governança de dados compatível com soberania\n*   Alojamento na nuvem, nuvem soberana ou local"
+  },
+  "policyOutcomes": {
+    "title": "Impacto Estratégico",
+    "headers": [
+      "Área de Impacto",
+      "Resultado"
+    ],
+    "rows": [
+      [
+        "Inclusão digital",
+        "Cidadãos participam sem dispositivos pessoais"
+      ],
+      [
+        "Mapeamento da força de trabalho rural",
+        "Governo recolhe dados de trabalho em áreas remotas"
+      ],
+      [
+        "Implantação nacional rápida",
+        "Sem necessidade de cobertura total de banda larga"
+      ],
+      [
+        "Qualificação no ponto de necessidade",
+        "Formação no local acessível offline"
+      ],
+      [
+        "Ativação da força de trabalho",
+        "Envolve segmentos de trabalho informais e mal servidos"
+      ]
+    ],
+    "closing": "**Resultado:** o desenvolvimento da força de trabalho muda de centrado no urbano para **cobertura nacional**."
+  }
+}

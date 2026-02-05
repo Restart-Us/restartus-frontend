@@ -1,0 +1,155 @@
+{
+  "hero": {
+    "title": "A New Data Infrastructure Layer for Workforce Systems",
+    "subtitle": "Unified Workforce Data — The Foundation of Modern Labour Systems"
+  },
+  "intro": {
+    "title": "DaaS: National Workforce Data Infrastructure",
+    "description": "A unified data backbone powering labor intelligence, employability, and digital governance.\n\n### A Sovereign Data Layer for Workforce Systems\n\nRestartUs provides a Data-as-a-Service (DaaS) infrastructure that integrates workforce, education, employer, and economic datasets into one unified national data fabric.\n\nUnlike fragmented systems built around isolated databases, RestartUs delivers **continuous, validated, and interoperable labor data** supporting real-time intelligence for:",
+    "bullets": [
+      "Citizens and jobseekers",
+      "Government workforce agencies",
+      "National education and training systems",
+      "Employers and industry clusters",
+      "Public service networks (social, housing, migration, mobility)"
+    ],
+    "closing": "The platform functions as a **central data engine** that powers AI-driven decision-making and workforce optimization across institutions and regions."
+  },
+  "comparison": {
+    "title": "Core Data Architecture",
+    "description": "RestartUs structures national workforce data across **five interconnected layers**, ensuring precision, traceability, and policy value.",
+    "closing": "This layered architecture supports **data sovereignty, transparency, and auditability**—required for national systems.",
+    "headers": [
+      "Data Layer",
+      "Description",
+      "Policy & Industry Impact"
+    ],
+    "rows": [
+      [
+        "Identity & Profiles",
+        "Users, credentials, background, verification",
+        "Trust, authentication, fraud prevention"
+      ],
+      [
+        "Skills & Education",
+        "Courses, certifications, pathways, learning outcomes",
+        "Training aligned to labor demand"
+      ],
+      [
+        "Employment & Labor Demand",
+        "Job listings, employer needs, sector demand trends",
+        "Workforce planning & economic clusters"
+      ],
+      [
+        "Mobility & Transitions",
+        "Job changes, migration flows, cross-regional pathways",
+        "Talent movement & resource allocation"
+      ],
+      [
+        "Performance & Outcomes",
+        "Success rates, reskilling ROI, productivity metrics",
+        "Evidence-based social and labor policy"
+      ]
+    ]
+  },
+  "mainFeatures": {
+    "title": "Cross-Linked Strategic Data (USP)",
+    "description": "Most platforms store data. **RestartUs correlates and activates it.**\n\nOur system continuously cross-links:\n\n* Profiles ↔ verified education + credentials\n* Employer demand ↔ sector growth projections\n* Regional needs ↔ service capacity\n* Skill gaps ↔ mapped training pathways\n* Social support ↔ employment outcomes\n\nThis generates **live labor intelligence**, not static reports.\n\n**Example:**\nIf demand increases for healthcare technicians in a region, the platform:\n1. Maps available local talent\n2. Identifies missing skills\n3. Routes users to targeted training providers\n4. Predicts placement success rates\n5. Alerts public agencies to workforce gaps\n\nThis shifts labor policy from **reactive** to **predictive** governance."
+  },
+  "technicalCapabilities": {
+    "title": "Technical Capabilities",
+    "groups": [
+      {
+        "title": "Data Integration & Interoperability",
+        "items": [
+          "API connections to public systems, welfare, education, HR, payroll",
+          "Standardized schemas and structured data models",
+          "Public cloud, private cloud, or sovereign hosting options"
+        ]
+      },
+      {
+        "title": "Real-Time Data Processing",
+        "items": [
+          "Streaming data pipelines instead of periodic uploads",
+          "Continuous enrichment and validation layers",
+          "Fraud-resistant identity and credential verification"
+        ]
+      },
+      {
+        "title": "Sovereign Data Governance",
+        "items": [
+          "Localized hosting aligned to national compliance",
+          "Tier-based access controls for different agencies",
+          "Regulatory audit dashboards with full traceability"
+        ]
+      }
+    ]
+  },
+  "applications": {
+    "title": "Strategic National Applications",
+    "items": [
+      {
+        "title": "Labor Market Governance",
+        "items": [
+          "Live dashboards for ministries and employment agencies",
+          "Unemployment and participation trends",
+          "Sector-level shortages",
+          "Job creation and demand signals"
+        ]
+      },
+      {
+        "title": "Workforce Planning for Economic Zones",
+        "items": [
+          "AI forecasting aligned to national priority sectors",
+          "Logistics and industrial corridors",
+          "Healthcare workforce pipelines",
+          "Tourism, agriculture, energy sectors",
+          "Public service talent demand"
+        ]
+      },
+      {
+        "title": "Education & Training Alignment",
+        "items": [
+          "Maps training supply to real labor demand",
+          "Routes citizens to programs linked to employment outcomes"
+        ]
+      },
+      {
+        "title": "Social and Public Service Integration",
+        "items": [
+          "Connects welfare benefits, subsidies, and mobility programs directly to work pathways"
+        ]
+      }
+    ]
+  },
+  "policyOutcomes": {
+    "title": "Policy-Level Impact",
+    "headers": [
+      "Outcome",
+      "Measurable Result"
+    ],
+    "closing": "DaaS is not a reporting tool—**it is a core component of modern digital government and enterprise infrastructure.**",
+    "rows": [
+      [
+        "Reduced skills mismatch",
+        "Training aligned to economic needs"
+      ],
+      [
+        "Higher labor mobility",
+        "Verified digital work records across regions"
+      ],
+      [
+        "Faster job placements",
+        "Autonomous matching replaces manual workflows"
+      ],
+      [
+        "Optimized public spending",
+        "Data-driven allocation of training funds"
+      ],
+      [
+        "Stronger economic resilience",
+        "Future-skills forecasting for national planning"
+      ]
+    ]
+  }
+}

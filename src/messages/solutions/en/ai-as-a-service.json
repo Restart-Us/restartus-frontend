@@ -1,0 +1,157 @@
+{
+  "hero": {
+    "title": "A New Class of AI-as-a-Service for Workforce Systems",
+    "subtitle": "Autonomous Workforce Intelligence — The AI Core of Next-Generation Labour Systems"
+  },
+  "intro": {
+    "title": "The AI Infrastructure Advancing the Modernisation of National Workforce Systems Through Unified Data, Analytics, and Automation",
+    "description": "RestartUs delivers AIaaS — Autonomous Workforce Intelligence as a Service — a full-stack AI infrastructure that governments and public institutions can deploy as a core national system.\n\nThis is not a job platform. It is AI delivered as sovereign workforce infrastructure, providing:",
+    "bullets": [
+      "real-time labor analytics",
+      "multi-layer skills and talent mapping",
+      "AI-driven employability engines",
+      "predictive modeling and scenario simulation",
+      "automated labor market orchestration"
+    ],
+    "closing": "Rather than simply processing job data, RestartUs AIaaS actively manages labor supply, demand, mobility, and skills development across government, industry, and education.\n\n**AIaaS turns workforce governance into an intelligent, self-optimizing system.**"
+  },
+  "comparison": {
+    "title": "Why AIaaS Matters for Workforce Transformation",
+    "description": "Legacy workforce systems are built around fragmented tools: disconnected databases, static listings, slow reporting, manual matching workflows.\n\nRestartUs replaces this with **continuous, autonomous AI intelligence.**",
+    "headers": [
+      "Capability",
+      "Legacy Systems",
+      "RestartUs AIaaS"
+    ],
+    "closing": "**AIaaS elevates workforce management from tracking labor markets → to orchestrating labor systems.**",
+    "rows": [
+      [
+        "Labor data",
+        "Historical snapshots",
+        "Real-time + predictive"
+      ],
+      [
+        "Talent matching",
+        "Manual decisions",
+        "Autonomous + continuous"
+      ],
+      [
+        "Workforce planning",
+        "Reactive",
+        "Proactive simulations"
+      ],
+      [
+        "Skills mapping",
+        "Generic",
+        "Dynamic + individualized"
+      ],
+      [
+        "Policy modeling",
+        "Offline research",
+        "Live scenario simulation"
+      ]
+    ]
+  },
+  "mainFeatures": {
+    "title": "Core Autonomous Intelligence Engines (AIaaS Architecture)",
+    "description": "AIaaS is built on continuously operating AI engines, each designed to automate, optimize, and interconnect national labor systems.",
+    "items": [
+      {
+        "title": "AI Labor Market Orchestration Engine",
+        "description": "Automatically matches skills, jobs, and regional needs in real time, optimizing labor flows at scale."
+      },
+      {
+        "title": "Skill Pathway Intelligence Engine",
+        "description": "Identifies skill gaps, predicts career transitions, and auto-routes individuals into training and progression pathways."
+      },
+      {
+        "title": "Predictive Workforce Simulation Engine",
+        "description": "Simulates talent shortages, migration patterns, automation impacts, training ROI, and sector-level economic alignment. Used for national workforce planning and policy optimization."
+      },
+      {
+        "title": "Credential & Compliance Engine",
+        "description": "Verifies identity, qualifications, employment history, and regulatory status through a secure, trusted digital ledger."
+      },
+      {
+        "title": "Workforce Data Infrastructure Layer (DaaS)",
+        "description": "A unified labor data fabric integrating government systems, employer datasets, education networks, and national ID systems. AIaaS operates on top of this structured, sovereign data layer."
+      }
+    ]
+  },
+  "applications": {
+    "title": "Real-World Applications of AIaaS (Outcome-Driven)",
+    "items": [
+      {
+        "title": "Government Workforce Agencies",
+        "items": [
+          "Autonomous job matching",
+          "Real-time market intelligence",
+          "Automated program placement",
+          "Reduced administrative overhead"
+        ]
+      },
+      {
+        "title": "Public Policy & Social Programs",
+        "items": [
+          "Data-driven reskilling programs",
+          "Workforce mobility forecasting",
+          "National productivity dashboards"
+        ]
+      },
+      {
+        "title": "Industrial & Economic Zones",
+        "items": [
+          "AI-built talent pipelines",
+          "Sector workforce forecasting",
+          "Labor capacity modeling"
+        ]
+      },
+      {
+        "title": "Education & Upskilling Systems",
+        "items": [
+          "AI-mapped curriculum alignment",
+          "Verification of credentials",
+          "Feedback loops on training effectiveness"
+        ]
+      },
+      {
+        "title": "Cross-Regional & Cross-Border Mobility",
+        "items": [
+          "Portable verified labor identities",
+          "Regulatory alignment",
+          "Secure institutional data exchange"
+        ]
+      }
+    ]
+  },
+  "policyOutcomes": {
+    "title": "Policy-Level Outcomes Powered by AIaaS",
+    "headers": [
+      "Impact Area",
+      "Result"
+    ],
+    "closing": "AIaaS transforms RestartUs from a digital tool into **critical national workforce infrastructure.**",
+    "rows": [
+      [
+        "Employment Efficiency",
+        "Higher placement rates, reduced friction"
+      ],
+      [
+        "Economic Planning",
+        "Workforce aligned with national priorities"
+      ],
+      [
+        "Social Outcomes",
+        "Lower unemployment, fewer skill mismatches"
+      ],
+      [
+        "Data Sovereignty",
+        "National ownership of workforce data"
+      ],
+      [
+        "Digital Government",
+        "Lower administrative cost + automation"
+      ]
+    ]
+  }
+}

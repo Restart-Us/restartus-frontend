@@ -9,6 +9,7 @@ import { Analytics } from '@/shared/components/analytics'
 import { baseSource } from '@/lib/utils'
 import { generateHreflangAlternates } from '@/lib/hreflang'
 import { Metadata } from 'next'
+import { loadMessages } from '@/lib/loadMessages'
 
 const fontSans = FontSans({
   subsets: ['latin'],
@@ -39,13 +40,8 @@ export default async function LocaleLayout({
   children: React.ReactNode
   params: any
 }) {
-  let messages
-
-  try {
-    messages = (await import(`../../../smart-cities/messages/${locale}.json`)).default
-  } catch (error) {
-    notFound()
-  }
+  // Load messages using the new utility that merges solutions
+  const messages = await loadMessages(locale)
 
   return (
     <html lang={locale}>

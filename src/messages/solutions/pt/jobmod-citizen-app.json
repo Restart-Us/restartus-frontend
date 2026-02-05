@@ -1,0 +1,101 @@
+{
+  "hero": {
+    "title": "JobMod (JM1) — O Assistente de Força de Trabalho com IA para Todos",
+    "subtitle": "Um Assistente de IA. Todas as Ferramentas de Trabalho. Uma Experiência Simples."
+  },
+  "intro": {
+    "title": "Um Novo Tipo de Assistente de IA — Construído para o Trabalho, Não Apenas Tarefas",
+    "description": "O JobMod (JM1) é a evolução da plataforma RestartUs: um **assistente de força de trabalho pioneiro e tudo-em-um, impulsionado por IA**, que reúne tudo o que os trabalhadores precisam para encontrar empregos, desenvolver habilidades e gerir suas carreiras—numa única experiência inteligente.\n\nAs ferramentas de trabalho atuais estão fragmentadas em quadros de empregos, plataformas de formação, portais governamentais, aplicações de documentos e ferramentas de mensagens. O JobMod substitui essa complexidade por **um assistente de IA autónomo**, concebido especificamente para trabalhadores de **qualquer nível de qualificação**, desde o primeiro emprego até transições de carreira.\n\nSem comandos complexos. Sem configuração técnica. Sem curva de aprendizagem.\nO JobMod trabalha para si.\n\nNo centro do JobMod está o **JM1**, um agente de força de trabalho 100% impulsionado por IA e autónomo que apoia ativamente os utilizadores ao longo da sua vida profissional.",
+    "bullets": [
+      "Compreende as competências, objetivos e restrições do utilizador",
+      "Identifica oportunidades de emprego relevantes alinhadas com a procura real de trabalho",
+      "Recomenda formação e qualificação ligadas a resultados reais de emprego",
+      "Automatiza a integração, perfis e documentação",
+      "Organiza credenciais, registos e histórico de carreira de forma segura"
+    ],
+    "closing": "Em vez de pesquisar, filtrar e candidatar-se em múltiplas plataformas, os utilizadores interagem com **um companheiro de IA** que orquestra a sua empregabilidade de ponta a ponta.\n\nIsto muda a experiência de **procura de emprego** para **apoio de carreira guiado por IA**."
+  },
+  "technicalCapabilities": {
+    "title": "Concebido para Pessoas Reais, Condições Reais",
+    "groups": [
+      {
+        "title": "Acessibilidade por design",
+        "items": [
+          "Passos mínimos para completar tarefas",
+          "Navegação visual baseada em ícones",
+          "Cache offline e sincronização leve de dados",
+          "Entrada assistida por voz e multilingue",
+          "Linguagem adaptativa que se ajusta ao perfil do utilizador"
+        ]
+      },
+      {
+        "title": "A experiência é concebida para funcionar",
+        "items": [
+          "para utilizadores de smartphones pela primeira vez",
+          "em ambientes rurais e de baixa largura de banda",
+          "através de línguas, níveis de literacia e indústrias",
+          "Garante que o JobMod funciona tão bem em cidades densas como em regiões remotas—sem excluir ninguém."
+        ]
+      }
+    ]
+  },
+  "applications": {
+    "title": "O Que os Utilizadores Podem Fazer Com o JobMod",
+    "description": "Tudo entregue através de uma interface impulsionada por IA.",
+    "items": [
+      {
+        "title": "Identidade Digital de Força de Trabalho",
+        "description": "Um registo seguro e verificado do histórico de trabalho, credenciais e conformidade."
+      },
+      {
+        "title": "Correspondência de Emprego com IA",
+        "description": "Correspondência contínua baseada em competências reais, experiência e procura de trabalho."
+      },
+      {
+        "title": "Competências e Caminhos de Carreira",
+        "description": "Rotas de aprendizagem guiadas por IA ligadas a empregos reais e necessidades económicas."
+      },
+      {
+        "title": "Serviços de Emprego Integrados",
+        "description": "Acesso a benefícios, programas, subsídios e iniciativas de força de trabalho."
+      },
+      {
+        "title": "Mobilidade Regional e Transfronteiriça",
+        "description": "Registos digitais portáteis que apoiam o trabalho através de regiões e países."
+      }
+    ]
+  },
+  "policyOutcomes": {
+    "title": "Impacto em Escala",
+    "headers": [
+      "Área",
+      "Impacto"
+    ],
+    "rows": [
+      [
+        "Participação da força de trabalho",
+        "Maior registo e envolvimento"
+      ],
+      [
+        "Experiência do utilizador",
+        "Acesso simplificado a empregos e competências"
+      ],
+      [
+        "Serviços públicos",
+        "Menor atrito administrativo"
+      ],
+      [
+        "Transparência laboral",
+        "Um ponto de acesso nacional"
+      ],
+      [
+        "Inclusão social",
+        "Apoio mais forte para grupos vulneráveis"
+      ],
+      [
+        "Eficiência económica",
+        "Melhor alocação de talentos"
+      ]
+    ]
+  }
+}

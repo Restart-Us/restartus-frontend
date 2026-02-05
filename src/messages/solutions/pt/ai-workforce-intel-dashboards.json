@@ -1,0 +1,172 @@
+{
+  "hero": {
+    "title": "Uma Nova Camada de Análise de IA para Sistemas de Força de Trabalho",
+    "subtitle": "Dashboards de Inteligência da Força de Trabalho IA — Insights em Tempo Real para Modernos Sistemas Laborais"
+  },
+  "intro": {
+    "title": "Dashboards e Inteligência",
+    "description": "Análise da força de trabalho em tempo real para governação digital, estratégia empresarial e planeamento económico.\n\n### Uma Plataforma de Inteligência Estratégica para Sistemas Laborais\n\nA RestartUs fornece dashboards centralizados e ambientes analíticos concebidos para **governos, autoridades regionais e grandes empresas que operam em setores económicos estratégicos**.\n\nA plataforma unifica conjuntos de dados fragmentados da força de trabalho, educação e empregadores em **inteligência pronta para decisão em tempo real**, suportando:",
+    "bullets": [
+      "monitorização do mercado de trabalho",
+      "acompanhamento do desempenho de programas de força de trabalho",
+      "planeamento preditivo de competências e economia",
+      "benchmarking regional, setorial e empresarial"
+    ],
+    "closing": "Isto desloca a gestão da força de trabalho — tanto na perspectiva da **política pública** como do **planeamento empresarial** — de ciclos de relatórios manuais para a **execução contínua e orientada por inteligência**."
+  },
+  "comparison": {
+    "title": "Benchmarking Regional, Setorial e Empresarial",
+    "description": "Uma capacidade central é a **comparação em tempo real** entre cidades, regiões, setores e clusters de empresas — permitindo que tanto decisores políticos como líderes da indústria identifiquem pontos fortes, riscos e oportunidades de crescimento.",
+    "headers": [
+      "Dimensão de Comparação",
+      "Propósito Estratégico"
+    ],
+    "closing": "Estes insights apoiam **estratégias nacionais de força de trabalho, planeamento de expansão empresarial e decisões de investimento baseadas em evidências**.",
+    "rows": [
+      [
+        "Taxas de emprego",
+        "Identificar regiões de alto desempenho"
+      ],
+      [
+        "Tendências de procura setorial",
+        "Guiar o investimento empresarial e incentivos públicos"
+      ],
+      [
+        "Lacunas e resultados de formação",
+        "Alinhar a educação com os requisitos da indústria"
+      ],
+      [
+        "Mobilidade da força de trabalho",
+        "Rastrear fluxos laborais regionais e setoriais"
+      ],
+      [
+        "Indicadores de produtividade",
+        "Avaliar a produção e capacidade económica"
+      ]
+    ]
+  },
+  "mainFeatures": {
+    "title": "Capacidades de Inteligência Central",
+    "items": [
+      {
+        "title": "Métricas da Força de Trabalho ao Vivo",
+        "description": "Mudanças no emprego/desemprego, sinais de procura específicos do setor, tendências de vagas, movimento salarial, taxas de rotatividade."
+      },
+      {
+        "title": "Modelagem Preditiva Económica e da Força de Trabalho",
+        "description": "Previsão de oferta e procura de mão-de-obra, modelagem de impacto da automação e tecnologia, análise demográfica e de fluxos populacionais, cenários de risco/resiliência."
+      },
+      {
+        "title": "Monitorização de Programas, Políticas e Iniciativas",
+        "description": "Resultados de programas públicos de emprego, requalificação liderada por empresas e pipelines de talentos, avaliação de custo-impacto e ROI, análise de participação por região/setor."
+      },
+      {
+        "title": "Alertas em Tempo Real e Apoio à Decisão",
+        "description": "Alertas automatizados notificam as autoridades públicas e partes interessadas das empresas quando as condições da força de trabalho mudam, permitindo uma resposta rápida e coordenada."
+      }
+    ]
+  },
+  "technicalCapabilities": {
+    "title": "Fontes de Dados que Potenciam os Dashboards",
+    "groups": [
+      {
+        "title": "A plataforma ingere e correlaciona dados de múltiplas fontes de todo o ecossistema da força de trabalho:",
+        "items": [
+          "Identidades laborais digitais verificadas e registos de emprego",
+          "Sinais de procura e contratação submetidos pelos empregadores",
+          "Bases de dados administrativas e laborais governamentais",
+          "Sistemas de educação, certificação e formação",
+          "Sistemas de RH e planeamento da força de trabalho das empresas",
+          "Incentivos públicos, benefícios e utilização de serviços"
+        ]
+      },
+      {
+        "title": "Validação",
+        "items": [
+          "Todos os dados são **validados, cruzados e normalizados** num único tecido analítico, garantindo a consistência na tomada de decisões públicas e empresariais."
+        ]
+      }
+    ]
+  },
+  "applications": {
+    "title": "Smart Cities, Serviços Públicos e Integração Empresarial",
+    "description": "A camada de dashboard alinha-se com a **infraestrutura de smart city** e os **sistemas de força de trabalho empresariais**, funcionando como uma camada de inteligência partilhada para todos os stakeholders:",
+    "closing": "Em vez de funcionar como uma ferramenta de relatório passiva, os dashboards servem como um **sistema operativo ativo**:\n\n* **Sistemas Públicos:** O emprego torna-se um **sinal económico em tempo real e mensurável** dentro das smart cities e indústrias estratégicas.\n* **Sistemas Empresariais:** Os empregadores ganham **visibilidade direta** sobre os talentos regionais e as mudanças de competências, permitindo-lhes alinhar a contratação com a expansão do negócio.",
+    "items": [
+      {
+        "title": "Sistemas Públicos",
+        "items": [
+          "Gabinetes de emprego e trabalho",
+          "Serviços de assistência social e mobilidade",
+          "Redes de educação e formação",
+          "Autoridades de desenvolvimento regional e nacional"
+        ]
+      },
+      {
+        "title": "Sistemas Empresariais e de Indústrias Estratégicas",
+        "items": [
+          "Grandes empregadores e grupos industriais",
+          "Zonas industriais e zonas económicas especiais",
+          "Operadores de infraestruturas, energia, logistics e manufatura",
+          "Parcerias público-privadas de força de trabalho"
+        ]
+      }
+    ]
+  },
+  "policyOutcomes": {
+    "title": "Impacto Estratégico nos Domínios Público e Empresarial",
+    "headers": [
+      "Área de Impacto",
+      "Resultado"
+    ],
+    "closing": "A plataforma funciona como uma **camada de inteligência partilhada** para a estratégia nacional de força de trabalho e o planeamento laboral à escala empresarial.",
+    "rows": [
+      [
+        "Transparência e responsabilidade",
+        "Decisões baseadas em evidências para políticas e força de trabalho empresarial"
+      ],
+      [
+        "Alocação eficiente de recursos",
+        "Investimento direcionado para regiões e setores de alto impacto"
+      ],
+      [
+        "Resiliência da força de trabalho",
+        "Identificação precoce de riscos e escassez de mão-de-obra"
+      ],
+      [
+        "Competitividade económica",
+        "Talento alinhado com indústrias estratégicas"
+      ],
+      [
+        "Coordenação público-privada",
+        "Inteligência partilhada para iniciativas conjuntas de força de trabalho"
+      ]
+    ]
+  },
+  "technicalAdvantages": {
+    "title": "Vantagens Técnicas",
+    "headers": [
+      "Funcionalidade",
+      "Valor Estratégico"
+    ],
+    "closing": "Construído para **interoperabilidade**, **escala** e **governação digital e transformação empresarial a longo prazo**.\n\nOs Dashboards e Inteligência da RestartUs não são apenas uma ferramenta de política — são uma **infraestrutura nacional de inteligência da força de trabalho**, permitindo que governos e indústrias estratégicas planeiem, se adaptem e cresçam juntos.",
+    "rows": [
+      [
+        "Streaming de dados em tempo real",
+        "Elimina atrasos nos relatórios"
+      ],
+      [
+        "Integração de sistemas baseada em API",
+        "Liga-se a plataformas governamentais e empresariais"
+      ],
+      [
+        "Controlo de acesso baseado em funções",
+        "Utilização segura, em conformidade e por múltiplos stakeholders"
+      ],
+      [
+        "Nuvem, nuvem soberana ou on-premise",
+        "Suporta a soberania de dados nacional e corporativa"
+      ]
+    ]
+  }
+}

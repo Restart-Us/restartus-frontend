@@ -1,0 +1,172 @@
+{
+  "hero": {
+    "title": "Una Nueva Capa de Análisis de IA para Sistemas de Fuerza Laboral",
+    "subtitle": "Dashboards de Inteligencia de la Fuerza Laboral IA — Insights en Tiempo Real para Modernos Sistemas Laborales"
+  },
+  "intro": {
+    "title": "Dashboards e Inteligencia",
+    "description": "Análisis de la fuerza laboral en tiempo real para la gobernanza digital, la estrategia empresarial y la planificación económica.\n\n### Una Plataforma de Inteligencia Estratégica para Sistemas Laborales\n\nRestartUs ofrece dashboards centralizados y entornos analíticos diseñados para **gobiernos, autoridades regionales y grandes empresas que operan en sectores económicos estratégicos**.\n\nLa plataforma unifica conjuntos de datos fragmentados de la fuerza laboral, educación y empleadores en **inteligencia lista para la toma de decisiones en tiempo real**, lo que respalda:",
+    "bullets": [
+      "seguimiento del mercado laboral",
+      "seguimiento del desempeño de los programas de la fuerza laboral",
+      "planificación predictiva de habilidades y economía",
+      "benchmarking regional, sectorial y empresarial"
+    ],
+    "closing": "Esto desplaza la gestión de la fuerza laboral — tanto desde la perspectiva de la **política pública** como de la **planificación empresarial** — de los ciclos de informes manuales a la **ejecución continua y dirigida por la inteligencia**."
+  },
+  "comparison": {
+    "title": "Benchmarking Regional, Sectorial y Empresarial",
+    "description": "Una capacidad fundamental es la **comparación en tiempo real** entre ciudades, regiones, sectores y clusters de empresas, lo que permite tanto a los responsables políticos como a los líderes de la industria identificar fortalezas, riesgos y oportunidades de crecimiento.",
+    "headers": [
+      "Dimensión de Comparación",
+      "Propósito Estratégico"
+    ],
+    "closing": "Estos conocimientos respaldan las **estrategias nacionales de la fuerza laboral, el planeamiento de la expansión empresarial y las decisiones de inversión basadas en evidencia**.",
+    "rows": [
+      [
+        "Tasas de empleo",
+        "Identificar regiones de alto desempeño"
+      ],
+      [
+        "Tendencias de la demanda sectorial",
+        "Guiar la inversión empresarial y los incentivos públicos"
+      ],
+      [
+        "Brechas de habilidades y resultados de formación",
+        "Alinear la educación con los requisitos de la industria"
+      ],
+      [
+        "Movilidad de la fuerza laboral",
+        "Seguimiento de los flujos laborales regionales y sectoriales"
+      ],
+      [
+        "Indicadores de productividad",
+        "Evaluar el rendimiento económico y la capacidad"
+      ]
+    ]
+  },
+  "mainFeatures": {
+    "title": "Capacidades de Inteligencia Central",
+    "items": [
+      {
+        "title": "Métricas de la Fuerza Laboral en Vivo",
+        "description": "Cambios en el empleo/desempleo, señales de demanda específicas del sector, tendencias de vacantes, movimiento salarial, tasas de rotación."
+      },
+      {
+        "title": "Modelado Predictivo Económico y de la Fuerza Laboral",
+        "description": "Previsión de la oferta y la demanda de mano de obra, modelado del impacto de la automatización y la tecnología, análisis de flujos demográficos y de población, escenarios de riesgo/resiliencia."
+      },
+      {
+        "title": "Seguimiento de Programas, Políticas e Iniciativas Empresariales",
+        "description": "Resultados de los programas públicos de empleo, recualificación liderada por empresas y tuberías de talento, evaluación de costo-impacto y ROI, análisis de participación por región/sector."
+      },
+      {
+        "title": "Alertas en Tiempo Real y Apoyo a la Decisión",
+        "description": "Alertas automatizadas notifican a las autoridades públicas y a las partes interesadas de las empresas cuando las condiciones de la fuerza laboral cambian, lo que permite una respuesta rápida y coordinada."
+      }
+    ]
+  },
+  "technicalCapabilities": {
+    "title": "Fuentes de Datos que Potencian los Dashboards",
+    "groups": [
+      {
+        "title": "La plataforma ingiere y correlaciona datos de múltiples fuentes de todo el ecosistema de la fuerza laboral:",
+        "items": [
+          "Identidades laborales digitales verificadas y registros de empleo",
+          "Señales de demanda y contratación enviadas por los empleadores",
+          "Bases de datos administrativas y laborales del gobierno",
+          "Sistemas de educación, certificación y formación",
+          "Sistemas de RR.HH. y planificación de la fuerza laboral de la empresa",
+          "Incentivos públicos, beneficios y utilización de servicios"
+        ]
+      },
+      {
+        "title": "Validación",
+        "items": [
+          "Todos los datos se **validan, se cruzan y se normalizan** en un único tejido analítico, lo que garantiza la coherencia en la toma de decisiones públicas y empresariales."
+        ]
+      }
+    ]
+  },
+  "applications": {
+    "title": "Smart Cities, Servicios Públicos e Integración Empresarial",
+    "description": "La capa de dashboard se alinea con la **infraestructura de smart city** y los **sistemas de fuerza laboral de la empresa**, actuando como una capa de inteligencia compartida entre las partes interesadas públicas y privadas:",
+    "closing": "En lugar de funcionar como una herramienta de informes pasiva, los dashboards sirven como un **sistema operativo activo**:\n\n* **Sistemas Públicos:** El empleo se convierte en una **señal económica mensurable en tiempo real** dentro de las ciudades inteligentes y las industrias estratégicas.\n* **Sistemas Empresariales:** Los empleadores obtienen **visibilidad directa** de las reservas de talento regionales y los cambios de habilidades, lo que les permite alinear la contratación con la expansión empresarial.",
+    "items": [
+      {
+        "title": "Sistemas Públicos",
+        "items": [
+          "Oficinas de empleo y trabajo",
+          "Servicios de asistencia social y movilidad",
+          "Redes de educación y formación",
+          "Autoridades de desarrollo regional y nacional"
+        ]
+      },
+      {
+        "title": "Sistemas de Empresas e Industrias Estratégicas",
+        "items": [
+          "Grandes empleadores y grupos industriales",
+          "Zonas industriales y zonas económicas especiales",
+          "Operadores de infraestructura, energía, logística y fabricación",
+          "Asociaciones de fuerza laboral público-privadas"
+        ]
+      }
+    ]
+  },
+  "policyOutcomes": {
+    "title": "Impacto Estratégico en los Dominios Público y Empresarial",
+    "headers": [
+      "Área de Impacto",
+      "Resultado"
+    ],
+    "closing": "La plataforma funciona como una **capa de inteligencia compartida** para la estrategia nacional de la fuerza laboral y la planificación laboral a escala empresarial.",
+    "rows": [
+      [
+        "Transparencia y responsabilidad",
+        "Decisiones de política y de la fuerza laboral empresarial basadas en evidencia"
+      ],
+      [
+        "Asignación eficiente de recursos",
+        "Inversión dirigida a regiones y sectores de alto impacto"
+      ],
+      [
+        "Resiliencia de la fuerza laboral",
+        "Identificación temprana de riesgos y escasez de mano de obra"
+      ],
+      [
+        "Competitividad económica",
+        "Talento alineado con las industrias estratégicas"
+      ],
+      [
+        "Coordinación público-privada",
+        "Inteligencia compartida para iniciativas conjuntas de la fuerza laboral"
+      ]
+    ]
+  },
+  "technicalAdvantages": {
+    "title": "Ventajas Técnicas",
+    "headers": [
+      "Característica",
+      "Valor Estratégico"
+    ],
+    "closing": "Construido para la **interoperabilidad**, la **escala** y la **gobernanza digital y transformación empresarial a largo plazo**.\n\nRestartUs Dashboards & Intelligence no es solo una herramienta de política, es una **infraestructura nacional de inteligencia de la fuerza laboral**, que permite a los gobiernos y a las industrias estratégicas planificar, adaptarse y crecer juntos.",
+    "rows": [
+      [
+        "Transmisión de datos en tiempo real",
+        "Elimina retrasos en los informes"
+      ],
+      [
+        "Integración de sistemas basada en API",
+        "Se conecta con plataformas gubernamentales y empresariales"
+      ],
+      [
+        "Control de acceso basado en roles",
+        "Uso seguro, compatible y para múltiples partes interesadas"
+      ],
+      [
+        "Despliegue en la nube, nube soberana o local",
+        "Respalda la soberanía de datos nacional y corporativa"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "hero": {
+    "title": "Una Nueva Clase de IA como Servicio para Sistemas de Fuerza Laboral",
+    "subtitle": "Inteligencia de Fuerza Laboral Autónoma — El Núcleo de IA de los Sistemas Laborales de Próxima Generación"
+  },
+  "intro": {
+    "title": "La Infraestructura de IA que Avanza la Modernización de los Sistemas Nacionales de Fuerza Laboral a través de Datos Unificados, Análisis y Automatización",
+    "description": "RestartUs ofrece AIaaS — Inteligencia de Fuerza Laboral Autónoma como Servicio — una infraestructura de IA completa que los gobiernos e instituciones públicas pueden implementar como un sistema nacional central.\n\nEsta no es una plataforma de empleo. Es IA entregada como infraestructura soberana de fuerza laboral, proporcionando:",
+    "bullets": [
+      "análisis laboral en tiempo real",
+      "mapeo de habilidades y talentos multicapa",
+      "motores de empleabilidad impulsados por IA",
+      "modelado predictivo y simulación de escenarios",
+      "orquestación automatizada del mercado laboral"
+    ],
+    "closing": "En lugar de simplemente procesar datos de empleo, RestartUs AIaaS gestiona activamente la oferta, la demanda, la movilidad y el desarrollo de habilidades de la fuerza laboral en el gobierno, la industria y la educación.\n\n**AIaaS convierte la gobernanza de la fuerza laboral en un sistema inteligente y auto-optimizado.**"
+  },
+  "comparison": {
+    "title": "Por qué AIaaS es Importante para la Transformación de la Fuerza Laboral",
+    "description": "Los sistemas de fuerza laboral heredados se basan en herramientas fragmentadas: bases de datos desconectadas, listados estáticos, informes lentos, flujos de trabajo de coincidencia manual.\n\nRestartUs reemplaza esto con **inteligencia de IA continua y autónoma.**",
+    "headers": [
+      "Capacidad",
+      "Sistemas Heredados",
+      "RestartUs AIaaS"
+    ],
+    "closing": "**AIaaS eleva la gestión de la fuerza laboral del seguimiento de los mercados laborales → a la orquestación de los sistemas laborales.**",
+    "rows": [
+      [
+        "Datos laborales",
+        "Instantáneas históricas",
+        "Tiempo real + predictivo"
+      ],
+      [
+        "Coincidencia de talentos",
+        "Decisiones manuales",
+        "Autónomo + continuo"
+      ],
+      [
+        "Planificación de la fuerza laboral",
+        "Reactivo",
+        "Simulaciones proactivas"
+      ],
+      [
+        "Mapeo de habilidades",
+        "Genérico",
+        "Dinámico + individualizado"
+      ],
+      [
+        "Modelado de políticas",
+        "Investigación offline",
+        "Simulación de escenarios en vivo"
+      ]
+    ]
+  },
+  "mainFeatures": {
+    "title": "Motores de Inteligencia Autónoma Centrales (Arquitectura AIaaS)",
+    "description": "AIaaS se basa en motores de IA que operan continuamente, cada uno diseñado para automatizar, optimizar e interconectar los sistemas laborales nacionales.",
+    "items": [
+      {
+        "title": "Motor de Orquestación del Mercado Laboral con IA",
+        "description": "Coincide automáticamente habilidades, empleos y necesidades regionales en tiempo real, optimizando los flujos laborales a escala."
+      },
+      {
+        "title": "Motor de Inteligencia de Trayectorias de Habilidades",
+        "description": "Identifica brechas de habilidades, predice transiciones de carrera y enruta automáticamente a las personas hacia trayectorias de formación y progresión."
+      },
+      {
+        "title": "Motor de Simulación Predictiva de la Fuerza Laboral",
+        "description": "Simula escasez de talentos, patrones de migración, impactos de la automatización, ROI de la formación y alineación económica a nivel sectorial. Utilizado para la planificación nacional de la fuerza laboral y la optimización de políticas."
+      },
+      {
+        "title": "Motor de Credenciales y Cumplimiento",
+        "description": "Verifica identidad, cualificaciones, historial de empleo y estado regulatorio a través de un libro mayor digital seguro y confiable."
+      },
+      {
+        "title": "Capa de Infraestructura de Datos de la Fuerza Laboral (DaaS)",
+        "description": "Un tejido de datos laborales unificado que integra sistemas gubernamentales, conjuntos de datos de empleadores, redes educativas y sistemas de identificación nacional. AIaaS opera sobre esta capa de datos estructurada y soberana."
+      }
+    ]
+  },
+  "applications": {
+    "title": "Aplicaciones del Mundo Real de AIaaS (Orientado a Resultados)",
+    "items": [
+      {
+        "title": "Agencias Gubernamentales de Fuerza Laboral",
+        "items": [
+          "Coincidencia de empleo autónoma",
+          "Inteligencia de mercado en tiempo real",
+          "Colocación automatizada en programas",
+          "Reducción de la carga administrativa"
+        ]
+      },
+      {
+        "title": "Políticas Públicas y Programas Sociales",
+        "items": [
+          "Programas de recualificación basados en datos",
+          "Previsión de movilidad de la fuerza laboral",
+          "Paneles de productividad nacional"
+        ]
+      },
+      {
+        "title": "Zonas Industriales y Económicas",
+        "items": [
+          "Tuberías de talento construidas por IA",
+          "Previsión de la fuerza laboral sectorial",
+          "Modelado de capacidad laboral"
+        ]
+      },
+      {
+        "title": "Sistemas de Educación y Mejora de Habilidades",
+        "items": [
+          "Alineación curricular mapeada por IA",
+          "Verificación de credenciales",
+          "Bucles de retroalimentación sobre la efectividad de la formación"
+        ]
+      },
+      {
+        "title": "Movilidad Interregional y Transfronteriza",
+        "items": [
+          "Identidades laborales verificadas portátiles",
+          "Alineación regulatoria",
+          "Intercambio seguro de datos institucionales"
+        ]
+      }
+    ]
+  },
+  "policyOutcomes": {
+    "title": "Resultados a Nivel de Políticas Impulsados por AIaaS",
+    "headers": [
+      "Área de Impacto",
+      "Resultado"
+    ],
+    "closing": "AIaaS transforma RestartUs de una herramienta digital en **infraestructura crítica nacional de fuerza laboral.**",
+    "rows": [
+      [
+        "Eficiencia del Empleo",
+        "Tasas de colocación más altas, fricción reducida"
+      ],
+      [
+        "Planificación Económica",
+        "Fuerza laboral alineada con las prioridades nacionales"
+      ],
+      [
+        "Resultados Sociales",
+        "Menor desempleo, menos desajustes de habilidades"
+      ],
+      [
+        "Soberanía de Datos",
+        "Propiedad nacional de los datos de la fuerza laboral"
+      ],
+      [
+        "Gobierno Digital",
+        "Menor costo administrativo + automatización"
+      ]
+    ]
+  }
+}

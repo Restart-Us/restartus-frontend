@@ -1,0 +1,909 @@
+{
+  "Index": {
+    "title": "¡Hola Mundo!"
+  },
+  "Header": {
+    "button1": "Iniciar sesión",
+    "button2": "Ya soy miembro",
+    "menu1": "Currículum",
+    "menu2": "Negocios",
+    "menu3": "Tienda",
+    "product": "Producto",
+    "differentiates": "Diferenciales",
+    "ourProducts": "Nuestros Productos",
+    "techSolution": "Solución Técnica",
+    "beneficiaries": "Beneficiarios",
+    "workers": "Trabajadores",
+    "companies": "Empresas",
+    "municipalities": "Municipios",
+    "contact": "Contacto",
+    "menu": "Menú"
+  },
+  "ModalEmailSection": {
+    "title": "RestartUs ya está disponible en Portugal.",
+    "description": "Únete a nuestra lista de espera si estás en un país asiático o de habla inglesa.",
+    "description2": "O haz <important>clic aquí</important> y descubre la versión en portugués",
+    "placeholder": "Introduce tu correo electrónico",
+    "thanks": "Gracias por tu inscripción"
+  },
+  "heroSection": {
+    "title": "Busca en todos los sitios de empleo con solo un clic",
+    "subtitle": "Encuentra todas las vacantes actualizadas hoy.",
+    "inputPlaceholder": "Ingrese función o ubicación",
+    "carouselTitle": "¿Cómo podemos ayudarte?",
+    "description1": "No importa tu área o formación.",
+    "description2": "¡Regístrate gratis a continuación!",
+    "description3": "Introduce tu correo electrónico",
+    "modalTitle": "Inicia sesión o regístrate gratis para búsquedas ilimitadas, recursos extra y mucho más.",
+    "button1": "Iniciar sesión",
+    "button2": "Regístrate gratis"
+  },
+  "jobSources": {
+    "description": "Usamos inteligencia artificial para buscar en múltiples sitios a la vez:",
+    "descriptionEnd": "y mucho más..."
+  },
+  "searchForm": {
+    "placeholder": "¿Qué función buscas?",
+    "notFoundLocation": "Ninguna ciudad encontrada",
+    "locationPlaceholder": "¿Dónde?",
+    "searchButton": "Buscar",
+    "typeLabel": "Tipo?"
+  },
+  "carouselSection": {
+    "title": "¿Cómo podemos ayudarte?",
+    "itemTitle1": "Currículums",
+    "itemTitle2": "Ingresos Extra",
+    "itemTitle3": "Certificados y formación",
+    "itemTitle4": "Mentorías exclusivas",
+    "description1": "Actualiza, crea y almacena tu currículum de forma rápida y segura",
+    "description2": "Gana recompensas y aumenta tu poder adquisitivo",
+    "description3": "Mejora tus habilidades y aumenta tus ingresos",
+    "description4": "Aprovecha nuestras clases dinámicas para alcanzar tus metas profesionales"
+  },
+  "jobSection": {
+    "offers": "Ofertas de Empleo",
+    "employers": "Empleadores",
+    "remoteJobs": "Trabajos Remotos",
+    "inPersonJobs": "Trabajos Presenciales",
+    "searchDescription": "Busca empleos con la ayuda de nuestra inteligencia artificial. Es como Google pero para empleos.",
+    "searchButton": "Buscar"
+  },
+  "TheFutureOfWorkSection": {
+    "title": "Currículum profesional europeo. Más práctico que nunca y orientado por un coach.",
+    "subtitle": "FUTURO DEL TRABAJO",
+    "description1": "Los miembros tienen acceso a una herramienta práctica que los guiará en la construcción de su mejor CV, así como a adquirir nuestros certificados de conocimientos.",
+    "description2": "Haz tu currículum europeo con nuestro asesoramiento y certificados. Todo gratis.",
+    "button": "Hazlo ahora"
+  },
+  "WelcomeToSeasonOne": {
+    "title": "Evolución recompensada. <br/> El portal que revolucionará tu vida.",
+    "subtitle": "CONOCIMIENTO PREMIADO",
+    "description1": "Aquí los miembros son recompensados por el crecimiento. Al usar las herramientas del portal o adquirir certificados, son recompensados con nuestra moneda digital $RTC, que les ayuda a alcanzar sus objetivos y aumentar su poder adquisitivo. Otra opción de moneda está disponible y listada para inversionistas sociales.",
+    "description2": "BLOCKCHAINS SOPORTADAS",
+    "description3": "Monedas emitidas",
+    "description4": "Últimas horas",
+    "description5": "Cotización",
+    "description6": "Valor de RTC",
+    "button": "Quiero ver"
+  },
+  "EconomyShopSection": {
+    "title": "El Marketplace de nuestra comunidad: la revolución del poder adquisitivo.",
+    "subtitle": "ECONOMY SHOP",
+    "description1": "Aquí los miembros usan su RTC para hacer compras en negocios asociados. RestartUs construye un sistema más justo, donde la economía local circula y sus trabajadores se benefician, aumentando constantemente su poder adquisitivo.",
+    "button": "Saber más"
+  },
+  "SocialImpactSection": {
+    "title": "Historias de éxito.",
+    "subtitle": "IMPACTO SOCIAL",
+    "description1": "RestartUs tiene un impacto colosal en la vida de sus miembros y eso es lo que nos motiva. Proporcionamos las herramientas de la A a la Z que te ayudan a alcanzar tus metas. A tu manera."
+  },
+  "footer": {
+    "title1": "Proyecto",
+    "title2": "Comunidad",
+    "title3": "Contacto",
+    "title4": "¿Quieres comenzar a mejorar tu futuro profesional ahora? ¡Regístrate en el Portal ahora!",
+    "description1": "Acceso gratuito. Introduce tu correo electrónico a continuación para comenzar.",
+    "description2": "Introduce tu correo electrónico",
+    "link1": "Sobre nosotros",
+    "link2": "Economy Shop",
+    "link3": "Libro blanco de RTCash",
+    "link4": "Socios de Impacto",
+    "link5": "Premios",
+    "link6": "Renta Básica",
+    "link7": "Preguntas Frecuentes",
+    "link8": "Mentoría",
+    "link9": "Términos de Uso",
+    "link10": "Política de Privacidad",
+    "link11": "Política de Cookies",
+    "link12": "Contacto",
+    "link13": "Comparte tus ideas",
+    "copyright": "@2023–2024 RestartUs. Todos los derechos reservados."
+  },
+  "Solutions": {
+    "title": "Soluciones de Inteligencia de Fuerza Laboral Impulsadas por el Impacto",
+    "card1": "IA como Servicio (AIaaS)",
+    "card2": "Datos como Servicio (DaaS)",
+    "card3": "Dashboards de Inteligencia de la Fuerza Laboral IA",
+    "card4": "App Móvil JobMod (JM1)",
+    "card5": "Estructura de Smart Cities",
+    "bookDemo": "Reservar Demostración",
+    "ai-as-a-service": {
+      "hero": {
+        "title": "Una Nueva Clase de IA como Servicio para Sistemas de Fuerza Laboral",
+        "subtitle": "Inteligencia de Fuerza Laboral Autónoma — El Núcleo de IA de los Sistemas Laborales de Próxima Generación"
+      },
+      "intro": {
+        "title": "La Infraestructura de IA que Avanza la Modernización de los Sistemas Nacionales de Fuerza Laboral a través de Datos Unificados, Análisis y Automatización",
+        "description": "RestartUs ofrece AIaaS — Inteligencia de Fuerza Laboral Autónoma como Servicio — una infraestructura de IA completa que los gobiernos e instituciones públicas pueden implementar como un sistema nacional central.\n\nEsta no es una plataforma de empleo. Es IA entregada como infraestructura soberana de fuerza laboral, proporcionando:",
+        "bullets": [
+          "análisis laboral en tiempo real",
+          "mapeo de habilidades y talentos multicapa",
+          "motores de empleabilidad impulsados por IA",
+          "modelado predictivo y simulación de escenarios",
+          "orquestación automatizada del mercado laboral"
+        ],
+        "closing": "En lugar de simplemente procesar datos de empleo, RestartUs AIaaS gestiona activamente la oferta, la demanda, la movilidad y el desarrollo de habilidades de la fuerza laboral en el gobierno, la industria y la educación.\n\n**AIaaS convierte la gobernanza de la fuerza laboral en un sistema inteligente y auto-optimizado.**"
+      },
+      "comparison": {
+        "title": "Por qué AIaaS es Importante para la Transformación de la Fuerza Laboral",
+        "description": "Los sistemas de fuerza laboral heredados se basan en herramientas fragmentadas: bases de datos desconectadas, listados estáticos, informes lentos, flujos de trabajo de coincidencia manual.\n\nRestartUs reemplaza esto con **inteligencia de IA continua y autónoma.**",
+        "headers": [
+          "Capacidad",
+          "Sistemas Heredados",
+          "RestartUs AIaaS"
+        ],
+        "closing": "**AIaaS eleva la gestión de la fuerza laboral del seguimiento de los mercados laborales → a la orquestación de los sistemas laborales.**",
+        "rows": [
+          [
+            "Datos laborales",
+            "Instantáneas históricas",
+            "Tiempo real + predictivo"
+          ],
+          [
+            "Coincidencia de talentos",
+            "Decisiones manuales",
+            "Autónomo + continuo"
+          ],
+          [
+            "Planificación de la fuerza laboral",
+            "Reactivo",
+            "Simulaciones proactivas"
+          ],
+          [
+            "Mapeo de habilidades",
+            "Genérico",
+            "Dinámico + individualizado"
+          ],
+          [
+            "Modelado de políticas",
+            "Investigación offline",
+            "Simulación de escenarios en vivo"
+          ]
+        ]
+      },
+      "mainFeatures": {
+        "title": "Motores de Inteligencia Autónoma Centrales (Arquitectura AIaaS)",
+        "description": "AIaaS se basa en motores de IA que operan continuamente, cada uno diseñado para automatizar, optimizar e interconectar los sistemas laborales nacionales.",
+        "items": [
+          {
+            "title": "Motor de Orquestación del Mercado Laboral con IA",
+            "description": "Coincide automáticamente habilidades, empleos y necesidades regionales en tiempo real, optimizando los flujos laborales a escala."
+          },
+          {
+            "title": "Motor de Inteligencia de Trayectorias de Habilidades",
+            "description": "Identifica brechas de habilidades, predice transiciones de carrera y enruta automáticamente a las personas hacia trayectorias de formación y progresión."
+          },
+          {
+            "title": "Motor de Simulación Predictiva de la Fuerza Laboral",
+            "description": "Simula escasez de talentos, patrones de migración, impactos de la automatización, ROI de la formación y alineación económica a nivel sectorial. Utilizado para la planificación nacional de la fuerza laboral y la optimización de políticas."
+          },
+          {
+            "title": "Motor de Credenciales y Cumplimiento",
+            "description": "Verifica identidad, cualificaciones, historial de empleo y estado regulatorio a través de un libro mayor digital seguro y confiable."
+          },
+          {
+            "title": "Capa de Infraestructura de Datos de la Fuerza Laboral (DaaS)",
+            "description": "Un tejido de datos laborales unificado que integra sistemas gubernamentales, conjuntos de datos de empleadores, redes educativas y sistemas de identificación nacional. AIaaS opera sobre esta capa de datos estructurada y soberana."
+          }
+        ]
+      },
+      "applications": {
+        "title": "Aplicaciones del Mundo Real de AIaaS (Orientado a Resultados)",
+        "items": [
+          {
+            "title": "Agencias Gubernamentales de Fuerza Laboral",
+            "items": [
+              "Coincidencia de empleo autónoma",
+              "Inteligencia de mercado en tiempo real",
+              "Colocación automatizada en programas",
+              "Reducción de la carga administrativa"
+            ]
+          },
+          {
+            "title": "Políticas Públicas y Programas Sociales",
+            "items": [
+              "Programas de recualificación basados en datos",
+              "Previsión de movilidad de la fuerza laboral",
+              "Paneles de productividad nacional"
+            ]
+          },
+          {
+            "title": "Zonas Industriales y Económicas",
+            "items": [
+              "Tuberías de talento construidas por IA",
+              "Previsión de la fuerza laboral sectorial",
+              "Modelado de capacidad laboral"
+            ]
+          },
+          {
+            "title": "Sistemas de Educación y Mejora de Habilidades",
+            "items": [
+              "Alineación curricular mapeada por IA",
+              "Verificación de credenciales",
+              "Bucles de retroalimentación sobre la efectividad de la formación"
+            ]
+          },
+          {
+            "title": "Movilidad Interregional y Transfronteriza",
+            "items": [
+              "Identidades laborales verificadas portátiles",
+              "Alineación regulatoria",
+              "Intercambio seguro de datos institucionales"
+            ]
+          }
+        ]
+      },
+      "policyOutcomes": {
+        "title": "Resultados a Nivel de Políticas Impulsados por AIaaS",
+        "headers": [
+          "Área de Impacto",
+          "Resultado"
+        ],
+        "closing": "AIaaS transforma RestartUs de una herramienta digital en **infraestructura crítica nacional de fuerza laboral.**",
+        "rows": [
+          [
+            "Eficiencia del Empleo",
+            "Tasas de colocación más altas, fricción reducida"
+          ],
+          [
+            "Planificación Económica",
+            "Fuerza laboral alineada con las prioridades nacionales"
+          ],
+          [
+            "Resultados Sociales",
+            "Menor desempleo, menos desajustes de habilidades"
+          ],
+          [
+            "Soberanía de Datos",
+            "Propiedad nacional de los datos de la fuerza laboral"
+          ],
+          [
+            "Gobierno Digital",
+            "Menor costo administrativo + automatización"
+          ]
+        ]
+      }
+    },
+    "data-as-a-service": {
+      "hero": {
+        "title": "Una Nueva Capa de Infraestructura de Datos para Sistemas de Fuerza Laboral",
+        "subtitle": "Datos Unificados de la Fuerza Laboral — La Base de los Sistemas Laborales Modernos"
+      },
+      "intro": {
+        "title": "DaaS: Infraestructura Nacional de Datos de la Fuerza Laboral",
+        "description": "Una columna vertebral de datos unificada que potencia la inteligencia laboral, la empleabilidad y la gobernanza digital.\n\n### Una Capa de Datos Soberana para Sistemas de Fuerza Laboral\n\nRestartUs proporciona una infraestructura de Datos como Servicio (DaaS) que integra conjuntos de datos de la fuerza laboral, educación, empleadores y economía en un único tejido de datos nacional unificado.\n\nA diferencia de los sistemas fragmentados construidos en torno a bases de datos aisladas, RestartUs ofrece **datos laborales continuos, validados e interoperables** que respaldan inteligencia en tiempo real para:",
+        "bullets": [
+          "Ciudadanos y demandantes de empleo",
+          "Agencias gubernamentales de fuerza laboral",
+          "Sistemas nacionales de educación y formación",
+          "Empleadores y clusters industriales",
+          "Redes de servicios públicos (social, vivienda, migración, movilidad)"
+        ],
+        "closing": "La plataforma funciona como un **motor de datos central** que potencia la toma de decisiones basada en IA y la optimización de la fuerza laboral en instituciones y regiones."
+      },
+      "comparison": {
+        "title": "Arquitectura de Datos Central",
+        "description": "RestartUs estructura los datos nacionales de la fuerza laboral en **cinco capas interconectadas**, garantizando precisión, trazabilidad y valor político.",
+        "closing": "Esta arquitectura por capas respalda la **soberanía, transparencia y auditabilidad de los datos**, requisitos necesarios para los sistemas nacionales.",
+        "headers": [
+          "Capa de Datos",
+          "Descripción",
+          "Impacto Político e Industrial"
+        ],
+        "rows": [
+          [
+            "Identidad y Perfiles",
+            "Usuarios, credenciales, antecedentes, verificación",
+            "Confianza, autenticación, prevención de fraude"
+          ],
+          [
+            "Competencias y Educación",
+            "Cursos, certificaciones, trayectorias, resultados de aprendizaje",
+            "Formación alineada con la demanda laboral"
+          ],
+          [
+            "Empleo y Demanda Laboral",
+            "Listas de empleo, necesidades del empleador, tendencias sectoriales",
+            "Planificación de la fuerza laboral y clusters económicos"
+          ],
+          [
+            "Movilidad y Transiciones",
+            "Cambios de empleo, flujos migratorios, trayectorias regionales",
+            "Movimiento de talento y asignación de recursos"
+          ],
+          [
+            "Desempeho y Resultados",
+            "Tasas de éxito, ROI de re-skilling, métricas de productividad",
+            "Política social y laboral basada en evidencia"
+          ]
+        ]
+      },
+      "mainFeatures": {
+        "title": "Datos Estratégicos Cruzados (USP)",
+        "description": "La mayoría de las plataformas almacenan datos. **RestartUs los correlaciona y los activa.**\n\nnuestro sistema cruza continuamente:\n\n* Perfiles ↔ educación verificada + credenciales\n* Demanda del empleador ↔ proyecciones de crecimiento del sector\n* Necesidades regionales ↔ capacidad de servicio\n* Brechas de competencias ↔ trayectorias de formación mapeadas\n* Apoyo social ↔ resultados de empleo\n\nEsto genera **inteligencia laboral en vivo**, no informes estáticos.\n\n**Ejemplo:**\nSi aumenta la demanda de técnicos de salud en una región, la plataforma:\n1. Mapea el talento local disponible\n2. Identifica las competencias faltantes\n3. Dirige a los usuarios a proveedores de formación específicos\n4. Predice las tasas de éxito en la colocación\n5. Alerta a las agencias públicas sobre las brechas en la fuerza laboral\n\nEsto desplaza la política laboral de una gobernanza **reactiva** a una **predictiva**."
+      },
+      "technicalCapabilities": {
+        "title": "Capacidades Técnicas",
+        "groups": [
+          {
+            "title": "Integración de Datos e Interoperabilidad",
+            "items": [
+              "Conexiones API con sistemas públicos, bienestar, educación, RR.HH., nómina",
+              "Esquemas estandarizados y modelos de datos estructurados",
+              "Opciones de alojamiento en nube pública, privada o soberana"
+            ]
+          },
+          {
+            "title": "Procesamiento de Datos en Tiempo Real",
+            "items": [
+              "Pipelines de datos en streaming en lugar de cargas periódicas",
+              "Capas continuas de enriquecimiento y validación",
+              "Verificación de identidad y credenciales resistente al fraude"
+            ]
+          },
+          {
+            "title": "Gobernanza de Datos Soberana",
+            "items": [
+              "Alojamiento localizado alineado con el cumplimiento nacional",
+              "Controles de acceso por niveles para diferentes agencias",
+              "Dashboards de auditoría regulatoria con trazabilidad completa"
+            ]
+          }
+        ]
+      },
+      "applications": {
+        "title": "Aplicaciones Nacionales Estratégicas",
+        "items": [
+          {
+            "title": "Gobernanza del Mercado Laboral",
+            "items": [
+              "Dashboards en vivo para ministerios y agencias de empleo",
+              "Tendencias de desempleo y participación",
+              "Escasez a nivel sectorial",
+              "Creación de empleo y señales de demanda"
+            ]
+          },
+          {
+            "title": "Planificación de la Fuerza Laboral para Zonas Económicas",
+            "items": [
+              "Previsión de IA alineada con los sectores prioritarios nacionales",
+              "Logística y corredores industriales",
+              "Pipelines de fuerza laboral en salud",
+              "Sectores de turismo, agricultura, energía",
+              "Demanda de talento en el servicio público"
+            ]
+          },
+          {
+            "title": "Alineación de Educación y Formación",
+            "items": [
+              "Mapea la oferta de formación con la demanda laboral real",
+              "Dirige a los ciudadanos a programas vinculados a resultados laborales"
+            ]
+          },
+          {
+            "title": "Integración de Servicios Sociales y Públicos",
+            "items": [
+              "Conecta beneficios sociales, subsidios y programas de movilidad directamente con trayectorias laborales"
+            ]
+          }
+        ]
+      },
+      "policyOutcomes": {
+        "title": "Impacto a Nivel de Política",
+        "headers": [
+          "Resultado",
+          "Resultado Medible"
+        ],
+        "closing": "DaaS no es una herramienta de informes — **es un componente central del gobierno digital moderno y de la infraestructura empresarial.**",
+        "rows": [
+          [
+            "Reducción del desajuste de competencias",
+            "Formación alineada con las necesidades económicas"
+          ],
+          [
+            "Mayor movilidad laboral",
+            "Registros de trabajo digitales verificados en todas las regiones"
+          ],
+          [
+            "Colocaciones laborales más rápidas",
+            "El emparejamiento autónomo reemplaza flujos de trabajo manuales"
+          ],
+          [
+            "Optimización del gasto público",
+            "Asignación de fondos de formación basada en datos"
+          ],
+          [
+            "Mayor resiliencia económica",
+            "Previsión de competencias futuras para la planificación nacional"
+          ]
+        ]
+      }
+    },
+    "ai-workforce-intel-dashboards": {
+      "hero": {
+        "title": "Una Nueva Capa de Análisis de IA para Sistemas de Fuerza Laboral",
+        "subtitle": "Dashboards de Inteligencia de la Fuerza Laboral IA — Insights en Tiempo Real para Modernos Sistemas Laborales"
+      },
+      "intro": {
+        "title": "Dashboards e Inteligencia",
+        "description": "Análisis de la fuerza laboral en tiempo real para la gobernanza digital, la estrategia empresarial y la planificación económica.\n\n### Una Plataforma de Inteligencia Estratégica para Sistemas Laborales\n\nRestartUs ofrece dashboards centralizados y entornos analíticos diseñados para **gobiernos, autoridades regionales y grandes empresas que operan en sectores económicos estratégicos**.\n\nLa plataforma unifica conjuntos de datos fragmentados de la fuerza laboral, educación y empleadores en **inteligencia lista para la toma de decisiones en tiempo real**, lo que respalda:",
+        "bullets": [
+          "seguimiento del mercado laboral",
+          "seguimiento del desempeño de los programas de la fuerza laboral",
+          "planificación predictiva de habilidades y economía",
+          "benchmarking regional, sectorial y empresarial"
+        ],
+        "closing": "Esto desplaza la gestión de la fuerza laboral — tanto desde la perspectiva de la **política pública** como de la **planificación empresarial** — de los ciclos de informes manuales a la **ejecución continua y dirigida por la inteligencia**."
+      },
+      "comparison": {
+        "title": "Benchmarking Regional, Sectorial y Empresarial",
+        "description": "Una capacidad fundamental es la **comparación en tiempo real** entre ciudades, regiones, sectores y clusters de empresas, lo que permite tanto a los responsables políticos como a los líderes de la industria identificar fortalezas, riesgos y oportunidades de crecimiento.",
+        "headers": [
+          "Dimensión de Comparación",
+          "Propósito Estratégico"
+        ],
+        "closing": "Estos conocimientos respaldan las **estrategias nacionales de la fuerza laboral, el planeamiento de la expansión empresarial y las decisiones de inversión basadas en evidencia**.",
+        "rows": [
+          [
+            "Tasas de empleo",
+            "Identificar regiones de alto desempeño"
+          ],
+          [
+            "Tendencias de la demanda sectorial",
+            "Guiar la inversión empresarial y los incentivos públicos"
+          ],
+          [
+            "Brechas de habilidades y resultados de formación",
+            "Alinear la educación con los requisitos de la industria"
+          ],
+          [
+            "Movilidad de la fuerza laboral",
+            "Seguimiento de los flujos laborales regionales y sectoriales"
+          ],
+          [
+            "Indicadores de productividad",
+            "Evaluar el rendimiento económico y la capacidad"
+          ]
+        ]
+      },
+      "mainFeatures": {
+        "title": "Capacidades de Inteligencia Central",
+        "items": [
+          {
+            "title": "Métricas de la Fuerza Laboral en Vivo",
+            "description": "Cambios en el empleo/desempleo, señales de demanda específicas del sector, tendencias de vacantes, movimiento salarial, tasas de rotación."
+          },
+          {
+            "title": "Modelado Predictivo Económico y de la Fuerza Laboral",
+            "description": "Previsión de la oferta y la demanda de mano de obra, modelado del impacto de la automatización y la tecnología, análisis de flujos demográficos y de población, escenarios de riesgo/resiliencia."
+          },
+          {
+            "title": "Seguimiento de Programas, Políticas e Iniciativas Empresariales",
+            "description": "Resultados de los programas públicos de empleo, recualificación liderada por empresas y tuberías de talento, evaluación de costo-impacto y ROI, análisis de participación por región/sector."
+          },
+          {
+            "title": "Alertas en Tiempo Real y Apoyo a la Decisión",
+            "description": "Alertas automatizadas notifican a las autoridades públicas y a las partes interesadas de las empresas cuando las condiciones de la fuerza laboral cambian, lo que permite una respuesta rápida y coordinada."
+          }
+        ]
+      },
+      "technicalCapabilities": {
+        "title": "Fuentes de Datos que Potencian los Dashboards",
+        "groups": [
+          {
+            "title": "La plataforma ingiere y correlaciona datos de múltiples fuentes de todo el ecosistema de la fuerza laboral:",
+            "items": [
+              "Identidades laborales digitales verificadas y registros de empleo",
+              "Señales de demanda y contratación enviadas por los empleadores",
+              "Bases de datos administrativas y laborales del gobierno",
+              "Sistemas de educación, certificación y formación",
+              "Sistemas de RR.HH. y planificación de la fuerza laboral de la empresa",
+              "Incentivos públicos, beneficios y utilización de servicios"
+            ]
+          },
+          {
+            "title": "Validación",
+            "items": [
+              "Todos los datos se **validan, se cruzan y se normalizan** en un único tejido analítico, lo que garantiza la coherencia en la toma de decisiones públicas y empresariales."
+            ]
+          }
+        ]
+      },
+      "applications": {
+        "title": "Smart Cities, Servicios Públicos e Integración Empresarial",
+        "description": "La capa de dashboard se alinea con la **infraestructura de smart city** y los **sistemas de fuerza laboral de la empresa**, actuando como una capa de inteligencia compartida entre las partes interesadas públicas y privadas:",
+        "closing": "En lugar de funcionar como una herramienta de informes pasiva, los dashboards sirven como un **sistema operativo activo**:\n\n* **Sistemas Públicos:** El empleo se convierte en una **señal económica mensurable en tiempo real** dentro de las ciudades inteligentes y las industrias estratégicas.\n* **Sistemas Empresariales:** Los empleadores obtienen **visibilidad directa** de las reservas de talento regionales y los cambios de habilidades, lo que les permite alinear la contratación con la expansión empresarial.",
+        "items": [
+          {
+            "title": "Sistemas Públicos",
+            "items": [
+              "Oficinas de empleo y trabajo",
+              "Servicios de asistencia social y movilidad",
+              "Redes de educación y formación",
+              "Autoridades de desarrollo regional y nacional"
+            ]
+          },
+          {
+            "title": "Sistemas de Empresas e Industrias Estratégicas",
+            "items": [
+              "Grandes empleadores y grupos industriales",
+              "Zonas industriales y zonas económicas especiales",
+              "Operadores de infraestructura, energía, logística y fabricación",
+              "Asociaciones de fuerza laboral público-privadas"
+            ]
+          }
+        ]
+      },
+      "policyOutcomes": {
+        "title": "Impacto Estratégico en los Dominios Público y Empresarial",
+        "headers": [
+          "Área de Impacto",
+          "Resultado"
+        ],
+        "closing": "La plataforma funciona como una **capa de inteligencia compartida** para la estrategia nacional de la fuerza laboral y la planificación laboral a escala empresarial.",
+        "rows": [
+          [
+            "Transparencia y responsabilidad",
+            "Decisiones de política y de la fuerza laboral empresarial basadas en evidencia"
+          ],
+          [
+            "Asignación eficiente de recursos",
+            "Inversión dirigida a regiones y sectores de alto impacto"
+          ],
+          [
+            "Resiliencia de la fuerza laboral",
+            "Identificación temprana de riesgos y escasez de mano de obra"
+          ],
+          [
+            "Competitividad económica",
+            "Talento alineado con las industrias estratégicas"
+          ],
+          [
+            "Coordinación público-privada",
+            "Inteligencia compartida para iniciativas conjuntas de la fuerza laboral"
+          ]
+        ]
+      },
+      "technicalAdvantages": {
+        "title": "Ventajas Técnicas",
+        "headers": [
+          "Característica",
+          "Valor Estratégico"
+        ],
+        "closing": "Construido para la **interoperabilidad**, la **escala** y la **gobernanza digital y transformación empresarial a largo plazo**.\n\nRestartUs Dashboards & Intelligence no es solo una herramienta de política, es una **infraestructura nacional de inteligencia de la fuerza laboral**, que permite a los gobiernos y a las industrias estratégicas planificar, adaptarse y crecer juntos.",
+        "rows": [
+          [
+            "Transmisión de datos en tiempo real",
+            "Elimina retrasos en los informes"
+          ],
+          [
+            "Integración de sistemas basada en API",
+            "Se conecta con plataformas gubernamentales y empresariales"
+          ],
+          [
+            "Control de acceso basado en roles",
+            "Uso seguro, compatible y para múltiples partes interesadas"
+          ],
+          [
+            "Despliegue en la nube, nube soberana o local",
+            "Respalda la soberanía de datos nacional y corporativa"
+          ]
+        ]
+      }
+    },
+    "jobmod-citizen-app": {
+      "hero": {
+        "title": "JobMod (JM1) — El Asistente de Fuerza Laboral con IA para Todos",
+        "subtitle": "Un Asistente de IA. Todas las Herramientas de Trabajo. Una Experiencia Simple."
+      },
+      "intro": {
+        "title": "Un Nuevo Tipo de Asistente de IA — Creado para el Trabajo, No Solo Tareas",
+        "description": "JobMod (JM1) es la evolución de la plataforma RestartUs: un **asistente de fuerza laboral pionero y todo en uno** que reúne todo lo que los trabajadores necesitan para encontrar empleos, desarrollar habilidades y gestionar sus carreras—en una sola experiencia inteligente.\n\nLas herramientas de trabajo actuales están fragmentadas en bolsas de trabajo, plataformas de formación, portales gubernamentales, aplicaciones de documentos y herramientas de mensajería. JobMod reemplaza esta complejidad con **un asistente de IA autónomo**, diseñado específicamente para trabajadores de **cualquier nivel de habilidad**, desde primeros empleos hasta transiciones de carrera.\n\nSin indicaciones complejas. Sin configuración técnica. Sin curva de aprendizaje.\nJobMod trabaja para ti.\n\nEn el núcleo de JobMod está **JM1**, un agente de fuerza laboral 100% impulsado por IA y autónomo que apoya activamente a los usuarios a lo largo de su vida laboral.",
+        "bullets": [
+          "Entiende las habilidades, objetivos y restricciones del usuario",
+          "Identifica oportunidades de empleo relevantes alineadas con la demanda laboral real",
+          "Recomienda formación y mejora de habilidades vinculadas a resultados de empleo reales",
+          "Automatiza la incorporación, perfiles y documentación",
+          "Organiza credenciales, registros e historial laboral de forma segura"
+        ],
+        "closing": "En lugar de buscar, filtrar y solicitar en múltiples plataformas, los usuarios interactúan con **un compañero de IA** que orquesta su empleabilidad de principio a fin.\n\nEsto cambia la experiencia de **búsqueda de empleo** a **apoyo profesional guiado por IA**."
+      },
+      "technicalCapabilities": {
+        "title": "Diseñado para Personas Reales, Condiciones Reales",
+        "groups": [
+          {
+            "title": "Accesibilidad por diseño",
+            "items": [
+              "Pasos mínimos para completar tareas",
+              "Navegación visual basada en iconos",
+              "Caché sin conexión y sincronización ligera de datos",
+              "Entrada asistida por voz y multilingüe",
+              "Lenguaje adaptativo que se ajusta al perfil del usuario"
+            ]
+          },
+          {
+            "title": "La experiencia está diseñada para funcionar",
+            "items": [
+              "para usuarios de teléfonos inteligentes por primera vez",
+              "en entornos rurales y de bajo ancho de banda",
+              "a través de idiomas, niveles de alfabetización e industrias",
+              "Garantiza que JobMod funcione tan bien en ciudades densas como en regiones remotas—sin excluir a nadie."
+            ]
+          }
+        ]
+      },
+      "applications": {
+        "title": "Lo Que los Usuarios Pueden Hacer Con JobMod",
+        "description": "Todo entregado a través de una interfaz impulsada por IA.",
+        "items": [
+          {
+            "title": "Identidad Digital de Fuerza Laboral",
+            "description": "Un registro seguro y verificado de historial laboral, credenciales y cumplimiento."
+          },
+          {
+            "title": "Coincidencia de Empleo con IA",
+            "description": "Coincidencia continua basada en habilidades reales, experiencia y demanda laboral."
+          },
+          {
+            "title": "Habilidades y Trayectorias Profesionales",
+            "description": "Rutas de aprendizaje guiadas por IA conectadas a empleos reales y necesidades económicas."
+          },
+          {
+            "title": "Servicios de Empleo Integrados",
+            "description": "Acceso a beneficios, programas, subsidios e iniciativas de fuerza laboral."
+          },
+          {
+            "title": "Movilidad Regional y Transfronteriza",
+            "description": "Registros digitales portátiles que apoyan el trabajo a través de regiones y países."
+          }
+        ]
+      },
+      "policyOutcomes": {
+        "title": "Impacto a Escala",
+        "headers": [
+          "Área",
+          "Impacto"
+        ],
+        "rows": [
+          [
+            "Participación laboral",
+            "Mayor registro y compromiso"
+          ],
+          [
+            "Experiencia del usuario",
+            "Acceso simplificado a empleos y habilidades"
+          ],
+          [
+            "Servicios públicos",
+            "Menor fricción administrativa"
+          ],
+          [
+            "Transparencia laboral",
+            "Un punto de acceso nacional"
+          ],
+          [
+            "Inclusión social",
+            "Mayor apoyo a grupos vulnerables"
+          ],
+          [
+            "Eficiencia económica",
+            "Mejor asignación de talento"
+          ]
+        ]
+      }
+    },
+    "smart-workforce-infrastructure": {
+      "hero": {
+        "title": "Una Nueva Capa de Acceso Físico para Sistemas de Fuerza Laboral",
+        "subtitle": "Terminal de Fuerza Laboral Inteligente — Acceso Público a Empleos, Habilidades y Servicios Digitales"
+      },
+      "intro": {
+        "title": "Hardware y Sistemas de Fuerza Laboral en el Sitio",
+        "description": "Puntos de acceso físico que permiten servicios de empleo en entornos rurales, remotos y de baja conectividad.\n\n### Extendiendo la Infraestructura Digital de Fuerza Laboral Más Allá de las Áreas Urbanas\n\nNo todas las regiones tienen internet confiable, dispositivos personales o alfabetización digital. Para garantizar la **participación universal de la fuerza laboral**, RestartUs proporciona puntos de acceso físico para:",
+        "bullets": [
+          "espacios públicos y oficinas gubernamentales",
+          "comunidades rurales y zonas industriales",
+          "centros laborales de alto tráfico"
+        ],
+        "closing": "Estos sistemas permiten a los ciudadanos acceder a trayectorias de empleo, capacitación en habilidades e identidad digital verificada **sin requerir un teléfono inteligente o conectividad constante**.\n\n**Objetivo:** inclusión digital de la fuerza laboral a nivel nacional."
+      },
+      "comparison": {
+        "title": "Dos Soluciones de Hardware Principales",
+        "description": "RestartUs ofrece **dos soluciones complementarias en el sitio** que forman una red de fuerza laboral híbrida digital-física.",
+        "headers": [
+          "Dispositivo",
+          "Propósito",
+          "Entorno"
+        ],
+        "rows": [
+          [
+            "**Quiosco de Empleo**",
+            "Punto de acceso de fuerza laboral de autoservicio completo",
+            "Oficinas gubernamentales, espacios públicos, centros industriales"
+          ],
+          [
+            "**iLearnBox**",
+            "Dispositivo IoT que permite aprendizaje sin conexión y sincronización de datos",
+            "Áreas rurales, remotas y de baja conectividad"
+          ]
+        ]
+      },
+      "applications": {
+        "title": "",
+        "items": {
+          "0": {
+            "title": "Solución 1 — Quiosco de Empleo: Terminales de Acceso Público a la Fuerza Laboral",
+            "description": "Una estación de empleo digital completa y de autoservicio que proporciona acceso a la plataforma **sin requerir dispositivos personales**.",
+            "items": {
+              "0": "Identidade digital y verificación biométrica",
+              "1": "Búsqueda y coincidencia de empleo impulsada por IA",
+              "2": "Presentación de solicitudes e incorporación",
+              "3": "Recomendaciones de trayectorias de habilidades",
+              "4": "Carga, impresión y gestión de documentos",
+              "5": "Inscripción en programas de fuerza laboral",
+              "6": "Soporte multilingüe y para baja alfabetización"
+            },
+            "deployment": {
+              "title": "Entornos de Despliegue",
+              "items": {
+                "0": "Agencias de trabajo y empleo",
+                "1": "Oficinas municipales y gubernamentales",
+                "2": "Centros de transporte",
+                "3": "Zonas industriales y ZEEs",
+                "4": "Centros comunitários y bibliotecas"
+              }
+            },
+            "technical": {
+              "title": "Características Técnicas",
+              "headers": [
+                "Característica",
+                "Beneficio"
+              ],
+              "rows": {
+                "0": [
+                  "Pantalla táctil + interfaz de voz",
+                  "Inclusivo para usuarios con baja alfabetización"
+                ],
+                "1": [
+                  "Módulos biométricos",
+                  "Identidad verificada y prevención de fraude"
+                ],
+                "2": [
+                  "Sincronización de datos cifrada",
+                  "Conexión segura a sistemas nacionales"
+                ],
+                "3": [
+                  "Hardware modular",
+                  "Impresoras opcionales, lectores de tarjetas, escáneres"
+                ],
+                "4": [
+                  "Diseño robusto",
+                  "Duradero en espacios públicos de alto uso"
+                ]
+              }
+            },
+            "outcome": "**Resultado:** una **puerta de enlace física a servicios digitales de fuerza laboral**, reduciendo barreras de acceso y aumentando la inclusión."
+          },
+          "1": {
+            "title": "Solución 2 — iLearnBox: Acceso a la Fuerza Laboral Sin Conexión y de Baja Conectividad",
+            "description": "El **iLearnBox** es un punto de acceso habilitado para IoT que apoya la participación de la fuerza laboral en áreas **sin internet confiable**.",
+            "items": {
+              "0": "Caché local de materiales de capacitación",
+              "1": "Sincronización de datos cifrada cuando hay conectividad disponible",
+              "2": "Incorporación sin conexión, capacitación en habilidades y creación de perfiles"
+            },
+            "usecases": {
+              "title": "Casos de Uso",
+              "items": {
+                "0": "Comunidades rurales y de bajos ingresos",
+                "1": "Campamentos de minería, petróleo, agricultura y construcción",
+                "2": "Sitios de fuerza laboral transfronteriza o transitoria",
+                "3": "Recuperación de desastres y despliegue de emergencia"
+              }
+            },
+            "technical": {
+              "title": "Características Técnicas",
+              "headers": [
+                "Característica",
+                "Beneficio"
+              ],
+              "rows": {
+                "0": [
+                  "Servidor de contenido local",
+                  "Acceso a capacitación e incorporación sin conexión"
+                ],
+                "1": [
+                  "Sincronización de datos distribuida",
+                  "Carga gradual cuando se restaura la conectividad"
+                ],
+                "2": [
+                  "Opciones de batería o energía solar",
+                  "Opera en regiones remotas"
+                ],
+                "3": [
+                  "Capacidad de red de malla",
+                  "Soporta múltiples dispositivos localmente"
+                ]
+              }
+            },
+            "outcome": "Diseñado para operar como **infraestructura nacional de fuerza laboral**, incluso en entornos difíciles."
+          }
+        }
+      },
+      "technicalAdvantages": {
+        "title": "Despliegue Gubernamental y del Sector Público",
+        "headers": [
+          "Despliegues Típicos"
+        ],
+        "rows": [
+          [
+            "Terminales nacionales del servicio público de empleo"
+          ],
+          [
+            "Centros regionales de reclutamiento industrial"
+          ],
+          [
+            "Puntos de verificación de fuerza laboral fronteriza y migratoria"
+          ],
+          [
+            "Nodos de educación y capacitación rural"
+          ],
+          [
+            "Programas de fuerza laboral apoyados por ONG"
+          ]
+        ],
+        "closing": "**La provisión incluye:**\n\n*   Integración completa de software\n*   Gobernanza de datos compatible con soberanía\n*   Alojamiento en la nube, nube soberana o local"
+      },
+      "policyOutcomes": {
+        "title": "Impacto Estratégico",
+        "headers": [
+          "Área de Impacto",
+          "Resultado"
+        ],
+        "rows": [
+          [
+            "Inclusión digital",
+            "Los ciudadanos participan sin dispositivos personales"
+          ],
+          [
+            "Mapeo de fuerza laboral rural",
+            "El gobierno recopila datos laborales en áreas remotas"
+          ],
+          [
+            "Despliegue nacional rápido",
+            "Sin necesidad de cobertura total de banda ancha"
+          ],
+          [
+            "Mejora de habilidades en el punto de necesidad",
+            "Capacitación en el lugar accesible sin conexión"
+          ],
+          [
+            "Activación de la fuerza laboral",
+            "Involucra segmentos laborales informales y desatendidos"
+          ]
+        ],
+        "closing": "**Resultado:** el desarrollo de la fuerza laboral pasa de estar centrado en lo urbano a una **cobertura nacional**."
+      }
+    }
+  }
+}
