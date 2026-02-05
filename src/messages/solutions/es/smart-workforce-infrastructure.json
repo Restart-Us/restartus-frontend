@@ -23,12 +23,12 @@
     ],
     "rows": [
       [
-        "**Quiosco de Empleo**",
+        "Quiosco de Empleo",
         "Punto de acceso de fuerza laboral de autoservicio completo",
         "Oficinas gubernamentales, espacios públicos, centros industriales"
       ],
       [
-        "**iLearnBox**",
+        "iLearnBox",
         "Dispositivo IoT que permite aprendizaje sin conexión y sincronización de datos",
         "Áreas rurales, remotas y de baja conectividad"
       ]
@@ -157,8 +157,7 @@
       [
         "Programas de fuerza laboral apoyados por ONG"
       ]
-    ],
-    "closing": "**La provisión incluye:**\n\n*   Integración completa de software\n*   Gobernanza de datos compatible con soberanía\n*   Alojamiento en la nube, nube soberana o local"
+    ]
   },
   "policyOutcomes": {
     "title": "Impacto Estratégico",
@@ -189,5 +188,13 @@
       ]
     ],
     "closing": "**Resultado:** el desarrollo de la fuerza laboral pasa de estar centrado en lo urbano a una **cobertura nacional**."
+  },
+  "provisioning": {
+    "title": "La provisión incluye:",
+    "items": [
+      "Integración completa de software",
+      "Gobernanza de datos compatible con soberanía",
+      "Alojamiento en la nube, nube soberana o local"
+    ]
   }
 }

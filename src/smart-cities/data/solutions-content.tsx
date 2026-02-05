@@ -293,7 +293,7 @@ const getDaasContent = (t: any): SolutionContent => ({
     hero: {
         title: t('data-as-a-service.hero.title'),
         subtitle: t('data-as-a-service.hero.subtitle'),
-        image: '/images/smartcities/solutions/image15.png'
+        image: '/images/smartcities/solutions/image15.jpg'
     },
     intro: {
         title: t('data-as-a-service.intro.title'),

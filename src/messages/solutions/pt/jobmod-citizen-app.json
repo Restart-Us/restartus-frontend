@@ -4,44 +4,44 @@
     "subtitle": "Um Assistente de IA. Todas as Ferramentas de Trabalho. Uma Experiência Simples."
   },
   "intro": {
+    "paragraphs": [
+      "O JobMod (JM1) é a evolução da plataforma RestartUs: um **assistente de força de trabalho pioneiro e tudo-em-um, impulsionado por IA**, que reúne tudo o que os trabalhadores precisam para encontrar empregos, desenvolver habilidades e gerir suas carreiras—numa única experiência inteligente.",
+      "As ferramentas de trabalho atuais estão fragmentadas em quadros de empregos, plataformas de formação, portais governamentais, aplicações de documentos e ferramentas de mensagens. O JobMod substitui essa complexidade por **um assistente de IA autónomo**, concebido especificamente para trabalhadores de **qualquer nível de qualificação**, desde o primeiro emprego até transições de carreira.",
+      "Sem comandos complexos. Sem configuração técnica. Sem curva de aprendizagem. O JobMod trabalha para si."
+    ]
+  },
+  "aiCore": {
     "title": "Um Novo Tipo de Assistente de IA — Construído para o Trabalho, Não Apenas Tarefas",
-    "description": "O JobMod (JM1) é a evolução da plataforma RestartUs: um **assistente de força de trabalho pioneiro e tudo-em-um, impulsionado por IA**, que reúne tudo o que os trabalhadores precisam para encontrar empregos, desenvolver habilidades e gerir suas carreiras—numa única experiência inteligente.\n\nAs ferramentas de trabalho atuais estão fragmentadas em quadros de empregos, plataformas de formação, portais governamentais, aplicações de documentos e ferramentas de mensagens. O JobMod substitui essa complexidade por **um assistente de IA autónomo**, concebido especificamente para trabalhadores de **qualquer nível de qualificação**, desde o primeiro emprego até transições de carreira.\n\nSem comandos complexos. Sem configuração técnica. Sem curva de aprendizagem.\nO JobMod trabalha para si.\n\nNo centro do JobMod está o **JM1**, um agente de força de trabalho 100% impulsionado por IA e autónomo que apoia ativamente os utilizadores ao longo da sua vida profissional.",
-    "bullets": [
+    "description": "No centro do JobMod está o **JM1**, um agente de força de trabalho 100% impulsionado por IA e autónomo que apoia ativamente os utilizadores ao longo da sua vida profissional.",
+    "capabilities": [
       "Compreende as competências, objetivos e restrições do utilizador",
       "Identifica oportunidades de emprego relevantes alinhadas com a procura real de trabalho",
       "Recomenda formação e qualificação ligadas a resultados reais de emprego",
       "Automatiza a integração, perfis e documentação",
       "Organiza credenciais, registos e histórico de carreira de forma segura"
     ],
-    "closing": "Em vez de pesquisar, filtrar e candidatar-se em múltiplas plataformas, os utilizadores interagem com **um companheiro de IA** que orquestra a sua empregabilidade de ponta a ponta.\n\nIsto muda a experiência de **procura de emprego** para **apoio de carreira guiado por IA**."
+    "closing": "Em vez de pesquisar, filtrar e candidatar-se em múltiplas plataformas, os utilizadores interagem com **um companheiro de IA** que orquestra a sua empregabilidade de ponta a ponta. Isto muda a experiência de **procura de emprego** para **apoio de carreira guiado por IA**."
   },
-  "technicalCapabilities": {
+  "design": {
     "title": "Concebido para Pessoas Reais, Condições Reais",
-    "groups": [
-      {
-        "title": "Acessibilidade por design",
-        "items": [
-          "Passos mínimos para completar tarefas",
-          "Navegação visual baseada em ícones",
-          "Cache offline e sincronização leve de dados",
-          "Entrada assistida por voz e multilingue",
-          "Linguagem adaptativa que se ajusta ao perfil do utilizador"
-        ]
-      },
-      {
-        "title": "A experiência é concebida para funcionar",
-        "items": [
-          "para utilizadores de smartphones pela primeira vez",
-          "em ambientes rurais e de baixa largura de banda",
-          "através de línguas, níveis de literacia e indústrias",
-          "Garante que o JobMod funciona tão bem em cidades densas como em regiões remotas—sem excluir ninguém."
-        ]
-      }
-    ]
+    "description": "O JobMod é construído para adoção em massa em populações diversas—não apenas para utilizadores digitalmente fluentes.",
+    "worksWith": [
+      "para utilizadores de smartphones pela primeira vez",
+      "em ambientes rurais e de baixa largura de banda",
+      "através de línguas, níveis de literacia e indústrias"
+    ],
+    "accessibility": [
+      "Passos mínimos para completar tarefas",
+      "Navegação visual baseada em ícones",
+      "Cache offline e sincronização leve de dados",
+      "Entrada assistida por voz e multilingue",
+      "Linguagem adaptativa que se ajusta ao perfil do utilizador"
+    ],
+    "closing": "Isto garante que o JobMod funciona tão bem em cidades densas como em regiões remotas—sem excluir ninguém."
   },
-  "applications": {
+  "capabilities": {
     "title": "O Que os Utilizadores Podem Fazer Com o JobMod",
-    "description": "Tudo entregue através de uma interface impulsionada por IA.",
+    "subtitle": "Capacidades Principais",
     "items": [
       {
         "title": "Identidade Digital de Força de Trabalho",
@@ -63,10 +63,29 @@
         "title": "Mobilidade Regional e Transfronteiriça",
         "description": "Registos digitais portáteis que apoiam o trabalho através de regiões e países."
       }
-    ]
+    ],
+    "closing": "Tudo entregue através de uma interface impulsionada por IA."
   },
-  "policyOutcomes": {
+  "scale": {
+    "title": "Concebido para Escala Nacional",
+    "description": "O JobMod não é apenas uma aplicação—é infraestrutura de força de trabalho.",
+    "features": [
+      "Arquitetura multi-inquilino para implantação nacional",
+      "Conformidade soberana de dados e governança",
+      "Integração com sistemas governamentais e de emprego existentes",
+      "Suporte para milhões de utilizadores simultâneos"
+    ],
+    "deployments": [
+      "Programas nacionais de emprego",
+      "Iniciativas regionais de força de trabalho",
+      "Zonas económicas especiais",
+      "Programas de migração e mobilidade laboral"
+    ],
+    "closing": "O JobMod é a camada de aplicação que torna os sistemas de força de trabalho acessíveis, utilizáveis e eficazes."
+  },
+  "impact": {
     "title": "Impacto em Escala",
+    "description": "Quando implantado a nível nacional, o JobMod transforma a forma como os governos, empresas e trabalhadores interagem.",
     "headers": [
       "Área",
       "Impacto"
@@ -96,6 +115,15 @@
         "Eficiência económica",
         "Melhor alocação de talentos"
       ]
+    ]
+  },
+  "future": {
+    "title": "O Futuro do Trabalho Começa com o JobMod",
+    "description": "O JobMod representa uma mudança fundamental na forma como os trabalhadores acedem a oportunidades, desenvolvem competências e gerem as suas carreiras.",
+    "taglines": [
+      "Um assistente. Todas as ferramentas.",
+      "Construído para todos. Concebido para escala.",
+      "O futuro da força de trabalho, hoje."
     ]
   }
 }
