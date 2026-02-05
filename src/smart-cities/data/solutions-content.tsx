@@ -579,6 +579,7 @@ const getJobModContent = (t: any): SolutionContent => ({
     policyOutcomes: {
         title: t('jobmod-citizen-app.impact.title'),
         description: t('jobmod-citizen-app.impact.description'),
+        image: '/images/smartcities/solutions/image1.jpg',
         headers: (t.raw('jobmod-citizen-app.impact.headers') as string[]),
         rows: (t.raw('jobmod-citizen-app.impact.rows') as string[][])
     },

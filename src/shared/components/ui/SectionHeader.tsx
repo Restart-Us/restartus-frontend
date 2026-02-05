@@ -64,7 +64,7 @@ export function SectionHeader({ title, image, description, layout = 'stack' }: S
         <div className="flex flex-col gap-8 mb-12">
             {image && (
                 <ScrollAnimation className="relative w-full h-[400px] md:h-[500px] mb-8 overflow-hidden rounded-sm">
-                    <Image src={image} alt={title} fill className="object-contain" />
+                    <Image src={image} alt={title} fill className="object-cover" />
                 </ScrollAnimation>
             )}
             <ScrollAnimation delay={100}>
