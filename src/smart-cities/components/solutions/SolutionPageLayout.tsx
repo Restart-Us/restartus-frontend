@@ -11,6 +11,7 @@ import { SolutionMainFeatures } from './sections/SolutionMainFeatures'
 import { SolutionTechnicalCapabilities } from './sections/SolutionTechnicalCapabilities'
 import { SolutionOutcomes } from './sections/SolutionOutcomes'
 import { SolutionTechnicalAdvantages } from './sections/SolutionTechnicalAdvantages'
+import { SolutionProvisioning } from './sections/SolutionProvisioning'
 // JobMod-specific components
 import { JobModIntro } from './sections/JobModIntro'
 import { JobModAICore } from './sections/JobModAICore'
@@ -132,6 +133,11 @@ export function SolutionPageLayout({ content }: SolutionPageLayoutProps) {
                     {/* Technical Advantages Section (Optional) */}
                     {content.technicalAdvantages && (
                         <SolutionTechnicalAdvantages technicalAdvantages={content.technicalAdvantages} />
+                    )}
+
+                    {/* Provisioning Section (Optional - Final dark section) */}
+                    {content.provisioning && (
+                        <SolutionProvisioning provisioning={content.provisioning} />
                     )}
                 </>
             )}

@@ -92,6 +92,11 @@ export interface JobModFutureSection {
     taglines: string[]
 }
 
+export interface SolutionProvisioningSection {
+    title: string
+    items: string[]
+}
+
 export interface SolutionContent {
     slug: string
     hero: {
@@ -141,6 +146,7 @@ export interface SolutionContent {
     jobModCapabilities?: JobModCapabilitiesSection
     jobModScale?: JobModScaleSection
     jobModFuture?: JobModFutureSection
+    provisioning?: SolutionProvisioningSection
 }
 
 const getAiaasContent = (t: any): SolutionContent => ({
@@ -708,8 +714,11 @@ const getSmartInfrastructureContent = (t: any): SolutionContent => ({
             [t('smart-workforce-infrastructure.technicalAdvantages.rows.2.0')],
             [t('smart-workforce-infrastructure.technicalAdvantages.rows.3.0')],
             [t('smart-workforce-infrastructure.technicalAdvantages.rows.4.0')]
-        ],
-        closing: t('smart-workforce-infrastructure.technicalAdvantages.closing')
+        ]
+    },
+    provisioning: {
+        title: t('smart-workforce-infrastructure.provisioning.title'),
+        items: (t.raw('smart-workforce-infrastructure.provisioning.items') as string[])
     }
 })
 

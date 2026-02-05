@@ -157,8 +157,7 @@
       [
         "NGO-supported workforce programs"
       ]
-    ],
-    "closing": "**Provisioning includes:**\n\n*   Full software integration\n*   Sovereign-compliant data governance\n*   Cloud, sovereign cloud, or on-prem hosting"
+    ]
   },
   "policyOutcomes": {
     "title": "Strategic Impact",
@@ -189,5 +188,13 @@
       ]
     ],
     "closing": "**Result:** workforce development moves from urban-centric to **national coverage**."
+  },
+  "provisioning": {
+    "title": "Provisioning includes:",
+    "items": [
+      "Full software integration",
+      "Sovereign-compliant data governance",
+      "Cloud, sovereign cloud, or on-prem hosting"
+    ]
   }
 }
