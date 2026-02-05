@@ -13,27 +13,32 @@ const AWARDS = [
   {
     id: 'saasies',
     logo: '/images/smartcities/awards-ies.png',
-    logoAlt: 'The SaaS-ies Awards'
+    logoAlt: 'The SaaS-ies Awards',
+    scale: 1.4 // Adjust this value (0.5 to 2.0) to resize the logo
   },
   {
     id: 'altice',
     logo: '/images/smartcities/awards-altice.jpg',
-    logoAlt: 'Altice Telecom'
+    logoAlt: 'Altice Telecom',
+    scale: 1.2 // Adjust this value (0.5 to 2.0) to resize the logo
   },
   {
     id: 'optus',
     logo: '/images/smartcities/awards-optus.png',
-    logoAlt: 'OPTUS Telecom'
+    logoAlt: 'OPTUS Telecom',
+    scale: 2.5 // Adjust this value (0.5 to 2.0) to resize the logo
   },
   {
     id: 'websummit',
     logo: '/images/smartcities/awards-web-summit.png',
-    logoAlt: 'Web Summit'
+    logoAlt: 'Web Summit',
+    scale: 1.0 // Adjust this value (0.5 to 2.0) to resize the logo
   },
   {
     id: 'singularity',
     logo: '/images/smartcities/awards-singularity.jpg',
-    logoAlt: 'Singularity University'
+    logoAlt: 'Singularity University',
+    scale: 1.6 // Adjust this value (0.5 to 2.0) to resize the logo
   }
 ]
 
@@ -110,6 +115,7 @@ export function Awards() {
                       alt={award.logoAlt}
                       fill
                       className="object-contain grayscale opacity-70 p-1"
+                      style={{ transform: `scale(${award.scale})` }}
                     />
                   </div>
                 </div>
