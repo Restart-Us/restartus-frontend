@@ -13,7 +13,7 @@ interface JobModIntroProps {
  */
 export function JobModIntro({ paragraphs }: JobModIntroProps) {
     return (
-        <div className="w-full max-w-[1120px] mx-auto px-4 md:px-8 py-12 text-black border-b border-neutral-100">
+        <div className="w-full max-w-[1120px] mx-auto px-4 md:px-8 py-8 text-black border-b border-neutral-100">
             <div className="flex flex-col gap-6 max-w-4xl">
                 {paragraphs.map((paragraph, index) => (
                     <MarkdownText

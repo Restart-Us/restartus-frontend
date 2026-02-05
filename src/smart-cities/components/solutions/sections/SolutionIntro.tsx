@@ -22,7 +22,7 @@ export function SolutionIntro({ intro }: SolutionIntroProps) {
     return (
         <div className="w-full max-w-[1120px] mx-auto px-4 md:px-8 py-8 text-black border-b border-neutral-100">
             <ScrollAnimation>
-                <h2 className="text-3xl md:text-4xl font-bold mb-12 leading-tight max-w-4xl">
+                <h2 className="text-2xl md:text-3xl lg:text-[2.4rem] font-bold mb-12 leading-tight max-w-4xl">
                     {intro.title}
                 </h2>
             </ScrollAnimation>

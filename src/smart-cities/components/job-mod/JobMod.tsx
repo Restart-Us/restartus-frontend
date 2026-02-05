@@ -11,7 +11,7 @@ export function JobMod() {
             {/* Top Gradient */}
             <div className="w-full h-16 bg-gradient-to-b from-gray-50 to-white" />
 
-            <div className="px-4 md:px-8 max-w-screen-2xl mx-auto w-full py-8 md:py-12">
+            <div className="px-4 md:px-8 max-w-screen-2xl mx-auto w-full ">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center xl:mx-20">
                     {/* Left Content */}
                     <div className="flex flex-col gap-6">

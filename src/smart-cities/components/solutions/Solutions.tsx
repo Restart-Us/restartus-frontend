@@ -66,7 +66,7 @@ export function Solutions() {
         <section className="w-full py-16 md:py-24 flex flex-col gap-12">
             <div className="px-4 md:px-4 max-w-screen-2xl mx-auto w-full">
                 <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 xl:mx-20">
-                    <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold leading-tight max-w-4xl text-primary-900">
+                    <h2 className="text-4xl font-semibold leading-tight max-w-4xl text-primary-900">
                         {t('title')}
                     </h2>
 
@@ -103,7 +103,7 @@ export function Solutions() {
                         <Link
                             key={card.id}
                             href={card.slug ? `/smartcities/solutions/${card.slug}` : '#'}
-                            className="relative flex-none w-[226px] h-[226px] md:w-[calc(50%-12px)] md:h-[400px] lg:w-[calc(37%-12px)] lg:h-[400px] rounded-none overflow-hidden snap-start cursor-pointer transition-transform duration-300 hover:scale-[1.03] block"
+                            className="relative flex-none w-[200px] h-[200px] md:w-[calc(44%-12px)] md:h-[352px] lg:w-[calc(33%-12px)] lg:h-[352px] rounded-none overflow-hidden snap-start cursor-pointer transition-transform duration-300 hover:scale-[1.03] block"
                         >
                             <Image
                                 src={card.image}
@@ -118,9 +118,9 @@ export function Solutions() {
                             />
 
                             {/* Content */}
-                            <div className="absolute inset-0 p-8 flex flex-col justify-between">
+                            <div className="absolute inset-0 p-6 md:p-8 flex flex-col justify-between">
                                 <div className="flex justify-between items-start w-full">
-                                    <h3 className="text-white text-lg font-medium max-w-[80%] leading-relaxed drop-shadow-md">
+                                    <h3 className="text-white text-xl md:text-2xl font-medium max-w-[80%] leading-relaxed drop-shadow-md">
                                         {t(card.id)}
                                     </h3>
                                     {/* Arrow always visible, darker bg, smaller */}

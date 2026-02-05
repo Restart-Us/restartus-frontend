@@ -19,9 +19,9 @@ interface JobModScaleProps {
  */
 export function JobModScale({ title, description, features, deployments, closing }: JobModScaleProps) {
     return (
-        <div className="w-full max-w-[1120px] mx-auto px-4 md:px-8 py-12 text-black border-b border-neutral-100">
+        <div className="w-full max-w-[1120px] mx-auto px-4 md:px-8 py-8 text-black border-b border-neutral-100">
             <ScrollAnimation>
-                <h2 className="text-3xl md:text-4xl font-bold mb-8 leading-tight">
+                <h2 className="text-2xl md:text-3xl lg:text-[2.4rem] font-bold mb-8 leading-tight">
                     {title}
                 </h2>
             </ScrollAnimation>

@@ -41,7 +41,7 @@ export function SolutionTechnicalCapabilities({ technicalCapabilities }: Solutio
                 )}
 
                 <ScrollAnimation delay={100}>
-                    <h2 className="text-3xl md:text-4xl font-semibold mb-8">
+                    <h2 className="text-2xl md:text-3xl lg:text-[2.4rem] font-semibold mb-8">
                         {technicalCapabilities.title}
                     </h2>
                 </ScrollAnimation>

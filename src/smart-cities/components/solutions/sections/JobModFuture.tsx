@@ -16,10 +16,10 @@ interface JobModFutureProps {
  */
 export function JobModFuture({ title, description, taglines }: JobModFutureProps) {
     return (
-        <div className="w-full bg-gradient-to-br from-neutral-900 to-neutral-800 py-16 text-white">
+        <div className="w-full bg-gradient-to-br from-neutral-900 to-neutral-800 py-10 text-white">
             <div className="max-w-[1120px] mx-auto px-4 md:px-8 text-center">
                 <ScrollAnimation>
-                    <h2 className="text-3xl md:text-4xl font-bold mb-6 leading-tight">
+                    <h2 className="text-2xl md:text-3xl lg:text-[2.4rem] font-bold mb-6 leading-tight">
                         {title}
                     </h2>
                 </ScrollAnimation>

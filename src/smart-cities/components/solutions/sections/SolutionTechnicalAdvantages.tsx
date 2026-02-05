@@ -23,7 +23,7 @@ export function SolutionTechnicalAdvantages({ technicalAdvantages }: SolutionTec
         <div className="w-full bg-white py-8 border-t border-neutral-200 text-black">
             <div className="max-w-[1120px] mx-auto px-4 md:px-8">
                 <ScrollAnimation>
-                    <h2 className="text-3xl md:text-4xl font-semibold text-neutral-900 mb-12 text-center">
+                    <h2 className="text-2xl md:text-3xl lg:text-[2.4rem] font-semibold text-neutral-900 mb-12 text-center">
                         {technicalAdvantages.title}
                     </h2>
                 </ScrollAnimation>

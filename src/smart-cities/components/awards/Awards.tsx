@@ -46,7 +46,7 @@ export function Awards() {
   const t = useTranslations('Awards')
 
   return (
-    <section className="w-full py-16 md:py-24 px-4 md:px-8 bg-white">
+    <section className="w-full py-8 md:py-8 px-4 md:px-8 bg-white">
       <div className="max-w-screen-2xl mx-auto">
         <Swiper
           modules={[Autoplay, Navigation, Pagination]}

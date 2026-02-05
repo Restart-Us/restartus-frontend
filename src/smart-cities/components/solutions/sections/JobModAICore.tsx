@@ -18,10 +18,10 @@ interface JobModAICoreProps {
  */
 export function JobModAICore({ title, description, capabilities, closing }: JobModAICoreProps) {
     return (
-        <div className="w-full bg-neutral-50 py-12 text-black border-b border-neutral-200">
+        <div className="w-full bg-neutral-50 py-8 text-black border-b border-neutral-200">
             <div className="max-w-[1120px] mx-auto px-4 md:px-8">
                 <ScrollAnimation>
-                    <h2 className="text-3xl md:text-4xl font-bold mb-8 leading-tight">
+                    <h2 className="text-2xl md:text-3xl lg:text-[2.4rem] font-bold mb-8 leading-tight">
                         {title}
                     </h2>
                 </ScrollAnimation>
