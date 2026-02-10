@@ -26,23 +26,21 @@ interface SectionHeaderProps {
 export function SectionHeader({ title, image, description, layout = 'stack' }: SectionHeaderProps) {
     if (layout === 'side-by-side' && image) {
         return (
-            <div className="relative w-full h-[500px] md:h-[650px] mb-12 section-header">
-                {/* Background Image - Full Width */}
-                <div className="absolute inset-0 w-full h-full">
+            <div className="relative w-full mb-12 flex flex-col items-center md:items-start section-header">
+                {/* Image Container - Full Width of Parent, Variable Height based on Aspect Ratio */}
+                <div className="relative w-full aspect-video md:aspect-[21/9]">
                     <Image
                         src={image}
                         alt={title}
                         fill
-                        className="object-cover"
+                        className="object-contain" // Changed to contain to show full image without cropping
                         priority
                     />
-                    {/* Gradient Overlay for better text readability */}
-                    <div className="absolute inset-0 bg-gradient-to-r from-black/40 to-transparent" />
                 </div>
 
-                {/* Content Card - Overlaid on Left */}
-                <div className="relative h-full flex items-center px-4 md:px-8">
-                    <ScrollAnimation className="bg-white/95 backdrop-blur-sm p-8 md:p-12 max-w-xl shadow-2xl">
+                {/* Content - Below image without card styling, aligned with grid */}
+                <div className="relative w-full px-0 mt-8 md:mt-12 pointer-events-none">
+                    <ScrollAnimation className="max-w-4xl pointer-events-auto">
                         <h2 className="text-3xl md:text-4xl font-semibold text-neutral-900 leading-tight mb-6">
                             {title}
                         </h2>
