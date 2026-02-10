@@ -36,7 +36,7 @@ export function SolutionPageLayout({ content }: SolutionPageLayoutProps) {
     const isJobMod = content.slug === 'jobmod-citizen-app'
 
     return (
-        <div className="w-full bg-white animate-fade-in pb-0 flex flex-col min-h-screen">
+        <div className={`w-full bg-white animate-fade-in pb-0 flex flex-col min-h-screen ${!isJobMod ? 'gap-y-8' : ''}`}>
             {/* Hero Section */}
             <SolutionHero hero={content.hero} />
 
