@@ -47,15 +47,9 @@ export default function Index({ params, searchParams }: Props) {
       <Solutions />
       <UseCases />
       <JobMod />
-      <Product />
-      <Differentiates />
-      <OurProducts />
-      <TechSolution />
-      <Beneficiaries />
       <Workers />
       <Companies />
       <Municipalities />
-      <HowItWorks />
       <Footer />
     </>
   )

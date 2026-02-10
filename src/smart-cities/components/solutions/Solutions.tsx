@@ -7,9 +7,9 @@ import { ArrowLeft, ArrowRight } from 'lucide-react'
 import { Button } from '@/shared/components/ui/button'
 
 const CARDS = [
+    { id: 'card4', image: '/images/smartcities/snart-workforce.jpg', slug: 'jobmod-citizen-app' },
     { id: 'card1', image: '/images/smartcities/ai-as-service.png', slug: 'ai-as-a-service' },
     { id: 'card2', image: '/images/smartcities/data-as-service.jpg', slug: 'data-as-a-service' },
-    { id: 'card4', image: '/images/smartcities/snart-workforce.jpg', slug: 'jobmod-citizen-app' },
     { id: 'card3', image: '/images/smartcities/ai-workforce.jpg', slug: 'ai-workforce-intel-dashboards' },
     { id: 'card5', image: '/images/smartcities/solutions/terminal.jpg', slug: 'smart-workforce-infrastructure' } // No slug for now
 ]
@@ -53,7 +53,7 @@ export function Solutions() {
             // Mobile: card is ~90vw, Desktop: card is variable based on container
             const scrollAmount = isMobile
                 ? viewportWidth * 0.9 + 24 // 90vw card + gap
-                : scrollRef.current.clientWidth * 0.4 + 24 // ~40% of container (1 card) + gap
+                : scrollRef.current.clientWidth * 0.36 + 24 // ~36% of container + gap
 
             scrollRef.current.scrollBy({
                 left: direction === 'left' ? -scrollAmount : scrollAmount,
@@ -63,7 +63,7 @@ export function Solutions() {
     }
 
     return (
-        <section className="w-full py-16 md:py-24 flex flex-col gap-12">
+        <section className="w-full py-16 md:py-18 flex flex-col gap-12">
             <div className="px-4 md:px-4 max-w-screen-2xl mx-auto w-full">
                 <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 xl:mx-20">
                     <h2 className="text-4xl font-semibold leading-tight max-w-4xl text-primary-900">
@@ -103,7 +103,7 @@ export function Solutions() {
                         <Link
                             key={card.id}
                             href={card.slug ? `/smartcities/solutions/${card.slug}` : '#'}
-                            className="relative flex-none w-[200px] h-[200px] md:w-[calc(44%-12px)] md:h-[352px] lg:w-[calc(33%-12px)] lg:h-[352px] rounded-none overflow-hidden snap-start cursor-pointer transition-transform duration-300 hover:scale-[1.03] block"
+                            className="relative flex-none w-[280px] h-[190px] md:w-[400px] md:h-[272px] lg:w-[36%] lg:h-[340px] rounded-none overflow-hidden snap-start cursor-pointer transition-transform duration-300 hover:scale-[1.01] block"
                         >
                             <Image
                                 src={card.image}

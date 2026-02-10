@@ -133,9 +133,6 @@ export function Awards() {
       </div>
 
       <style jsx global>{`
-        .awards-swiper {
-          padding-bottom: 60px !important;
-        }
 
         .awards-swiper .swiper-button-next,
         .awards-swiper .swiper-button-prev {
