@@ -1,4 +1,5 @@
 'use client'
+import Link from 'next-intl/link'
 import Image from 'next/image'
 import { useTranslations } from 'next-intl'
 import { Button } from '@/shared/components/ui/button'
@@ -24,29 +25,33 @@ export function JobMod() {
                         </p>
 
                         <div className="flex gap-4 mt-4">
-                            <Button
-                                className="bg-red-600 hover:bg-red-700 text-white px-6 py-3 rounded-none"
-                            >
-                                {t('learnMore')}
-                            </Button>
-                            <Button
-                                variant="outline"
-                                className="border-red-600 text-red-600 hover:bg-red-50 px-6 py-3 rounded-none"
-                            >
-                                {t('explorePlatform')}
-                            </Button>
+                            <Link href="/smartcities/solutions/jobmod-citizen-app">
+                                <Button
+                                    className="bg-red-600 hover:bg-red-700 text-white px-6 py-3 rounded-none"
+                                >
+                                    {t('learnMore')}
+                                </Button>
+                            </Link>
+                            <a href="https://jobmod.ai" target="_blank" rel="noopener noreferrer">
+                                <Button
+                                    variant="outline"
+                                    className="border-red-600 text-red-600 hover:bg-red-50 px-6 py-3 rounded-none"
+                                >
+                                    {t('explorePlatform')}
+                                </Button>
+                            </a>
                         </div>
                     </div>
 
                     {/* Right Image */}
-                    <div className="relative w-full h-[300px] lg:h-[600px]">
+                    <Link href="/smartcities/solutions/jobmod-citizen-app" className="relative w-full h-[300px] lg:h-[600px] cursor-pointer">
                         <Image
                             src="/images/smartcities/jobmod-image.png"
                             alt="JobMod"
                             fill
                             className="object-contain animate-float"
                         />
-                    </div>
+                    </Link>
                 </div>
             </div>
 
