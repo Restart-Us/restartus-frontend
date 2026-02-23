@@ -97,7 +97,7 @@
     "portugal": {
       "title": "Construcción de una Plataforma Nacional de Inteligencia Laboral en Europa: Implementación a Escala Poblacional en Portugal",
       "products": [
-        "Aplicación Ciudadana RestartUs",
+        "Aplicación de Fuerza Laboral RestartUs",
         "Sistema de Orquestación de Datos PIDOC",
         "DaaS"
       ],
@@ -108,7 +108,7 @@
       "title": "Inteligencia Laboral Transfronteriza en África: Piloto Nacional en Angola",
       "products": [
         "Sistema de Orquestación de Datos PIDOC",
-        "Aplicación Ciudadana RestartUs"
+        "Aplicación de Fuerza Laboral RestartUs"
       ],
       "country": "Angola (África)",
       "population": "~35.000.000"
@@ -117,7 +117,7 @@
       "title": "Impulsando el Compromiso a través de Incentivos Digitales: Caso de Uso de Economía de Tokens de Recompensa",
       "products": [
         "Monedas Estables de Recompensa con Tokens",
-        "Aplicación Ciudadana RestartUs",
+        "Aplicación de Fuerza Laboral RestartUs",
         "Marketplace"
       ],
       "achievement": "Más de 200.000 tokens estables emitidos"

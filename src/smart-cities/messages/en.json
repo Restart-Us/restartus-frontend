@@ -97,7 +97,7 @@
     "portugal": {
       "title": "Building a National Workforce Intelligence Platform in Europe: Portugal Population-Scale Deployment",
       "products": [
-        "RestartUs Citizen App",
+        "RestartUs Workforce App",
         "PIDOC Data Orchestration System",
         "DaaS"
       ],
@@ -108,7 +108,7 @@
       "title": "Cross-Border Workforce Intelligence in Africa: Angola National Pilot",
       "products": [
         "PIDOC Data Orchestration System",
-        "RestartUs Citizen App"
+        "RestartUs Workforce App"
       ],
       "country": "Angola (Africa)",
       "population": "~35,000,000"
@@ -117,7 +117,7 @@
       "title": "Driving Engagement Through Digital Incentives: Reward Token Economy Use Case",
       "products": [
         "Token Rewarding Stable Coins",
-        "RestartUs Citizen App",
+        "RestartUs Workforce App",
         "Marketplace"
       ],
       "achievement": "200,000+ stable tokens issued"

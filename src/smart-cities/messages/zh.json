@@ -97,7 +97,7 @@
     "portugal": {
       "title": "在欧洲建立国家劳动力情报平台：葡萄牙人口规模部署",
       "products": [
-        "RestartUs 公民应用",
+        "RestartUs 劳动力应用",
         "PIDOC 数据编排系统",
         "DaaS"
       ],
@@ -108,7 +108,7 @@
       "title": "非洲跨境劳动力情报：安哥拉国家试点",
       "products": [
         "PIDOC 数据编排系统",
-        "RestartUs 公民应用"
+        "RestartUs 劳动力应用"
       ],
       "country": "安哥拉（非洲）",
       "population": "约3500万"
@@ -117,7 +117,7 @@
       "title": "通过数字激励推动参与：奖励代币经济用例",
       "products": [
         "代币奖励稳定币",
-        "RestartUs 公民应用",
+        "RestartUs 劳动力应用",
         "市场"
       ],
       "achievement": "已发行超过20万稳定代币"
