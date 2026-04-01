@@ -1,377 +1,276 @@
-import { CaseContent } from '@/smart-cities/components/cases'
+import { CaseContent, CaseSectionData } from '@/smart-cities/components/cases'
 
-const CASES: CaseContent[] = [
-    {
-        slug: 'portugal',
-        hero: {
-            title: 'Portugal: National Workforce Innovation Use Case (Europe Union Context)',
-            subtitle:
-                'National-scale validation of workforce intelligence, digital employability, and AI-driven labor services.',
-            image: '/images/smartcities/platform-in-europe-portugal.png',
-            products: ['RestartUs App', 'PIDOC Data Orchestration System', 'DaaS'],
-            country: 'Portugal (Europe)',
-            population: '~10,300,000',
-            challenge:
-                'Portugal faced an aging workforce, high youth emigration, fragmented employment systems, and limited real-time insight into skills demand, constraining workforce activation, reskilling, and labor mobility at national scale.',
-            solution:
-                'RestartUs deployed its full AI-powered workforce platform in Portugal, unifying workforce intelligence, job aggregation, digital workforce identities, citizen mobile access, engagement incentives, and analytics dashboards into a single national infrastructure.',
-            result:
-                'The deployment attracted **20,000+ registered workers** across **5+ countries**, issued **200,000+ engagement tokens**, and mapped multi-sector workforce data across healthcare, hospitality, retail, and logistics. Engagement with **eight municipalities** validated demand for localized workforce intelligence, establishing Portugal as a replicable reference model for EU and global markets.',
-        },
-        sections: [
-            {
-                type: 'text',
-                title: 'Overview',
-                description:
-                    'Portugal served as the launch environment for the full RestartUs platform, rapidly attracting **20,000+ registered workers** across multiple skill levels, including domestic and international users. The platform unified workforce intelligence data, job aggregation, and early engagement from municipal governments, validating demand for AI-driven workforce infrastructure.',
-            },
-            {
-                type: 'text',
-                title: 'Portugal as the Foundational Testbed',
-                description:
-                    'Portugal served as the primary development and validation environment for the RestartUs platform. The country offered:',
-                bullets: [
-                    'Diverse urban and regional labor conditions',
-                    'Advanced public service digital adoption',
-                    'Cross-border workforce mobility challenges',
-                    'Multi-sector collaboration opportunities',
-                ],
-                closing:
-                    'This environment allowed RestartUs to evolve from a conceptual model to a fully operational national workforce intelligence system. **Portugal acted as the pilot where core technologies, data models, and user workflows were validated with real populations.**',
-            },
-            {
-                type: 'image-text',
-                title: 'Population Context & Demographic Relevance',
-                image: '/images/smartcities/cases/portugal-demographic.jpg',
-                description:
-                    "Portugal\u2019s characteristics made it an ideal, scalable test environment:",
-                bullets: [
-                    'Population: ~10 million',
-                    'Aging workforce with high reskilling needs',
-                    'High emigration rates among young workers',
-                    'Digital public services aligned with EU standards',
-                    'Strong national policy focus on labor mobility and workforce upskilling',
-                ],
-                closing:
-                    'These conditions enabled **testing AI-driven workforce activation and national digital labor infrastructure** before broader deployment.',
-                bg: 'gray',
-            },
-            {
-                type: 'table',
-                title: 'Platform Scale & Adoption Metrics',
-                image: '/images/smartcities/cases/portugal-scale.png',
-                description:
-                    'During development, the platform reached **23,000+ users** across multiple countries, with Portugal forming the core user base.',
-                headers: ['Metric', 'Insight'],
-                rows: [
-                    ['23,000+ registered users', 'Validated onboarding, retention, and UX'],
-                    ['5+ countries accessing platform', 'Demonstrated cross-border workforce relevance'],
-                    ['High-engagement users received tokens', 'Incentive models successfully validated'],
-                    ['Multi-sector coverage', 'Data mapped across healthcare, hospitality, retail, logistics'],
-                ],
-                closing:
-                    'This dataset underpinned **algorithm calibration, behavior modeling, and employability pathway optimization**.',
-            },
-            {
-                type: 'text',
-                title: 'Institutional & Ecosystem Engagement',
-                description:
-                    'RestartUs engaged municipalities, provincial authorities, national employment agencies, and workforce-aligned social support organizations to validate deployment at scale. Engagement focused on:',
-                bullets: [
-                    'Regional labor intelligence and analytics',
-                    'Workforce activation and employability optimization',
-                    'Education-to-employment alignment',
-                    'AI-driven economic and sector planning',
-                    'Integration of employment and social service systems',
-                ],
-                closing:
-                    'These collaborations confirmed demand for unified workforce intelligence infrastructure connecting public administration, employment services, and social support ecosystems within a scalable digital framework.',
-                bg: 'gray',
-            },
-            {
-                type: 'logos',
-                title: 'Official Institutional Partners',
-                logos: [
-                    { src: '/images/smartcities/cases/logos/logo-cascais.png', alt: 'Cascais', darkBg: true },
-                    { src: '/images/smartcities/cases/logos/logo-iefp.png', alt: 'IEFP' },
-                    { src: '/images/smartcities/cases/logos/logo-inst3.png', alt: 'Institution 3' },
-                    { src: '/images/smartcities/cases/logos/logo-inst4.png', alt: 'Institution 4' },
-                    { src: '/images/smartcities/cases/logos/logo-inst5.png', alt: 'Institution 5' },
-                    { src: '/images/smartcities/cases/logos/logo-inst6.png', alt: 'Institution 6' },
-                    { src: '/images/smartcities/cases/logos/logo-inst7.png', alt: 'Institution 7', darkBg: true },
-                    { src: '/images/smartcities/cases/logos/logo-inst8.png', alt: 'Institution 8' },
-                ],
-            },
-            {
-                type: 'table',
-                title: 'POC Validation of Full Platform Stack',
-                description: 'Portugal tested the complete RestartUs ecosystem:',
-                headers: ['Component', 'Deployment Status in Portugal'],
-                rows: [
-                    ['AI Workforce Intelligence (AIaaS)', 'Model training and behavioral mapping validated'],
-                    ['Data-as-a-Service (DaaS)', 'Multi-layer workforce data structure tested'],
-                    ['Mobile Platform (JM1)', 'User onboarding, guidance, and job matching validated'],
-                    ['Reward Token Economy', 'Incentive system live with transactional data'],
-                    ['Dashboards & Insights', 'Workforce trends analyzed with local partners'],
-                ],
-                closing: 'Portugal became a **reference model for replication** in other nations.',
-                bg: 'gray',
-            },
-            {
-                type: 'text',
-                title: 'Token Reward Economy \u2014 Results',
-                description:
-                    'To increase user engagement and long-term retention, participants earned **stable digital tokens**. These tokens were redeemable with approved partner organizations and could be used within the platform marketplace.',
-                bullets: [
-                    '200,000+ tokens issued',
-                    'High user participation across skills and employment pathways',
-                    'Seamless integration with education, training, and service partners',
-                    'Incentives directly linked to real employment and upskilling opportunities',
-                    'Circular value model successfully tested and validated',
-                    'Proven **\u201cEarn \u2192 Engage \u2192 Learn \u2192 Work\u201d** participation loop',
-                ],
-                closing:
-                    'These results demonstrate that well-designed digital incentives can sustainably increase workforce participation when aligned with real-world employment outcomes.',
-            },
-            {
-                type: 'logos',
-                title: 'Official Marketplace Partners',
-                description:
-                    'Multinational education providers and professional training organizations were onboarded as official marketplace partners, offering accredited learning, upskilling, and employment-related services.',
-                logos: [
-                    { src: '/images/smartcities/cases/marketplace/logo-mkt1.png', alt: 'Marketplace Partner 1' },
-                    { src: '/images/smartcities/cases/marketplace/logo-mkt2.png', alt: 'Marketplace Partner 2' },
-                    { src: '/images/smartcities/cases/marketplace/logo-mkt3.png', alt: 'Marketplace Partner 3' },
-                    { src: '/images/smartcities/cases/marketplace/logo-mkt4.png', alt: 'Marketplace Partner 4' },
-                ],
-            },
-            {
-                type: 'table',
-                title: 'Policy-Level Insights From Portugal Deployment',
-                headers: ['Policy Dimension', 'Insight Produced'],
-                rows: [
-                    ['Skill shortages', 'Healthcare, hospitality, technology, logistics'],
-                    ['Migration patterns', 'Youth outbound movement to EU markets'],
-                    ['Reskilling impacts', 'Training linked to job outcomes improves retention'],
-                    ['Sector demand growth', 'Forecasted increases in tourism and care industries'],
-                    ['Education alignment gaps', 'Need for employer-verified digital skills pathways'],
-                ],
-                closing:
-                    "These insights illustrate the platform\u2019s potential to **support national workforce planning and policy decision-making**.",
-                bg: 'gray',
-            },
-            {
-                type: 'press',
-                title: 'Press & Media',
-                description:
-                    'RestartUs has been featured across **social media platforms**, **printed newspapers**, and **leading specialized media outlets** at both national and European levels. Our work in **AI, workforce systems, and labor market infrastructure** has been covered by respected publications focused on **technology, public policy, education, and digital transformation**, reflecting growing interest in our solutions and their real-world impact. We maintain an active presence across key digital channels to engage policymakers, industry leaders, and the broader workforce innovation community.',
-                articles: [
-                    {
-                        title: 'RestartUs lan\u00e7a portal para apoiar imigrantes em Portugal',
-                        publication: 'Empreendedor',
-                        url: 'https://www.empreendedor.com/news/restartus-lanca-portal-para-apoiar-imigrantes-em-portugal',
-                        image: '/images/smartcities/cases/press/empreendedor.png',
-                    },
-                    {
-                        title: "Jovens lan\u00e7am \u2018Google do emprego\u2019 com milhares de vagas de trabalho",
-                        publication: 'Link to Leaders',
-                        url: 'https://linktoleaders.com/jovens-lancam-google-do-emprego-com-milhares-de-vagas-de-trabalho/',
-                        image: '/images/smartcities/cases/press/link-to-leaders.png',
-                    },
-                    {
-                        title: 'Altice Portugal atribui pr\u00e9mios de inova\u00e7\u00e3o a projetos da academia e startups',
-                        publication: 'Forbes Portugal',
-                        url: 'https://www.forbespt.com/altice-portugal-atribui-premios-de-inovacao-a-projetos-da-academia-e-startups/',
-                        image: '/images/smartcities/cases/press/forbes-portugal.png',
-                    },
-                    {
-                        title: 'RestartUs promete ajudar imigrantes com recoloca\u00e7\u00e3o profissional em Portugal',
-                        publication: 'Postal.pt',
-                        url: 'https://postal.pt/economia/restartus-promete-ajudar-imigrantes-com-recolocacao-profissional-em-portugal/',
-                        image: '/images/smartcities/cases/press/postal-pt.png',
-                    },
-                    {
-                        title: 'Plataforma RestartUs chega a Portugal',
-                        publication: 'PME Magazine',
-                        url: 'https://pmemagazine.sapo.pt/plataforma-restartus-chega-a-portugal/',
-                        image: '/images/smartcities/cases/press/pme-magazine.png',
-                    },
-                    {
-                        title: 'Plataforma usa conceito de cidades inteligentes para gerar mais emprego',
-                        publication: 'The Next Big Idea',
-                        url: 'https://thenextbigidea.pt/plataforma-usa-conceito-de-cidades-inteligentes-para-gerar-mais-emprego/',
-                        image: '/images/smartcities/cases/press/the-next-big-idea.png',
-                    },
-                ],
-            },
-            {
-                type: 'table',
-                title: 'Strategic Value of the Portugal Use Case',
-                headers: ['Category', 'Contribution'],
-                rows: [
-                    ['Technical validation', 'Platform tested at national scale'],
-                    ['Behavioral insights', 'User adoption and engagement patterns modeled'],
-                    ['Data governance alignment', 'Compliant with EU standards'],
-                    ['Replication model', 'Framework exportable to other countries'],
-                ],
-                closing:
-                    '**Portugal serves as a baseline for deploying RestartUs across Europe and Lusophone nations.**',
-            },
-        ],
-    },
-    {
-        slug: 'angola',
-        hero: {
-            title: 'Angola (Africa) Use Case: Foundational Workforce Intelligence for National Transformation',
-            subtitle:
-                'Leveraging AI and data to accelerate national labor formalization, upskilling, and economic diversification.',
-            image: '/images/smartcities/angola-national-pilot.png',
-            products: ['PIDOC Data Orchestration System', 'RestartUs App'],
-            country: 'Angola (Africa)',
-            population: '~35,000,000',
-            challenge:
-                'Angola faces fragmented labor data, high workforce informality, strong outbound migration, and limited digital infrastructure for employment and skills planning\u2014especially across youth and rural populations\u2014constraining economic diversification and policy execution.',
-            solution:
-                'RestartUs introduced an AI-powered workforce intelligence platform and proposed integrated data collaboration with INEFOP, combining national workforce data infrastructure, citizen mobile access, and policy dashboards to support formalization, upskilling, and labor planning at scale.',
-            result:
-                'The platform attracted workers seeking domestic and cross-border employment and enabled access to datasets representing approximately 10% of the active labor force, establishing a foundation for predictive labor analytics, skills transition planning, and a potential national pilot for unified workforce governance.',
-        },
-        sections: [
-            {
-                type: 'text',
-                title: 'Overview',
-                description:
-                    'In Angola, the platform attracted a significant number of workers seeking employment opportunities outside the country. RestartUs proposed integrated workforce data flows with INEFOP, Angola\u2019s National Institute for Employment and Vocational Training, which expressed interest in advancing a national pilot deployment.',
-            },
-            {
-                type: 'image-text',
-                title: 'Strategic Opportunity',
-                image: '/images/smartcities/cases/angola-strategic-photo.jpg',
-                logoOverlay: '/images/smartcities/cases/angola-inefop-logo.png',
-                description:
-                    'Angola represents a high-value environment to deploy RestartUs technology at **national scale**, aligned with country\u2019s priorities around:',
-                bullets: [
-                    'Employment growth and workforce formalization',
-                    'Digital public service expansion',
-                    'Economic diversification beyond petroleum',
-                    'Upskilling and vocational development for youth',
-                    'Rural workforce inclusion',
-                ],
-                closing:
-                    'With approximately **10% of the workforce represented in existing data collaborations**, Angola provides a robust operational foundation to advance **AI-driven labor analytics, employability pathways, and unified workforce infrastructure**.',
-                bg: 'gray',
-            },
-            {
-                type: 'image-text',
-                title: 'Economic Context & Public Sector Alignment',
-                image: '/images/smartcities/cases/angola-economic-context.jpg',
-                description:
-                    'Angola is entering a national modernization phase characterized by:',
-                bullets: [
-                    'Post-petroleum diversification and sectoral development',
-                    'Digital transformation across public services',
-                    'Formalization and upskilling of labor markets',
-                    'Youth employment and vocational programs',
-                    'Rural labor inclusion',
-                ],
-                closing:
-                    'These priorities demand **data-driven workforce planning and AI-enabled talent pipelines**, which RestartUs delivers through a structured national platform.',
-            },
-            {
-                type: 'table',
-                title: 'Key Outcomes Enabled by RestartUs',
-                headers: ['National Objective', 'Platform Outcome'],
-                rows: [
-                    ['Workforce diversification', 'Sector-based talent mapping and transition pathways'],
-                    ['Employment digitalization', 'AI-powered national job placement engine'],
-                    ['Rural inclusion & skills access', 'Mobile devices, kiosks, and low-bandwidth applications'],
-                    ['Education & skills modernization', 'Skill-gap analytics and AI-adaptive learning'],
-                    ['Formalizing informal labor', 'Verified digital identity, work history, and data capture'],
-                ],
-                closing:
-                    'The platform produces **citizen-level employability profiles** and **macro-level workforce intelligence dashboards** to inform national labor strategy and economic planning.',
-                bg: 'gray',
-            },
-            {
-                type: 'image-text',
-                title: 'Data Scope: Current Achievements',
-                image: '/images/smartcities/cases/angola-data-scope.jpg',
-                description:
-                    'Existing collaborations provide access to workforce datasets representing approximately **10% of Angola\u2019s active labor force appearing on the platform**. These datasets can enable:',
-                bullets: [
-                    'Talent classification across industries',
-                    'Predictive labor mobility modeling',
-                    'Informal-to-formal workforce onboarding',
-                    'AI-guided skills transition planning',
-                ],
-                closing:
-                    'This initial dataset forms a **national training baseline**, allowing future model refinement and validation.',
-            },
-            {
-                type: 'text',
-                title: 'Technology Deployment Strategy',
-                description:
-                    'RestartUs proposes a **three-pillar deployment approach** adaptable to policy priorities:',
-                bullets: [
-                    '**National Workforce Data Infrastructure**: Integrates with ministries, employment services, and national ID systems',
-                    '**National Workforce Data Infrastructure**: Continuous ingestion of formal and informal labor data',
-                    '**National Workforce Data Infrastructure**: Segmentation of workforce by province and industry',
-                    '**Citizen-Centric Mobile & On-Site Access**: Local-language mobile app for employment support',
-                    '**Citizen-Centric Mobile & On-Site Access**: Rural workforce access via Job Kiosk and iLearnBox IoT devices',
-                    '**Citizen-Centric Mobile & On-Site Access**: Assistive UX designed for low literacy and low-tech environments',
-                    '**Public Policy Dashboards**: National and provincial labor market mapping',
-                    '**Public Policy Dashboards**: Real-time talent pipeline visibility for strategic sectors',
-                    '**Public Policy Dashboards**: Workforce trends informing education, vocational, and migration policy',
-                ],
-                bg: 'gray',
-            },
-            {
-                type: 'text',
-                title: 'Strategic National Opportunities',
-                description: 'Deployment in Angola enables:',
-                bullets: [
-                    'A national workforce observatory',
-                    'Unified labor registry for formalization and compliance',
-                    'Education-to-employment pipelines',
-                    'AI-enabled sector distribution and migration planning',
-                    'Cross-border workforce mobility insights within Southern Africa (SADC)',
-                ],
-                closing:
-                    'This positions Angola as a **regional leader in AI-driven labor governance** and a model for **digital economic transformation in Africa**.',
-            },
-            {
-                type: 'text',
-                title: 'Potential Expansion Use Cases',
-                description: '',
-                bullets: [
-                    'Public-private hiring pipelines for logistics, energy, construction, agriculture',
-                    'Large-scale youth employment initiatives',
-                    'Predictive skills planning for industrialization zones',
-                    'Government-backed credential ledger for workers',
-                    'ESG workforce reporting to support multinational investment',
-                ],
-                closing:
-                    'These initiatives align with **national development goals, population growth, and sector diversification agendas**.',
-                bg: 'gray',
-            },
-            {
-                type: 'dark',
-                title: 'Long-Term Vision',
-                image: '/images/smartcities/cases/angola-long-term-vision.jpg',
-                description:
-                    'The long-term objective is to establish a national, AI-powered workforce infrastructure that operates as a core pillar of economic and social development\u2014capable of:',
-                bullets: [
-                    'Driving economic transition, industrial diversification, and sustainable growth',
-                    'Enabling inclusive labour participation across urban, rural, and informal economies',
-                    'Strengthening regional and international competitiveness through data-driven workforce planning',
-                ],
-                closing:
-                    'As part of this evolution, **JobMod (JM1)** is envisioned as the next-generation citizen-facing application of the RestartUs platform\u2014extending national workforce intelligence directly into the hands of the population. Deployed through coordinated public communication and adoption initiatives, JobMod (JM1) serves as a scalable mobile gateway for employment, skills, and workforce services, accelerating participation at country level. Together, RestartUs and JobMod (JM1) form a unified digital ecosystem\u2014moving beyond a standalone service to become **strategic national workforce infrastructure**, designed for long-term scalability, public trust, and measurable economic impact.',
-            },
-        ],
-    },
+// ─── Shared non-translatable data ────────────────────────────────────────────
+
+const PORTUGAL_PRODUCTS = ['RestartUs App', 'PIDOC Data Orchestration System', 'DaaS']
+const PORTUGAL_IMAGE = '/images/smartcities/platform-in-europe-portugal.png'
+
+const PORTUGAL_LOGOS_INST: CaseSectionData = {
+    type: 'logos',
+    title: '', // overridden per locale
+    logos: [
+        { src: '/images/smartcities/cases/logos/logo-cascais.png', alt: 'Cascais', darkBg: true },
+        { src: '/images/smartcities/cases/logos/logo-iefp.png', alt: 'IEFP' },
+        { src: '/images/smartcities/cases/logos/logo-inst3.png', alt: 'Institution 3' },
+        { src: '/images/smartcities/cases/logos/logo-inst4.png', alt: 'Institution 4' },
+        { src: '/images/smartcities/cases/logos/logo-inst5.png', alt: 'Institution 5' },
+        { src: '/images/smartcities/cases/logos/logo-inst6.png', alt: 'Institution 6' },
+        { src: '/images/smartcities/cases/logos/logo-inst7.png', alt: 'Institution 7', darkBg: true },
+        { src: '/images/smartcities/cases/logos/logo-inst8.png', alt: 'Institution 8' },
+    ],
+}
+
+const PORTUGAL_LOGOS_MKT_BASE = [
+    { src: '/images/smartcities/cases/marketplace/logo-mkt1.png', alt: 'Marketplace Partner 1' },
+    { src: '/images/smartcities/cases/marketplace/logo-mkt2.png', alt: 'Marketplace Partner 2' },
+    { src: '/images/smartcities/cases/marketplace/logo-mkt3.png', alt: 'Marketplace Partner 3' },
+    { src: '/images/smartcities/cases/marketplace/logo-mkt4.png', alt: 'Marketplace Partner 4' },
 ]
 
-export function getCaseContent(slug: string): CaseContent | null {
-    return CASES.find((c) => c.slug === slug) ?? null
+const PORTUGAL_PRESS_ARTICLES = [
+    { title: 'RestartUs lança portal para apoiar imigrantes em Portugal', publication: 'Empreendedor', url: 'https://www.empreendedor.com/news/restartus-lanca-portal-para-apoiar-imigrantes-em-portugal', image: '/images/smartcities/cases/press/empreendedor.png' },
+    { title: "Jovens lançam 'Google do emprego' com milhares de vagas de trabalho", publication: 'Link to Leaders', url: 'https://linktoleaders.com/jovens-lancam-google-do-emprego-com-milhares-de-vagas-de-trabalho/', image: '/images/smartcities/cases/press/link-to-leaders.png' },
+    { title: 'Altice Portugal atribui prémios de inovação a projetos da academia e startups', publication: 'Forbes Portugal', url: 'https://www.forbespt.com/altice-portugal-atribui-premios-de-inovacao-a-projetos-da-academia-e-startups/', image: '/images/smartcities/cases/press/forbes-portugal.png' },
+    { title: 'RestartUs promete ajudar imigrantes com recolocação profissional em Portugal', publication: 'Postal.pt', url: 'https://postal.pt/economia/restartus-promete-ajudar-imigrantes-com-recolocacao-profissional-em-portugal/', image: '/images/smartcities/cases/press/postal-pt.png' },
+    { title: 'Plataforma RestartUs chega a Portugal', publication: 'PME Magazine', url: 'https://pmemagazine.sapo.pt/plataforma-restartus-chega-a-portugal/', image: '/images/smartcities/cases/press/pme-magazine.png' },
+    { title: 'Plataforma usa conceito de cidades inteligentes para gerar mais emprego', publication: 'The Next Big Idea', url: 'https://thenextbigidea.pt/plataforma-usa-conceito-de-cidades-inteligentes-para-gerar-mais-emprego/', image: '/images/smartcities/cases/press/the-next-big-idea.png' },
+]
+
+const ANGOLA_PRODUCTS = ['PIDOC Data Orchestration System', 'RestartUs App']
+const ANGOLA_IMAGE = '/images/smartcities/angola-national-pilot.png'
+
+// ─── Portugal sections per locale ────────────────────────────────────────────
+
+function buildPortugalSections(locale: string): CaseSectionData[] {
+    const t = PORTUGAL_TEXT[locale] ?? PORTUGAL_TEXT['en']
+    return [
+        { type: 'text', title: t.s1.title, description: t.s1.description },
+        { type: 'text', title: t.s2.title, description: t.s2.description, bullets: t.s2.bullets, closing: t.s2.closing },
+        { type: 'image-text', title: t.s3.title, image: '/images/smartcities/cases/portugal-demographic.jpg', description: t.s3.description, bullets: t.s3.bullets, closing: t.s3.closing, bg: 'gray' },
+        { type: 'table', title: t.s4.title, image: '/images/smartcities/cases/portugal-scale.png', description: t.s4.description, headers: t.s4.headers, rows: t.s4.rows, closing: t.s4.closing },
+        { type: 'text', title: t.s5.title, description: t.s5.description, bullets: t.s5.bullets, closing: t.s5.closing, bg: 'gray' },
+        { ...PORTUGAL_LOGOS_INST, title: t.logosInst },
+        { type: 'table', title: t.s7.title, description: t.s7.description, headers: t.s7.headers, rows: t.s7.rows, closing: t.s7.closing, bg: 'gray' },
+        { type: 'text', title: t.s8.title, description: t.s8.description, bullets: t.s8.bullets, closing: t.s8.closing },
+        { type: 'logos', title: t.logosMkt, description: t.logosMktDesc, logos: PORTUGAL_LOGOS_MKT_BASE },
+        { type: 'table', title: t.s10.title, headers: t.s10.headers, rows: t.s10.rows, closing: t.s10.closing, bg: 'gray' },
+        { type: 'press', title: t.pressTitle, description: t.pressDesc, articles: PORTUGAL_PRESS_ARTICLES },
+        { type: 'table', title: t.s12.title, headers: t.s12.headers, rows: t.s12.rows, closing: t.s12.closing },
+    ]
+}
+
+function buildAngolaSections(locale: string): CaseSectionData[] {
+    const t = ANGOLA_TEXT[locale] ?? ANGOLA_TEXT['en']
+    return [
+        { type: 'text', title: t.s1.title, description: t.s1.description },
+        { type: 'image-text', title: t.s2.title, image: '/images/smartcities/cases/angola-strategic-photo.jpg', logoOverlay: '/images/smartcities/cases/angola-inefop-logo.png', description: t.s2.description, bullets: t.s2.bullets, closing: t.s2.closing, bg: 'gray' },
+        { type: 'image-text', title: t.s3.title, image: '/images/smartcities/cases/angola-economic-context.jpg', description: t.s3.description, bullets: t.s3.bullets, closing: t.s3.closing },
+        { type: 'table', title: t.s4.title, headers: t.s4.headers, rows: t.s4.rows, closing: t.s4.closing, bg: 'gray' },
+        { type: 'image-text', title: t.s5.title, image: '/images/smartcities/cases/angola-data-scope.jpg', description: t.s5.description, bullets: t.s5.bullets, closing: t.s5.closing },
+        { type: 'text', title: t.s6.title, description: t.s6.description, bullets: t.s6.bullets, bg: 'gray' },
+        { type: 'text', title: t.s7.title, description: t.s7.description, bullets: t.s7.bullets, closing: t.s7.closing },
+        { type: 'text', title: t.s8.title, description: t.s8.description, bullets: t.s8.bullets, closing: t.s8.closing, bg: 'gray' },
+        { type: 'dark', title: t.s9.title, image: '/images/smartcities/cases/angola-long-term-vision.jpg', description: t.s9.description, bullets: t.s9.bullets, closing: t.s9.closing },
+    ]
+}
+
+// ─── Portugal locale text ─────────────────────────────────────────────────────
+
+const PORTUGAL_TEXT: Record<string, any> = {
+    en: {
+        hero: {
+            title: 'Portugal: National Workforce Innovation Use Case (Europe Union Context)',
+            subtitle: 'National-scale validation of workforce intelligence, digital employability, and AI-driven labor services.',
+            challenge: 'Portugal faced an aging workforce, high youth emigration, fragmented employment systems, and limited real-time insight into skills demand, constraining workforce activation, reskilling, and labor mobility at national scale.',
+            solution: 'RestartUs deployed its full AI-powered workforce platform in Portugal, unifying workforce intelligence, job aggregation, digital workforce identities, citizen mobile access, engagement incentives, and analytics dashboards into a single national infrastructure.',
+            result: 'The deployment attracted **20,000+ registered workers** across **5+ countries**, issued **200,000+ engagement tokens**, and mapped multi-sector workforce data across healthcare, hospitality, retail, and logistics. Engagement with **eight municipalities** validated demand for localized workforce intelligence, establishing Portugal as a replicable reference model for EU and global markets.',
+        },
+        s1: { title: 'Overview', description: 'Portugal served as the launch environment for the full RestartUs platform, rapidly attracting **20,000+ registered workers** across multiple skill levels, including domestic and international users. The platform unified workforce intelligence data, job aggregation, and early engagement from municipal governments, validating demand for AI-driven workforce infrastructure.' },
+        s2: { title: 'Portugal as the Foundational Testbed', description: 'Portugal served as the primary development and validation environment for the RestartUs platform. The country offered:', bullets: ['Diverse urban and regional labor conditions', 'Advanced public service digital adoption', 'Cross-border workforce mobility challenges', 'Multi-sector collaboration opportunities'], closing: 'This environment allowed RestartUs to evolve from a conceptual model to a fully operational national workforce intelligence system. **Portugal acted as the pilot where core technologies, data models, and user workflows were validated with real populations.**' },
+        s3: { title: 'Population Context & Demographic Relevance', description: "Portugal's characteristics made it an ideal, scalable test environment:", bullets: ['Population: ~10 million', 'Aging workforce with high reskilling needs', 'High emigration rates among young workers', 'Digital public services aligned with EU standards', 'Strong national policy focus on labor mobility and workforce upskilling'], closing: 'These conditions enabled **testing AI-driven workforce activation and national digital labor infrastructure** before broader deployment.' },
+        s4: { title: 'Platform Scale & Adoption Metrics', description: 'During development, the platform reached **23,000+ users** across multiple countries, with Portugal forming the core user base.', headers: ['Metric', 'Insight'], rows: [['23,000+ registered users', 'Validated onboarding, retention, and UX'], ['5+ countries accessing platform', 'Demonstrated cross-border workforce relevance'], ['High-engagement users received tokens', 'Incentive models successfully validated'], ['Multi-sector coverage', 'Data mapped across healthcare, hospitality, retail, logistics']], closing: 'This dataset underpinned **algorithm calibration, behavior modeling, and employability pathway optimization**.' },
+        s5: { title: 'Institutional & Ecosystem Engagement', description: 'RestartUs engaged municipalities, provincial authorities, national employment agencies, and workforce-aligned social support organizations to validate deployment at scale. Engagement focused on:', bullets: ['Regional labor intelligence and analytics', 'Workforce activation and employability optimization', 'Education-to-employment alignment', 'AI-driven economic and sector planning', 'Integration of employment and social service systems'], closing: 'These collaborations confirmed demand for unified workforce intelligence infrastructure connecting public administration, employment services, and social support ecosystems within a scalable digital framework.' },
+        logosInst: 'Official Institutional Partners',
+        s7: { title: 'POC Validation of Full Platform Stack', description: 'Portugal tested the complete RestartUs ecosystem:', headers: ['Component', 'Deployment Status in Portugal'], rows: [['AI Workforce Intelligence (AIaaS)', 'Model training and behavioral mapping validated'], ['Data-as-a-Service (DaaS)', 'Multi-layer workforce data structure tested'], ['Mobile Platform (JM1)', 'User onboarding, guidance, and job matching validated'], ['Reward Token Economy', 'Incentive system live with transactional data'], ['Dashboards & Insights', 'Workforce trends analyzed with local partners']], closing: 'Portugal became a **reference model for replication** in other nations.' },
+        s8: { title: 'Token Reward Economy — Results', description: 'To increase user engagement and long-term retention, participants earned **stable digital tokens**. These tokens were redeemable with approved partner organizations and could be used within the platform marketplace.', bullets: ['200,000+ tokens issued', 'High user participation across skills and employment pathways', 'Seamless integration with education, training, and service partners', 'Incentives directly linked to real employment and upskilling opportunities', 'Circular value model successfully tested and validated', 'Proven **"Earn → Engage → Learn → Work"** participation loop'], closing: 'These results demonstrate that well-designed digital incentives can sustainably increase workforce participation when aligned with real-world employment outcomes.' },
+        logosMkt: 'Official Marketplace Partners',
+        logosMktDesc: 'Multinational education providers and professional training organizations were onboarded as official marketplace partners, offering accredited learning, upskilling, and employment-related services.',
+        s10: { title: 'Policy-Level Insights From Portugal Deployment', headers: ['Policy Dimension', 'Insight Produced'], rows: [['Skill shortages', 'Healthcare, hospitality, technology, logistics'], ['Migration patterns', 'Youth outbound movement to EU markets'], ['Reskilling impacts', 'Training linked to job outcomes improves retention'], ['Sector demand growth', 'Forecasted increases in tourism and care industries'], ['Education alignment gaps', 'Need for employer-verified digital skills pathways']], closing: "These insights illustrate the platform's potential to **support national workforce planning and policy decision-making**." },
+        pressTitle: 'Press & Media',
+        pressDesc: 'RestartUs has been featured across **social media platforms**, **printed newspapers**, and **leading specialized media outlets** at both national and European levels. Our work in **AI, workforce systems, and labor market infrastructure** has been covered by respected publications focused on **technology, public policy, education, and digital transformation**, reflecting growing interest in our solutions and their real-world impact. We maintain an active presence across key digital channels to engage policymakers, industry leaders, and the broader workforce innovation community.',
+        s12: { title: 'Strategic Value of the Portugal Use Case', headers: ['Category', 'Contribution'], rows: [['Technical validation', 'Platform tested at national scale'], ['Behavioral insights', 'User adoption and engagement patterns modeled'], ['Data governance alignment', 'Compliant with EU standards'], ['Replication model', 'Framework exportable to other countries']], closing: '**Portugal serves as a baseline for deploying RestartUs across Europe and Lusophone nations.**' },
+    },
+    pt: {
+        hero: {
+            title: 'Portugal: Caso de Uso de Inovação na Força de Trabalho Nacional (Contexto da União Europeia)',
+            subtitle: 'Validação em escala nacional de inteligência laboral, empregabilidade digital e serviços de emprego baseados em IA.',
+            challenge: 'Portugal enfrentava uma força de trabalho envelhecida, alta emigração juvenil, sistemas de emprego fragmentados e visibilidade limitada em tempo real sobre a procura de competências, limitando a ativação da força de trabalho, a requalificação e a mobilidade laboral à escala nacional.',
+            solution: 'A RestartUs implementou a sua plataforma completa de força de trabalho com IA em Portugal, unificando inteligência laboral, agregação de emprego, identidades digitais de trabalho, acesso móvel para cidadãos, incentivos de envolvimento e dashboards de análise numa única infraestrutura nacional.',
+            result: 'A implementação atraiu **mais de 20.000 trabalhadores registados** em **5+ países**, emitiu **mais de 200.000 tokens de envolvimento**, e mapeou dados multissetoriais da força de trabalho na saúde, hotelaria, comércio e logística. O envolvimento com **oito municípios** validou a procura por inteligência laboral localizada, estabelecendo Portugal como modelo de referência replicável para os mercados europeus e globais.',
+        },
+        s1: { title: 'Visão Geral', description: 'Portugal serviu como ambiente de lançamento da plataforma completa RestartUs, atraindo rapidamente **mais de 20.000 trabalhadores registados** em múltiplos níveis de qualificação, incluindo utilizadores nacionais e internacionais. A plataforma unificou dados de inteligência laboral, agregação de emprego e envolvimento inicial de governos municipais, validando a procura por infraestrutura de força de trabalho orientada por IA.' },
+        s2: { title: 'Portugal como Ambiente de Teste Fundamental', description: 'Portugal serviu como principal ambiente de desenvolvimento e validação da plataforma RestartUs. O país ofereceu:', bullets: ['Condições laborais urbanas e regionais diversas', 'Adoção digital avançada dos serviços públicos', 'Desafios de mobilidade laboral transfronteiriça', 'Oportunidades de colaboração multissetorial'], closing: 'Este ambiente permitiu à RestartUs evoluir de um modelo conceptual para um sistema nacional de inteligência laboral totalmente operacional. **Portugal atuou como o piloto onde tecnologias centrais, modelos de dados e fluxos de trabalho dos utilizadores foram validados com populações reais.**' },
+        s3: { title: 'Contexto Populacional e Relevância Demográfica', description: 'As características de Portugal tornaram-no um ambiente de teste ideal e escalável:', bullets: ['População: ~10 milhões', 'Força de trabalho envelhecida com grandes necessidades de requalificação', 'Altas taxas de emigração entre trabalhadores jovens', 'Serviços públicos digitais alinhados com padrões da UE', 'Forte foco nas políticas nacionais de mobilidade laboral e upskilling'], closing: 'Estas condições permitiram **testar a ativação da força de trabalho orientada por IA e a infraestrutura laboral digital nacional** antes de uma implementação mais ampla.' },
+        s4: { title: 'Escala da Plataforma e Métricas de Adoção', description: 'Durante o desenvolvimento, a plataforma alcançou **mais de 23.000 utilizadores** em vários países, com Portugal a constituir a base principal de utilizadores.', headers: ['Métrica', 'Perspetiva'], rows: [['23.000+ utilizadores registados', 'Onboarding, retenção e UX validados'], ['5+ países a aceder à plataforma', 'Relevância laboral transfronteiriça demonstrada'], ['Utilizadores de alto envolvimento receberam tokens', 'Modelos de incentivo validados com sucesso'], ['Cobertura multissetorial', 'Dados mapeados em saúde, hotelaria, comércio e logística']], closing: 'Este conjunto de dados sustentou a **calibração de algoritmos, modelação de comportamentos e otimização de percursos de empregabilidade**.' },
+        s5: { title: 'Envolvimento Institucional e do Ecossistema', description: 'A RestartUs envolveu municípios, autoridades provinciais, agências nacionais de emprego e organizações de apoio social para validar a implementação à escala. O envolvimento focou-se em:', bullets: ['Inteligência e análise laboral regional', 'Ativação da força de trabalho e otimização da empregabilidade', 'Alinhamento educação-emprego', 'Planeamento económico e setorial orientado por IA', 'Integração de sistemas de emprego e apoio social'], closing: 'Estas colaborações confirmaram a procura por infraestrutura unificada de inteligência laboral que conecta a administração pública, os serviços de emprego e os ecossistemas de apoio social num quadro digital escalável.' },
+        logosInst: 'Parceiros Institucionais Oficiais',
+        s7: { title: 'Validação POC do Stack Completo da Plataforma', description: 'Portugal testou o ecossistema completo RestartUs:', headers: ['Componente', 'Estado de Implementação em Portugal'], rows: [['Inteligência de Força de Trabalho com IA (AIaaS)', 'Treino de modelos e mapeamento comportamental validados'], ['Data-as-a-Service (DaaS)', 'Estrutura de dados laboral multicamada testada'], ['Plataforma Móvel (JM1)', 'Onboarding, orientação e matching de emprego validados'], ['Economia de Tokens de Recompensa', 'Sistema de incentivos em produção com dados transacionais'], ['Dashboards e Insights', 'Tendências laborais analisadas com parceiros locais']], closing: 'Portugal tornou-se um **modelo de referência para replicação** noutras nações.' },
+        s8: { title: 'Economia de Tokens de Recompensa — Resultados', description: 'Para aumentar o envolvimento dos utilizadores e a retenção a longo prazo, os participantes ganharam **tokens digitais estáveis**. Estes tokens eram resgatáveis junto de organizações parceiras aprovadas e podiam ser utilizados no marketplace da plataforma.', bullets: ['Mais de 200.000 tokens emitidos', 'Alta participação dos utilizadores em percursos de competências e emprego', 'Integração perfeita com parceiros de educação, formação e serviços', 'Incentivos diretamente ligados a oportunidades reais de emprego e upskilling', 'Modelo de valor circular testado e validado com sucesso', 'Loop de participação **"Ganhar → Envolver → Aprender → Trabalhar"** comprovado'], closing: 'Estes resultados demonstram que incentivos digitais bem concebidos podem aumentar de forma sustentável a participação na força de trabalho quando alinhados com resultados de emprego reais.' },
+        logosMkt: 'Parceiros Oficiais do Marketplace',
+        logosMktDesc: 'Fornecedores de educação multinacionais e organizações de formação profissional foram integrados como parceiros oficiais do marketplace, oferecendo aprendizagem acreditada, upskilling e serviços relacionados com o emprego.',
+        s10: { title: 'Insights ao Nível das Políticas a partir da Implementação em Portugal', headers: ['Dimensão Política', 'Insight Produzido'], rows: [['Escassez de competências', 'Saúde, hotelaria, tecnologia, logística'], ['Padrões de migração', 'Movimento de saída de jovens para mercados da UE'], ['Impactos da requalificação', 'Formação ligada a resultados de emprego melhora a retenção'], ['Crescimento da procura setorial', 'Aumentos previstos no turismo e indústrias de cuidados'], ['Lacunas no alinhamento educativo', 'Necessidade de percursos de competências digitais verificados por empregadores']], closing: 'Estes insights ilustram o potencial da plataforma para **apoiar o planeamento nacional da força de trabalho e a tomada de decisões políticas**.' },
+        pressTitle: 'Imprensa e Media',
+        pressDesc: 'A RestartUs tem sido destaque em **plataformas de redes sociais**, **jornais impressos** e **principais meios de comunicação especializados** a nível nacional e europeu. O nosso trabalho em **IA, sistemas de força de trabalho e infraestrutura do mercado de trabalho** foi coberto por publicações respeitadas focadas em **tecnologia, políticas públicas, educação e transformação digital**, refletindo o crescente interesse nas nossas soluções e no seu impacto no mundo real.',
+        s12: { title: 'Valor Estratégico do Caso de Uso de Portugal', headers: ['Categoria', 'Contribuição'], rows: [['Validação técnica', 'Plataforma testada à escala nacional'], ['Insights comportamentais', 'Padrões de adoção e envolvimento dos utilizadores modelados'], ['Alinhamento de governação de dados', 'Conforme com padrões da UE'], ['Modelo de replicação', 'Framework exportável para outros países']], closing: '**Portugal serve como linha de base para implementar a RestartUs na Europa e nas nações lusófonas.**' },
+    },
+    es: {
+        hero: {
+            title: 'Portugal: Caso de Uso de Innovación en la Fuerza Laboral Nacional (Contexto de la Unión Europea)',
+            subtitle: 'Validación a escala nacional de inteligencia laboral, empleabilidad digital y servicios de empleo impulsados por IA.',
+            challenge: 'Portugal enfrentaba una fuerza laboral envejecida, alta emigración juvenil, sistemas de empleo fragmentados y visibilidad limitada en tiempo real sobre la demanda de habilidades, lo que restringía la activación de la fuerza laboral, la recapacitación y la movilidad laboral a escala nacional.',
+            solution: 'RestartUs desplegó su plataforma completa de fuerza laboral impulsada por IA en Portugal, unificando inteligencia laboral, agregación de empleo, identidades digitales de trabajo, acceso móvil ciudadano, incentivos de participación y dashboards de análisis en una única infraestructura nacional.',
+            result: 'El despliegue atrajo a **más de 20.000 trabajadores registrados** en **5+ países**, emitió **más de 200.000 tokens de participación**, y mapeó datos multisectoriales de fuerza laboral en salud, hostelería, comercio y logística. La colaboración con **ocho municipios** validó la demanda de inteligencia laboral localizada, estableciendo a Portugal como modelo de referencia replicable para los mercados europeos y globales.',
+        },
+        s1: { title: 'Descripción General', description: 'Portugal sirvió como entorno de lanzamiento de la plataforma completa RestartUs, atrayendo rápidamente a **más de 20.000 trabajadores registrados** en múltiples niveles de habilidad, incluidos usuarios nacionales e internacionales. La plataforma unificó datos de inteligencia laboral, agregación de empleo y participación inicial de gobiernos municipales, validando la demanda de infraestructura de fuerza laboral impulsada por IA.' },
+        s2: { title: 'Portugal como Entorno de Prueba Fundamental', description: 'Portugal sirvió como principal entorno de desarrollo y validación de la plataforma RestartUs. El país ofreció:', bullets: ['Diversas condiciones laborales urbanas y regionales', 'Adopción digital avanzada de los servicios públicos', 'Desafíos de movilidad laboral transfronteriza', 'Oportunidades de colaboración multisectorial'], closing: 'Este entorno permitió a RestartUs evolucionar de un modelo conceptual a un sistema nacional de inteligencia laboral completamente operativo. **Portugal actuó como el piloto donde las tecnologías centrales, modelos de datos y flujos de trabajo de usuarios fueron validados con poblaciones reales.**' },
+        s3: { title: 'Contexto Poblacional y Relevancia Demográfica', description: 'Las características de Portugal lo convirtieron en un entorno de prueba ideal y escalable:', bullets: ['Población: ~10 millones', 'Fuerza laboral envejecida con grandes necesidades de recapacitación', 'Altas tasas de emigración entre trabajadores jóvenes', 'Servicios públicos digitales alineados con estándares de la UE', 'Fuerte enfoque político nacional en movilidad laboral y upskilling'], closing: 'Estas condiciones permitieron **probar la activación de la fuerza laboral impulsada por IA y la infraestructura laboral digital nacional** antes de un despliegue más amplio.' },
+        s4: { title: 'Escala de la Plataforma y Métricas de Adopción', description: 'Durante el desarrollo, la plataforma alcanzó a **más de 23.000 usuarios** en varios países, con Portugal como base de usuarios principal.', headers: ['Métrica', 'Perspectiva'], rows: [['23.000+ usuarios registrados', 'Onboarding, retención y UX validados'], ['5+ países accediendo a la plataforma', 'Relevancia laboral transfronteriza demostrada'], ['Usuarios de alto compromiso recibieron tokens', 'Modelos de incentivos validados con éxito'], ['Cobertura multisectorial', 'Datos mapeados en salud, hostelería, comercio y logística']], closing: 'Este conjunto de datos respaldó la **calibración de algoritmos, modelado de comportamientos y optimización de trayectorias de empleabilidad**.' },
+        s5: { title: 'Participación Institucional y del Ecosistema', description: 'RestartUs involucró a municipios, autoridades provinciales, agencias nacionales de empleo y organizaciones de apoyo social para validar el despliegue a escala. La participación se centró en:', bullets: ['Inteligencia y análisis laboral regional', 'Activación de la fuerza laboral y optimización de la empleabilidad', 'Alineación educación-empleo', 'Planificación económica y sectorial impulsada por IA', 'Integración de sistemas de empleo y servicios sociales'], closing: 'Estas colaboraciones confirmaron la demanda de infraestructura unificada de inteligencia laboral que conecta la administración pública, los servicios de empleo y los ecosistemas de apoyo social en un marco digital escalable.' },
+        logosInst: 'Socios Institucionales Oficiales',
+        s7: { title: 'Validación POC del Stack Completo de la Plataforma', description: 'Portugal probó el ecosistema completo RestartUs:', headers: ['Componente', 'Estado de Despliegue en Portugal'], rows: [['Inteligencia de Fuerza Laboral con IA (AIaaS)', 'Entrenamiento de modelos y mapeo de comportamiento validados'], ['Data-as-a-Service (DaaS)', 'Estructura de datos laboral multicapa probada'], ['Plataforma Móvil (JM1)', 'Onboarding, orientación y matching de empleo validados'], ['Economía de Tokens de Recompensa', 'Sistema de incentivos en producción con datos transaccionales'], ['Dashboards e Insights', 'Tendencias laborales analizadas con socios locales']], closing: 'Portugal se convirtió en un **modelo de referencia para replicación** en otras naciones.' },
+        s8: { title: 'Economía de Tokens de Recompensa — Resultados', description: 'Para aumentar el compromiso de los usuarios y la retención a largo plazo, los participantes ganaron **tokens digitales estables**. Estos tokens eran canjeables en organizaciones socias aprobadas y podían utilizarse en el marketplace de la plataforma.', bullets: ['Más de 200.000 tokens emitidos', 'Alta participación de usuarios en trayectorias de habilidades y empleo', 'Integración perfecta con socios de educación, formación y servicios', 'Incentivos directamente vinculados a oportunidades reales de empleo y upskilling', 'Modelo de valor circular probado y validado con éxito', 'Loop de participación **"Ganar → Comprometerse → Aprender → Trabajar"** comprobado'], closing: 'Estos resultados demuestran que los incentivos digitales bien diseñados pueden aumentar de manera sostenible la participación en la fuerza laboral cuando se alinean con resultados de empleo reales.' },
+        logosMkt: 'Socios Oficiales del Marketplace',
+        logosMktDesc: 'Proveedores de educación multinacionales y organizaciones de formación profesional fueron incorporados como socios oficiales del marketplace, ofreciendo aprendizaje acreditado, upskilling y servicios relacionados con el empleo.',
+        s10: { title: 'Perspectivas a Nivel de Políticas del Despliegue en Portugal', headers: ['Dimensión Política', 'Perspectiva Producida'], rows: [['Escasez de habilidades', 'Salud, hostelería, tecnología, logística'], ['Patrones de migración', 'Movimiento de salida de jóvenes hacia mercados de la UE'], ['Impactos de la recapacitación', 'La formación vinculada a resultados de empleo mejora la retención'], ['Crecimiento de la demanda sectorial', 'Aumentos previstos en turismo e industrias de cuidado'], ['Brechas de alineación educativa', 'Necesidad de trayectorias de habilidades digitales verificadas por empleadores']], closing: 'Estas perspectivas ilustran el potencial de la plataforma para **apoyar la planificación nacional de la fuerza laboral y la toma de decisiones políticas**.' },
+        pressTitle: 'Prensa y Medios',
+        pressDesc: 'RestartUs ha sido destacado en **plataformas de redes sociales**, **periódicos impresos** y **principales medios especializados** a nivel nacional y europeo. Nuestro trabajo en **IA, sistemas de fuerza laboral e infraestructura del mercado laboral** ha sido cubierto por publicaciones respetadas centradas en **tecnología, políticas públicas, educación y transformación digital**, reflejando el creciente interés en nuestras soluciones y su impacto real.',
+        s12: { title: 'Valor Estratégico del Caso de Uso de Portugal', headers: ['Categoría', 'Contribución'], rows: [['Validación técnica', 'Plataforma probada a escala nacional'], ['Perspectivas de comportamiento', 'Patrones de adopción y compromiso de usuarios modelados'], ['Alineación de gobernanza de datos', 'Conforme con estándares de la UE'], ['Modelo de replicación', 'Marco exportable a otros países']], closing: '**Portugal sirve como línea base para desplegar RestartUs en Europa y naciones lusófonas.**' },
+    },
+    zh: {
+        hero: {
+            title: '葡萄牙：国家劳动力创新用例（欧盟背景）',
+            subtitle: '国家级劳动力智能、数字就业能力和AI驱动劳动力服务的验证。',
+            challenge: '葡萄牙面临劳动力老龄化、青年移民率高、就业系统碎片化以及对技能需求实时洞察不足等问题，制约了国家层面的劳动力激活、再培训和劳动力流动。',
+            solution: 'RestartUs在葡萄牙部署了完整的AI驱动劳动力平台，将劳动力智能、职位聚合、数字劳动力身份、公民移动端访问、参与激励和分析仪表板统一到单一国家基础设施中。',
+            result: '此次部署吸引了来自**5个以上国家的20,000多名注册工作者**，发放了**超过200,000枚参与代币**，并绘制了涵盖医疗、酒店、零售和物流的多行业劳动力数据。与**八个市政府**的合作验证了对本地化劳动力智能的需求，使葡萄牙成为欧盟和全球市场可复制的参考模型。',
+        },
+        s1: { title: '概述', description: '葡萄牙作为RestartUs完整平台的发布环境，迅速吸引了**超过20,000名注册工作者**，涵盖多个技能层次，包括国内外用户。该平台统一了劳动力智能数据、职位聚合以及市政府的早期参与，验证了对AI驱动劳动力基础设施的需求。' },
+        s2: { title: '葡萄牙作为基础测试床', description: 'RestartUs以葡萄牙作为平台的主要开发和验证环境。该国提供了：', bullets: ['多样化的城市和区域劳动力条件', '先进的公共服务数字化采用', '跨境劳动力流动挑战', '多行业合作机会'], closing: '这一环境使RestartUs从概念模型演进为完全运营的国家劳动力智能系统。**葡萄牙充当了核心技术、数据模型和用户工作流程与真实人群验证的试点。**' },
+        s3: { title: '人口背景与人口统计相关性', description: '葡萄牙的特点使其成为理想的可扩展测试环境：', bullets: ['人口：约1000万', '劳动力老龄化，再培训需求高', '年轻工作者移民率高', '符合欧盟标准的数字公共服务', '国家政策高度关注劳动力流动和技能提升'], closing: '这些条件使**AI驱动的劳动力激活和国家数字劳动力基础设施的测试**得以在更广泛部署之前进行。' },
+        s4: { title: '平台规模与采用指标', description: '在开发期间，平台在多个国家累计服务**超过23,000名用户**，葡萄牙构成核心用户群。', headers: ['指标', '洞察'], rows: [['23,000+注册用户', '入职、留存和用户体验验证通过'], ['5个以上国家访问平台', '跨境劳动力相关性得到验证'], ['高参与用户获得代币', '激励模型成功验证'], ['多行业覆盖', '数据已绘制医疗、酒店、零售和物流行业']], closing: '该数据集支撑了**算法校准、行为建模和就业路径优化**。' },
+        s5: { title: '机构与生态系统参与', description: 'RestartUs与市政府、省级机构、国家就业机构和劳动力相关社会支持组织合作，以验证大规模部署。参与重点包括：', bullets: ['区域劳动力智能与分析', '劳动力激活和就业能力优化', '教育与就业对接', 'AI驱动的经济和行业规划', '就业和社会服务系统整合'], closing: '这些合作确认了对统一劳动力智能基础设施的需求，该基础设施在可扩展的数字框架内连接公共行政、就业服务和社会支持生态系统。' },
+        logosInst: '官方机构合作伙伴',
+        s7: { title: '完整平台技术栈的POC验证', description: '葡萄牙测试了RestartUs完整生态系统：', headers: ['组件', '葡萄牙部署状态'], rows: [['AI劳动力智能（AIaaS）', '模型训练和行为映射验证通过'], ['数据即服务（DaaS）', '多层劳动力数据结构已测试'], ['移动平台（JM1）', '用户入职、指导和职位匹配验证通过'], ['奖励代币经济', '激励系统上线，含交易数据'], ['仪表板与洞察', '劳动力趋势已与本地合作伙伴分析']], closing: '葡萄牙成为向其他国家**复制的参考模型**。' },
+        s8: { title: '奖励代币经济——成果', description: '为提高用户参与度和长期留存率，参与者获得了**稳定数字代币**。这些代币可在已批准的合作伙伴机构兑换，也可在平台市场中使用。', bullets: ['发行超过200,000枚代币', '用户在技能和就业路径上的高度参与', '与教育、培训和服务合作伙伴的无缝整合', '激励措施直接与真实就业和技能提升机会挂钩', '循环价值模型成功测试和验证', '**"赚取→参与→学习→工作"**参与循环已验证'], closing: '这些结果表明，精心设计的数字激励措施在与真实就业成果对齐时，可以持续增加劳动力参与。' },
+        logosMkt: '官方市场合作伙伴',
+        logosMktDesc: '跨国教育提供商和职业培训机构作为官方市场合作伙伴入驻，提供认证学习、技能提升和就业相关服务。',
+        s10: { title: '葡萄牙部署的政策层面洞察', headers: ['政策维度', '产生的洞察'], rows: [['技能短缺', '医疗、酒店、技术、物流'], ['移民模式', '年轻人向欧盟市场的外向流动'], ['再培训影响', '与就业成果挂钩的培训提高留存率'], ['行业需求增长', '旅游和护理行业预计增长'], ['教育对接差距', '需要雇主验证的数字技能路径']], closing: '这些洞察说明了平台**支持国家劳动力规划和政策决策**的潜力。' },
+        pressTitle: '媒体与报道',
+        pressDesc: 'RestartUs已在国家和欧洲层面的**社交媒体平台**、**印刷报纸**和**主要专业媒体**上获得广泛报道。我们在**AI、劳动力系统和劳动力市场基础设施**方面的工作受到了专注于**技术、公共政策、教育和数字化转型**的知名出版物的关注，反映了业界对我们解决方案及其现实影响的日益增长的兴趣。',
+        s12: { title: '葡萄牙用例的战略价值', headers: ['类别', '贡献'], rows: [['技术验证', '平台已在国家规模上测试'], ['行为洞察', '用户采用和参与模式已建模'], ['数据治理对齐', '符合欧盟标准'], ['复制模型', '框架可向其他国家输出']], closing: '**葡萄牙是RestartUs在欧洲和葡语国家部署的基准。**' },
+    },
+}
+
+// ─── Angola locale text ───────────────────────────────────────────────────────
+
+const ANGOLA_TEXT: Record<string, any> = {
+    en: {
+        hero: {
+            title: 'Angola (Africa) Use Case: Foundational Workforce Intelligence for National Transformation',
+            subtitle: 'Leveraging AI and data to accelerate national labor formalization, upskilling, and economic diversification.',
+            challenge: 'Angola faces fragmented labor data, high workforce informality, strong outbound migration, and limited digital infrastructure for employment and skills planning—especially across youth and rural populations—constraining economic diversification and policy execution.',
+            solution: 'RestartUs introduced an AI-powered workforce intelligence platform and proposed integrated data collaboration with INEFOP, combining national workforce data infrastructure, citizen mobile access, and policy dashboards to support formalization, upskilling, and labor planning at scale.',
+            result: 'The platform attracted workers seeking domestic and cross-border employment and enabled access to datasets representing approximately 10% of the active labor force, establishing a foundation for predictive labor analytics, skills transition planning, and a potential national pilot for unified workforce governance.',
+        },
+        s1: { title: 'Overview', description: "In Angola, the platform attracted a significant number of workers seeking employment opportunities outside the country. RestartUs proposed integrated workforce data flows with INEFOP, Angola's National Institute for Employment and Vocational Training, which expressed interest in advancing a national pilot deployment." },
+        s2: { title: 'Strategic Opportunity', description: "Angola represents a high-value environment to deploy RestartUs technology at **national scale**, aligned with country's priorities around:", bullets: ['Employment growth and workforce formalization', 'Digital public service expansion', 'Economic diversification beyond petroleum', 'Upskilling and vocational development for youth', 'Rural workforce inclusion'], closing: 'With approximately **10% of the workforce represented in existing data collaborations**, Angola provides a robust operational foundation to advance **AI-driven labor analytics, employability pathways, and unified workforce infrastructure**.' },
+        s3: { title: 'Economic Context & Public Sector Alignment', description: 'Angola is entering a national modernization phase characterized by:', bullets: ['Post-petroleum diversification and sectoral development', 'Digital transformation across public services', 'Formalization and upskilling of labor markets', 'Youth employment and vocational programs', 'Rural labor inclusion'], closing: 'These priorities demand **data-driven workforce planning and AI-enabled talent pipelines**, which RestartUs delivers through a structured national platform.' },
+        s4: { title: 'Key Outcomes Enabled by RestartUs', headers: ['National Objective', 'Platform Outcome'], rows: [['Workforce diversification', 'Sector-based talent mapping and transition pathways'], ['Employment digitalization', 'AI-powered national job placement engine'], ['Rural inclusion & skills access', 'Mobile devices, kiosks, and low-bandwidth applications'], ['Education & skills modernization', 'Skill-gap analytics and AI-adaptive learning'], ['Formalizing informal labor', 'Verified digital identity, work history, and data capture']], closing: 'The platform produces **citizen-level employability profiles** and **macro-level workforce intelligence dashboards** to inform national labor strategy and economic planning.' },
+        s5: { title: 'Data Scope: Current Achievements', description: 'Existing collaborations provide access to workforce datasets representing approximately **10% of Angola\'s active labor force appearing on the platform**. These datasets can enable:', bullets: ['Talent classification across industries', 'Predictive labor mobility modeling', 'Informal-to-formal workforce onboarding', 'AI-guided skills transition planning'], closing: 'This initial dataset forms a **national training baseline**, allowing future model refinement and validation.' },
+        s6: { title: 'Technology Deployment Strategy', description: 'RestartUs proposes a **three-pillar deployment approach** adaptable to policy priorities:', bullets: ['**National Workforce Data Infrastructure**: Integrates with ministries, employment services, and national ID systems', '**National Workforce Data Infrastructure**: Continuous ingestion of formal and informal labor data', '**National Workforce Data Infrastructure**: Segmentation of workforce by province and industry', '**Citizen-Centric Mobile & On-Site Access**: Local-language mobile app for employment support', '**Citizen-Centric Mobile & On-Site Access**: Rural workforce access via Job Kiosk and iLearnBox IoT devices', '**Citizen-Centric Mobile & On-Site Access**: Assistive UX designed for low literacy and low-tech environments', '**Public Policy Dashboards**: National and provincial labor market mapping', '**Public Policy Dashboards**: Real-time talent pipeline visibility for strategic sectors', '**Public Policy Dashboards**: Workforce trends informing education, vocational, and migration policy'] },
+        s7: { title: 'Strategic National Opportunities', description: 'Deployment in Angola enables:', bullets: ['A national workforce observatory', 'Unified labor registry for formalization and compliance', 'Education-to-employment pipelines', 'AI-enabled sector distribution and migration planning', 'Cross-border workforce mobility insights within Southern Africa (SADC)'], closing: 'This positions Angola as a **regional leader in AI-driven labor governance** and a model for **digital economic transformation in Africa**.' },
+        s8: { title: 'Potential Expansion Use Cases', description: '', bullets: ['Public-private hiring pipelines for logistics, energy, construction, agriculture', 'Large-scale youth employment initiatives', 'Predictive skills planning for industrialization zones', 'Government-backed credential ledger for workers', 'ESG workforce reporting to support multinational investment'], closing: 'These initiatives align with **national development goals, population growth, and sector diversification agendas**.' },
+        s9: { title: 'Long-Term Vision', description: 'The long-term objective is to establish a national, AI-powered workforce infrastructure that operates as a core pillar of economic and social development—capable of:', bullets: ['Driving economic transition, industrial diversification, and sustainable growth', 'Enabling inclusive labour participation across urban, rural, and informal economies', 'Strengthening regional and international competitiveness through data-driven workforce planning'], closing: 'As part of this evolution, **JobMod (JM1)** is envisioned as the next-generation citizen-facing application of the RestartUs platform—extending national workforce intelligence directly into the hands of the population. Deployed through coordinated public communication and adoption initiatives, JobMod (JM1) serves as a scalable mobile gateway for employment, skills, and workforce services, accelerating participation at country level. Together, RestartUs and JobMod (JM1) form a unified digital ecosystem—moving beyond a standalone service to become **strategic national workforce infrastructure**, designed for long-term scalability, public trust, and measurable economic impact.' },
+    },
+    pt: {
+        hero: {
+            title: 'Angola (África) Caso de Uso: Inteligência de Força de Trabalho Fundamental para a Transformação Nacional',
+            subtitle: 'Aproveitando IA e dados para acelerar a formalização laboral nacional, upskilling e diversificação económica.',
+            challenge: 'Angola enfrenta dados laborais fragmentados, alta informalidade da força de trabalho, forte migração de saída e infraestrutura digital limitada para planeamento de emprego e competências—especialmente em populações jovens e rurais—limitando a diversificação económica e a execução de políticas.',
+            solution: 'A RestartUs introduziu uma plataforma de inteligência da força de trabalho com IA e propôs colaboração integrada de dados com o INEFOP, combinando infraestrutura nacional de dados laborais, acesso móvel para cidadãos e dashboards de políticas para apoiar a formalização, upskilling e planeamento laboral à escala.',
+            result: 'A plataforma atraiu trabalhadores que procuram emprego nacional e transfronteiriço e possibilitou acesso a conjuntos de dados representando aproximadamente 10% da força de trabalho ativa, estabelecendo uma base para análise laboral preditiva, planeamento de transição de competências e um potencial piloto nacional para governação unificada da força de trabalho.',
+        },
+        s1: { title: 'Visão Geral', description: 'Em Angola, a plataforma atraiu um número significativo de trabalhadores que procuravam oportunidades de emprego fora do país. A RestartUs propôs fluxos integrados de dados da força de trabalho com o INEFOP, o Instituto Nacional de Emprego e Formação Profissional de Angola, que manifestou interesse em avançar com uma implementação piloto nacional.' },
+        s2: { title: 'Oportunidade Estratégica', description: 'Angola representa um ambiente de alto valor para implementar a tecnologia RestartUs à **escala nacional**, alinhado com as prioridades do país em:', bullets: ['Crescimento do emprego e formalização da força de trabalho', 'Expansão dos serviços públicos digitais', 'Diversificação económica além do petróleo', 'Upskilling e desenvolvimento vocacional para jovens', 'Inclusão da força de trabalho rural'], closing: 'Com aproximadamente **10% da força de trabalho representada nas colaborações de dados existentes**, Angola fornece uma base operacional robusta para avançar com **análise laboral orientada por IA, percursos de empregabilidade e infraestrutura unificada de força de trabalho**.' },
+        s3: { title: 'Contexto Económico e Alinhamento com o Setor Público', description: 'Angola está a entrar numa fase de modernização nacional caracterizada por:', bullets: ['Diversificação pós-petrolífera e desenvolvimento setorial', 'Transformação digital dos serviços públicos', 'Formalização e upskilling dos mercados de trabalho', 'Programas de emprego juvenil e vocacionais', 'Inclusão da força de trabalho rural'], closing: 'Estas prioridades exigem **planeamento da força de trabalho baseado em dados e pipelines de talentos habilitados por IA**, que a RestartUs fornece através de uma plataforma nacional estruturada.' },
+        s4: { title: 'Principais Resultados Possibilitados pela RestartUs', headers: ['Objetivo Nacional', 'Resultado da Plataforma'], rows: [['Diversificação da força de trabalho', 'Mapeamento de talentos por setor e percursos de transição'], ['Digitalização do emprego', 'Motor nacional de colocação de emprego com IA'], ['Inclusão rural e acesso a competências', 'Dispositivos móveis, quiosques e aplicações de baixa largura de banda'], ['Modernização da educação e competências', 'Análise de lacunas de competências e aprendizagem adaptativa com IA'], ['Formalização do trabalho informal', 'Identidade digital verificada, histórico de trabalho e captura de dados']], closing: 'A plataforma produz **perfis de empregabilidade ao nível do cidadão** e **dashboards de inteligência laboral macro** para informar a estratégia laboral nacional e o planeamento económico.' },
+        s5: { title: 'Âmbito dos Dados: Conquistas Atuais', description: 'As colaborações existentes fornecem acesso a conjuntos de dados laborais representando aproximadamente **10% da força de trabalho ativa de Angola na plataforma**. Estes conjuntos de dados podem permitir:', bullets: ['Classificação de talentos por indústria', 'Modelação preditiva de mobilidade laboral', 'Integração de trabalhadores informais no setor formal', 'Planeamento de transição de competências orientado por IA'], closing: 'Este conjunto de dados inicial forma uma **linha de base de treino nacional**, permitindo futura refinação e validação de modelos.' },
+        s6: { title: 'Estratégia de Implementação Tecnológica', description: 'A RestartUs propõe uma **abordagem de implementação em três pilares** adaptável às prioridades políticas:', bullets: ['**Infraestrutura Nacional de Dados de Força de Trabalho**: Integra com ministérios, serviços de emprego e sistemas de ID nacional', '**Infraestrutura Nacional de Dados de Força de Trabalho**: Ingestão contínua de dados laborais formais e informais', '**Infraestrutura Nacional de Dados de Força de Trabalho**: Segmentação da força de trabalho por província e indústria', '**Acesso Móvel e Local Centrado no Cidadão**: App móvel em língua local para apoio ao emprego', '**Acesso Móvel e Local Centrado no Cidadão**: Acesso da força de trabalho rural via Job Kiosk e dispositivos IoT iLearnBox', '**Acesso Móvel e Local Centrado no Cidadão**: UX assistiva concebida para ambientes de baixa literacia e baixa tecnologia', '**Dashboards de Políticas Públicas**: Mapeamento do mercado de trabalho nacional e provincial', '**Dashboards de Políticas Públicas**: Visibilidade em tempo real do pipeline de talentos para setores estratégicos', '**Dashboards de Políticas Públicas**: Tendências da força de trabalho que informam políticas de educação, vocacionais e migração'] },
+        s7: { title: 'Oportunidades Estratégicas Nacionais', description: 'A implementação em Angola permite:', bullets: ['Um observatório nacional da força de trabalho', 'Registo laboral unificado para formalização e conformidade', 'Pipelines de educação para emprego', 'Distribuição setorial e planeamento de migração habilitados por IA', 'Insights de mobilidade laboral transfronteiriça na África Austral (SADC)'], closing: 'Isto posiciona Angola como **líder regional na governação laboral orientada por IA** e modelo para a **transformação económica digital em África**.' },
+        s8: { title: 'Potenciais Casos de Uso de Expansão', description: '', bullets: ['Pipelines de contratação público-privados para logística, energia, construção, agricultura', 'Iniciativas de emprego juvenil em grande escala', 'Planeamento preditivo de competências para zonas de industrialização', 'Livro de credenciais apoiado pelo governo para trabalhadores', 'Relatórios ESG de força de trabalho para apoiar investimento multinacional'], closing: 'Estas iniciativas alinham-se com **objetivos de desenvolvimento nacional, crescimento populacional e agendas de diversificação setorial**.' },
+        s9: { title: 'Visão a Longo Prazo', description: 'O objetivo a longo prazo é estabelecer uma infraestrutura de força de trabalho nacional e orientada por IA que funcione como pilar central do desenvolvimento económico e social—capaz de:', bullets: ['Impulsionar a transição económica, a diversificação industrial e o crescimento sustentável', 'Permitir a participação laboral inclusiva nas economias urbana, rural e informal', 'Fortalecer a competitividade regional e internacional através do planeamento da força de trabalho baseado em dados'], closing: 'Como parte desta evolução, o **JobMod (JM1)** é concebido como a aplicação de nova geração voltada para o cidadão da plataforma RestartUs—levando a inteligência nacional da força de trabalho diretamente às mãos da população. Implementado através de iniciativas coordenadas de comunicação pública e adoção, o JobMod (JM1) serve como gateway móvel escalável para emprego, competências e serviços de força de trabalho, acelerando a participação ao nível do país. Juntos, a RestartUs e o JobMod (JM1) formam um ecossistema digital unificado—indo além de um serviço autónomo para se tornarem **infraestrutura estratégica nacional de força de trabalho**, concebida para escalabilidade a longo prazo, confiança pública e impacto económico mensurável.' },
+    },
+    es: {
+        hero: {
+            title: 'Angola (África) Caso de Uso: Inteligencia Laboral Fundamental para la Transformación Nacional',
+            subtitle: 'Aprovechando la IA y los datos para acelerar la formalización laboral nacional, el upskilling y la diversificación económica.',
+            challenge: 'Angola enfrenta datos laborales fragmentados, alta informalidad de la fuerza laboral, fuerte migración de salida e infraestructura digital limitada para la planificación del empleo y las habilidades—especialmente en poblaciones jóvenes y rurales—lo que restringe la diversificación económica y la ejecución de políticas.',
+            solution: 'RestartUs introdujo una plataforma de inteligencia laboral impulsada por IA y propuso colaboración integrada de datos con INEFOP, combinando infraestructura nacional de datos laborales, acceso móvil ciudadano y dashboards de políticas para apoyar la formalización, el upskilling y la planificación laboral a escala.',
+            result: 'La plataforma atrajo trabajadores que buscan empleo nacional y transfronterizo y permitió el acceso a conjuntos de datos que representan aproximadamente el 10% de la fuerza laboral activa, estableciendo una base para análisis laboral predictivo, planificación de transición de habilidades y un potencial piloto nacional para la gobernanza unificada de la fuerza laboral.',
+        },
+        s1: { title: 'Descripción General', description: 'En Angola, la plataforma atrajo a un número significativo de trabajadores que buscaban oportunidades de empleo fuera del país. RestartUs propuso flujos integrados de datos de fuerza laboral con INEFOP, el Instituto Nacional de Empleo y Formación Profesional de Angola, que expresó interés en avanzar con un despliegue piloto nacional.' },
+        s2: { title: 'Oportunidad Estratégica', description: 'Angola representa un entorno de alto valor para desplegar la tecnología RestartUs a **escala nacional**, alineado con las prioridades del país en:', bullets: ['Crecimiento del empleo y formalización de la fuerza laboral', 'Expansión de servicios públicos digitales', 'Diversificación económica más allá del petróleo', 'Upskilling y desarrollo vocacional para jóvenes', 'Inclusión de la fuerza laboral rural'], closing: 'Con aproximadamente **el 10% de la fuerza laboral representada en colaboraciones de datos existentes**, Angola proporciona una base operativa sólida para avanzar en **análisis laboral impulsado por IA, trayectorias de empleabilidad e infraestructura unificada de fuerza laboral**.' },
+        s3: { title: 'Contexto Económico y Alineación con el Sector Público', description: 'Angola está entrando en una fase de modernización nacional caracterizada por:', bullets: ['Diversificación post-petrolera y desarrollo sectorial', 'Transformación digital de los servicios públicos', 'Formalización y upskilling de los mercados laborales', 'Programas de empleo juvenil y vocacionales', 'Inclusión de la fuerza laboral rural'], closing: 'Estas prioridades demandan **planificación de fuerza laboral basada en datos y pipelines de talento habilitados por IA**, que RestartUs entrega a través de una plataforma nacional estructurada.' },
+        s4: { title: 'Resultados Clave Habilitados por RestartUs', headers: ['Objetivo Nacional', 'Resultado de la Plataforma'], rows: [['Diversificación de la fuerza laboral', 'Mapeo de talento por sector y trayectorias de transición'], ['Digitalización del empleo', 'Motor nacional de colocación laboral impulsado por IA'], ['Inclusión rural y acceso a habilidades', 'Dispositivos móviles, quioscos y aplicaciones de bajo ancho de banda'], ['Modernización de educación y habilidades', 'Análisis de brechas de habilidades y aprendizaje adaptativo con IA'], ['Formalización del trabajo informal', 'Identidad digital verificada, historial de trabajo y captura de datos']], closing: 'La plataforma produce **perfiles de empleabilidad a nivel ciudadano** y **dashboards de inteligencia laboral macro** para informar la estrategia laboral nacional y la planificación económica.' },
+        s5: { title: 'Alcance de Datos: Logros Actuales', description: 'Las colaboraciones existentes proporcionan acceso a conjuntos de datos laborales que representan aproximadamente **el 10% de la fuerza laboral activa de Angola en la plataforma**. Estos conjuntos de datos pueden permitir:', bullets: ['Clasificación de talento por industria', 'Modelado predictivo de movilidad laboral', 'Integración de trabajadores informales al sector formal', 'Planificación de transición de habilidades guiada por IA'], closing: 'Este conjunto de datos inicial forma una **línea base de entrenamiento nacional**, permitiendo futura refinación y validación de modelos.' },
+        s6: { title: 'Estrategia de Despliegue Tecnológico', description: 'RestartUs propone un **enfoque de despliegue de tres pilares** adaptable a las prioridades políticas:', bullets: ['**Infraestructura Nacional de Datos de Fuerza Laboral**: Se integra con ministerios, servicios de empleo y sistemas de ID nacional', '**Infraestructura Nacional de Datos de Fuerza Laboral**: Ingestión continua de datos laborales formales e informales', '**Infraestructura Nacional de Datos de Fuerza Laboral**: Segmentación de la fuerza laboral por provincia e industria', '**Acceso Móvil y Presencial Centrado en el Ciudadano**: App móvil en idioma local para apoyo al empleo', '**Acceso Móvil y Presencial Centrado en el Ciudadano**: Acceso de la fuerza laboral rural mediante Job Kiosk y dispositivos IoT iLearnBox', '**Acceso Móvil y Presencial Centrado en el Ciudadano**: UX asistiva diseñada para entornos de baja alfabetización y baja tecnología', '**Dashboards de Políticas Públicas**: Mapeo del mercado laboral nacional y provincial', '**Dashboards de Políticas Públicas**: Visibilidad en tiempo real del pipeline de talento para sectores estratégicos', '**Dashboards de Políticas Públicas**: Tendencias de fuerza laboral que informan políticas de educación, vocacionales y migración'] },
+        s7: { title: 'Oportunidades Estratégicas Nacionales', description: 'El despliegue en Angola permite:', bullets: ['Un observatorio nacional de la fuerza laboral', 'Registro laboral unificado para formalización y cumplimiento', 'Pipelines de educación hacia el empleo', 'Distribución sectorial y planificación de migración habilitadas por IA', 'Perspectivas de movilidad laboral transfronteriza en el sur de África (SADC)'], closing: 'Esto posiciona a Angola como **líder regional en gobernanza laboral impulsada por IA** y modelo para la **transformación económica digital en África**.' },
+        s8: { title: 'Casos de Uso de Expansión Potencial', description: '', bullets: ['Pipelines de contratación público-privados para logística, energía, construcción, agricultura', 'Iniciativas de empleo juvenil a gran escala', 'Planificación predictiva de habilidades para zonas de industrialización', 'Libro de credenciales respaldado por el gobierno para trabajadores', 'Informes ESG de fuerza laboral para apoyar la inversión multinacional'], closing: 'Estas iniciativas se alinean con **objetivos de desarrollo nacional, crecimiento poblacional y agendas de diversificación sectorial**.' },
+        s9: { title: 'Visión a Largo Plazo', description: 'El objetivo a largo plazo es establecer una infraestructura de fuerza laboral nacional e impulsada por IA que opere como pilar central del desarrollo económico y social—capaz de:', bullets: ['Impulsar la transición económica, la diversificación industrial y el crecimiento sostenible', 'Habilitar la participación laboral inclusiva en las economías urbana, rural e informal', 'Fortalecer la competitividad regional e internacional a través de la planificación de fuerza laboral basada en datos'], closing: 'Como parte de esta evolución, **JobMod (JM1)** está concebido como la aplicación de nueva generación orientada al ciudadano de la plataforma RestartUs—llevando la inteligencia laboral nacional directamente a manos de la población. Desplegado a través de iniciativas coordinadas de comunicación pública y adopción, JobMod (JM1) sirve como una puerta de acceso móvil escalable para empleo, habilidades y servicios de fuerza laboral, acelerando la participación a nivel nacional. Juntos, RestartUs y JobMod (JM1) forman un ecosistema digital unificado—yendo más allá de un servicio independiente para convertirse en **infraestructura estratégica nacional de fuerza laboral**, diseñada para escalabilidad a largo plazo, confianza pública e impacto económico medible.' },
+    },
+    zh: {
+        hero: {
+            title: '安哥拉（非洲）用例：国家转型的基础劳动力智能',
+            subtitle: '利用AI和数据加速国家劳动力正规化、技能提升和经济多元化。',
+            challenge: '安哥拉面临劳动力数据碎片化、劳动力非正规化程度高、强劲的向外移民以及就业和技能规划数字基础设施有限等问题——尤其是在青年和农村人口中——制约了经济多元化和政策执行。',
+            solution: 'RestartUs引入了AI驱动的劳动力智能平台，并提议与INEFOP开展数据整合合作，将国家劳动力数据基础设施、公民移动端访问和政策仪表板相结合，以支持大规模的正规化、技能提升和劳动力规划。',
+            result: '该平台吸引了寻求国内和跨境就业的工作者，并实现了对约占活跃劳动力10%数据集的访问，为预测性劳动力分析、技能转型规划以及统一劳动力治理的潜在国家试点奠定了基础。',
+        },
+        s1: { title: '概述', description: '在安哥拉，该平台吸引了大量寻求在国外就业机会的工作者。RestartUs提议与安哥拉国家就业和职业培训研究所（INEFOP）建立集成劳动力数据流合作，后者对推进国家试点部署表示了兴趣。' },
+        s2: { title: '战略机遇', description: 'RestartUs技术在安哥拉以**国家规模**部署具有高价值，契合该国的优先发展方向：', bullets: ['就业增长和劳动力正规化', '数字公共服务扩展', '石油以外的经济多元化', '青年技能提升和职业发展', '农村劳动力融合'], closing: '现有数据合作已涵盖约**10%的劳动力**，安哥拉为推进**AI驱动的劳动力分析、就业能力路径和统一劳动力基础设施**提供了坚实的运营基础。' },
+        s3: { title: '经济背景与公共部门对接', description: '安哥拉正进入以下特征为主的国家现代化阶段：', bullets: ['后石油时代多元化和行业发展', '公共服务数字化转型', '劳动力市场正规化和技能提升', '青年就业和职业培训项目', '农村劳动力融合'], closing: '这些优先事项需要**数据驱动的劳动力规划和AI赋能的人才管道**，RestartUs通过结构化的国家平台提供这些服务。' },
+        s4: { title: 'RestartUs实现的主要成果', headers: ['国家目标', '平台成果'], rows: [['劳动力多元化', '基于行业的人才映射和转型路径'], ['就业数字化', 'AI驱动的国家职位匹配引擎'], ['农村融合与技能获取', '移动设备、信息亭和低带宽应用'], ['教育与技能现代化', '技能差距分析和AI自适应学习'], ['非正规劳动力正规化', '经验证的数字身份、工作历史和数据采集']], closing: '该平台生成**公民级就业能力档案**和**宏观劳动力智能仪表板**，为国家劳动力战略和经济规划提供信息。' },
+        s5: { title: '数据范围：当前成就', description: '现有合作提供了访问约占**安哥拉活跃劳动力10%在平台上**的劳动力数据集的途径。这些数据集可以支持：', bullets: ['跨行业人才分类', '预测性劳动力流动建模', '非正规到正规劳动力入职', 'AI引导的技能转型规划'], closing: '该初始数据集构成了**国家训练基准**，允许未来的模型细化和验证。' },
+        s6: { title: '技术部署策略', description: 'RestartUs提出**可适应政策优先级的三支柱部署方案**：', bullets: ['**国家劳动力数据基础设施**：与各部委、就业服务和国家身份证系统整合', '**国家劳动力数据基础设施**：持续摄入正式和非正式劳动力数据', '**国家劳动力数据基础设施**：按省份和行业分割劳动力', '**以公民为中心的移动和现场访问**：本地语言就业支持移动应用', '**以公民为中心的移动和现场访问**：通过Job Kiosk和iLearnBox物联网设备访问农村劳动力', '**以公民为中心的移动和现场访问**：为低识字率和低技术环境设计的辅助用户体验', '**公共政策仪表板**：国家和省级劳动力市场映射', '**公共政策仪表板**：战略性行业人才管道实时可见性', '**公共政策仪表板**：劳动力趋势为教育、职业和移民政策提供信息'] },
+        s7: { title: '国家战略机遇', description: '在安哥拉的部署可实现：', bullets: ['国家劳动力观察站', '用于正规化和合规的统一劳动力登记', '教育到就业管道', 'AI支持的行业分配和移民规划', '南部非洲（SADC）内跨境劳动力流动洞察'], closing: '这将安哥拉定位为**AI驱动劳动力治理的区域领导者**和**非洲数字经济转型的典范**。' },
+        s8: { title: '潜在扩展用例', description: '', bullets: ['物流、能源、建筑、农业行业的公私招聘管道', '大规模青年就业计划', '工业化区域的预测性技能规划', '政府支持的工人资质账本', '支持跨国投资的ESG劳动力报告'], closing: '这些计划与**国家发展目标、人口增长和行业多元化议程**相一致。' },
+        s9: { title: '长期愿景', description: '长期目标是建立一个国家级、AI驱动的劳动力基础设施，作为经济和社会发展的核心支柱——能够：', bullets: ['推动经济转型、工业多元化和可持续增长', '在城市、农村和非正规经济中实现包容性劳动力参与', '通过数据驱动的劳动力规划加强区域和国际竞争力'], closing: '作为这一演进的一部分，**JobMod（JM1）**被设想为RestartUs平台的下一代面向公民的应用——将国家劳动力智能直接延伸到民众手中。通过协调的公共传播和采用计划部署，JobMod（JM1）作为就业、技能和劳动力服务的可扩展移动网关，加速全国参与。RestartUs和JobMod（JM1）共同构成统一的数字生态系统——超越独立服务，成为**战略性国家劳动力基础设施**，专为长期可扩展性、公众信任和可衡量的经济影响而设计。' },
+    },
+}
+
+// ─── Assembly ─────────────────────────────────────────────────────────────────
+
+function buildCase(slug: string, locale: string): CaseContent | null {
+    const loc = locale in PORTUGAL_TEXT ? locale : 'en'
+    if (slug === 'portugal') {
+        const t = PORTUGAL_TEXT[loc]
+        return {
+            slug: 'portugal',
+            hero: { ...t.hero, image: PORTUGAL_IMAGE, products: PORTUGAL_PRODUCTS, country: 'Portugal (Europe)', population: '~10,300,000' },
+            sections: buildPortugalSections(loc),
+        }
+    }
+    if (slug === 'angola') {
+        const t = ANGOLA_TEXT[loc]
+        return {
+            slug: 'angola',
+            hero: { ...t.hero, image: ANGOLA_IMAGE, products: ANGOLA_PRODUCTS, country: 'Angola (Africa)', population: '~35,000,000' },
+            sections: buildAngolaSections(loc),
+        }
+    }
+    return null
+}
+
+export function getCaseContent(slug: string, locale: string = 'en'): CaseContent | null {
+    return buildCase(slug, locale)
 }

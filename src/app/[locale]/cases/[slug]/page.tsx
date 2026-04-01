@@ -10,7 +10,7 @@ interface PageProps {
 
 export default async function CasePage({ params }: PageProps) {
     const { slug, locale } = await params
-    const content = getCaseContent(slug)
+    const content = getCaseContent(slug, locale)
     if (!content) notFound()
 
     const messages = await loadMessages(locale)

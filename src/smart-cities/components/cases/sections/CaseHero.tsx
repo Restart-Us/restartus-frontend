@@ -2,8 +2,16 @@
 
 import React from 'react'
 import Image from 'next/image'
+import { useLocale } from 'next-intl'
 import { Header } from '@/smart-cities/components/header'
 import { RichText } from '../utils/richText'
+
+const CASE_LABELS: Record<string, { challenge: string; solution: string; result: string }> = {
+    en: { challenge: 'Challenge', solution: 'Solution', result: 'Result' },
+    pt: { challenge: 'Desafio', solution: 'Solução', result: 'Resultado' },
+    es: { challenge: 'Desafío', solution: 'Solución', result: 'Resultado' },
+    zh: { challenge: '挑战', solution: '解决方案', result: '成果' },
+}
 
 interface CaseHeroProps {
     title: string
@@ -28,6 +36,9 @@ export function CaseHero({
     solution,
     result,
 }: CaseHeroProps) {
+    const locale = useLocale()
+    const labels = CASE_LABELS[locale] ?? CASE_LABELS.en
+
     return (
         <div className="w-full">
             {/* Hero Image + overlaid content */}
@@ -87,7 +98,7 @@ export function CaseHero({
                         <div className="flex flex-col order-2">
                             <div className="bg-white px-6 py-5">
                                 <p className="text-xs font-bold uppercase tracking-widest text-red-600 mb-2">
-                                    Challenge
+                                    {labels.challenge}
                                 </p>
                                 <p className="text-gray-900 text-sm leading-relaxed">
                                     <RichText text={challenge} />
@@ -95,7 +106,7 @@ export function CaseHero({
                             </div>
                             <div className="bg-white border-t border-neutral-200 px-6 py-5">
                                 <p className="text-xs font-bold uppercase tracking-widest text-red-600 mb-2">
-                                    Solution
+                                    {labels.solution}
                                 </p>
                                 <p className="text-gray-900 text-sm leading-relaxed">
                                     <RichText text={solution} />
@@ -103,7 +114,7 @@ export function CaseHero({
                             </div>
                             <div className="bg-white border-t border-neutral-200 px-6 py-5">
                                 <p className="text-xs font-bold uppercase tracking-widest text-red-600 mb-2">
-                                    Result
+                                    {labels.result}
                                 </p>
                                 <p className="text-gray-900 text-sm leading-relaxed">
                                     <RichText text={result} />

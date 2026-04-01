@@ -2,56 +2,16 @@
 
 import React from 'react'
 import Image from 'next/image'
+import { useLocale } from 'next-intl'
 import { Header } from '@/smart-cities/components/header'
 import { Footer } from '@/shared/components/footer'
 import { FiChevronRight } from 'react-icons/fi'
-
-const STRATEGIC_PRINCIPLES = [
-    {
-        number: '1',
-        title: 'Autonomous Intelligence at Scale',
-        description:
-            'Our MAS architecture is engineered to act, not just analyse—coordinating employment pathways, simulating economic scenarios, and executing workforce strategies across systems in real time.',
-    },
-    {
-        number: '2',
-        title: 'Data-Driven Decision Sovereignty',
-        description:
-            'We unify fragmented labour and skills data into continuous intelligence layers, enabling governments and enterprises to operate with precision, foresight, and measurable outcomes.',
-    },
-    {
-        number: '3',
-        title: 'Universal Workforce Enablement',
-        description:
-            'From advanced digital economies to low-connectivity environments, our platforms ensure inclusive access—bridging formal and informal labour markets through adaptive, AI-driven interfaces.',
-    },
-    {
-        number: '4',
-        title: 'Circular Economic Value Systems',
-        description:
-            'Through tokenised incentives and gamified engagement, we align workforce participation with real economic outcomes—creating self-reinforcing systems of productivity, learning, and mobility.',
-    },
-]
-
-const MAS_FRAMEWORK = [
-    'Autonomous agents specialised in employment, skills, and economic modelling',
-    'Continuous orchestration between citizens, enterprises, and institutions',
-    'Real-time adaptation to labour demand, policy shifts, and market signals',
-]
-
-const STRUCTURAL_SHIFT = [
-    'From job search → to AI-orchestrated employment',
-    'From static policy → to adaptive governance systems',
-    'From fragmented tools → to unified, intelligent infrastructure',
-]
-
-const LONG_TERM_VISION = [
-    'Global workforce intelligence networks across countries and industries',
-    'AI-driven policy engines for economic and social planning',
-    'Scalable, sovereign digital infrastructures for labour systems',
-]
+import { getVisionContent } from '@/smart-cities/data/vision-content'
 
 export function VisionPage() {
+    const locale = useLocale()
+    const c = getVisionContent(locale)
+
     return (
         <div className="w-full bg-white flex flex-col min-h-screen">
 
@@ -59,11 +19,10 @@ export function VisionPage() {
             <div className="relative w-full flex items-start pt-24 md:pt-32 pb-16 min-h-[540px]">
                 <Header className="absolute top-0 left-0 z-50 w-full" />
 
-                {/* Background image + overlay */}
                 <div className="absolute inset-0 z-0">
                     <Image
                         src="/images/smartcities/vision/vision-hero.jpg"
-                        alt="Our Vision"
+                        alt={c.hero.title}
                         fill
                         className="object-cover"
                         priority
@@ -71,20 +30,22 @@ export function VisionPage() {
                     <div className="absolute inset-0 bg-black/75" />
                 </div>
 
-                {/* Content */}
                 <div className="relative z-10 w-full max-w-[1120px] mx-auto px-4 md:px-8">
                     <div className="max-w-3xl text-white">
                         <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-4">
-                            Our Vision
+                            {c.hero.title}
                         </h1>
                         <p className="text-lg md:text-xl font-light text-white/70 mb-8">
-                            Shaping the Future of Work with AI, Data, and Digital Governance
+                            {c.hero.subtitle}
                         </p>
                         <p className="text-lg text-white/85 leading-relaxed mb-4">
-                            We are operating in a world where 73% of humanity (6.04B people) is online. More importantly, there is a core engine of <strong>3.2 billion connected, active workers</strong>—spanning corporate professionals to informal entrepreneurs—now reachable through a single digital interface.
+                            {c.hero.para1}<strong>{c.hero.para1Bold}</strong>
+                            {locale === 'zh'
+                                ? '组成的核心引擎——从企业专业人士到非正式创业者——现在都可以通过单一的数字界面触达。'
+                                : '—spanning corporate professionals to informal entrepreneurs—now reachable through a single digital interface.'}
                         </p>
                         <p className="text-lg text-white/85 leading-relaxed font-medium">
-                            This is not a connectivity milestone. It is the foundation for a new global workforce system.
+                            {c.hero.para2}
                         </p>
                     </div>
                 </div>
@@ -94,29 +55,33 @@ export function VisionPage() {
             <div className="w-full border-b border-neutral-100">
                 <div className="max-w-[1120px] mx-auto px-4 md:px-8 py-14">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
-                        {/* Text */}
                         <div className="order-2 md:order-1">
                             <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 mb-6">
-                                A New Era of Workforce Infrastructure
+                                {c.newEra.title}
                             </h2>
                             <p className="text-lg text-gray-700 leading-relaxed mb-5">
-                                RestartUs is building the next generation of workforce infrastructure: intelligent, autonomous, and globally interconnected. At the core of this transformation is a continuously evolving <strong>Multi-Agent System (MAS)</strong>—a coordinated network of AI agents designed to orchestrate labour markets in real time.
+                                {c.newEra.para1}<strong>{c.newEra.para1Bold}</strong>
+                                {locale === 'zh'
+                                    ? '——一个协调的AI智能体网络，专为实时编排劳动力市场而设计。'
+                                    : '—a coordinated network of AI agents designed to orchestrate labour markets in real time.'}
                             </p>
                             <p className="text-lg text-gray-700 leading-relaxed mb-5">
-                                This system does not simply digitise employment—it redefines it.
+                                {c.newEra.para2}
                             </p>
                             <p className="text-lg text-gray-700 leading-relaxed mb-5">
-                                By integrating autonomous intelligence, real-time data flows, and agentic orchestration, RestartUs enables nations and organisations to <strong>predict, simulate, and actively shape workforce dynamics</strong>.
+                                {c.newEra.para3}<strong>{c.newEra.para3Bold}</strong>.
                             </p>
                             <p className="text-lg text-gray-700 leading-relaxed">
-                                Our vision goes beyond digital transformation. It establishes <strong>workforce sovereignty</strong>—where labour systems are no longer reactive, but continuously optimised, adaptive, and strategically governed.
+                                {c.newEra.para4}<strong>{c.newEra.para4Bold}</strong>
+                                {locale === 'zh'
+                                    ? '——劳动力系统不再是被动响应的，而是持续优化、自适应且受战略治理的。'
+                                    : '—where labour systems are no longer reactive, but continuously optimised, adaptive, and strategically governed.'}
                             </p>
                         </div>
-                        {/* Image */}
                         <div className="order-1 md:order-2 relative w-full h-[280px] md:h-[420px]">
                             <Image
                                 src="/images/smartcities/vision/vision-new-era.jpg"
-                                alt="A New Era of Workforce Infrastructure"
+                                alt={c.newEra.title}
                                 fill
                                 className="object-cover"
                             />
@@ -129,10 +94,10 @@ export function VisionPage() {
             <div className="w-full bg-gray-50 border-b border-neutral-100">
                 <div className="max-w-[1120px] mx-auto px-4 md:px-8 py-14">
                     <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 mb-10">
-                        Strategic Principles Guiding Our Vision
+                        {c.principles.title}
                     </h2>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        {STRATEGIC_PRINCIPLES.map((principle) => (
+                        {c.principles.items.map((principle) => (
                             <div key={principle.number} className="border border-neutral-200 bg-white p-6 flex gap-4 items-start">
                                 <div className="w-10 h-10 bg-red-600 flex items-center justify-center flex-shrink-0 mt-0.5">
                                     <span className="text-white font-bold text-sm">{principle.number}</span>
@@ -151,17 +116,16 @@ export function VisionPage() {
             <div className="w-full border-b border-neutral-100">
                 <div className="max-w-[1120px] mx-auto px-4 md:px-8 py-14">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
-                        {/* Text */}
                         <div className="order-2 md:order-1">
                             <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 mb-5">
-                                A Disruptive MAS Paradigm for Work
+                                {c.masParadigm.title}
                             </h2>
                             <p className="text-lg text-gray-700 leading-relaxed mb-5">
-                                RestartUs is actively shaping a <strong>new class of AI systems dedicated entirely to work</strong>.
+                                {c.masParadigm.intro}<strong>{c.masParadigm.introStrong}</strong>.
                             </p>
-                            <p className="text-gray-700 leading-relaxed mb-3">Our MAS framework introduces:</p>
+                            <p className="text-gray-700 leading-relaxed mb-3">{c.masParadigm.frameworkIntro}</p>
                             <ul className="flex flex-col gap-2 mb-6">
-                                {MAS_FRAMEWORK.map((item, i) => (
+                                {c.masParadigm.frameworkBullets.map((item, i) => (
                                     <li key={i} className="flex items-start gap-3">
                                         <FiChevronRight className="w-5 h-5 text-red-600 flex-shrink-0 mt-0.5" />
                                         <span className="text-gray-700 leading-relaxed">{item}</span>
@@ -169,11 +133,14 @@ export function VisionPage() {
                                 ))}
                             </ul>
                             <p className="text-lg text-gray-700 leading-relaxed mb-5">
-                                This creates a <strong>living workforce system</strong>—one that evolves dynamically with the economy, rather than reacting to it.
+                                {c.masParadigm.livingText}<strong>{c.masParadigm.livingStrong}</strong>
+                                {locale === 'zh'
+                                    ? '——随经济动态演进，而非被动应对。'
+                                    : '—one that evolves dynamically with the economy, rather than reacting to it.'}
                             </p>
-                            <p className="text-gray-700 leading-relaxed mb-3">The result is a structural shift:</p>
+                            <p className="text-gray-700 leading-relaxed mb-3">{c.masParadigm.shiftIntro}</p>
                             <ul className="flex flex-col gap-2 mb-6">
-                                {STRUCTURAL_SHIFT.map((item, i) => (
+                                {c.masParadigm.shiftBullets.map((item, i) => (
                                     <li key={i} className="flex items-start gap-3">
                                         <FiChevronRight className="w-5 h-5 text-red-600 flex-shrink-0 mt-0.5" />
                                         <span className="text-gray-700 leading-relaxed">{item}</span>
@@ -181,14 +148,14 @@ export function VisionPage() {
                                 ))}
                             </ul>
                             <p className="text-lg text-gray-700 leading-relaxed italic">
-                                This is the technological foundation of the <strong>Future of Work</strong>.
+                                {c.masParadigm.closing}<strong>{c.masParadigm.closingStrong}</strong>
+                                {locale === 'zh' ? '的技术基础。' : '.'}
                             </p>
                         </div>
-                        {/* Image */}
                         <div className="order-1 md:order-2 relative w-full h-[280px] md:h-[500px]">
                             <Image
                                 src="/images/smartcities/vision/vision-mas-paradigm.jpg"
-                                alt="A Disruptive MAS Paradigm for Work"
+                                alt={c.masParadigm.title}
                                 fill
                                 className="object-cover"
                             />
@@ -201,29 +168,21 @@ export function VisionPage() {
             <div className="w-full bg-gray-50 border-b border-neutral-100">
                 <div className="max-w-[1120px] mx-auto px-4 md:px-8 py-14">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
-                        {/* Image */}
                         <div className="order-1 relative w-full h-[280px] md:h-[420px]">
                             <Image
                                 src="/images/smartcities/vision/vision-global-scale.jpg"
-                                alt="Global Scale, Local Impact"
+                                alt={c.globalScale.title}
                                 fill
                                 className="object-cover"
                             />
                         </div>
-                        {/* Text */}
                         <div className="order-2">
                             <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 mb-6">
-                                Global Scale, Local Impact
+                                {c.globalScale.title}
                             </h2>
-                            <p className="text-lg text-gray-700 leading-relaxed mb-5">
-                                RestartUs combines national policy alignment with scalable infrastructure, validated through deployments in Portugal and Angola. These implementations demonstrate how MAS-driven systems can operate across diverse economic and demographic conditions.
-                            </p>
-                            <p className="text-lg text-gray-700 leading-relaxed mb-5">
-                                Our next strategic frontier is China—where large-scale digital ecosystems, AI-driven governance, and workforce modernisation create a unique environment to scale autonomous labour intelligence.
-                            </p>
-                            <p className="text-lg text-gray-700 leading-relaxed">
-                                Through interoperable systems and cross-border frameworks, we are enabling a globally connected workforce infrastructure with local adaptability.
-                            </p>
+                            <p className="text-lg text-gray-700 leading-relaxed mb-5">{c.globalScale.para1}</p>
+                            <p className="text-lg text-gray-700 leading-relaxed mb-5">{c.globalScale.para2}</p>
+                            <p className="text-lg text-gray-700 leading-relaxed">{c.globalScale.para3}</p>
                         </div>
                     </div>
                 </div>
@@ -233,17 +192,14 @@ export function VisionPage() {
             <div className="w-full border-b border-neutral-100">
                 <div className="max-w-[1120px] mx-auto px-4 md:px-8 py-14">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
-                        {/* Text */}
                         <div className="order-2 md:order-1">
                             <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 mb-5">
-                                Shaping the Future of Work Together
+                                {c.shapingFuture.title}
                             </h2>
-                            <p className="text-lg text-gray-700 leading-relaxed mb-5">
-                                RestartUs is not a single platform—it is a foundational layer for intelligent workforce ecosystems.
-                            </p>
-                            <p className="text-gray-700 leading-relaxed mb-3">Our long-term vision includes:</p>
+                            <p className="text-lg text-gray-700 leading-relaxed mb-5">{c.shapingFuture.intro}</p>
+                            <p className="text-gray-700 leading-relaxed mb-3">{c.shapingFuture.longTermIntro}</p>
                             <ul className="flex flex-col gap-3 mb-6">
-                                {LONG_TERM_VISION.map((item, i) => (
+                                {c.shapingFuture.longTermBullets.map((item, i) => (
                                     <li key={i} className="flex items-start gap-3">
                                         <FiChevronRight className="w-5 h-5 text-red-600 flex-shrink-0 mt-0.5" />
                                         <span className="text-gray-700 leading-relaxed">{item}</span>
@@ -251,15 +207,14 @@ export function VisionPage() {
                                 ))}
                             </ul>
                             <p className="text-lg text-gray-700 leading-relaxed">
-                                We are defining a new category:<br />
-                                <strong>AI-native workforce infrastructure powered by Multi-Agent Systems.</strong>
+                                {c.shapingFuture.closingLine1}<br />
+                                <strong>{c.shapingFuture.closingLine2}</strong>
                             </p>
                         </div>
-                        {/* Image */}
                         <div className="order-1 md:order-2 relative w-full h-[280px] md:h-[460px]">
                             <Image
                                 src="/images/smartcities/vision/vision-shaping-future.jpg"
-                                alt="Shaping the Future of Work Together"
+                                alt={c.shapingFuture.title}
                                 fill
                                 className="object-cover"
                             />
@@ -271,12 +226,15 @@ export function VisionPage() {
             {/* ── Our Horizon — dark ───────────────────────────────────────── */}
             <div className="w-full bg-black text-white py-14 border-b border-neutral-800">
                 <div className="max-w-[1120px] mx-auto px-4 md:px-8">
-                    <h2 className="text-2xl md:text-3xl font-semibold mb-8">Our Horizon</h2>
+                    <h2 className="text-2xl md:text-3xl font-semibold mb-8">{c.ourHorizon.title}</h2>
                     <p className="text-lg text-white/80 leading-relaxed mb-5 max-w-3xl">
-                        As we expand into new strategic markets, RestartUs continues to evolve a <strong className="text-white">modular ecosystem of solutions</strong>—combining our MAS (Multi-Agent Systems) architecture with AI assistants, workforce data infrastructure, and gamified engagement layers. Together, these components form a unified, interoperable stack designed to power next-generation labour systems across public and enterprise environments.
+                        {c.ourHorizon.para1}<strong className="text-white">{c.ourHorizon.para1Strong}</strong>
+                        {locale === 'zh'
+                            ? '——将我们的MAS（多智能体系统）架构与AI助手、劳动力数据基础设施和游戏化参与层相结合。这些组件共同构成统一、可互操作的技术栈，旨在为公共和企业环境中的下一代劳动力系统提供支持。'
+                            : '—combining our MAS (Multi-Agent Systems) architecture with AI assistants, workforce data infrastructure, and gamified engagement layers. Together, these components form a unified, interoperable stack designed to power next-generation labour systems across public and enterprise environments.'}
                     </p>
                     <p className="text-lg text-white/80 leading-relaxed max-w-3xl">
-                        Our next phase focuses on scaling across high-growth and digitally advancing regions, where workforce modernisation, AI adoption, and public–private collaboration are accelerating. This expansion will establish a globally connected, AI-orchestrated workforce ecosystem—where governments, enterprises, and institutions operate on a shared intelligence layer to drive employment, skills development, and economic growth.
+                        {c.ourHorizon.para2}
                     </p>
                 </div>
             </div>
@@ -285,8 +243,8 @@ export function VisionPage() {
             <div className="w-full bg-black text-white py-16">
                 <div className="max-w-[1120px] mx-auto px-4 md:px-8 text-center">
                     <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold leading-tight">
-                        A New Era of Workforce Infrastructure.<br />
-                        <span className="text-white/70">Orchestrating the Future of Work.</span>
+                        {c.closingCta.line1}<br />
+                        <span className="text-white/70">{c.closingCta.line2}</span>
                     </h2>
                 </div>
             </div>
