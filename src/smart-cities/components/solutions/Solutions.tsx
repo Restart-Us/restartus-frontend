@@ -109,6 +109,7 @@ export function Solutions() {
                                 src={card.image}
                                 alt={t(card.id)}
                                 fill
+                                sizes="(max-width: 768px) 280px, (max-width: 976px) 400px, 36vw"
                                 className="object-cover"
                             />
                             {/* Box Shadow Overlay */}

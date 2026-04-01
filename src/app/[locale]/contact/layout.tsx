@@ -1,4 +1,3 @@
-import { plus_jakarta_sans } from '@/app/fonts'
 import { Analytics } from '@/shared/components/analytics'
 import { cn } from '@/shared/lib/utils'
 import { NextIntlClientProvider } from 'next-intl'
@@ -19,6 +18,9 @@ export const metadata: Metadata = {
     icon: baseSource + '/assets/favicon.png'
   },
   metadataBase: new URL('https://restartus.org'),
+  openGraph: {
+    images: [{ url: 'https://app.restartus.org/restartus_share_image.png', width: 1200, height: 630, type: 'image/png' }],
+  },
   alternates: {
     canonical: alternates.canonical,
     languages: alternates.languages
@@ -41,26 +43,12 @@ export default async function LocaleLayout({
   }
 
   return (
-    <html lang={locale}>
-      <head>
-        <meta property="og:image" content="https://app.restartus.org/restartus_share_image.png" />
-        <meta property="og:image:type" content="image/png" />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
-        <Analytics />
-      </head>
-
-      <body
-        className={cn(
-          'min-h-screen bg-background font-sans antialiased',
-          plus_jakarta_sans.className
-        )}
-      >
-        <NextIntlClientProvider locale={locale} messages={messages}>
-          {children}
-          <Toaster />
-        </NextIntlClientProvider>
-      </body>
-    </html>
+    <>
+      <Analytics />
+      <NextIntlClientProvider locale={locale} messages={messages}>
+        {children}
+        <Toaster />
+      </NextIntlClientProvider>
+    </>
   )
 }

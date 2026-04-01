@@ -63,6 +63,7 @@ export function CaseImageTextSection({
                             src={image}
                             alt={title}
                             fill
+                            sizes="(max-width: 768px) 100vw, 50vw"
                             className="object-cover"
                         />
                         {logoOverlay && (
@@ -72,6 +73,7 @@ export function CaseImageTextSection({
                                         src={logoOverlay}
                                         alt="Partner logo"
                                         fill
+                                        sizes="140px"
                                         className="object-contain"
                                     />
                                 </div>

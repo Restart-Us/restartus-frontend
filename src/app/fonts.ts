@@ -8,4 +8,5 @@ export const inter = Inter({
 export const plus_jakarta_sans = Plus_Jakarta_Sans({
   subsets: ["latin"],
   display: "swap",
+  variable: '--font-sans',
 });

@@ -48,7 +48,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           }}
         />
       </head>
-      <body className={`${inter.className} ${plus_jakarta_sans.className}`}>
+      <body className={`${inter.className} ${plus_jakarta_sans.variable} ${plus_jakarta_sans.className} antialiased`}>
         <noscript>
           <iframe
             src="https://www.googletagmanager.com/ns.html?id=GTM-KVD2WH7L"

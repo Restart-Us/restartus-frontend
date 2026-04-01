@@ -87,6 +87,7 @@ export function Awards() {
                     src="/images/smartcities/laurel-wreath.svg"
                     alt=""
                     fill
+                    sizes="(max-width: 640px) 80px, (max-width: 768px) 112px, 128px"
                     className="object-contain"
                   />
                 </div>
@@ -97,6 +98,7 @@ export function Awards() {
                     src="/images/smartcities/laurel-wreath.svg"
                     alt=""
                     fill
+                    sizes="(max-width: 640px) 80px, (max-width: 768px) 112px, 128px"
                     className="object-contain"
                   />
                 </div>
@@ -121,6 +123,7 @@ export function Awards() {
                       src={award.logo}
                       alt={award.logoAlt}
                       fill
+                      sizes="(max-width: 640px) 128px, (max-width: 768px) 160px, 192px"
                       className="object-contain grayscale opacity-70 p-1"
                       style={{ transform: `scale(${award.scale})` }}
                     />

@@ -18,6 +18,9 @@ export const metadata: Metadata = {
     icon: baseSource + '/assets/favicon.ico'
   },
   metadataBase: new URL('https://restartus.org'),
+  openGraph: {
+    images: [{ url: 'https://app.restartus.org/restartus_share_image.png', width: 1200, height: 630, type: 'image/png' }],
+  },
   alternates: {
     canonical: alternates.canonical,
     languages: alternates.languages
@@ -40,29 +43,11 @@ export default async function LocaleLayout({
   }
 
   return (
-    <html lang={locale}>
-      <head>
-        <meta property="og:image" content="https://app.restartus.org/restartus_share_image.png" />
-        <meta property="og:image:type" content="image/png" />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
-
-        <Script id="google-tag-manager">
-          {`
-                (function(w,d,s,l,i){w[l] = w[l] || [];w[l].push({'gtm.start':
-                new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-                j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-                'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-                })(window,document,'script','dataLayer','GTM-KVD2WH7L');
-              `}
-        </Script>
-        <Analytics />
-      </head>
-      <body>
-        <NextIntlClientProvider locale={locale} messages={messages}>
-          {children}
-        </NextIntlClientProvider>
-      </body>
-    </html>
+    <>
+      <Analytics />
+      <NextIntlClientProvider locale={locale} messages={messages}>
+        {children}
+      </NextIntlClientProvider>
+    </>
   )
 }
