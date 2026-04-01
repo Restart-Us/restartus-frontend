@@ -1,18 +1,18 @@
 import { Awards } from '@/smart-cities/components/awards'
 import { Beneficiaries } from '@/smart-cities/components/beneficiaries'
-import { Companies } from '@/smart-cities/components/companies'
 import { Differentiates } from '@/smart-cities/components/differentiates'
 import { Footer } from '@/shared/components/footer'
 import { Hero } from '@/smart-cities/components/hero'
 import { HowItWorks } from '@/smart-cities/components/howItWorks'
 import { JobMod } from '@/smart-cities/components/job-mod'
-import { Municipalities } from '@/smart-cities/components/municipalities'
+import { MASPotential } from '@/smart-cities/components/mas-potential'
 import { OurProducts } from '@/smart-cities/components/ourProducts'
 import { Product } from '@/smart-cities/components/product'
 import { Solutions } from '@/smart-cities/components/solutions'
 import { TechSolution } from '@/smart-cities/components/techSolution'
 import { UseCases } from '@/smart-cities/components/use-cases'
-import { Workers } from '@/smart-cities/components/workers'
+import { WorkforceEra } from '@/smart-cities/components/workforce-era'
+import { WorkforceEngine } from '@/smart-cities/components/workforce-engine'
 import { Metadata, ResolvingMetadata } from 'next'
 
 type Props = {
@@ -25,15 +25,35 @@ export async function generateMetadata(
   parent: ResolvingMetadata
 ): Promise<Metadata> {
   const en = {
-    title: 'RestartUs Smart Cities',
+    title: 'The Future of Work, Accessible to Everyone',
     description:
-      'We promote the transformation of the future of work in cities, offering access to strategic data, employability and AI-based tools.'
+      'We democratize access through an all-in-one platform powered by AI tools, designed to adapt to the needs of every worker in the modern global economy.',
+    openGraph: {
+      title: 'The Future of Work, Accessible to Everyone',
+      description:
+        'We democratize access through an all-in-one platform powered by AI tools, designed to adapt to the needs of every worker in the modern global economy.',
+    },
+    twitter: {
+      title: 'The Future of Work, Accessible to Everyone',
+      description:
+        'We democratize access through an all-in-one platform powered by AI tools, designed to adapt to the needs of every worker in the modern global economy.',
+    },
   }
 
   const pt = {
-    title: 'RestartUs Smart Cities',
+    title: 'O Futuro do Trabalho, Acessível a Todos',
     description:
-      'Promovemos a transformação do futuro do trabalho nas cidades, oferecendo acesso a dados estratégicos, empregabilidade e ferramentas baseadas em IA.'
+      'Democratizamos o acesso através de uma plataforma all-in-one com ferramentas de IA, projetada para se adaptar às necessidades de cada trabalhador na economia global moderna.',
+    openGraph: {
+      title: 'O Futuro do Trabalho, Acessível a Todos',
+      description:
+        'Democratizamos o acesso através de uma plataforma all-in-one com ferramentas de IA, projetada para se adaptar às necessidades de cada trabalhador na economia global moderna.',
+    },
+    twitter: {
+      title: 'O Futuro do Trabalho, Acessível a Todos',
+      description:
+        'Democratizamos o acesso através de uma plataforma all-in-one com ferramentas de IA, projetada para se adaptar às necessidades de cada trabalhador na economia global moderna.',
+    },
   }
 
   return params?.locale === 'en' ? en : pt
@@ -47,9 +67,9 @@ export default function Index({ params, searchParams }: Props) {
       <Solutions />
       <UseCases />
       <JobMod />
-      <Workers />
-      <Companies />
-      <Municipalities />
+      <WorkforceEngine />
+      <WorkforceEra />
+      <MASPotential />
       <Footer />
     </>
   )

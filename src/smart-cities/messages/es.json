@@ -25,7 +25,7 @@
     "card1": "IA como Servicio (AIaaS)",
     "card2": "Datos como Servicio (DaaS)",
     "card3": "Paneles de Inteligencia de Fuerza Laboral con IA",
-    "card4": "JobMod (JM1) App de Fuerza Laboral IA",
+    "card4": "JobMod AI App (JM1)",
     "card5": "Terminal de Fuerza Laboral Inteligente",
     "bookDemo": "Reservar Demostración"
   },
@@ -92,12 +92,12 @@
   },
   "UseCases": {
     "title": "Casos de Uso Validados en el Mundo Real",
-    "governance": "Gobernanza",
-    "enterprise": "Empresa",
+    "governance": "Plataforma",
+    "enterprise": "Funcionalidad",
     "portugal": {
       "title": "Construcción de una Plataforma Nacional de Inteligencia Laboral en Europa: Implementación a Escala Poblacional en Portugal",
       "products": [
-        "Aplicación de Fuerza Laboral RestartUs",
+        "RestartUs App",
         "Sistema de Orquestación de Datos PIDOC",
         "DaaS"
       ],
@@ -108,16 +108,16 @@
       "title": "Inteligencia Laboral Transfronteriza en África: Piloto Nacional en Angola",
       "products": [
         "Sistema de Orquestación de Datos PIDOC",
-        "Aplicación de Fuerza Laboral RestartUs"
+        "RestartUs App"
       ],
       "country": "Angola (África)",
       "population": "~35.000.000"
     },
     "tokenEconomy": {
-      "title": "Impulsando el Compromiso a través de Incentivos Digitales: Caso de Uso de Economía de Tokens de Recompensa",
+      "title": "Nuestro Marketplace de Sistema de Recompensas Gamificado",
       "products": [
         "Monedas Estables de Recompensa con Tokens",
-        "Aplicación de Fuerza Laboral RestartUs",
+        "RestartUs App",
         "Marketplace"
       ],
       "achievement": "Más de 200.000 tokens estables emitidos"
@@ -128,10 +128,25 @@
     "achievementLabel": "Logro:"
   },
   "JobMod": {
-    "title": "JobMod (JM1), impulsado por IA Autónoma de Fuerza Laboral",
-    "description": "Un asistente móvil nativo de IA que conecta inteligentemente a los ciudadanos con empleos, rutas de habilidades y servicios públicos de fuerza laboral a través de una experiencia simple e inclusiva.",
+    "title": "El Futuro de la Asistencia Laboral",
+    "description": "Un asistente de trabajo autónomo con IA—reuniendo empleos, habilidades y herramientas de carrera en una plataforma inteligente. Powered by AI. Hecho para todos. Diseñado para el futuro del trabajo.",
     "learnMore": "Saber Más",
     "explorePlatform": "Explorar la Plataforma"
+  },
+  "WorkforceEngine": {
+    "title": "Motor de Inteligencia Laboral Multi-Agente",
+    "description": "Un sistema de IA autónomo que orquesta bucles continuos de aprendizaje conductual en empleos, habilidades y actividad laboral—transformando datos en tiempo real en inteligencia adaptativa que impulsa ecosistemas empresariales, gubernamentales y laborales en una única plataforma unificada.",
+    "learnMore": "Saber Más"
+  },
+  "WorkforceEra": {
+    "title": "Una Nueva Era de Infraestructura Laboral",
+    "description": "Infraestructura laboral impulsada por IA, guiada por inteligencia autónoma y Sistemas Multi-Agente (MAS). RestartUs permite a naciones y organizaciones entender, movilizar y desarrollar talento con precisión—transformando la gestión laboral en gobernanza digital estratégica.",
+    "learnMore": "Saber Más"
+  },
+  "MASPotential": {
+    "title": "Orquestando el Potencial Humano con IA Multi-Agente",
+    "description": "JM1 es nuestro motor de orquestación de IA propietario—diseñado como un Sistema Multi-Agente (MAS) de próxima generación que coordina de forma autónoma la inteligencia laboral, los recorridos de los usuarios y la toma de decisiones a escala.",
+    "learnMore": "Saber Más"
   },
   "footer": {
     "title1": "Proyecto",

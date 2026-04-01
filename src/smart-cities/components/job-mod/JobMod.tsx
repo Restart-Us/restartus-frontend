@@ -14,13 +14,13 @@ export function JobMod() {
 
             <div className="px-4 md:px-8 max-w-screen-2xl mx-auto w-full ">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center xl:mx-20">
-                    {/* Left Content */}
-                    <div className="flex flex-col gap-6">
-                        <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold leading-tight text-gray-900">
+                    {/* Left on desktop, second on mobile */}
+                    <div className="flex flex-col gap-6 order-2 lg:order-1">
+                        <h2 className="text-[22px] md:text-4xl lg:text-5xl font-semibold leading-tight text-gray-900">
                             {t('title')}
                         </h2>
 
-                        <p className="text-lg text-gray-600 leading-relaxed">
+                        <p className="text-[17px] md:text-lg text-gray-900 leading-relaxed">
                             {t('description')}
                         </p>
 
@@ -43,8 +43,8 @@ export function JobMod() {
                         </div>
                     </div>
 
-                    {/* Right Image */}
-                    <Link href="/smartcities/solutions/jobmod-citizen-app" className="relative w-full h-[300px] lg:h-[600px] cursor-pointer">
+                    {/* Right on desktop, first on mobile */}
+                    <Link href="/smartcities/solutions/jobmod-citizen-app" className="relative w-full h-[300px] lg:h-[600px] cursor-pointer order-1 lg:order-2">
                         <Image
                             src="/images/smartcities/jobmod-image.png"
                             alt="JobMod"

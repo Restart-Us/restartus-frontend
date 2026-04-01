@@ -26,7 +26,7 @@
     "card1": "AI as a Service (AIaaS)",
     "card2": "Data as a Service (DaaS)",
     "card3": "AI Workforce Intel Dashboards",
-    "card4": "JobMod (JM1) AI Workforce App",
+    "card4": "JobMod AI App (JM1)",
     "card5": "Smart Workforce Terminal"
   },
   "Product": {
@@ -91,13 +91,13 @@
     "step4": "We offer an integrated platform to facilitate the search for human resources and business expansion"
   },
   "UseCases": {
-    "title": "Validated Real-World Use Cases",
-    "governance": "Governance",
-    "enterprise": "Enterprise",
+    "title": "Validated Real-World Use\u00a0Cases",
+    "governance": "Platform",
+    "enterprise": "Feature",
     "portugal": {
       "title": "Building a National Workforce Intelligence Platform in Europe: Portugal Population-Scale Deployment",
       "products": [
-        "RestartUs Workforce App",
+        "RestartUs App",
         "PIDOC Data Orchestration System",
         "DaaS"
       ],
@@ -108,16 +108,16 @@
       "title": "Cross-Border Workforce Intelligence in Africa: Angola National Pilot",
       "products": [
         "PIDOC Data Orchestration System",
-        "RestartUs Workforce App"
+        "RestartUs App"
       ],
       "country": "Angola (Africa)",
       "population": "~35,000,000"
     },
     "tokenEconomy": {
-      "title": "Driving Engagement Through Digital Incentives: Reward Token Economy Use Case",
+      "title": "Our Gamified Reward System Marketplace",
       "products": [
         "Token Rewarding Stable Coins",
-        "RestartUs Workforce App",
+        "RestartUs App",
         "Marketplace"
       ],
       "achievement": "200,000+ stable tokens issued"
@@ -128,10 +128,25 @@
     "achievementLabel": "Achievement:"
   },
   "JobMod": {
-    "title": "JobMod (JM1), powered by Autonomous Workforce AI",
-    "description": "An AI-native mobile assistant that intelligently connects citizens to jobs, skills pathways, and public workforce services through one simple, inclusive experience.",
+    "title": "The Future of Workforce Assistance",
+    "description": "An autonomous AI assistant for work—bringing together jobs, skills, and career tools in one intelligent platform. Powered by AI. Built for everyone. Designed for the future of work.",
     "learnMore": "Learn More",
     "explorePlatform": "Explore the Platform"
+  },
+  "WorkforceEngine": {
+    "title": "Multi-Agent Workforce Intelligence Engine",
+    "description": "An autonomous AI system orchestrating continuous behavioral learning loops across jobs, skills, and workforce activity—transforming real-time data into adaptive intelligence that powers enterprise, government, and labor ecosystems in a single unified platform.",
+    "learnMore": "Learn More"
+  },
+  "WorkforceEra": {
+    "title": "A New Era of Workforce Infrastructure",
+    "description": "AI-powered workforce infrastructure driven by autonomous intelligence and Multi-Agent Systems (MAS). RestartUs enables nations and organizations to understand, mobilize, and develop talent with precision—transforming workforce management into strategic digital governance.",
+    "learnMore": "Learn More"
+  },
+  "MASPotential": {
+    "title": "Orchestrating Human Potential with Multi-Agent AI",
+    "description": "JM1 is our proprietary AI orchestration engine—engineered as a next-generation Multi-Agent System (MAS) that autonomously coordinates workforce intelligence, user journeys, and decision-making at scale.",
+    "learnMore": "Learn More"
   },
   "footer": {
     "title1": "Project",

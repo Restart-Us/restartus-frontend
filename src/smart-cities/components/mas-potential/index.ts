@@ -1,0 +1,1 @@
+export { MASPotential } from './MASPotential'

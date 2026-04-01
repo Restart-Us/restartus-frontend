@@ -25,7 +25,7 @@
     "card1": "人工智能即服务 (AIaaS)",
     "card2": "数据即服务 (DaaS)",
     "card3": "人工智能劳动力智能仪表板",
-    "card4": "JobMod (JM1) AI劳动力应用",
+    "card4": "JobMod AI App (JM1)",
     "card5": "智能劳动力终端",
     "bookDemo": "预订演示"
   },
@@ -92,12 +92,12 @@
   },
   "UseCases": {
     "title": "已验证的真实用例",
-    "governance": "治理",
-    "enterprise": "企业",
+    "governance": "平台",
+    "enterprise": "功能",
     "portugal": {
       "title": "在欧洲建立国家劳动力情报平台：葡萄牙人口规模部署",
       "products": [
-        "RestartUs 劳动力应用",
+        "RestartUs App",
         "PIDOC 数据编排系统",
         "DaaS"
       ],
@@ -108,16 +108,16 @@
       "title": "非洲跨境劳动力情报：安哥拉国家试点",
       "products": [
         "PIDOC 数据编排系统",
-        "RestartUs 劳动力应用"
+        "RestartUs App"
       ],
       "country": "安哥拉（非洲）",
       "population": "约3500万"
     },
     "tokenEconomy": {
-      "title": "通过数字激励推动参与：奖励代币经济用例",
+      "title": "我们的游戏化奖励系统市场",
       "products": [
         "代币奖励稳定币",
-        "RestartUs 劳动力应用",
+        "RestartUs App",
         "市场"
       ],
       "achievement": "已发行超过20万稳定代币"
@@ -128,10 +128,25 @@
     "achievementLabel": "成就："
   },
   "JobMod": {
-    "title": "JobMod (JM1)，由自主劳动力AI驱动",
-    "description": "一个AI原生移动助手，通过一个简单、包容的体验，智能地将公民与工作、技能路径和公共劳动力服务连接起来。",
+    "title": "劳动力援助的未来",
+    "description": "一个自主AI工作助手——将工作机会、技能和职业工具整合到一个智能平台中。由AI驱动。为所有人而建。为未来的工作而设计。",
     "learnMore": "了解更多",
     "explorePlatform": "探索平台"
+  },
+  "WorkforceEngine": {
+    "title": "多智能体劳动力智能引擎",
+    "description": "一个自主AI系统，在就业、技能和劳动力活动中编排持续的行为学习循环——将实时数据转化为自适应智能，在单一统一平台中为企业、政府和劳动力生态系统提供动力。",
+    "learnMore": "了解更多"
+  },
+  "WorkforceEra": {
+    "title": "劳动力基础设施的新时代",
+    "description": "由自主智能和多智能体系统（MAS）驱动的AI劳动力基础设施。RestartUs使国家和组织能够精准地理解、动员和发展人才——将劳动力管理转变为战略数字治理。",
+    "learnMore": "了解更多"
+  },
+  "MASPotential": {
+    "title": "用多智能体AI编排人类潜力",
+    "description": "JM1是我们专有的AI编排引擎——作为下一代多智能体系统（MAS）设计，可自主协调劳动力智能、用户旅程和大规模决策。",
+    "learnMore": "了解更多"
   },
   "footer": {
     "title1": "项目",

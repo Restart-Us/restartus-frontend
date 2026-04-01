@@ -1,22 +1,26 @@
 'use client'
 import Image from 'next/image'
 import { useTranslations } from 'next-intl'
+import Link from 'next-intl/link'
 
 const CASES = [
     {
         id: 'portugal',
         image: '/images/smartcities/platform-in-europe-portugal.png',
-        type: 'governance'
+        type: 'governance',
+        href: '/cases/portugal'
     },
     {
         id: 'angola',
         image: '/images/smartcities/angola-national-pilot.png',
-        type: 'governance'
+        type: 'governance',
+        href: '/cases/angola'
     },
     {
         id: 'tokenEconomy',
         image: '/images/smartcities/token-economy.png',
-        type: 'enterprise'
+        type: 'enterprise',
+        href: '/solutions/gamified-marketplace'
     }
 ]
 
@@ -27,15 +31,16 @@ export function UseCases() {
         <section className="w-full py-8 md:py-8 bg-gradient-to-br from-blue-50 to-gray-50">
             <div className="px-4 md:px-8 max-w-screen-2xl mx-auto w-full">
                 <div className="xl:mx-20">
-                    <h2 className="text-2xl md:text-3xl lg:text-[2.4rem] font-semibold leading-tight mb-12 text-primary-900">
+                    <h2 className="text-[22px] md:text-3xl lg:text-[2.4rem] font-semibold leading-tight mb-12 text-primary-900">
                         {t('title')}
                     </h2>
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 xl:mx-20">
                     {CASES.map((useCase) => (
-                        <div
+                        <Link
                             key={useCase.id}
+                            href={useCase.href}
                             className="bg-white overflow-hidden rounded-none flex flex-col transition-all duration-300 hover:shadow-lg hover:scale-105"
                         >
                             {/* Image */}
@@ -129,7 +134,7 @@ export function UseCases() {
                                     </>
                                 )}
                             </div>
-                        </div>
+                        </Link>
                     ))}
                 </div>
             </div>
