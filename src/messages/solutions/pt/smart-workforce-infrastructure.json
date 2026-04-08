@@ -5,17 +5,17 @@
   },
   "intro": {
     "title": "Hardware e Sistemas de Força de Trabalho Locais",
-    "description": "Pontos de acesso físico que permitem serviços de emprego em ambientes rurais, remotos e de baixa conectividade.\n\n### Estendendo a Infraestrutura Digital de Força de Trabalho Além das Áreas Urbanas\n\nNem todas as regiões têm internet fiável, dispositivos pessoais ou literacia digital. Para garantir a **participação universal da força de trabalho**, a RestartUs fornece pontos de acesso físico para:",
+    "description": "Pontos de acesso físico que permitem serviços de emprego em ambientes rurais, remotos e de baixa conectividade.\n\n### Estendendo a Infraestrutura Digital de Força de Trabalho Além das Áreas Urbanas\n\nNem todas as regiões têm internet fiável, dispositivos pessoais ou literacia digital. Para garantir a participação universal da força de trabalho, a RestartUs fornece pontos de acesso físico para:",
     "bullets": [
       "espaços públicos e escritórios governamentais",
       "comunidades rurais e zonas industriais",
       "centros de trabalho de alto tráfego"
     ],
-    "closing": "Estes sistemas permitem aos cidadãos aceder a caminhos de emprego, formação de competências e identidade digital verificada **sem necessitar de um smartphone ou conectividade constante**.\n\n**Objetivo:** inclusão digital da força de trabalho a nível nacional."
+    "closing": "Estes sistemas permitem aos cidadãos aceder a caminhos de emprego, formação de competências e identidade digital verificada sem necessitar de um smartphone ou conectividade constante.\n\nObjetivo: inclusão digital da força de trabalho a nível nacional."
   },
   "comparison": {
     "title": "Duas Soluções de Hardware Principais",
-    "description": "A RestartUs oferece **duas soluções locais complementares** que formam uma rede de força de trabalho híbrida digital-física.",
+    "description": "A RestartUs oferece duas soluções locais complementares que formam uma rede de força de trabalho híbrida digital-física.",
     "headers": [
       "Dispositivo",
       "Objetivo",
@@ -39,7 +39,7 @@
     "items": [
       {
         "title": "Solução 1 — Quiosque de Emprego: Terminais de Acesso Público à Força de Trabalho",
-        "description": "Uma estação de emprego digital completa e self-service que fornece acesso à plataforma **sem necessitar de dispositivos pessoais**.",
+        "description": "Uma estação de emprego digital completa e self-service que fornece acesso à plataforma sem necessitar de dispositivos pessoais.",
         "items": [
           "Identidade digital e verificação biométrica",
           "Pesquisa e correspondência de emprego impulsionada por IA",
@@ -88,11 +88,11 @@
             ]
           ]
         },
-        "outcome": "**Resultado:** um **portal físico para serviços digitais de força de trabalho**, reduzindo as barreiras de acesso e aumentando a inclusão."
+        "outcome": "Resultado: um portal físico para serviços digitais de força de trabalho, reduzindo as barreiras de acesso e aumentando a inclusão."
       },
       {
         "title": "Solução 2 — iLearnBox: Acesso à Força de Trabalho Offline e de Baixa Conectividade",
-        "description": "O **iLearnBox** é um ponto de acesso ativado por IoT que apoia a participação da força de trabalho em áreas **sem internet fiável**.",
+        "description": "O iLearnBox é um ponto de acesso ativado por IoT que apoia a participação da força de trabalho em áreas sem internet fiável.",
         "items": [
           "Cache local de materiais de formação",
           "Sincronização de dados encriptada quando a conectividade está disponível",
@@ -132,7 +132,7 @@
             ]
           ]
         },
-        "outcome": "Concebido para operar como **infraestrutura nacional de força de trabalho**, mesmo em ambientes desafiadores."
+        "outcome": "Concebido para operar como infraestrutura nacional de força de trabalho, mesmo em ambientes desafiadores."
       }
     ]
   },
@@ -187,7 +187,7 @@
         "Envolve segmentos de trabalho informais e mal servidos"
       ]
     ],
-    "closing": "**Resultado:** o desenvolvimento da força de trabalho muda de centrado no urbano para **cobertura nacional**."
+    "closing": "Resultado: o desenvolvimento da força de trabalho muda de centrado no urbano para cobertura nacional."
   },
   "provisioning": {
     "title": "O fornecimento inclui:",

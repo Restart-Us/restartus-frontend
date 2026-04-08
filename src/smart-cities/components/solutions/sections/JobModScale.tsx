@@ -20,6 +20,15 @@ interface JobModScaleProps {
 export function JobModScale({ title, description, features, deployments, closing }: JobModScaleProps) {
     return (
         <div className="w-full max-w-[1120px] mx-auto px-4 md:px-8 py-8 text-black border-b border-neutral-100">
+            {/* Featured Video */}
+            <ScrollAnimation>
+                <div className="relative w-full aspect-video bg-black overflow-hidden mb-10">
+                    <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover">
+                        <source src="/videos/multi-agent.mp4" type="video/mp4" />
+                    </video>
+                </div>
+            </ScrollAnimation>
+
             <ScrollAnimation>
                 <h2 className="text-2xl md:text-3xl lg:text-[2.4rem] font-bold mb-8 leading-tight">
                     {title}

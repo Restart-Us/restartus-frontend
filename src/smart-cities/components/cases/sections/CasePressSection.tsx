@@ -22,7 +22,7 @@ export function CasePressSection({ title, description, articles }: CasePressSect
     return (
         <div className="w-full bg-gray-50 border-b border-neutral-100">
             <div className="max-w-[1120px] mx-auto px-4 md:px-8 py-12">
-                <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 mb-4">
+                <h2 className="text-2xl md:text-3xl font-semibold text-black mb-4">
                     {title}
                 </h2>
 
@@ -65,7 +65,7 @@ export function CasePressSection({ title, description, articles }: CasePressSect
                                 <p className="text-xs font-bold uppercase tracking-widest text-red-600">
                                     {article.publication}
                                 </p>
-                                <p className="text-gray-900 font-medium leading-snug flex-1 group-hover:text-black text-sm">
+                                <p className="text-black font-medium leading-snug flex-1 group-hover:text-black text-sm">
                                     {article.title}
                                 </p>
                                 <div className="flex items-center gap-2 text-neutral-400 text-xs mt-2">

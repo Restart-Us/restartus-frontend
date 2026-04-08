@@ -32,7 +32,7 @@ export function CaseImageTextSection({
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
                     {/* Text - always first in DOM for SEO, order-2 on mobile to show image first */}
                     <div className="order-2 md:order-1">
-                        <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 mb-5">
+                        <h2 className="text-2xl md:text-3xl font-semibold text-black mb-5">
                             {title}
                         </h2>
                         <p className="text-lg text-gray-700 leading-relaxed mb-6">

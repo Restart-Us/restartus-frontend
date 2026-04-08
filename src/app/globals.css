@@ -19,4 +19,9 @@
 body {
   color: rgb(var(--foreground-rgb));
   background-color: black;
+  font-family: 'Google Sans', Arial, sans-serif !important;
+}
+
+h1, h2, h3, h4, h5, h6, .font-heading {
+  font-family: 'Plus Jakarta Sans', var(--font-inter), sans-serif !important;
 }

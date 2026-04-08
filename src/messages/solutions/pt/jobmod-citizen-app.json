@@ -5,14 +5,14 @@
   },
   "intro": {
     "paragraphs": [
-      "O JobMod (JM1) é a evolução da plataforma RestartUs: um **assistente de força de trabalho pioneiro e tudo-em-um, impulsionado por IA**, que reúne tudo o que os trabalhadores precisam para encontrar empregos, desenvolver habilidades e gerir suas carreiras—numa única experiência inteligente.",
-      "As ferramentas de trabalho atuais estão fragmentadas em quadros de empregos, plataformas de formação, portais governamentais, aplicações de documentos e ferramentas de mensagens. O JobMod substitui essa complexidade por **um assistente de IA autónomo**, concebido especificamente para trabalhadores de **qualquer nível de qualificação**, desde o primeiro emprego até transições de carreira.",
+      "O JobMod (JM1) é a evolução da plataforma RestartUs: um assistente de força de trabalho pioneiro e tudo-em-um, impulsionado por IA, que reúne tudo o que os trabalhadores precisam para encontrar empregos, desenvolver habilidades e gerir suas carreiras—numa única experiência inteligente.",
+      "As ferramentas de trabalho atuais estão fragmentadas em quadros de empregos, plataformas de formação, portais governamentais, aplicações de documentos e ferramentas de mensagens. O JobMod substitui essa complexidade por um assistente de IA autónomo, concebido especificamente para trabalhadores de qualquer nível de qualificação, desde o primeiro emprego até transições de carreira.",
       "Sem comandos complexos. Sem configuração técnica. Sem curva de aprendizagem. O JobMod trabalha para si."
     ]
   },
   "aiCore": {
     "title": "Um Novo Tipo de Assistente de IA — Construído para o Trabalho, Não Apenas Tarefas",
-    "description": "No centro do JobMod está o **JM1**, um agente de força de trabalho 100% impulsionado por IA e autónomo que apoia ativamente os utilizadores ao longo da sua vida profissional.",
+    "description": "No centro do JobMod está o JM1, um agente de força de trabalho 100% impulsionado por IA e autónomo que apoia ativamente os utilizadores ao longo da sua vida profissional.",
     "capabilities": [
       "Compreende as competências, objetivos e restrições do utilizador",
       "Identifica oportunidades de emprego relevantes alinhadas com a procura real de trabalho",
@@ -20,7 +20,7 @@
       "Automatiza a integração, perfis e documentação",
       "Organiza credenciais, registos e histórico de carreira de forma segura"
     ],
-    "closing": "Em vez de pesquisar, filtrar e candidatar-se em múltiplas plataformas, os utilizadores interagem com **um companheiro de IA** que orquestra a sua empregabilidade de ponta a ponta. Isto muda a experiência de **procura de emprego** para **apoio de carreira guiado por IA**."
+    "closing": "Em vez de pesquisar, filtrar e candidatar-se em múltiplas plataformas, os utilizadores interagem com um companheiro de IA que orquestra a sua empregabilidade de ponta a ponta. Isto muda a experiência de procura de emprego para apoio de carreira guiado por IA."
   },
   "design": {
     "title": "Concebido para Pessoas Reais, Condições Reais",

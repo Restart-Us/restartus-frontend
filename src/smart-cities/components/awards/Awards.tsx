@@ -106,7 +106,7 @@ export function Awards() {
                 {/* Content */}
                 <div className="relative z-10 flex flex-col items-center gap-3 sm:gap-4 md:gap-5 text-center w-full px-2 sm:px-4 md:px-6">
                   {/* Title - fixed height */}
-                  <h3 className="text-base sm:text-lg md:text-xl font-semibold text-gray-900 leading-tight h-[56px] sm:h-[64px] flex items-center justify-center">
+                  <h3 className="text-base sm:text-lg md:text-xl font-semibold text-black leading-tight h-[56px] sm:h-[64px] flex items-center justify-center">
                     {t(`${award.id}.title`)}
                   </h3>
 

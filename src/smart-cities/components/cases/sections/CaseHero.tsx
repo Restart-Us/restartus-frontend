@@ -100,7 +100,7 @@ export function CaseHero({
                                 <p className="text-xs font-bold uppercase tracking-widest text-red-600 mb-2">
                                     {labels.challenge}
                                 </p>
-                                <p className="text-gray-900 text-sm leading-relaxed">
+                                <p className="text-black text-sm leading-relaxed">
                                     <RichText text={challenge} />
                                 </p>
                             </div>
@@ -108,7 +108,7 @@ export function CaseHero({
                                 <p className="text-xs font-bold uppercase tracking-widest text-red-600 mb-2">
                                     {labels.solution}
                                 </p>
-                                <p className="text-gray-900 text-sm leading-relaxed">
+                                <p className="text-black text-sm leading-relaxed">
                                     <RichText text={solution} />
                                 </p>
                             </div>
@@ -116,7 +116,7 @@ export function CaseHero({
                                 <p className="text-xs font-bold uppercase tracking-widest text-red-600 mb-2">
                                     {labels.result}
                                 </p>
-                                <p className="text-gray-900 text-sm leading-relaxed">
+                                <p className="text-black text-sm leading-relaxed">
                                     <RichText text={result} />
                                 </p>
                             </div>

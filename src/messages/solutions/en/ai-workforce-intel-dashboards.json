@@ -5,23 +5,23 @@
   },
   "intro": {
     "title": "Dashboards & Intelligence",
-    "description": "Real-time workforce analytics for digital governance, enterprise strategy, and economic planning.\n\n### A Strategic Intelligence Platform for Labor Systems\n\nRestartUs delivers centralized dashboards and analytics environments designed for **governments, regional authorities, and large enterprises operating in strategic economic sectors**.\n\nThe platform unifies fragmented workforce, education, and employer datasets into **real-time, decision-ready intelligence**, supporting:",
+    "description": "Real-time workforce analytics for digital governance, enterprise strategy, and economic planning.\n\n### A Strategic Intelligence Platform for Labor Systems\n\nRestartUs delivers centralized dashboards and analytics environments designed for governments, regional authorities, and large enterprises operating in strategic economic sectors.\n\nThe platform unifies fragmented workforce, education, and employer datasets into real-time, decision-ready intelligence, supporting:",
     "bullets": [
       "labor market monitoring",
       "workforce program performance tracking",
       "predictive skills and economic planning",
       "regional, sector, and enterprise benchmarking"
     ],
-    "closing": "This shifts workforce management—from both a **public policy** and **enterprise planning** perspective—from manual reporting cycles to **continuous, intelligence-led execution**."
+    "closing": "This shifts workforce management—from both a public policy and enterprise planning perspective—from manual reporting cycles to continuous, intelligence-led execution."
   },
   "comparison": {
     "title": "Regional, Sector & Enterprise Benchmarking",
-    "description": "A core capability is **real-time comparison** across cities, regions, sectors, and enterprise clusters—enabling both policymakers and industry leaders to identify strengths, risks, and growth opportunities.",
+    "description": "A core capability is real-time comparison across cities, regions, sectors, and enterprise clusters—enabling both policymakers and industry leaders to identify strengths, risks, and growth opportunities.",
     "headers": [
       "Comparison Dimension",
       "Strategic Purpose"
     ],
-    "closing": "These insights support **national workforce strategies, enterprise expansion planning, and evidence-based investment decisions**.",
+    "closing": "These insights support national workforce strategies, enterprise expansion planning, and evidence-based investment decisions.",
     "rows": [
       [
         "Employment rates",
@@ -83,15 +83,15 @@
       {
         "title": "Validation",
         "items": [
-          "All data is **validated, cross-linked, and normalized** into a single analytical fabric, ensuring consistency across public and enterprise decision-making."
+          "All data is validated, cross-linked, and normalized into a single analytical fabric, ensuring consistency across public and enterprise decision-making."
         ]
       }
     ]
   },
   "applications": {
     "title": "Smart Cities, Public Services & Enterprise Integration",
-    "description": "The dashboard layer aligns with **smart city infrastructure** and **enterprise workforce systems**, acting as a shared intelligence layer across public and private stakeholders:",
-    "closing": "Rather than functioning as a passive reporting tool, the dashboards serve as an **active operating system**:\n\n* **Public Systems:** Employment becomes a **measurable, real-time economic signal** within smart cities and strategic industries.\n* **Enterprise Systems:** Employers gain **direct visibility** into regional talent pools and skill shifts, allowing them to align hiring with business expansion.",
+    "description": "The dashboard layer aligns with smart city infrastructure and enterprise workforce systems, acting as a shared intelligence layer across public and private stakeholders:",
+    "closing": "Rather than functioning as a passive reporting tool, the dashboards serve as an active operating system:\n\n* Public Systems: Employment becomes a measurable, real-time economic signal within smart cities and strategic industries.\n* Enterprise Systems: Employers gain direct visibility into regional talent pools and skill shifts, allowing them to align hiring with business expansion.",
     "items": [
       {
         "title": "Public Systems",
@@ -119,7 +119,7 @@
       "Impact Area",
       "Result"
     ],
-    "closing": "The platform operates as a **shared intelligence layer** for national workforce strategy and enterprise-scale labor planning.",
+    "closing": "The platform operates as a shared intelligence layer for national workforce strategy and enterprise-scale labor planning.",
     "rows": [
       [
         "Transparency & accountability",
@@ -149,7 +149,7 @@
       "Feature",
       "Strategic Value"
     ],
-    "closing": "Built for **interoperability**, **scale**, and **long-term digital governance and enterprise transformation**.\n\nRestartUs Dashboards & Intelligence is not only a policy tool—it is a **national and enterprise workforce intelligence infrastructure**, enabling governments and strategic industries to plan, adapt, and grow together.",
+    "closing": "Built for interoperability, scale, and long-term digital governance and enterprise transformation.\n\nRestartUs Dashboards & Intelligence is not only a policy tool—it is a national and enterprise workforce intelligence infrastructure, enabling governments and strategic industries to plan, adapt, and grow together.",
     "rows": [
       [
         "Real-time data streaming",

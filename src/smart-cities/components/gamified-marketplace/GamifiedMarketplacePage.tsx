@@ -63,15 +63,15 @@ export function GamifiedMarketplacePage() {
                         <div className="flex flex-col order-2">
                             <div className="bg-white px-6 py-5">
                                 <p className="text-xs font-bold uppercase tracking-widest text-red-600 mb-2">{c.hero.modelLabel}</p>
-                                <p className="text-gray-900 text-sm leading-relaxed">{c.hero.modelText}</p>
+                                <p className="text-black text-sm leading-relaxed">{c.hero.modelText}</p>
                             </div>
                             <div className="bg-white border-t border-neutral-200 px-6 py-5">
                                 <p className="text-xs font-bold uppercase tracking-widest text-red-600 mb-2">{c.hero.validatedLabel}</p>
-                                <p className="text-gray-900 text-sm leading-relaxed">{c.hero.validatedText}</p>
+                                <p className="text-black text-sm leading-relaxed">{c.hero.validatedText}</p>
                             </div>
                             <div className="bg-white border-t border-neutral-200 px-6 py-5">
                                 <p className="text-xs font-bold uppercase tracking-widest text-red-600 mb-2">{c.hero.engagementLabel}</p>
-                                <p className="text-gray-900 text-sm leading-relaxed">{c.hero.engagementText}</p>
+                                <p className="text-black text-sm leading-relaxed">{c.hero.engagementText}</p>
                             </div>
                         </div>
                     </div>
@@ -81,7 +81,7 @@ export function GamifiedMarketplacePage() {
             {/* ── Overview ─────────────────────────────────────────────────── */}
             <div className="w-full border-b border-neutral-100">
                 <div className="max-w-[1120px] mx-auto px-4 md:px-8 py-14">
-                    <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 mb-6">{c.overview.title}</h2>
+                    <h2 className="text-2xl md:text-3xl font-semibold text-black mb-6">{c.overview.title}</h2>
                     <p className="text-lg text-gray-700 leading-relaxed mb-5" dangerouslySetInnerHTML={bold(c.overview.para1)} />
                     <p className="text-lg text-gray-700 leading-relaxed mb-5" dangerouslySetInnerHTML={bold(c.overview.para2)} />
                     <p className="text-lg text-gray-700 leading-relaxed mb-5" dangerouslySetInnerHTML={bold(c.overview.para3)} />
@@ -92,7 +92,7 @@ export function GamifiedMarketplacePage() {
             {/* ── Gamified Reward System — How It Works ────────────────────── */}
             <div className="w-full bg-gray-50 border-b border-neutral-100">
                 <div className="max-w-[1120px] mx-auto px-4 md:px-8 py-14">
-                    <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 mb-4">{c.rewardSystem.title}</h2>
+                    <h2 className="text-2xl md:text-3xl font-semibold text-black mb-4">{c.rewardSystem.title}</h2>
                     <p className="text-lg text-gray-700 leading-relaxed mb-8" dangerouslySetInnerHTML={bold(c.rewardSystem.description)} />
 
                     {/* 4-step cards */}
@@ -109,7 +109,7 @@ export function GamifiedMarketplacePage() {
                                             {c.rewardSystem.stepLabel} {index + 1}
                                         </span>
                                     </div>
-                                    <h3 className="text-xl font-bold text-gray-900">{item.step}</h3>
+                                    <h3 className="text-xl font-bold text-black">{item.step}</h3>
                                     <p className="text-gray-600 leading-relaxed text-sm">{item.description}</p>
                                 </div>
                             )
@@ -181,7 +181,7 @@ export function GamifiedMarketplacePage() {
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
                         {/* Text */}
                         <div className="order-2 md:order-1">
-                            <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 mb-5">{c.b2b.title}</h2>
+                            <h2 className="text-2xl md:text-3xl font-semibold text-black mb-5">{c.b2b.title}</h2>
                             <p className="text-lg text-gray-700 leading-relaxed mb-5" dangerouslySetInnerHTML={bold(c.b2b.intro)} />
                             <ul className="flex flex-col gap-3 mb-6">
                                 {c.b2b.partnerBullets.map((item, i) => (
@@ -222,7 +222,7 @@ export function GamifiedMarketplacePage() {
                         <div className="w-10 h-10 bg-red-600 flex items-center justify-center flex-shrink-0 mt-0.5">
                             <MdOutlineGavel className="w-5 h-5 text-white" />
                         </div>
-                        <h2 className="text-2xl md:text-3xl font-semibold text-gray-900">{c.governance.title}</h2>
+                        <h2 className="text-2xl md:text-3xl font-semibold text-black">{c.governance.title}</h2>
                     </div>
                     <p className="text-lg text-gray-700 leading-relaxed mb-6" dangerouslySetInnerHTML={bold(c.governance.intro)} />
                     <ul className="flex flex-col gap-3">
@@ -240,7 +240,7 @@ export function GamifiedMarketplacePage() {
             {/* ── A Proven Engagement Model, Reimagined for Work ───────────── */}
             <div className="w-full border-b border-neutral-100">
                 <div className="max-w-[1120px] mx-auto px-4 md:px-8 py-14">
-                    <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 mb-5">{c.provenModel.title}</h2>
+                    <h2 className="text-2xl md:text-3xl font-semibold text-black mb-5">{c.provenModel.title}</h2>
                     <p className="text-lg text-gray-700 leading-relaxed mb-5" dangerouslySetInnerHTML={bold(c.provenModel.intro)} />
                     <p className="text-gray-700 leading-relaxed mb-3">{c.provenModel.integratesIntro}</p>
                     <ul className="flex flex-col gap-3 mb-6">
@@ -288,7 +288,7 @@ export function GamifiedMarketplacePage() {
                         </div>
                         {/* Text */}
                         <div className="order-2">
-                            <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 mb-5">{c.portugal.title}</h2>
+                            <h2 className="text-2xl md:text-3xl font-semibold text-black mb-5">{c.portugal.title}</h2>
                             <p className="text-lg text-gray-700 leading-relaxed mb-5" dangerouslySetInnerHTML={bold(c.portugal.intro)} />
                             <ul className="flex flex-col gap-2 mb-6">
                                 {c.portugal.redeemedBullets.map((item, i) => (

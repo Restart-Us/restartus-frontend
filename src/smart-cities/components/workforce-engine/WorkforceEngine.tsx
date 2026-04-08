@@ -12,10 +12,10 @@ export function WorkforceEngine() {
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center xl:mx-20">
                     {/* Left on desktop, second on mobile */}
                     <div className="flex flex-col gap-6 order-2 lg:order-1">
-                        <h2 className="text-[22px] md:text-4xl lg:text-5xl font-semibold leading-tight text-gray-900">
+                        <h2 className="text-[22px] md:text-4xl lg:text-5xl font-semibold leading-tight text-black">
                             {t('title')}
                         </h2>
-                        <p className="text-[17px] md:text-lg text-gray-900 leading-relaxed">
+                        <p className="text-[17px] md:text-lg text-black leading-relaxed">
                             {t('description')}
                         </p>
                         <div className="mt-2">

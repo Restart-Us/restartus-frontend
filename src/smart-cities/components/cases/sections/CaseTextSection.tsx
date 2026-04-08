@@ -16,7 +16,7 @@ export function CaseTextSection({ title, description, bullets, closing, bg = 'wh
     return (
         <div className={`w-full border-b border-neutral-100 ${bg === 'gray' ? 'bg-gray-50' : 'bg-white'}`}>
             <div className="max-w-[1120px] mx-auto px-4 md:px-8 py-12">
-                <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 mb-5">
+                <h2 className="text-2xl md:text-3xl font-semibold text-black mb-5">
                     {title}
                 </h2>
                 <p className="text-lg text-gray-700 leading-relaxed mb-6">

@@ -85,14 +85,14 @@ const GAMIFIED_EN: GamifiedContent = {
     },
     overview: {
         title: 'Overview',
-        para1: 'RestartUs has deployed a **gamified engagement system** that rewards real workforce activity with digital points—proven to increase user participation, retention, and progression across the platform.',
-        para2: 'More than 200,000+ rewards have been issued through verified actions, and actively redeemed within an integrated **B2B workforce marketplace**, connecting workers with partner companies, training providers, and service organizations.',
-        para3: 'This creates a **closed-loop engagement model** where learning, applying, and working translate into tangible value inside the platform.',
-        para4: 'This approach is not new in consumer environments—platforms like TikTok, YouTube, airline loyalty programs such as Qantas Frequent Flyer, and retail systems like Woolworths Rewards have demonstrated how **gamified incentives drive consistent engagement at scale**. RestartUs brings this proven model into WorkTech—re-engineered for employment, skills, and workforce systems—and embedded into **JobMod (JM1)**.',
+        para1: 'RestartUs has deployed a gamified engagement system that rewards real workforce activity with digital points—proven to increase user participation, retention, and progression across the platform.',
+        para2: 'More than 200,000+ rewards have been issued through verified actions, and actively redeemed within an integrated B2B workforce marketplace, connecting workers with partner companies, training providers, and service organizations.',
+        para3: 'This creates a closed-loop engagement model where learning, applying, and working translate into tangible value inside the platform.',
+        para4: 'This approach is not new in consumer environments—platforms like TikTok, YouTube, airline loyalty programs such as Qantas Frequent Flyer, and retail systems like Woolworths Rewards have demonstrated how gamified incentives drive consistent engagement at scale. RestartUs brings this proven model into WorkTech—re-engineered for employment, skills, and workforce systems—and embedded into JobMod (JM1).',
     },
     rewardSystem: {
         title: 'Gamified Reward System',
-        description: 'The platform uses a **points-based incentive system** designed to encourage continuous engagement and progression.',
+        description: 'The platform uses a points-based incentive system designed to encourage continuous engagement and progression.',
         stepLabel: 'Step',
         steps: [
             { step: 'Earn', description: 'Workers earn stable digital tokens by completing verified workforce actions: job applications, skill assessments, profile completions, training modules, and platform engagement.' },
@@ -107,7 +107,7 @@ const GAMIFIED_EN: GamifiedContent = {
             'Achieving employment milestones',
             'Participating in workforce or education programs',
         ],
-        unlockIntro: 'These rewards are not passive—they function as **access keys within the platform**, unlocking:',
+        unlockIntro: 'These rewards are not passive—they function as access keys within the platform, unlocking:',
         unlockOptions: [
             'Advanced features and AI assistance',
             'Learning pathways and certifications',
@@ -119,11 +119,11 @@ const GAMIFIED_EN: GamifiedContent = {
     tokenCoin: { title: 'The RestartUs Reward Token' },
     b2b: {
         title: 'B2B Marketplace for Workforce Services',
-        intro: 'At its core, the platform operates as a **B2B marketplace ecosystem**, where:',
+        intro: 'At its core, the platform operates as a B2B marketplace ecosystem, where:',
         partnerBullets: [
-            '**Enterprises** offer training, tools, certifications, and employment-related services',
-            '**Education providers** distribute accredited programs and upskilling pathways',
-            '**Service partners** connect with verified, skills-mapped workforce segments',
+            'Enterprises offer training, tools, certifications, and employment-related services',
+            'Education providers distribute accredited programs and upskilling pathways',
+            'Service partners connect with verified, skills-mapped workforce segments',
         ],
         benefitsIntro: 'Partners benefit from:',
         benefitsBullets: [
@@ -131,11 +131,11 @@ const GAMIFIED_EN: GamifiedContent = {
             'Access to qualified, verified user profiles',
             'Performance-based engagement tied to outcomes',
         ],
-        closing: 'This creates a **demand-led ecosystem**, where services are pulled by user needs—not pushed through ads.',
+        closing: 'This creates a demand-led ecosystem, where services are pulled by user needs—not pushed through ads.',
     },
     governance: {
         title: 'Governance & Institutional Alignment',
-        intro: 'While marketplace-driven, the system supports **light-touch participation from governments and institutions**:',
+        intro: 'While marketplace-driven, the system supports light-touch participation from governments and institutions:',
         bullets: [
             'Public agencies can align incentives with national workforce priorities',
             'Programs can reward verified training, employment, and participation outcomes',
@@ -145,7 +145,7 @@ const GAMIFIED_EN: GamifiedContent = {
     },
     provenModel: {
         title: 'A Proven Engagement Model, Reimagined for Work',
-        intro: 'Consumer platforms have shown that **gamification drives behavior**. RestartUs applies the same mechanics to workforce systems—combined with AI and verified outcomes.',
+        intro: 'Consumer platforms have shown that gamification drives behavior. RestartUs applies the same mechanics to workforce systems—combined with AI and verified outcomes.',
         integratesIntro: 'Unlike traditional platforms, JobMod (JM1) integrates:',
         integrates: [
             'Autonomous AI guidance',
@@ -153,7 +153,7 @@ const GAMIFIED_EN: GamifiedContent = {
             'Gamified reward mechanics',
             'A live B2B workforce marketplace',
         ],
-        loopText: 'This creates a **continuous engagement loop**:',
+        loopText: 'This creates a continuous engagement loop:',
         loopValue: 'Engage → Learn → Apply → Work → Unlock Value',
     },
     strategicImpact: {
@@ -169,16 +169,16 @@ const GAMIFIED_EN: GamifiedContent = {
     },
     portugal: {
         title: 'Portugal Use Case — Verified Results',
-        intro: 'During deployment in Portugal, the system issued **over 200,000 digital rewarding coins** to platform users that were redeemed for:',
+        intro: 'During deployment in Portugal, the system issued over 200,000 digital rewarding coins to platform users that were redeemed for:',
         redeemedBullets: ['training discounts', 'vocational courses', 'users benefits', 'digital tools and services'],
         outcomesIntro: 'Outcomes demonstrated:',
-        outcomes: ['**higher engagement and retention**', '**increased job-seeking activity**', '**successful partnerships with providers and local institutions**'],
-        closing: 'This validated our solution as a **scalable incentive model** tied to national labor goals.',
+        outcomes: ['higher engagement and retention', 'increased job-seeking activity', 'successful partnerships with providers and local institutions'],
+        closing: 'This validated our solution as a scalable incentive model tied to national labor goals.',
     },
     newCategory: {
         title: 'A New Category in WorkTech',
-        para1: 'While gamified systems are widely used in consumer platforms—and increasingly explored in AI ecosystems—**no workforce platform has operationalized this model at scale**.',
-        para2: 'RestartUs and JobMod introduce a new category: **AI-powered, gamified workforce marketplaces**—where individuals, enterprises, and institutions are aligned through real, measurable progress.',
+        para1: 'While gamified systems are widely used in consumer platforms—and increasingly explored in AI ecosystems—no workforce platform has operationalized this model at scale.',
+        para2: 'RestartUs and JobMod introduce a new category: AI-powered, gamified workforce marketplaces—where individuals, enterprises, and institutions are aligned through real, measurable progress.',
     },
 }
 
@@ -195,14 +195,14 @@ const GAMIFIED_PT: GamifiedContent = {
     },
     overview: {
         title: 'Visão Geral',
-        para1: 'A RestartUs implementou um **sistema de envolvimento gamificado** que recompensa a atividade real da força de trabalho com pontos digitais—comprovadamente aumentando a participação, retenção e progressão dos utilizadores na plataforma.',
-        para2: 'Mais de 200.000 recompensas foram emitidas através de ações verificadas e ativamente resgatadas num **marketplace B2B de força de trabalho** integrado, conectando trabalhadores com empresas parceiras, fornecedores de formação e organizações de serviços.',
-        para3: 'Isto cria um **modelo de envolvimento em loop fechado** onde aprender, candidatar e trabalhar se traduzem em valor tangível dentro da plataforma.',
-        para4: 'Esta abordagem não é nova em ambientes de consumo—plataformas como TikTok, YouTube, programas de fidelização de companhias aéreas como o Qantas Frequent Flyer e sistemas de retalho como o Woolworths Rewards demonstraram como os **incentivos gamificados impulsionam um envolvimento consistente à escala**. A RestartUs traz este modelo comprovado para o WorkTech—reengenheirado para emprego, competências e sistemas de força de trabalho—e incorporado no **JobMod (JM1)**.',
+        para1: 'A RestartUs implementou um sistema de envolvimento gamificado que recompensa a atividade real da força de trabalho com pontos digitais—comprovadamente aumentando a participação, retenção e progressão dos utilizadores na plataforma.',
+        para2: 'Mais de 200.000 recompensas foram emitidas através de ações verificadas e ativamente resgatadas num marketplace B2B de força de trabalho integrado, conectando trabalhadores com empresas parceiras, fornecedores de formação e organizações de serviços.',
+        para3: 'Isto cria um modelo de envolvimento em loop fechado onde aprender, candidatar e trabalhar se traduzem em valor tangível dentro da plataforma.',
+        para4: 'Esta abordagem não é nova em ambientes de consumo—plataformas como TikTok, YouTube, programas de fidelização de companhias aéreas como o Qantas Frequent Flyer e sistemas de retalho como o Woolworths Rewards demonstraram como os incentivos gamificados impulsionam um envolvimento consistente à escala. A RestartUs traz este modelo comprovado para o WorkTech—reengenheirado para emprego, competências e sistemas de força de trabalho—e incorporado no JobMod (JM1).',
     },
     rewardSystem: {
         title: 'Sistema de Recompensas Gamificado',
-        description: 'A plataforma utiliza um **sistema de incentivos baseado em pontos** concebido para encorajar o envolvimento e progressão contínuos.',
+        description: 'A plataforma utiliza um sistema de incentivos baseado em pontos concebido para encorajar o envolvimento e progressão contínuos.',
         stepLabel: 'Etapa',
         steps: [
             { step: 'Ganhar', description: 'Os trabalhadores ganham tokens digitais estáveis ao completar ações verificadas na força de trabalho: candidaturas de emprego, avaliações de competências, conclusões de perfil, módulos de formação e envolvimento na plataforma.' },
@@ -217,7 +217,7 @@ const GAMIFIED_PT: GamifiedContent = {
             'Alcançar marcos de emprego',
             'Participar em programas de força de trabalho ou educação',
         ],
-        unlockIntro: 'Estas recompensas não são passivas—funcionam como **chaves de acesso dentro da plataforma**, desbloqueando:',
+        unlockIntro: 'Estas recompensas não são passivas—funcionam como chaves de acesso dentro da plataforma, desbloqueando:',
         unlockOptions: [
             'Funcionalidades avançadas e assistência de IA',
             'Percursos de aprendizagem e certificações',
@@ -229,11 +229,11 @@ const GAMIFIED_PT: GamifiedContent = {
     tokenCoin: { title: 'O Token de Recompensa RestartUs' },
     b2b: {
         title: 'Marketplace B2B para Serviços de Força de Trabalho',
-        intro: 'Na sua essência, a plataforma opera como um **ecossistema de marketplace B2B**, onde:',
+        intro: 'Na sua essência, a plataforma opera como um ecossistema de marketplace B2B, onde:',
         partnerBullets: [
-            '**Empresas** oferecem formação, ferramentas, certificações e serviços relacionados com o emprego',
-            '**Fornecedores de educação** distribuem programas acreditados e percursos de upskilling',
-            '**Parceiros de serviços** conectam-se com segmentos verificados e mapeados por competências',
+            'Empresas oferecem formação, ferramentas, certificações e serviços relacionados com o emprego',
+            'Fornecedores de educação distribuem programas acreditados e percursos de upskilling',
+            'Parceiros de serviços conectam-se com segmentos verificados e mapeados por competências',
         ],
         benefitsIntro: 'Os parceiros beneficiam de:',
         benefitsBullets: [
@@ -241,11 +241,11 @@ const GAMIFIED_PT: GamifiedContent = {
             'Acesso a perfis de utilizadores qualificados e verificados',
             'Envolvimento baseado em desempenho ligado a resultados',
         ],
-        closing: 'Isto cria um **ecossistema liderado pela procura**, onde os serviços são puxados pelas necessidades dos utilizadores—não empurrados através de anúncios.',
+        closing: 'Isto cria um ecossistema liderado pela procura, onde os serviços são puxados pelas necessidades dos utilizadores—não empurrados através de anúncios.',
     },
     governance: {
         title: 'Governação e Alinhamento Institucional',
-        intro: 'Embora orientado pelo mercado, o sistema suporta a **participação leve de governos e instituições**:',
+        intro: 'Embora orientado pelo mercado, o sistema suporta a participação leve de governos e instituições:',
         bullets: [
             'As agências públicas podem alinhar incentivos com as prioridades nacionais da força de trabalho',
             'Os programas podem recompensar formação verificada, emprego e resultados de participação',
@@ -255,7 +255,7 @@ const GAMIFIED_PT: GamifiedContent = {
     },
     provenModel: {
         title: 'Um Modelo de Envolvimento Comprovado, Reimaginado para o Trabalho',
-        intro: 'As plataformas de consumo demonstraram que a **gamificação impulsiona comportamentos**. A RestartUs aplica os mesmos mecanismos aos sistemas de força de trabalho—combinados com IA e resultados verificados.',
+        intro: 'As plataformas de consumo demonstraram que a gamificação impulsiona comportamentos. A RestartUs aplica os mesmos mecanismos aos sistemas de força de trabalho—combinados com IA e resultados verificados.',
         integratesIntro: 'Ao contrário das plataformas tradicionais, o JobMod (JM1) integra:',
         integrates: [
             'Orientação autónoma por IA',
@@ -263,7 +263,7 @@ const GAMIFIED_PT: GamifiedContent = {
             'Mecânicas de recompensa gamificadas',
             'Um marketplace B2B de força de trabalho em direto',
         ],
-        loopText: 'Isto cria um **loop de envolvimento contínuo**:',
+        loopText: 'Isto cria um loop de envolvimento contínuo:',
         loopValue: 'Envolver → Aprender → Aplicar → Trabalhar → Desbloquear Valor',
     },
     strategicImpact: {
@@ -279,16 +279,16 @@ const GAMIFIED_PT: GamifiedContent = {
     },
     portugal: {
         title: 'Caso de Uso Portugal — Resultados Verificados',
-        intro: 'Durante a implementação em Portugal, o sistema emitiu **mais de 200.000 moedas de recompensa digital** para utilizadores da plataforma que foram resgatadas por:',
+        intro: 'Durante a implementação em Portugal, o sistema emitiu mais de 200.000 moedas de recompensa digital para utilizadores da plataforma que foram resgatadas por:',
         redeemedBullets: ['descontos em formação', 'cursos profissionais', 'benefícios para utilizadores', 'ferramentas e serviços digitais'],
         outcomesIntro: 'Resultados demonstrados:',
-        outcomes: ['**maior envolvimento e retenção**', '**aumento da atividade de procura de emprego**', '**parcerias bem-sucedidas com fornecedores e instituições locais**'],
-        closing: 'Isto validou a nossa solução como um **modelo de incentivo escalável** ligado a objetivos laborais nacionais.',
+        outcomes: ['maior envolvimento e retenção', 'aumento da atividade de procura de emprego', 'parcerias bem-sucedidas com fornecedores e instituições locais'],
+        closing: 'Isto validou a nossa solução como um modelo de incentivo escalável ligado a objetivos laborais nacionais.',
     },
     newCategory: {
         title: 'Uma Nova Categoria no WorkTech',
-        para1: 'Embora os sistemas gamificados sejam amplamente utilizados em plataformas de consumo—e cada vez mais explorados em ecossistemas de IA—**nenhuma plataforma de força de trabalho operacionalizou este modelo à escala**.',
-        para2: 'A RestartUs e o JobMod introduzem uma nova categoria: **marketplaces de força de trabalho gamificados e impulsionados por IA**—onde indivíduos, empresas e instituições estão alinhados através de progressos reais e mensuráveis.',
+        para1: 'Embora os sistemas gamificados sejam amplamente utilizados em plataformas de consumo—e cada vez mais explorados em ecossistemas de IA—nenhuma plataforma de força de trabalho operacionalizou este modelo à escala.',
+        para2: 'A RestartUs e o JobMod introduzem uma nova categoria: marketplaces de força de trabalho gamificados e impulsionados por IA—onde indivíduos, empresas e instituições estão alinhados através de progressos reais e mensuráveis.',
     },
 }
 
@@ -305,14 +305,14 @@ const GAMIFIED_ES: GamifiedContent = {
     },
     overview: {
         title: 'Descripción General',
-        para1: 'RestartUs ha desplegado un **sistema de participación gamificado** que recompensa la actividad laboral real con puntos digitales—comprobadamente aumenta la participación, retención y progresión de usuarios en la plataforma.',
-        para2: 'Más de 200.000 recompensas han sido emitidas a través de acciones verificadas y activamente canjeadas dentro de un **marketplace B2B de fuerza laboral** integrado, conectando trabajadores con empresas socias, proveedores de formación y organizaciones de servicios.',
-        para3: 'Esto crea un **modelo de participación de bucle cerrado** donde aprender, aplicar y trabajar se traducen en valor tangible dentro de la plataforma.',
-        para4: 'Este enfoque no es nuevo en entornos de consumo—plataformas como TikTok, YouTube, programas de fidelización de aerolíneas como Qantas Frequent Flyer y sistemas de retail como Woolworths Rewards han demostrado cómo los **incentivos gamificados impulsan una participación consistente a escala**. RestartUs trae este modelo probado al WorkTech—rediseñado para empleo, habilidades y sistemas de fuerza laboral—e integrado en **JobMod (JM1)**.',
+        para1: 'RestartUs ha desplegado un sistema de participación gamificado que recompensa la actividad laboral real con puntos digitales—comprobadamente aumenta la participación, retención y progresión de usuarios en la plataforma.',
+        para2: 'Más de 200.000 recompensas han sido emitidas a través de acciones verificadas y activamente canjeadas dentro de un marketplace B2B de fuerza laboral integrado, conectando trabajadores con empresas socias, proveedores de formación y organizaciones de servicios.',
+        para3: 'Esto crea un modelo de participación de bucle cerrado donde aprender, aplicar y trabajar se traducen en valor tangible dentro de la plataforma.',
+        para4: 'Este enfoque no es nuevo en entornos de consumo—plataformas como TikTok, YouTube, programas de fidelización de aerolíneas como Qantas Frequent Flyer y sistemas de retail como Woolworths Rewards han demostrado cómo los incentivos gamificados impulsan una participación consistente a escala. RestartUs trae este modelo probado al WorkTech—rediseñado para empleo, habilidades y sistemas de fuerza laboral—e integrado en JobMod (JM1).',
     },
     rewardSystem: {
         title: 'Sistema de Recompensas Gamificado',
-        description: 'La plataforma utiliza un **sistema de incentivos basado en puntos** diseñado para fomentar la participación y progresión continuas.',
+        description: 'La plataforma utiliza un sistema de incentivos basado en puntos diseñado para fomentar la participación y progresión continuas.',
         stepLabel: 'Paso',
         steps: [
             { step: 'Ganar', description: 'Los trabajadores ganan tokens digitales estables completando acciones laborales verificadas: solicitudes de empleo, evaluaciones de habilidades, completar perfiles, módulos de formación y participación en la plataforma.' },
@@ -327,7 +327,7 @@ const GAMIFIED_ES: GamifiedContent = {
             'Alcanzar hitos de empleo',
             'Participar en programas de fuerza laboral o educación',
         ],
-        unlockIntro: 'Estas recompensas no son pasivas—funcionan como **claves de acceso dentro de la plataforma**, desbloqueando:',
+        unlockIntro: 'Estas recompensas no son pasivas—funcionan como claves de acceso dentro de la plataforma, desbloqueando:',
         unlockOptions: [
             'Funcionalidades avanzadas y asistencia de IA',
             'Trayectorias de aprendizaje y certificaciones',
@@ -339,11 +339,11 @@ const GAMIFIED_ES: GamifiedContent = {
     tokenCoin: { title: 'El Token de Recompensa RestartUs' },
     b2b: {
         title: 'Marketplace B2B para Servicios de Fuerza Laboral',
-        intro: 'En su núcleo, la plataforma opera como un **ecosistema de marketplace B2B**, donde:',
+        intro: 'En su núcleo, la plataforma opera como un ecosistema de marketplace B2B, donde:',
         partnerBullets: [
-            '**Las empresas** ofrecen formación, herramientas, certificaciones y servicios relacionados con el empleo',
-            '**Los proveedores de educación** distribuyen programas acreditados y trayectorias de upskilling',
-            '**Los socios de servicios** se conectan con segmentos laborales verificados y mapeados por habilidades',
+            'Las empresas ofrecen formación, herramientas, certificaciones y servicios relacionados con el empleo',
+            'Los proveedores de educación distribuyen programas acreditados y trayectorias de upskilling',
+            'Los socios de servicios se conectan con segmentos laborales verificados y mapeados por habilidades',
         ],
         benefitsIntro: 'Los socios se benefician de:',
         benefitsBullets: [
@@ -351,11 +351,11 @@ const GAMIFIED_ES: GamifiedContent = {
             'Acceso a perfiles de usuarios calificados y verificados',
             'Participación basada en rendimiento ligada a resultados',
         ],
-        closing: 'Esto crea un **ecosistema liderado por la demanda**, donde los servicios son atraídos por las necesidades de los usuarios—no empujados a través de anuncios.',
+        closing: 'Esto crea un ecosistema liderado por la demanda, donde los servicios son atraídos por las necesidades de los usuarios—no empujados a través de anuncios.',
     },
     governance: {
         title: 'Gobernanza y Alineación Institucional',
-        intro: 'Aunque impulsado por el mercado, el sistema apoya la **participación ligera de gobiernos e instituciones**:',
+        intro: 'Aunque impulsado por el mercado, el sistema apoya la participación ligera de gobiernos e instituciones:',
         bullets: [
             'Las agencias públicas pueden alinear incentivos con las prioridades nacionales de la fuerza laboral',
             'Los programas pueden recompensar la formación verificada, el empleo y los resultados de participación',
@@ -365,7 +365,7 @@ const GAMIFIED_ES: GamifiedContent = {
     },
     provenModel: {
         title: 'Un Modelo de Participación Probado, Reimaginado para el Trabajo',
-        intro: 'Las plataformas de consumo han demostrado que la **gamificación impulsa comportamientos**. RestartUs aplica los mismos mecanismos a los sistemas de fuerza laboral—combinados con IA y resultados verificados.',
+        intro: 'Las plataformas de consumo han demostrado que la gamificación impulsa comportamientos. RestartUs aplica los mismos mecanismos a los sistemas de fuerza laboral—combinados con IA y resultados verificados.',
         integratesIntro: 'A diferencia de las plataformas tradicionales, JobMod (JM1) integra:',
         integrates: [
             'Orientación autónoma de IA',
@@ -373,7 +373,7 @@ const GAMIFIED_ES: GamifiedContent = {
             'Mecánicas de recompensa gamificadas',
             'Un marketplace B2B de fuerza laboral en vivo',
         ],
-        loopText: 'Esto crea un **bucle de participación continuo**:',
+        loopText: 'Esto crea un bucle de participación continuo:',
         loopValue: 'Participar → Aprender → Aplicar → Trabajar → Desbloquear Valor',
     },
     strategicImpact: {
@@ -389,16 +389,16 @@ const GAMIFIED_ES: GamifiedContent = {
     },
     portugal: {
         title: 'Caso de Uso Portugal — Resultados Verificados',
-        intro: 'Durante el despliegue en Portugal, el sistema emitió **más de 200.000 monedas de recompensa digital** a usuarios de la plataforma que fueron canjeadas por:',
+        intro: 'Durante el despliegue en Portugal, el sistema emitió más de 200.000 monedas de recompensa digital a usuarios de la plataforma que fueron canjeadas por:',
         redeemedBullets: ['descuentos en formación', 'cursos vocacionales', 'beneficios para usuarios', 'herramientas y servicios digitales'],
         outcomesIntro: 'Resultados demostrados:',
-        outcomes: ['**mayor participación y retención**', '**mayor actividad de búsqueda de empleo**', '**asociaciones exitosas con proveedores e instituciones locales**'],
-        closing: 'Esto validó nuestra solución como un **modelo de incentivos escalable** vinculado a los objetivos laborales nacionales.',
+        outcomes: ['mayor participación y retención', 'mayor actividad de búsqueda de empleo', 'asociaciones exitosas con proveedores e instituciones locales'],
+        closing: 'Esto validó nuestra solución como un modelo de incentivos escalable vinculado a los objetivos laborales nacionales.',
     },
     newCategory: {
         title: 'Una Nueva Categoría en WorkTech',
-        para1: 'Aunque los sistemas gamificados son ampliamente utilizados en plataformas de consumo—y cada vez más explorados en ecosistemas de IA—**ninguna plataforma laboral ha operacionalizado este modelo a escala**.',
-        para2: 'RestartUs y JobMod introducen una nueva categoría: **marketplaces laborales gamificados e impulsados por IA**—donde individuos, empresas e instituciones están alineados a través de un progreso real y medible.',
+        para1: 'Aunque los sistemas gamificados son ampliamente utilizados en plataformas de consumo—y cada vez más explorados en ecosistemas de IA—ninguna plataforma laboral ha operacionalizado este modelo a escala.',
+        para2: 'RestartUs y JobMod introducen una nueva categoría: marketplaces laborales gamificados e impulsados por IA—donde individuos, empresas e instituciones están alineados a través de un progreso real y medible.',
     },
 }
 
@@ -415,14 +415,14 @@ const GAMIFIED_ZH: GamifiedContent = {
     },
     overview: {
         title: '概述',
-        para1: 'RestartUs已部署了一个**游戏化参与系统**，以数字积分奖励真实的劳动力活动——经证明可提高平台上用户的参与度、留存率和进阶。',
-        para2: '超过200,000枚奖励已通过经验证的行为发放，并在集成的**B2B劳动力市场**中积极兑换，将工作者与合作公司、培训提供商和服务机构连接起来。',
-        para3: '这创造了一个**闭环参与模式**，学习、申请和工作转化为平台内的切实价值。',
-        para4: '这种方法在消费者环境中并不新鲜——TikTok、YouTube、航空公司忠诚计划（如Qantas常飞计划）和零售系统（如Woolworths Rewards）已经证明**游戏化激励如何在规模上驱动持续参与**。RestartUs将这一经过验证的模式引入WorkTech——针对就业、技能和劳动力系统重新设计——并嵌入**JobMod（JM1）**。',
+        para1: 'RestartUs已部署了一个游戏化参与系统，以数字积分奖励真实的劳动力活动——经证明可提高平台上用户的参与度、留存率和进阶。',
+        para2: '超过200,000枚奖励已通过经验证的行为发放，并在集成的B2B劳动力市场中积极兑换，将工作者与合作公司、培训提供商和服务机构连接起来。',
+        para3: '这创造了一个闭环参与模式，学习、申请和工作转化为平台内的切实价值。',
+        para4: '这种方法在消费者环境中并不新鲜——TikTok、YouTube、航空公司忠诚计划（如Qantas常飞计划）和零售系统（如Woolworths Rewards）已经证明游戏化激励如何在规模上驱动持续参与。RestartUs将这一经过验证的模式引入WorkTech——针对就业、技能和劳动力系统重新设计——并嵌入JobMod（JM1）。',
     },
     rewardSystem: {
         title: '游戏化奖励系统',
-        description: '该平台使用**基于积分的激励系统**，旨在鼓励持续参与和进阶。',
+        description: '该平台使用基于积分的激励系统，旨在鼓励持续参与和进阶。',
         stepLabel: '步骤',
         steps: [
             { step: '获得', description: '工作者通过完成经验证的劳动力行为获得稳定数字代币：职位申请、技能评估、个人资料完善、培训模块和平台参与。' },
@@ -437,7 +437,7 @@ const GAMIFIED_ZH: GamifiedContent = {
             '实现就业里程碑',
             '参与劳动力或教育项目',
         ],
-        unlockIntro: '这些奖励不是被动的——它们作为**平台内的访问密钥**发挥作用，解锁：',
+        unlockIntro: '这些奖励不是被动的——它们作为平台内的访问密钥发挥作用，解锁：',
         unlockOptions: [
             '高级功能和AI辅助',
             '学习路径和认证',
@@ -449,11 +449,11 @@ const GAMIFIED_ZH: GamifiedContent = {
     tokenCoin: { title: 'RestartUs奖励代币' },
     b2b: {
         title: '劳动力服务B2B市场',
-        intro: '从核心来看，该平台作为**B2B市场生态系统**运营，其中：',
+        intro: '从核心来看，该平台作为B2B市场生态系统运营，其中：',
         partnerBullets: [
-            '**企业**提供培训、工具、认证和就业相关服务',
-            '**教育提供商**分发认证项目和技能提升路径',
-            '**服务合作伙伴**与经验证的、按技能映射的劳动力细分市场连接',
+            '企业提供培训、工具、认证和就业相关服务',
+            '教育提供商分发认证项目和技能提升路径',
+            '服务合作伙伴与经验证的、按技能映射的劳动力细分市场连接',
         ],
         benefitsIntro: '合作伙伴受益于：',
         benefitsBullets: [
@@ -461,11 +461,11 @@ const GAMIFIED_ZH: GamifiedContent = {
             '访问经资质认证的用户档案',
             '与成果挂钩的基于绩效的参与',
         ],
-        closing: '这创造了一个**需求驱动的生态系统**，服务由用户需求拉动——而非通过广告推送。',
+        closing: '这创造了一个需求驱动的生态系统，服务由用户需求拉动——而非通过广告推送。',
     },
     governance: {
         title: '治理与机构对齐',
-        intro: '虽然以市场为驱动，该系统支持**政府和机构的轻度参与**：',
+        intro: '虽然以市场为驱动，该系统支持政府和机构的轻度参与：',
         bullets: [
             '公共机构可以将激励与国家劳动力优先事项对齐',
             '项目可以奖励经验证的培训、就业和参与成果',
@@ -475,7 +475,7 @@ const GAMIFIED_ZH: GamifiedContent = {
     },
     provenModel: {
         title: '经过验证的参与模式，为工作重新想象',
-        intro: '消费者平台已证明**游戏化驱动行为**。RestartUs将同样的机制应用于劳动力系统——结合AI和经验证的成果。',
+        intro: '消费者平台已证明游戏化驱动行为。RestartUs将同样的机制应用于劳动力系统——结合AI和经验证的成果。',
         integratesIntro: '与传统平台不同，JobMod（JM1）集成了：',
         integrates: [
             '自主AI指导',
@@ -483,7 +483,7 @@ const GAMIFIED_ZH: GamifiedContent = {
             '游戏化奖励机制',
             '实时B2B劳动力市场',
         ],
-        loopText: '这创造了一个**持续参与循环**：',
+        loopText: '这创造了一个持续参与循环：',
         loopValue: '参与 → 学习 → 应用 → 工作 → 解锁价值',
     },
     strategicImpact: {
@@ -499,16 +499,16 @@ const GAMIFIED_ZH: GamifiedContent = {
     },
     portugal: {
         title: '葡萄牙用例——经验证的成果',
-        intro: '在葡萄牙的部署期间，系统向平台用户发放了**超过200,000枚数字奖励代币**，这些代币被兑换用于：',
+        intro: '在葡萄牙的部署期间，系统向平台用户发放了超过200,000枚数字奖励代币，这些代币被兑换用于：',
         redeemedBullets: ['培训折扣', '职业课程', '用户福利', '数字工具和服务'],
         outcomesIntro: '成果展示：',
-        outcomes: ['**更高的参与度和留存率**', '**求职活动增加**', '**与提供商和本地机构的成功合作**'],
-        closing: '这验证了我们的解决方案是与国家劳动力目标挂钩的**可扩展激励模型**。',
+        outcomes: ['更高的参与度和留存率', '求职活动增加', '与提供商和本地机构的成功合作'],
+        closing: '这验证了我们的解决方案是与国家劳动力目标挂钩的可扩展激励模型。',
     },
     newCategory: {
         title: 'WorkTech中的新类别',
-        para1: '虽然游戏化系统在消费者平台中被广泛使用——并在AI生态系统中越来越多地被探索——但**没有劳动力平台在规模上将这一模式付诸实践**。',
-        para2: 'RestartUs和JobMod引入了一个新类别：**AI驱动的游戏化劳动力市场**——个人、企业和机构通过真实、可衡量的进步对齐。',
+        para1: '虽然游戏化系统在消费者平台中被广泛使用——并在AI生态系统中越来越多地被探索——但没有劳动力平台在规模上将这一模式付诸实践。',
+        para2: 'RestartUs和JobMod引入了一个新类别：AI驱动的游戏化劳动力市场——个人、企业和机构通过真实、可衡量的进步对齐。',
     },
 }
 

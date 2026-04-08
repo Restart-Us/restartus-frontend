@@ -13,7 +13,7 @@ export function CaseLogosSection({ title, description, logos }: CaseLogosSection
     return (
         <div className="w-full bg-gray-50 border-b border-neutral-100">
             <div className="max-w-[1120px] mx-auto px-4 md:px-8 py-12">
-                <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 mb-4">
+                <h2 className="text-2xl md:text-3xl font-semibold text-black mb-4">
                     {title}
                 </h2>
 

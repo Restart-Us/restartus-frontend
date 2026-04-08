@@ -5,14 +5,14 @@
   },
   "intro": {
     "paragraphs": [
-      "JobMod (JM1) is the evolution of the RestartUs platform: a **pioneering, all-in-one AI workforce assistant** that brings together everything workers need to find jobs, build skills, and manage their careers—into a single, intelligent experience.",
-      "Today's workforce tools are fragmented across job boards, training platforms, government portals, document apps, and messaging tools. JobMod replaces this complexity with **one autonomous AI assistant**, designed specifically for workers at **any skill level**, from first jobs to career transitions.",
+      "JobMod (JM1) is the evolution of the RestartUs platform: a pioneering, all-in-one AI workforce assistant that brings together everything workers need to find jobs, build skills, and manage their careers—into a single, intelligent experience.",
+      "Today's workforce tools are fragmented across job boards, training platforms, government portals, document apps, and messaging tools. JobMod replaces this complexity with one autonomous AI assistant, designed specifically for workers at any skill level, from first jobs to career transitions.",
       "No prompts. No technical setup. No learning curve. JobMod works for you."
     ]
   },
   "aiCore": {
     "title": "A New Kind of AI Assistant — Built for Work, Not Just Tasks",
-    "description": "At the core of JobMod is **JM1**, a 100% AI-driven, autonomous workforce agent that actively supports users throughout their working lives.",
+    "description": "At the core of JobMod is JM1, a 100% AI-driven, autonomous workforce agent that actively supports users throughout their working lives.",
     "capabilities": [
       "Understands a user's skills, goals, and constraints",
       "Identifies relevant job opportunities aligned with real labor demand",
@@ -20,7 +20,7 @@
       "Automates onboarding, profiles, and documentation",
       "Organizes credentials, records, and career history securely"
     ],
-    "closing": "Instead of searching, filtering, and applying across multiple platforms, users interact with **one AI companion** that orchestrates their employability end-to-end. This shifts the experience from **job hunting** to **AI-guided career support**."
+    "closing": "Instead of searching, filtering, and applying across multiple platforms, users interact with one AI companion that orchestrates their employability end-to-end. This shifts the experience from job hunting to AI-guided career support."
   },
   "design": {
     "title": "Designed for Real People, Real Conditions",
@@ -68,7 +68,7 @@
   },
   "scale": {
     "title": "A Platform That Scales With Nations and Ecosystems",
-    "description": "While JobMod feels like a personal assistant to the user, it is built as **national-grade digital infrastructure**.",
+    "description": "While JobMod feels like a personal assistant to the user, it is built as national-grade digital infrastructure.",
     "features": [
       "White-labeled for governments",
       "Integrated with national digital ID systems",
@@ -81,7 +81,7 @@
       "Youth employment and first-job initiatives",
       "Regional labor activation programs"
     ],
-    "closing": "This allows states to modernize workforce services **without competing with private job platforms**, while citizens benefit from a unified, AI-powered experience."
+    "closing": "This allows states to modernize workforce services without competing with private job platforms, while citizens benefit from a unified, AI-powered experience."
   },
   "impact": {
     "title": "Impact at Scale",
@@ -119,7 +119,7 @@
   },
   "future": {
     "title": "The Future of Workforce Assistance",
-    "description": "JobMod represents a new category: **an autonomous AI assistant for work**, combining the simplicity of consumer AI tools with the reliability and scale of national infrastructure.",
+    "description": "JobMod represents a new category: an autonomous AI assistant for work, combining the simplicity of consumer AI tools with the reliability and scale of national infrastructure.",
     "taglines": [
       "Powered by AI.",
       "Accessible to everyone.",

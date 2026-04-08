@@ -5,23 +5,23 @@
   },
   "intro": {
     "title": "Dashboards e Inteligencia",
-    "description": "Análisis de la fuerza laboral en tiempo real para la gobernanza digital, la estrategia empresarial y la planificación económica.\n\n### Una Plataforma de Inteligencia Estratégica para Sistemas Laborales\n\nRestartUs ofrece dashboards centralizados y entornos analíticos diseñados para **gobiernos, autoridades regionales y grandes empresas que operan en sectores económicos estratégicos**.\n\nLa plataforma unifica conjuntos de datos fragmentados de la fuerza laboral, educación y empleadores en **inteligencia lista para la toma de decisiones en tiempo real**, lo que respalda:",
+    "description": "Análisis de la fuerza laboral en tiempo real para la gobernanza digital, la estrategia empresarial y la planificación económica.\n\n### Una Plataforma de Inteligencia Estratégica para Sistemas Laborales\n\nRestartUs ofrece dashboards centralizados y entornos analíticos diseñados para gobiernos, autoridades regionales y grandes empresas que operan en sectores económicos estratégicos.\n\nLa plataforma unifica conjuntos de datos fragmentados de la fuerza laboral, educación y empleadores en inteligencia lista para la toma de decisiones en tiempo real, lo que respalda:",
     "bullets": [
       "seguimiento del mercado laboral",
       "seguimiento del desempeño de los programas de la fuerza laboral",
       "planificación predictiva de habilidades y economía",
       "benchmarking regional, sectorial y empresarial"
     ],
-    "closing": "Esto desplaza la gestión de la fuerza laboral — tanto desde la perspectiva de la **política pública** como de la **planificación empresarial** — de los ciclos de informes manuales a la **ejecución continua y dirigida por la inteligencia**."
+    "closing": "Esto desplaza la gestión de la fuerza laboral — tanto desde la perspectiva de la política pública como de la planificación empresarial — de los ciclos de informes manuales a la ejecución continua y dirigida por la inteligencia."
   },
   "comparison": {
     "title": "Benchmarking Regional, Sectorial y Empresarial",
-    "description": "Una capacidad fundamental es la **comparación en tiempo real** entre ciudades, regiones, sectores y clusters de empresas, lo que permite tanto a los responsables políticos como a los líderes de la industria identificar fortalezas, riesgos y oportunidades de crecimiento.",
+    "description": "Una capacidad fundamental es la comparación en tiempo real entre ciudades, regiones, sectores y clusters de empresas, lo que permite tanto a los responsables políticos como a los líderes de la industria identificar fortalezas, riesgos y oportunidades de crecimiento.",
     "headers": [
       "Dimensión de Comparación",
       "Propósito Estratégico"
     ],
-    "closing": "Estos conocimientos respaldan las **estrategias nacionales de la fuerza laboral, el planeamiento de la expansión empresarial y las decisiones de inversión basadas en evidencia**.",
+    "closing": "Estos conocimientos respaldan las estrategias nacionales de la fuerza laboral, el planeamiento de la expansión empresarial y las decisiones de inversión basadas en evidencia.",
     "rows": [
       [
         "Tasas de empleo",
@@ -83,15 +83,15 @@
       {
         "title": "Validación",
         "items": [
-          "Todos los datos se **validan, se cruzan y se normalizan** en un único tejido analítico, lo que garantiza la coherencia en la toma de decisiones públicas y empresariales."
+          "Todos los datos se validan, se cruzan y se normalizan en un único tejido analítico, lo que garantiza la coherencia en la toma de decisiones públicas y empresariales."
         ]
       }
     ]
   },
   "applications": {
     "title": "Smart Cities, Servicios Públicos e Integración Empresarial",
-    "description": "La capa de dashboard se alinea con la **infraestructura de smart city** y los **sistemas de fuerza laboral de la empresa**, actuando como una capa de inteligencia compartida entre las partes interesadas públicas y privadas:",
-    "closing": "En lugar de funcionar como una herramienta de informes pasiva, los dashboards sirven como un **sistema operativo activo**:\n\n* **Sistemas Públicos:** El empleo se convierte en una **señal económica mensurable en tiempo real** dentro de las ciudades inteligentes y las industrias estratégicas.\n* **Sistemas Empresariales:** Los empleadores obtienen **visibilidad directa** de las reservas de talento regionales y los cambios de habilidades, lo que les permite alinear la contratación con la expansión empresarial.",
+    "description": "La capa de dashboard se alinea con la infraestructura de smart city y los sistemas de fuerza laboral de la empresa, actuando como una capa de inteligencia compartida entre las partes interesadas públicas y privadas:",
+    "closing": "En lugar de funcionar como una herramienta de informes pasiva, los dashboards sirven como un sistema operativo activo:\n\n* Sistemas Públicos: El empleo se convierte en una señal económica mensurable en tiempo real dentro de las ciudades inteligentes y las industrias estratégicas.\n* Sistemas Empresariales: Los empleadores obtienen visibilidad directa de las reservas de talento regionales y los cambios de habilidades, lo que les permite alinear la contratación con la expansión empresarial.",
     "items": [
       {
         "title": "Sistemas Públicos",
@@ -119,7 +119,7 @@
       "Área de Impacto",
       "Resultado"
     ],
-    "closing": "La plataforma funciona como una **capa de inteligencia compartida** para la estrategia nacional de la fuerza laboral y la planificación laboral a escala empresarial.",
+    "closing": "La plataforma funciona como una capa de inteligencia compartida para la estrategia nacional de la fuerza laboral y la planificación laboral a escala empresarial.",
     "rows": [
       [
         "Transparencia y responsabilidad",
@@ -149,7 +149,7 @@
       "Característica",
       "Valor Estratégico"
     ],
-    "closing": "Construido para la **interoperabilidad**, la **escala** y la **gobernanza digital y transformación empresarial a largo plazo**.\n\nRestartUs Dashboards & Intelligence no es solo una herramienta de política, es una **infraestructura nacional de inteligencia de la fuerza laboral**, que permite a los gobiernos y a las industrias estratégicas planificar, adaptarse y crecer juntos.",
+    "closing": "Construido para la interoperabilidad, la escala y la gobernanza digital y transformación empresarial a largo plazo.\n\nRestartUs Dashboards & Intelligence no es solo una herramienta de política, es una infraestructura nacional de inteligencia de la fuerza laboral, que permite a los gobiernos y a las industrias estratégicas planificar, adaptarse y crecer juntos.",
     "rows": [
       [
         "Transmisión de datos en tiempo real",

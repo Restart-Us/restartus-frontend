@@ -5,7 +5,7 @@
   },
   "intro": {
     "title": "DaaS: Infraestructura Nacional de Datos de la Fuerza Laboral",
-    "description": "Una columna vertebral de datos unificada que potencia la inteligencia laboral, la empleabilidad y la gobernanza digital.\n\n### Una Capa de Datos Soberana para Sistemas de Fuerza Laboral\n\nRestartUs proporciona una infraestructura de Datos como Servicio (DaaS) que integra conjuntos de datos de la fuerza laboral, educación, empleadores y economía en un único tejido de datos nacional unificado.\n\nA diferencia de los sistemas fragmentados construidos en torno a bases de datos aisladas, RestartUs ofrece **datos laborales continuos, validados e interoperables** que respaldan inteligencia en tiempo real para:",
+    "description": "Una columna vertebral de datos unificada que potencia la inteligencia laboral, la empleabilidad y la gobernanza digital.\n\n### Una Capa de Datos Soberana para Sistemas de Fuerza Laboral\n\nRestartUs proporciona una infraestructura de Datos como Servicio (DaaS) que integra conjuntos de datos de la fuerza laboral, educación, empleadores y economía en un único tejido de datos nacional unificado.\n\nA diferencia de los sistemas fragmentados construidos en torno a bases de datos aisladas, RestartUs ofrece datos laborales continuos, validados e interoperables que respaldan inteligencia en tiempo real para:",
     "bullets": [
       "Ciudadanos y demandantes de empleo",
       "Agencias gubernamentales de fuerza laboral",
@@ -13,12 +13,12 @@
       "Empleadores y clusters industriales",
       "Redes de servicios públicos (social, vivienda, migración, movilidad)"
     ],
-    "closing": "La plataforma funciona como un **motor de datos central** que potencia la toma de decisiones basada en IA y la optimización de la fuerza laboral en instituciones y regiones."
+    "closing": "La plataforma funciona como un motor de datos central que potencia la toma de decisiones basada en IA y la optimización de la fuerza laboral en instituciones y regiones."
   },
   "comparison": {
     "title": "Arquitectura de Datos Central",
-    "description": "RestartUs estructura los datos nacionales de la fuerza laboral en **cinco capas interconectadas**, garantizando precisión, trazabilidad y valor político.",
-    "closing": "Esta arquitectura por capas respalda la **soberanía, transparencia y auditabilidad de los datos**, requisitos necesarios para los sistemas nacionales.",
+    "description": "RestartUs estructura los datos nacionales de la fuerza laboral en cinco capas interconectadas, garantizando precisión, trazabilidad y valor político.",
+    "closing": "Esta arquitectura por capas respalda la soberanía, transparencia y auditabilidad de los datos, requisitos necesarios para los sistemas nacionales.",
     "headers": [
       "Capa de Datos",
       "Descripción",
@@ -54,7 +54,7 @@
   },
   "mainFeatures": {
     "title": "Datos Estratégicos Cruzados (USP)",
-    "description": "La mayoría de las plataformas almacenan datos. **RestartUs los correlaciona y los activa.**\n\nnuestro sistema cruza continuamente:\n\n* Perfiles ↔ educación verificada + credenciales\n* Demanda del empleador ↔ proyecciones de crecimiento del sector\n* Necesidades regionales ↔ capacidad de servicio\n* Brechas de competencias ↔ trayectorias de formación mapeadas\n* Apoyo social ↔ resultados de empleo\n\nEsto genera **inteligencia laboral en vivo**, no informes estáticos.\n\n**Ejemplo:**\nSi aumenta la demanda de técnicos de salud en una región, la plataforma:\n1. Mapea el talento local disponible\n2. Identifica las competencias faltantes\n3. Dirige a los usuarios a proveedores de formación específicos\n4. Predice las tasas de éxito en la colocación\n5. Alerta a las agencias públicas sobre las brechas en la fuerza laboral\n\nEsto desplaza la política laboral de una gobernanza **reactiva** a una **predictiva**."
+    "description": "La mayoría de las plataformas almacenan datos. RestartUs los correlaciona y los activa.\n\nnuestro sistema cruza continuamente:\n\n* Perfiles ↔ educación verificada + credenciales\n* Demanda del empleador ↔ proyecciones de crecimiento del sector\n* Necesidades regionales ↔ capacidad de servicio\n* Brechas de competencias ↔ trayectorias de formación mapeadas\n* Apoyo social ↔ resultados de empleo\n\nEsto genera inteligencia laboral en vivo, no informes estáticos.\n\nEjemplo:\nSi aumenta la demanda de técnicos de salud en una región, la plataforma:\n1. Mapea el talento local disponible\n2. Identifica las competencias faltantes\n3. Dirige a los usuarios a proveedores de formación específicos\n4. Predice las tasas de éxito en la colocación\n5. Alerta a las agencias públicas sobre las brechas en la fuerza laboral\n\nEsto desplaza la política laboral de una gobernanza reactiva a una predictiva."
   },
   "technicalCapabilities": {
     "title": "Capacidades Técnicas",
@@ -128,7 +128,7 @@
       "Resultado",
       "Resultado Medible"
     ],
-    "closing": "DaaS no es una herramienta de informes — **es un componente central del gobierno digital moderno y de la infraestructura empresarial.**",
+    "closing": "DaaS no es una herramienta de informes — es un componente central del gobierno digital moderno y de la infraestructura empresarial.",
     "rows": [
       [
         "Reducción del desajuste de competencias",

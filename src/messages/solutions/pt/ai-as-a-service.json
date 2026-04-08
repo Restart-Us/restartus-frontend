@@ -13,17 +13,17 @@
       "modelagem preditiva e simulação de cenários",
       "orquestração automatizada do mercado de trabalho"
     ],
-    "closing": "Em vez de simplesmente processar dados de emprego, o AIaaS da RestartUs gere ativamente a oferta, a procura, a mobilidade e o desenvolvimento de competências da força de trabalho no governo, na indústria e na educação.\n\n**O AIaaS transforma a governança da força de trabalho num sistema inteligente e auto-optimizável.**"
+    "closing": "Em vez de simplesmente processar dados de emprego, o AIaaS da RestartUs gere ativamente a oferta, a procura, a mobilidade e o desenvolvimento de competências da força de trabalho no governo, na indústria e na educação.\n\nO AIaaS transforma a governança da força de trabalho num sistema inteligente e auto-optimizável."
   },
   "comparison": {
     "title": "Por que o AIaaS é Importante para a Transformação da Força de Trabalho",
-    "description": "Os sistemas de força de trabalho legados são construídos em torno de ferramentas fragmentadas: bases de dados desconexas, listagens estáticas, relatórios lentos, fluxos de trabalho de correspondência manual.\n\nA RestartUs substitui isso por **inteligência de IA contínua e autônoma.**",
+    "description": "Os sistemas de força de trabalho legados são construídos em torno de ferramentas fragmentadas: bases de dados desconexas, listagens estáticas, relatórios lentos, fluxos de trabalho de correspondência manual.\n\nA RestartUs substitui isso por inteligência de IA contínua e autônoma.",
     "headers": [
       "Capacidade",
       "Sistemas Legados",
       "RestartUs AIaaS"
     ],
-    "closing": "**O AIaaS eleva a gestão da força de trabalho do rastreamento dos mercados de trabalho → para a orquestração dos sistemas laborais.**",
+    "closing": "O AIaaS eleva a gestão da força de trabalho do rastreamento dos mercados de trabalho → para a orquestração dos sistemas laborais.",
     "rows": [
       [
         "Dados laborais",
@@ -130,7 +130,7 @@
       "Área de Impacto",
       "Resultado"
     ],
-    "closing": "O AIaaS transforma a RestartUs de uma ferramenta digital em **infraestrutura crítica nacional de força de trabalho.**",
+    "closing": "O AIaaS transforma a RestartUs de uma ferramenta digital em infraestrutura crítica nacional de força de trabalho.",
     "rows": [
       [
         "Eficiência do Emprego",

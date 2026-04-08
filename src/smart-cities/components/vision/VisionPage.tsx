@@ -39,7 +39,7 @@ export function VisionPage() {
                             {c.hero.subtitle}
                         </p>
                         <p className="text-lg text-white/85 leading-relaxed mb-4">
-                            {c.hero.para1}<strong>{c.hero.para1Bold}</strong>
+                            {c.hero.para1}{c.hero.para1Bold}
                             {locale === 'zh'
                                 ? '组成的核心引擎——从企业专业人士到非正式创业者——现在都可以通过单一的数字界面触达。'
                                 : '—spanning corporate professionals to informal entrepreneurs—now reachable through a single digital interface.'}
@@ -56,11 +56,11 @@ export function VisionPage() {
                 <div className="max-w-[1120px] mx-auto px-4 md:px-8 py-14">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
                         <div className="order-2 md:order-1">
-                            <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 mb-6">
+                            <h2 className="text-2xl md:text-3xl font-semibold text-black mb-6">
                                 {c.newEra.title}
                             </h2>
                             <p className="text-lg text-gray-700 leading-relaxed mb-5">
-                                {c.newEra.para1}<strong>{c.newEra.para1Bold}</strong>
+                                {c.newEra.para1}{c.newEra.para1Bold}
                                 {locale === 'zh'
                                     ? '——一个协调的AI智能体网络，专为实时编排劳动力市场而设计。'
                                     : '—a coordinated network of AI agents designed to orchestrate labour markets in real time.'}
@@ -69,10 +69,10 @@ export function VisionPage() {
                                 {c.newEra.para2}
                             </p>
                             <p className="text-lg text-gray-700 leading-relaxed mb-5">
-                                {c.newEra.para3}<strong>{c.newEra.para3Bold}</strong>.
+                                {c.newEra.para3}{c.newEra.para3Bold}.
                             </p>
                             <p className="text-lg text-gray-700 leading-relaxed">
-                                {c.newEra.para4}<strong>{c.newEra.para4Bold}</strong>
+                                {c.newEra.para4}{c.newEra.para4Bold}
                                 {locale === 'zh'
                                     ? '——劳动力系统不再是被动响应的，而是持续优化、自适应且受战略治理的。'
                                     : '—where labour systems are no longer reactive, but continuously optimised, adaptive, and strategically governed.'}
@@ -93,7 +93,7 @@ export function VisionPage() {
             {/* ── Strategic Principles ─────────────────────────────────────── */}
             <div className="w-full bg-gray-50 border-b border-neutral-100">
                 <div className="max-w-[1120px] mx-auto px-4 md:px-8 py-14">
-                    <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 mb-10">
+                    <h2 className="text-2xl md:text-3xl font-semibold text-black mb-10">
                         {c.principles.title}
                     </h2>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -103,7 +103,7 @@ export function VisionPage() {
                                     <span className="text-white font-bold text-sm">{principle.number}</span>
                                 </div>
                                 <div>
-                                    <h3 className="text-lg font-bold text-gray-900 mb-2">{principle.title}</h3>
+                                    <h3 className="text-lg font-bold text-black mb-2">{principle.title}</h3>
                                     <p className="text-gray-600 leading-relaxed">{principle.description}</p>
                                 </div>
                             </div>
@@ -117,11 +117,11 @@ export function VisionPage() {
                 <div className="max-w-[1120px] mx-auto px-4 md:px-8 py-14">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
                         <div className="order-2 md:order-1">
-                            <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 mb-5">
+                            <h2 className="text-2xl md:text-3xl font-semibold text-black mb-5">
                                 {c.masParadigm.title}
                             </h2>
                             <p className="text-lg text-gray-700 leading-relaxed mb-5">
-                                {c.masParadigm.intro}<strong>{c.masParadigm.introStrong}</strong>.
+                                {c.masParadigm.intro}{c.masParadigm.introStrong}.
                             </p>
                             <p className="text-gray-700 leading-relaxed mb-3">{c.masParadigm.frameworkIntro}</p>
                             <ul className="flex flex-col gap-2 mb-6">
@@ -133,7 +133,7 @@ export function VisionPage() {
                                 ))}
                             </ul>
                             <p className="text-lg text-gray-700 leading-relaxed mb-5">
-                                {c.masParadigm.livingText}<strong>{c.masParadigm.livingStrong}</strong>
+                                {c.masParadigm.livingText}{c.masParadigm.livingStrong}
                                 {locale === 'zh'
                                     ? '——随经济动态演进，而非被动应对。'
                                     : '—one that evolves dynamically with the economy, rather than reacting to it.'}
@@ -177,7 +177,7 @@ export function VisionPage() {
                             />
                         </div>
                         <div className="order-2">
-                            <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 mb-6">
+                            <h2 className="text-2xl md:text-3xl font-semibold text-black mb-6">
                                 {c.globalScale.title}
                             </h2>
                             <p className="text-lg text-gray-700 leading-relaxed mb-5">{c.globalScale.para1}</p>
@@ -193,7 +193,7 @@ export function VisionPage() {
                 <div className="max-w-[1120px] mx-auto px-4 md:px-8 py-14">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
                         <div className="order-2 md:order-1">
-                            <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 mb-5">
+                            <h2 className="text-2xl md:text-3xl font-semibold text-black mb-5">
                                 {c.shapingFuture.title}
                             </h2>
                             <p className="text-lg text-gray-700 leading-relaxed mb-5">{c.shapingFuture.intro}</p>
@@ -228,7 +228,7 @@ export function VisionPage() {
                 <div className="max-w-[1120px] mx-auto px-4 md:px-8">
                     <h2 className="text-2xl md:text-3xl font-semibold mb-8">{c.ourHorizon.title}</h2>
                     <p className="text-lg text-white/80 leading-relaxed mb-5 max-w-3xl">
-                        {c.ourHorizon.para1}<strong className="text-white">{c.ourHorizon.para1Strong}</strong>
+                        {c.ourHorizon.para1}{c.ourHorizon.para1Strong}
                         {locale === 'zh'
                             ? '——将我们的MAS（多智能体系统）架构与AI助手、劳动力数据基础设施和游戏化参与层相结合。这些组件共同构成统一、可互操作的技术栈，旨在为公共和企业环境中的下一代劳动力系统提供支持。'
                             : '—combining our MAS (Multi-Agent Systems) architecture with AI assistants, workforce data infrastructure, and gamified engagement layers. Together, these components form a unified, interoperable stack designed to power next-generation labour systems across public and enterprise environments.'}

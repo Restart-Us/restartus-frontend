@@ -1,7 +1,16 @@
 {
   "permissions": {
     "allow": [
-      "Bash(npm install:*)"
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(mkdir -p /c/xampp/htdocs/restartus-frontend/public/images/smartcities/cases/logos)",
+      "Bash(mkdir -p /c/xampp/htdocs/restartus-frontend/public/images/smartcities/cases/marketplace)",
+      "Bash(cp /c/xampp/htdocs/restartus-frontend/docs/sprint-4/images/image1.jpg /c/xampp/htdocs/restartus-frontend/public/images/smartcities/cases/portugal-demographic.jpg)",
+      "Bash(cp /c/xampp/htdocs/restartus-frontend/docs/sprint-4/images/image26.png /c/xampp/htdocs/restartus-frontend/public/images/smartcities/cases/portugal-scale.png)",
+      "Bash(cp /c/xampp/htdocs/restartus-frontend/docs/sprint-4/images/image15.png /c/xampp/htdocs/restartus-frontend/public/images/smartcities/cases/logos/logo-cascais.png)",
+      "Bash(cp /c/xampp/htdocs/restartus-frontend/docs/sprint-4/images/image22.png /c/xampp/htdocs/restartus-frontend/public/images/smartcities/cases/logos/logo-iefp.png)",
+      "Bash(cp /c/xampp/htdocs/restartus-frontend/docs/sprint-4/images/image34.png /c/xampp/htdocs/restartus-frontend/public/images/smartcities/cases/logos/logo-inst3.png)",
+      "Bash(python -m json.tool)"
     ]
   }
 }

@@ -5,7 +5,7 @@
   },
   "intro": {
     "title": "DaaS: National Workforce Data Infrastructure",
-    "description": "A unified data backbone powering labor intelligence, employability, and digital governance.\n\n### A Sovereign Data Layer for Workforce Systems\n\nRestartUs provides a Data-as-a-Service (DaaS) infrastructure that integrates workforce, education, employer, and economic datasets into one unified national data fabric.\n\nUnlike fragmented systems built around isolated databases, RestartUs delivers **continuous, validated, and interoperable labor data** supporting real-time intelligence for:",
+    "description": "A unified data backbone powering labor intelligence, employability, and digital governance.\n\n### A Sovereign Data Layer for Workforce Systems\n\nRestartUs provides a Data-as-a-Service (DaaS) infrastructure that integrates workforce, education, employer, and economic datasets into one unified national data fabric.\n\nUnlike fragmented systems built around isolated databases, RestartUs delivers continuous, validated, and interoperable labor data supporting real-time intelligence for:",
     "bullets": [
       "Citizens and jobseekers",
       "Government workforce agencies",
@@ -13,12 +13,12 @@
       "Employers and industry clusters",
       "Public service networks (social, housing, migration, mobility)"
     ],
-    "closing": "The platform functions as a **central data engine** that powers AI-driven decision-making and workforce optimization across institutions and regions."
+    "closing": "The platform functions as a central data engine that powers AI-driven decision-making and workforce optimization across institutions and regions."
   },
   "comparison": {
     "title": "Core Data Architecture",
-    "description": "RestartUs structures national workforce data across **five interconnected layers**, ensuring precision, traceability, and policy value.",
-    "closing": "This layered architecture supports **data sovereignty, transparency, and auditability**—required for national systems.",
+    "description": "RestartUs structures national workforce data across five interconnected layers, ensuring precision, traceability, and policy value.",
+    "closing": "This layered architecture supports data sovereignty, transparency, and auditability—required for national systems.",
     "headers": [
       "Data Layer",
       "Description",
@@ -54,7 +54,7 @@
   },
   "mainFeatures": {
     "title": "Cross-Linked Strategic Data (USP)",
-    "description": "Most platforms store data. **RestartUs correlates and activates it.**\n\nOur system continuously cross-links:\n\n* Profiles ↔ verified education + credentials\n* Employer demand ↔ sector growth projections\n* Regional needs ↔ service capacity\n* Skill gaps ↔ mapped training pathways\n* Social support ↔ employment outcomes\n\nThis generates **live labor intelligence**, not static reports.\n\n**Example:**\nIf demand increases for healthcare technicians in a region, the platform:\n1. Maps available local talent\n2. Identifies missing skills\n3. Routes users to targeted training providers\n4. Predicts placement success rates\n5. Alerts public agencies to workforce gaps\n\nThis shifts labor policy from **reactive** to **predictive** governance."
+    "description": "Most platforms store data. RestartUs correlates and activates it.\n\nOur system continuously cross-links:\n\n* Profiles ↔ verified education + credentials\n* Employer demand ↔ sector growth projections\n* Regional needs ↔ service capacity\n* Skill gaps ↔ mapped training pathways\n* Social support ↔ employment outcomes\n\nThis generates live labor intelligence, not static reports.\n\nExample:\nIf demand increases for healthcare technicians in a region, the platform:\n1. Maps available local talent\n2. Identifies missing skills\n3. Routes users to targeted training providers\n4. Predicts placement success rates\n5. Alerts public agencies to workforce gaps\n\nThis shifts labor policy from reactive to predictive governance."
   },
   "technicalCapabilities": {
     "title": "Technical Capabilities",
@@ -128,7 +128,7 @@
       "Outcome",
       "Measurable Result"
     ],
-    "closing": "DaaS is not a reporting tool—**it is a core component of modern digital government and enterprise infrastructure.**",
+    "closing": "DaaS is not a reporting tool—it is a core component of modern digital government and enterprise infrastructure.",
     "rows": [
       [
         "Reduced skills mismatch",

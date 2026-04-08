@@ -5,17 +5,17 @@
   },
   "intro": {
     "title": "Hardware & On-Site Workforce Systems",
-    "description": "Physical access points enabling employment services in rural, remote, and low-connectivity environments.\n\n### Extending Digital Workforce Infrastructure Beyond Urban Areas\n\nNot all regions have reliable internet, personal devices, or digital literacy. To ensure **universal workforce participation**, RestartUs provides physical access points for:",
+    "description": "Physical access points enabling employment services in rural, remote, and low-connectivity environments.\n\n### Extending Digital Workforce Infrastructure Beyond Urban Areas\n\nNot all regions have reliable internet, personal devices, or digital literacy. To ensure universal workforce participation, RestartUs provides physical access points for:",
     "bullets": [
       "public spaces and government offices",
       "rural communities and industrial zones",
       "high-traffic labor hubs"
     ],
-    "closing": "These systems allow citizens to access employment pathways, skills training, and verified digital identity **without requiring a smartphone or constant connectivity**.\n\n**Objective:** nationwide digital workforce inclusion."
+    "closing": "These systems allow citizens to access employment pathways, skills training, and verified digital identity without requiring a smartphone or constant connectivity.\n\nObjective: nationwide digital workforce inclusion."
   },
   "comparison": {
     "title": "Two Core Hardware Solutions",
-    "description": "RestartUs offers **two complementary on-site solutions** that form a hybrid digital-physical workforce network.",
+    "description": "RestartUs offers two complementary on-site solutions that form a hybrid digital-physical workforce network.",
     "headers": [
       "Device",
       "Purpose",
@@ -39,7 +39,7 @@
     "items": [
       {
         "title": "Solution 1 — Job Kiosk: Public Workforce Access Terminals",
-        "description": "A fully-featured, self-service digital employment station providing access to the platform **without requiring personal devices**.",
+        "description": "A fully-featured, self-service digital employment station providing access to the platform without requiring personal devices.",
         "items": [
           "Digital identity & biometric verification",
           "AI-driven job search and matching",
@@ -88,11 +88,11 @@
             ]
           ]
         },
-        "outcome": "**Outcome:** a **physical gateway to digital workforce services**, reducing access barriers and increasing inclusion."
+        "outcome": "Outcome: a physical gateway to digital workforce services, reducing access barriers and increasing inclusion."
       },
       {
         "title": "Solution 2 — iLearnBox: Offline & Low-Connectivity Workforce Access",
-        "description": "The **iLearnBox** is an IoT-enabled access point that supports workforce participation in areas **without reliable internet**.",
+        "description": "The iLearnBox is an IoT-enabled access point that supports workforce participation in areas without reliable internet.",
         "items": [
           "Local caching of training materials",
           "Encrypted data sync when connectivity is available",
@@ -132,7 +132,7 @@
             ]
           ]
         },
-        "outcome": "Designed to operate as **national workforce infrastructure**, even in challenging environments."
+        "outcome": "Designed to operate as national workforce infrastructure, even in challenging environments."
       }
     ]
   },
@@ -187,7 +187,7 @@
         "Engages informal and underserved labor segments"
       ]
     ],
-    "closing": "**Result:** workforce development moves from urban-centric to **national coverage**."
+    "closing": "Result: workforce development moves from urban-centric to national coverage."
   },
   "provisioning": {
     "title": "Provisioning includes:",

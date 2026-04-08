@@ -5,17 +5,17 @@
   },
   "intro": {
     "title": "Hardware y Sistemas de Fuerza Laboral en el Sitio",
-    "description": "Puntos de acceso físico que permiten servicios de empleo en entornos rurales, remotos y de baja conectividad.\n\n### Extendiendo la Infraestructura Digital de Fuerza Laboral Más Allá de las Áreas Urbanas\n\nNo todas las regiones tienen internet confiable, dispositivos personales o alfabetización digital. Para garantizar la **participación universal de la fuerza laboral**, RestartUs proporciona puntos de acceso físico para:",
+    "description": "Puntos de acceso físico que permiten servicios de empleo en entornos rurales, remotos y de baja conectividad.\n\n### Extendiendo la Infraestructura Digital de Fuerza Laboral Más Allá de las Áreas Urbanas\n\nNo todas las regiones tienen internet confiable, dispositivos personales o alfabetización digital. Para garantizar la participación universal de la fuerza laboral, RestartUs proporciona puntos de acceso físico para:",
     "bullets": [
       "espacios públicos y oficinas gubernamentales",
       "comunidades rurales y zonas industriales",
       "centros laborales de alto tráfico"
     ],
-    "closing": "Estos sistemas permiten a los ciudadanos acceder a trayectorias de empleo, capacitación en habilidades e identidad digital verificada **sin requerir un teléfono inteligente o conectividad constante**.\n\n**Objetivo:** inclusión digital de la fuerza laboral a nivel nacional."
+    "closing": "Estos sistemas permiten a los ciudadanos acceder a trayectorias de empleo, capacitación en habilidades e identidad digital verificada sin requerir un teléfono inteligente o conectividad constante.\n\nObjetivo: inclusión digital de la fuerza laboral a nivel nacional."
   },
   "comparison": {
     "title": "Dos Soluciones de Hardware Principales",
-    "description": "RestartUs ofrece **dos soluciones complementarias en el sitio** que forman una red de fuerza laboral híbrida digital-física.",
+    "description": "RestartUs ofrece dos soluciones complementarias en el sitio que forman una red de fuerza laboral híbrida digital-física.",
     "headers": [
       "Dispositivo",
       "Propósito",
@@ -39,7 +39,7 @@
     "items": [
       {
         "title": "Solución 1 — Quiosco de Empleo: Terminales de Acceso Público a la Fuerza Laboral",
-        "description": "Una estación de empleo digital completa y de autoservicio que proporciona acceso a la plataforma **sin requerir dispositivos personales**.",
+        "description": "Una estación de empleo digital completa y de autoservicio que proporciona acceso a la plataforma sin requerir dispositivos personales.",
         "items": [
           "Identidade digital y verificación biométrica",
           "Búsqueda y coincidencia de empleo impulsada por IA",
@@ -88,11 +88,11 @@
             ]
           ]
         },
-        "outcome": "**Resultado:** una **puerta de enlace física a servicios digitales de fuerza laboral**, reduciendo barreras de acceso y aumentando la inclusión."
+        "outcome": "Resultado: una puerta de enlace física a servicios digitales de fuerza laboral, reduciendo barreras de acceso y aumentando la inclusión."
       },
       {
         "title": "Solución 2 — iLearnBox: Acceso a la Fuerza Laboral Sin Conexión y de Baja Conectividad",
-        "description": "El **iLearnBox** es un punto de acceso habilitado para IoT que apoya la participación de la fuerza laboral en áreas **sin internet confiable**.",
+        "description": "El iLearnBox es un punto de acceso habilitado para IoT que apoya la participación de la fuerza laboral en áreas sin internet confiable.",
         "items": [
           "Caché local de materiales de capacitación",
           "Sincronización de datos cifrada cuando hay conectividad disponible",
@@ -132,7 +132,7 @@
             ]
           ]
         },
-        "outcome": "Diseñado para operar como **infraestructura nacional de fuerza laboral**, incluso en entornos difíciles."
+        "outcome": "Diseñado para operar como infraestructura nacional de fuerza laboral, incluso en entornos difíciles."
       }
     ]
   },
@@ -187,7 +187,7 @@
         "Involucra segmentos laborales informales y desatendidos"
       ]
     ],
-    "closing": "**Resultado:** el desarrollo de la fuerza laboral pasa de estar centrado en lo urbano a una **cobertura nacional**."
+    "closing": "Resultado: el desarrollo de la fuerza laboral pasa de estar centrado en lo urbano a una cobertura nacional."
   },
   "provisioning": {
     "title": "La provisión incluye:",

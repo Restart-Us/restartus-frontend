@@ -5,7 +5,7 @@
   },
   "intro": {
     "title": "DaaS: Infraestrutura Nacional de Dados da Força de Trabalho",
-    "description": "Uma espinha dorsal de dados unificada que potencia a inteligência laboral, a empregabilidade e a governação digital.\n\n### Uma Camada de Dados Soberana para Sistemas de Força de Trabalho\n\nA RestartUs fornece uma infraestrutura de Dados como Serviço (DaaS) que integra conjuntos de dados da força de trabalho, educação, empregadores e economia num único tecido de dados nacional unificado.\n\nAo contrário dos sistemas fragmentados construídos em torno de bases de dados isoladas, a RestartUs fornece **dados laborais contínuos, validados e interoperáveis** que suportam inteligência em tempo real para:",
+    "description": "Uma espinha dorsal de dados unificada que potencia a inteligência laboral, a empregabilidade e a governação digital.\n\n### Uma Camada de Dados Soberana para Sistemas de Força de Trabalho\n\nA RestartUs fornece uma infraestrutura de Dados como Serviço (DaaS) que integra conjuntos de dados da força de trabalho, educação, empregadores e economia num único tecido de dados nacional unificado.\n\nAo contrário dos sistemas fragmentados construídos em torno de bases de dados isoladas, a RestartUs fornece dados laborais contínuos, validados e interoperáveis que suportam inteligência em tempo real para:",
     "bullets": [
       "Cidadãos e candidatos a emprego",
       "Agências governamentais de força de trabalho",
@@ -13,12 +13,12 @@
       "Empregadores e clusters industriais",
       "Redes de serviços públicos (social, habitação, migração, mobilidade)"
     ],
-    "closing": "A plataforma funciona como um **motor de dados central** que potencia a tomada de decisões baseada em IA e a otimização da força de trabalho em instituições e regiões."
+    "closing": "A plataforma funciona como um motor de dados central que potencia a tomada de decisões baseada em IA e a otimização da força de trabalho em instituições e regiões."
   },
   "comparison": {
     "title": "Arquitetura de Dados Central",
-    "description": "A RestartUs estrutura os dados nacionais da força de trabalho em **cinco camadas interligadas**, garantindo precisão, rastreabilidade e valor político.",
-    "closing": "Esta arquitetura em camadas suporta a **soberania, transparência e auditabilidade dos dados** — necessárias para os sistemas nacionais.",
+    "description": "A RestartUs estrutura os dados nacionais da força de trabalho em cinco camadas interligadas, garantindo precisão, rastreabilidade e valor político.",
+    "closing": "Esta arquitetura em camadas suporta a soberania, transparência e auditabilidade dos dados — necessárias para os sistemas nacionais.",
     "headers": [
       "Camada de Dados",
       "Descrição",
@@ -54,7 +54,7 @@
   },
   "mainFeatures": {
     "title": "Dados Estratégicos Cruzados (USP)",
-    "description": "A maioria das plataformas armazena dados. **A RestartUs correlaciona e ativa-os.**\n\nO nosso sistema cruza continuamente:\n\n* Perfis ↔ educação verificada + credenciais\n* Procura do empregador ↔ projeções de crescimento do setor\n* Necessidades regionais ↔ capacidade de serviço\n* Lacunas de competências ↔ percursos de formação mapeados\n* Apoio social ↔ resultados de emprego\n\nIsto gera **inteligência laboral ao vivo**, não relatórios estáticos.\n\n**Exemplo:**\nSe a procura aumentar para técnicos de saúde numa região, a plataforma:\n1. Mapeia o talento local disponível\n2. Identifica competências em falta\n3. Encaminha os utilizadores para fornecedores de formação direcionada\n4. Prevê taxas de sucesso na colocação\n5. Alerta as agências públicas para as lacunas da força de trabalho\n\nIsto desloca a política laboral da governação **reativa** para a **preditiva**."
+    "description": "A maioria das plataformas armazena dados. A RestartUs correlaciona e ativa-os.\n\nO nosso sistema cruza continuamente:\n\n* Perfis ↔ educação verificada + credenciais\n* Procura do empregador ↔ projeções de crescimento do setor\n* Necessidades regionais ↔ capacidade de serviço\n* Lacunas de competências ↔ percursos de formação mapeados\n* Apoio social ↔ resultados de emprego\n\nIsto gera inteligência laboral ao vivo, não relatórios estáticos.\n\nExemplo:\nSe a procura aumentar para técnicos de saúde numa região, a plataforma:\n1. Mapeia o talento local disponível\n2. Identifica competências em falta\n3. Encaminha os utilizadores para fornecedores de formação direcionada\n4. Prevê taxas de sucesso na colocação\n5. Alerta as agências públicas para as lacunas da força de trabalho\n\nIsto desloca a política laboral da governação reativa para a preditiva."
   },
   "technicalCapabilities": {
     "title": "Capacidades Técnicas",
@@ -128,7 +128,7 @@
       "Resultado",
       "Resultado Mensurável"
     ],
-    "closing": "O DaaS não é uma ferramenta de reporte — **é um componente central do governo digital moderno e da infraestrutura empresarial.**",
+    "closing": "O DaaS não é uma ferramenta de reporte — é um componente central do governo digital moderno e da infraestrutura empresarial.",
     "rows": [
       [
         "Redução do desajuste de competências",
