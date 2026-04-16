@@ -28,7 +28,7 @@ export function UseCases() {
     const t = useTranslations('UseCases')
 
     return (
-        <section className="w-full py-8 md:py-8 bg-gradient-to-br from-blue-50 to-gray-50">
+        <section id="cases" className="w-full py-8 md:py-8 bg-gradient-to-br from-blue-50 to-gray-50">
             <div className="px-4 md:px-8 max-w-screen-2xl mx-auto w-full">
                 <div className="xl:mx-20">
                     <h2 className="text-[22px] md:text-3xl lg:text-[2.4rem] font-semibold leading-tight mb-12 text-primary-900">

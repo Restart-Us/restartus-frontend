@@ -15,10 +15,9 @@ export function LanguageSheet({ to }: LanguageSheetProps) {
 
   const languages = [
     { value: 'en', label: 'EN' },
-    { value: 'es', label: 'ES' },
     { value: 'zh', label: '简' },
+    { value: 'es', label: 'ES' },
     { value: 'pt', label: 'PT' },
-
   ]
 
   return (

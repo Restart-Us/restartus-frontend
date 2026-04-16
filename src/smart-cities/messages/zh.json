@@ -12,7 +12,11 @@
     "companies": "公司",
     "municipalities": "市政府",
     "preferenceLanguage": "请选择您偏爱的语言",
-    "menu": "菜单"
+    "menu": "菜单",
+    "navSolutions": "解决方案",
+    "navJobMod": "JobMod",
+    "navCases": "案例",
+    "navVision": "愿景"
   },
   "Hero": {
     "videoIsNotSupported": "您的浏览器不支持视频元素。",
@@ -149,24 +153,21 @@
     "learnMore": "了解更多"
   },
   "footer": {
-    "title1": "项目",
-    "title2": "社区",
-    "title3": "联系方式",
-    "title4": "想要立即改善您的职业未来吗？立即在门户网站上注册！",
-    "link1": "关于我们",
-    "link2": "经济商店",
-    "link3": "RTCash 白皮书",
-    "link4": "影响合作伙伴",
-    "link5": "奖项",
-    "link6": "基本收入",
-    "link7": "常见问题",
-    "link8": "导师",
-    "link9": "使用条款",
-    "link10": "隐私政策",
-    "link11": "Cookie 政策",
-    "link12": "联系",
-    "link13": "分享你的想法",
-    "copyright": "@2023–2024 RestartUs。保留所有权利。"
+    "titleSolutions": "解决方案",
+    "titleCases": "案例",
+    "titleCompany": "公司",
+    "titleContact": "联系",
+    "titleFollow": "关注",
+    "linkJobMod": "JobMod",
+    "linkAIaaS": "人工智能即服务",
+    "linkDaaS": "数据即服务",
+    "linkDashboards": "劳动力仪表板",
+    "linkHardware": "劳动力硬件",
+    "linkPortugal": "葡萄牙",
+    "linkAngola": "安哥拉",
+    "linkPlatformRewards": "平台奖励",
+    "linkOurVision": "我们的愿景",
+    "copyright": "版权所有 © 2019 - 2026 RestartUs。保留所有权利。"
   },
   "Components": {
     "Video": {

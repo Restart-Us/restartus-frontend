@@ -12,7 +12,11 @@
     "companies": "Empresas",
     "municipalities": "Municípios",
     "preferenceLanguage": "Selecione o idioma de sua preferência",
-    "menu": "Menu"
+    "menu": "Menu",
+    "navSolutions": "Soluções",
+    "navJobMod": "JobMod",
+    "navCases": "Casos",
+    "navVision": "Visão"
   },
   "Hero": {
     "videoIsNotSupported": "O seu navegador não suporta o elemento de vídeo.",
@@ -149,24 +153,21 @@
     "learnMore": "Saber Mais"
   },
   "footer": {
-    "title1": "Projeto",
-    "title2": "Comunidade",
-    "title3": "Contato",
-    "title4": "Quer começar já a melhorar o seu futuro profissional? Faça já o seu registo no Portal!",
-    "link1": "Sobre nós",
-    "link2": "Economy Shop",
-    "link3": "Whitepaper RTCash",
-    "link4": "Parcerias de Impacto",
-    "link5": "Prémios",
-    "link6": "Renda Básica",
-    "link7": "Perguntas Frequentes",
-    "link8": "Mentoria",
-    "link9": "Termos de Utilização",
-    "link10": "Política de Privacidade",
-    "link11": "Política de Cookies",
-    "link12": "Contato",
-    "link13": "Compartilhe suas ideias",
-    "copyright": "@2023–2024 RestartUs. Todos os direitos reservados."
+    "titleSolutions": "Soluções",
+    "titleCases": "Casos",
+    "titleCompany": "Empresa",
+    "titleContact": "Contacto",
+    "titleFollow": "Seguir",
+    "linkJobMod": "JobMod",
+    "linkAIaaS": "IA como Serviço",
+    "linkDaaS": "Dados como Serviço",
+    "linkDashboards": "Painéis de Força de Trabalho",
+    "linkHardware": "Hardware de Força de Trabalho",
+    "linkPortugal": "Portugal",
+    "linkAngola": "Angola",
+    "linkPlatformRewards": "Recompensas da Plataforma",
+    "linkOurVision": "Nossa Visão",
+    "copyright": "Copyright © 2019 - 2026 RestartUs. Todos os direitos reservados."
   },
   "Components": {
     "Video": {

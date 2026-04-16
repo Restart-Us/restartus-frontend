@@ -12,7 +12,11 @@
     "companies": "Companies",
     "municipalities": "Municipalities",
     "preferenceLanguage": "Select your preferred language",
-    "menu": "Menu"
+    "menu": "Menu",
+    "navSolutions": "Solutions",
+    "navJobMod": "JobMod",
+    "navCases": "Cases",
+    "navVision": "Vision"
   },
   "Hero": {
     "videoIsNotSupported": "Your browser does not support the video element.",
@@ -149,24 +153,21 @@
     "learnMore": "Learn More"
   },
   "footer": {
-    "title1": "Project",
-    "title2": "Community",
-    "title3": "Contact",
-    "title4": "Want to start improving your professional future now? Register on the Portal now!",
-    "link1": "About Us",
-    "link2": "Economy Shop",
-    "link3": "RTCash Whitepaper",
-    "link4": "Impact Partnerships",
-    "link5": "Awards",
-    "link6": "Basic Income",
-    "link7": "FAQ",
-    "link8": "Mentorship",
-    "link9": "Terms of Use",
-    "link10": "Privacy Policy",
-    "link11": "Cookie Policy",
-    "link12": "Contact",
-    "link13": "Share your ideas",
-    "copyright": "@2023–2024 RestartUs. All rights reserved."
+    "titleSolutions": "Solutions",
+    "titleCases": "Cases",
+    "titleCompany": "Company",
+    "titleContact": "Contact",
+    "titleFollow": "Follow",
+    "linkJobMod": "JobMod",
+    "linkAIaaS": "AI as a Service",
+    "linkDaaS": "Data as a Service",
+    "linkDashboards": "Workforce Dashboards",
+    "linkHardware": "Workforce Hardware",
+    "linkPortugal": "Portugal",
+    "linkAngola": "Angola",
+    "linkPlatformRewards": "Platform Rewards",
+    "linkOurVision": "Our Vision",
+    "copyright": "Copyright © 2019 - 2026 RestartUs. All Rights Reserved."
   },
   "Components": {
     "Video": {

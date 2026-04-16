@@ -63,7 +63,7 @@ export function Solutions() {
     }
 
     return (
-        <section className="w-full py-16 md:py-18 flex flex-col gap-4">
+        <section id="solutions" className="w-full py-16 md:py-18 flex flex-col gap-4">
             <div className="px-4 md:px-4 max-w-screen-2xl mx-auto w-full">
                 <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 xl:mx-20">
                     <h2 className="text-[22px] md:text-[2.2rem] font-semibold leading-tight max-w-4xl text-primary-900">

@@ -8,7 +8,7 @@ export function JobMod() {
     const t = useTranslations('JobMod')
 
     return (
-        <section className="w-full relative bg-white">
+        <section id="jobmod" className="w-full relative bg-white">
             {/* Top Gradient */}
             <div className="w-full h-16 bg-gradient-to-b from-gray-50 to-white" />
 

@@ -27,37 +27,34 @@ export function Layout({ children }: PropsWithChildren) {
   const [isContactOpen, setIsContactOpen] = useState(false)
 
   const scrollToElementById = (id: string) => {
-    const solutionElement = window.document.getElementById(id)
-    solutionElement?.scrollIntoView({ behavior: 'instant' })
+    const el = window.document.getElementById(id)
+    el?.scrollIntoView({ behavior: 'instant' })
+  }
+
+  const handleMobileNav = (id: string) => {
+    toggleMobileMenu()
+    const currentPath = window.location.pathname
+    // Middleware rewrites /en → /en/smartcities, so browser URL stays /en, /es, /zh
+    const isHomePage = /^\/(en|es|zh)\/?$/.test(currentPath)
+    if (isHomePage) {
+      setTimeout(() => scrollToElementById(id), 50)
+    } else {
+      setTimeout(() => { window.location.href = `/${locale}/smartcities#${id}` }, 50)
+    }
   }
 
   const language = useMemo(() => {
     if (locale === 'pt') return 'PT'
-
     if (locale === 'es') return 'ES'
-
-    if (locale === 'zh') return '官话'
-
+    if (locale === 'zh') return '简'
     return 'EN'
   }, [locale])
 
   const languages = [
-    {
-      value: 'en',
-      label: 'English'
-    },
-    {
-      value: 'pt',
-      label: 'Português'
-    },
-    {
-      value: 'es',
-      label: 'Español'
-    },
-    {
-      value: 'zh',
-      label: '官话'
-    }
+    { value: 'en', label: 'English' },
+    { value: 'zh', label: '官话' },
+    { value: 'es', label: 'Español' },
+    { value: 'pt', label: 'Português' },
   ]
 
   return (
@@ -83,88 +80,37 @@ export function Layout({ children }: PropsWithChildren) {
         <div className="flex flex-col p-2">
           <button
             className="text-[black] text-left font-bold px-4 py-4 text-3xl"
-            onClick={() => {
-              toggleMobileMenu()
-              scrollToElementById('product')
-            }}
+            onClick={() => handleMobileNav('solutions')}
           >
-            {t('product')}
+            {t('navSolutions')}
           </button>
 
           <button
             className="text-[black] text-left font-bold px-4 py-4 text-3xl"
-            onClick={() => {
-              toggleMobileMenu()
-              scrollToElementById('differentiates')
-            }}
+            onClick={() => handleMobileNav('jobmod')}
           >
-            {t('differentiates')}
+            {t('navJobMod')}
           </button>
 
           <button
             className="text-[black] text-left font-bold px-4 py-4 text-3xl"
-            onClick={() => {
-              toggleMobileMenu()
-              scrollToElementById('ourProducts')
-            }}
+            onClick={() => handleMobileNav('cases')}
           >
-            {t('ourProducts')}
+            {t('navCases')}
           </button>
+
+          <Link href="/vision" onClick={toggleMobileMenu}>
+            <button className="text-[black] text-left font-bold px-4 py-4 text-3xl">
+              {t('navVision')}
+            </button>
+          </Link>
 
           <button
             className="text-[black] text-left font-bold px-4 py-4 text-3xl"
-            onClick={() => {
-              toggleMobileMenu()
-              scrollToElementById('techSolution')
-            }}
+            onClick={() => handleMobileNav('contact')}
           >
-            {t('techSolution')}
+            {t('contact')}
           </button>
-
-          <Accordion type="single" collapsible>
-            <AccordionItem value="beneficiaries">
-              <AccordionTrigger className="text-[black] text-left font-bold px-4 py-4 text-3xl">
-                {t('beneficiaries')}
-              </AccordionTrigger>
-              <AccordionContent className="flex flex-col">
-                <button
-                  className="text-[black] text-left font-bold px-4 py-4 text-3xl"
-                  onClick={() => {
-                    toggleMobileMenu()
-                    scrollToElementById('workers')
-                  }}
-                >
-                  {t('workers')}
-                </button>
-
-                <button
-                  className="text-[black] text-left font-bold px-4 py-4 text-3xl"
-                  onClick={() => {
-                    toggleMobileMenu()
-                    scrollToElementById('companies')
-                  }}
-                >
-                  {t('companies')}
-                </button>
-
-                <button
-                  className="text-[black] text-left font-bold px-4 py-4 text-3xl"
-                  onClick={() => {
-                    toggleMobileMenu()
-                    scrollToElementById('municipalities')
-                  }}
-                >
-                  {t('municipalities')}
-                </button>
-              </AccordionContent>
-            </AccordionItem>
-
-            <Link href="/contact">
-              <button className="text-[black] text-left font-bold px-4 py-4 text-3xl">
-                {t('contact')}
-              </button>
-            </Link>
-          </Accordion>
         </div>
 
         <div className="mt-4 flex justify-between items-center px-4">
@@ -175,7 +121,6 @@ export function Layout({ children }: PropsWithChildren) {
                 className="items-center gap-2 flex hover:bg-[#66666680] rounded-none"
               >
                 <Globe size={20} color="#000" />
-
                 <p className="text-[black] text-sm">{language}</p>
               </Button>
             </SheetTrigger>
@@ -204,20 +149,6 @@ export function Layout({ children }: PropsWithChildren) {
               </div>
             </SheetContent>
           </Sheet>
-
-          {/* {locale === 'en' ? (
-            <Link href="/smartcities" locale="pt" className="flex items-center gap-2 p-4">
-              <Globe size={20} color="#000" />
-
-              <p className="text-[black] text-sm">PT</p>
-            </Link>
-          ) : (
-            <Link href="/smartcities" locale="en" className="flex items-center gap-2 p-4">
-              <Globe size={20} color="#000" />
-
-              <p className="text-[black] text-sm">EN</p>
-            </Link>
-          )} */}
         </div>
       </div>
 
