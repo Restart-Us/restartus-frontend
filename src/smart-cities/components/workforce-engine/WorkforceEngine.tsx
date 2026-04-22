@@ -20,7 +20,7 @@ export function WorkforceEngine() {
                         </p>
                         <div className="mt-2">
                             <Link href="/smartcities/solutions/jobmod-citizen-app">
-                                <Button className="bg-red-600 hover:bg-red-700 text-white px-6 py-3 rounded-none">
+                                <Button className="bg-red-600 hover:bg-red-700 text-white px-6 py-3 rounded-none font-semibold">
                                     {t('learnMore')}
                                 </Button>
                             </Link>
