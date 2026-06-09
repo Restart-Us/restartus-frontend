@@ -56,7 +56,48 @@ export async function generateMetadata(
     },
   }
 
-  return params?.locale === 'en' ? en : pt
+  const es = {
+    title: 'El Futuro del Trabajo, Accesible para Todos',
+    description:
+      'Democratizamos el acceso a través de una plataforma todo en uno con herramientas de IA, diseñada para adaptarse a las necesidades de cada trabajador en la economía global moderna.',
+    openGraph: {
+      title: 'El Futuro del Trabajo, Accesible para Todos',
+      description:
+        'Democratizamos el acceso a través de una plataforma todo en uno con herramientas de IA, diseñada para adaptarse a las necesidades de cada trabajador en la economía global moderna.',
+    },
+    twitter: {
+      title: 'El Futuro del Trabajo, Accesible para Todos',
+      description:
+        'Democratizamos el acceso a través de una plataforma todo en uno con herramientas de IA, diseñada para adaptarse a las necesidades de cada trabajador en la economía global moderna.',
+    },
+  }
+
+  const zh = {
+    title: '未来的工作，人人可及',
+    description:
+      '我们通过由人工智能工具支持的一体化平台，使每个人都能平等地获得机会，该平台旨在适应现代全球经济中每位劳动者的需求。',
+    openGraph: {
+      title: '未来的工作，人人可及',
+      description:
+        '我们通过由人工智能工具支持的一体化平台，使每个人都能平等地获得机会，该平台旨在适应现代全球经济中每位劳动者的需求。',
+    },
+    twitter: {
+      title: '未来的工作，人人可及',
+      description:
+        '我们通过由人工智能工具支持的一体化平台，使每个人都能平等地获得机会，该平台旨在适应现代全球经济中每位劳动者的需求。',
+    },
+  }
+
+  switch (params?.locale) {
+    case 'pt':
+      return pt
+    case 'es':
+      return es
+    case 'zh':
+      return zh
+    default:
+      return en
+  }
 }
 
 export default function Index({ params, searchParams }: Props) {
