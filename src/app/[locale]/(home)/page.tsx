@@ -13,7 +13,7 @@ import WelcomeToSeasonOne from '@/components/WelcomeToSeasonOne'
 import { Metadata, ResolvingMetadata } from 'next'
 
 type Props = {
-  params?: { locale: string }
+  params?: Promise<{ locale: string }> | { locale: string }
   searchParams?: { [key: string]: string | string[] | undefined }
 }
 
@@ -21,6 +21,9 @@ export async function generateMetadata(
   { params, searchParams }: Props,
   parent: ResolvingMetadata
 ): Promise<Metadata> {
+  const resolvedParams = params ? await params : undefined
+  const locale = resolvedParams?.locale
+
   const en = {
     title: "RestartUs – the all-in-one job seekers' solution, find jobs using AI, enhance your CV",
     description:
@@ -34,7 +37,7 @@ export async function generateMetadata(
       'Descubra as últimas ofertas de emprego em Portugal! Portal gratuito que utiliza IA e traz as melhores ferramentas para profissionais de todas as áreas.'
   }
 
-  return params?.locale === 'en' ? en : pt
+  return locale === 'en' ? en : pt
 }
 
 export default function Index({ params, searchParams }: Props) {

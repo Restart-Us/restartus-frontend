@@ -16,7 +16,7 @@ import { WorkforceEngine } from '@/smart-cities/components/workforce-engine'
 import { Metadata, ResolvingMetadata } from 'next'
 
 type Props = {
-  params?: { locale: string }
+  params?: Promise<{ locale: string }> | { locale: string }
   searchParams?: { [key: string]: string | string[] | undefined }
 }
 
@@ -24,6 +24,8 @@ export async function generateMetadata(
   { params, searchParams }: Props,
   parent: ResolvingMetadata
 ): Promise<Metadata> {
+  const resolvedParams = params ? await params : undefined
+  const locale = resolvedParams?.locale
   const en = {
     title: 'The Future of Work, Accessible to Everyone',
     description:
@@ -88,7 +90,7 @@ export async function generateMetadata(
     },
   }
 
-  switch (params?.locale) {
+  switch (locale) {
     case 'pt':
       return pt
     case 'es':

@@ -4,7 +4,7 @@ import { Footer } from '@/shared/components/footer'
 import { Metadata, ResolvingMetadata } from 'next'
 
 type Props = {
-  params?: { locale: string }
+  params?: Promise<{ locale: string }> | { locale: string }
   searchParams?: { [key: string]: string | string[] | undefined }
 }
 
@@ -12,6 +12,9 @@ export async function generateMetadata(
   { params, searchParams }: Props,
   parent: ResolvingMetadata
 ): Promise<Metadata> {
+  const resolvedParams = params ? await params : undefined
+  const locale = resolvedParams?.locale
+
   const en = {
     title: 'We Appreciate Your Interest',
     description:
@@ -35,7 +38,7 @@ export async function generateMetadata(
     description: '在 RestartUs，我们重视您对我们平台和我们提供的创新解决方案的兴趣。'
   }
 
-  switch (params?.locale) {
+  switch (locale) {
     case 'en':
       return en
     case 'es':

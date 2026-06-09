@@ -10,7 +10,7 @@ import { Metadata, ResolvingMetadata } from 'next'
 import { Restartus } from '@/about/components/restartus'
 
 type Props = {
-  params?: { locale: string }
+  params?: Promise<{ locale: string }> | { locale: string }
   searchParams?: { [key: string]: string | string[] | undefined }
 }
 
@@ -18,6 +18,9 @@ export async function generateMetadata(
   { params, searchParams }: Props,
   parent: ResolvingMetadata
 ): Promise<Metadata> {
+  const resolvedParams = params ? await params : undefined
+  const locale = resolvedParams?.locale
+
   const en = {
     title: 'The Future of Work Within Everyone’s Reach',
     description:
@@ -41,7 +44,7 @@ export async function generateMetadata(
     description: '我们通过一体化平台，满足全球新经济中每位劳动者的需求，民主化了获取途径。'
   }
 
-  switch (params?.locale) {
+  switch (locale) {
     case 'en':
       return en
     case 'es':
