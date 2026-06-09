@@ -44,7 +44,15 @@ export default function middleware(request: NextRequest) {
 
     const url = request.nextUrl.clone()
     url.pathname = `/${locale}/smartcities`
-    return NextResponse.rewrite(url)
+
+    const requestHeaders = new Headers(request.headers)
+    requestHeaders.set('x-locale', locale)
+
+    return NextResponse.rewrite(url, {
+      request: {
+        headers: requestHeaders
+      }
+    })
   }
 
   return intlMiddleware(request)
