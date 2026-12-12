@@ -1,11 +1,12 @@
 import createMiddleware from 'next-intl/middleware'
 import { NextRequest, NextResponse } from 'next/server'
 
-const intlMiddleware = createMiddleware({
+const intlRouting = {
   locales: ['en', 'pt', 'es', 'zh'],
-
   defaultLocale: 'en'
-})
+}
+const intlMiddleware = createMiddleware(intlRouting)
+const solutionIntlMiddleware = createMiddleware({ ...intlRouting, localeDetection: false })
 
 export default function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl
@@ -53,6 +54,11 @@ export default function middleware(request: NextRequest) {
         headers: requestHeaders
       }
     })
+  }
+
+  // Keep shared solution URLs stable even for crawlers without locale cookies.
+  if (/^\/(?:(?:en|pt|es|zh)\/)?smartcities\/solutions\/[^/]+\/?$/.test(pathname)) {
+    return solutionIntlMiddleware(request)
   }
 
   return intlMiddleware(request)
