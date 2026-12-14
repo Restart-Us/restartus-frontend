@@ -26,7 +26,7 @@ export function HeroContent({ videoRef, ...props }: HeroContentProps) {
             {t('title').split(' ').map((word, index, words) => {
               const mobileBreak = locale === 'en' && (word === 'modern' || word === 'with')
               const desktopBreak = locale === 'en' && word === 'markets'
-              const spacingClass = mobileBreak ? 'hidden lg:inline' : desktopBreak ? 'lg:hidden' : undefined
+              const spacingClass = mobileBreak ? 'hidden min-[1150px]:inline' : desktopBreak ? 'min-[1150px]:hidden' : undefined
 
               return (
                 <span key={index}>
@@ -42,8 +42,8 @@ export function HeroContent({ videoRef, ...props }: HeroContentProps) {
                       <span className={spacingClass}>{'\u00A0'}</span>
                     )}
                   </span>
-                  {mobileBreak && <br className="lg:hidden" />}
-                  {desktopBreak && <br className="hidden lg:inline" />}
+                  {mobileBreak && <br className="min-[1150px]:hidden" />}
+                  {desktopBreak && <br className="hidden min-[1150px]:inline" />}
                 </span>
               )
             })}
