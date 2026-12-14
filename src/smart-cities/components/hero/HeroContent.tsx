@@ -20,10 +20,13 @@ export function HeroContent({ videoRef, ...props }: HeroContentProps) {
     >
       <div className="w-full flex flex-col items-center gap-8 md:gap-12">
         <div className="flex flex-col gap-4 text-center w-full px-4">
-          <h1 className="text-white text-3xl sm:text-4xl md:text-5xl lg:text-[3.5rem] xl:text-[3.75rem] pointer-events-auto font-semibold !leading-[1.2]">
+          <h1
+            className={`text-white ${locale === 'en' ? 'whitespace-nowrap text-[clamp(1rem,7vw,1.875rem)]' : 'text-3xl'} sm:text-4xl md:text-5xl lg:text-[3.5rem] xl:text-[3.75rem] pointer-events-auto font-semibold !leading-[1.2]`}
+          >
             {t('title').split(' ').map((word, index, words) => {
-              // Add line break after 'markets' for English locale
-              const shouldBreak = locale === 'en' && word.toLowerCase() === 'markets'
+              const mobileBreak = locale === 'en' && (word === 'modern' || word === 'with')
+              const desktopBreak = locale === 'en' && word === 'markets'
+              const spacingClass = mobileBreak ? 'hidden lg:inline' : desktopBreak ? 'lg:hidden' : undefined
 
               return (
                 <span key={index}>
@@ -35,9 +38,12 @@ export function HeroContent({ videoRef, ...props }: HeroContentProps) {
                     }}
                   >
                     {word}
-                    {index < words.length - 1 && !shouldBreak && '\u00A0'}
+                    {index < words.length - 1 && (
+                      <span className={spacingClass}>{'\u00A0'}</span>
+                    )}
                   </span>
-                  {shouldBreak && <br />}
+                  {mobileBreak && <br className="lg:hidden" />}
+                  {desktopBreak && <br className="hidden lg:inline" />}
                 </span>
               )
             })}
