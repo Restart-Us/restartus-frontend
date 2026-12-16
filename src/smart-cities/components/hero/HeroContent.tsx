@@ -21,7 +21,7 @@ export function HeroContent({ videoRef, ...props }: HeroContentProps) {
       <div className="w-full flex flex-col items-center gap-8 md:gap-12">
         <div className="flex flex-col gap-4 text-center w-full px-4">
           <h1
-            className={`text-white ${locale === 'en' ? 'whitespace-nowrap text-[clamp(1rem,7vw,1.875rem)]' : 'text-3xl'} sm:text-4xl md:text-5xl lg:text-[3.5rem] xl:text-[3.75rem] pointer-events-auto font-semibold !leading-[1.2]`}
+            className={`text-white ${locale === 'en' ? 'whitespace-nowrap text-[clamp(1rem,7vw,1.875rem)] font-[550]' : 'text-3xl font-semibold'} sm:text-4xl md:text-5xl lg:text-[3.5rem] xl:text-[3.75rem] pointer-events-auto !leading-[1.2]`}
           >
             {t('title').split(' ').map((word, index, words) => {
               const mobileBreak = locale === 'en' && (word === 'modern' || word === 'with')

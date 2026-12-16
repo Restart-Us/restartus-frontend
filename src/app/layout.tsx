@@ -1,4 +1,4 @@
-import { plus_jakarta_sans, google_sans } from '@/app/fonts'
+import { plus_jakarta_sans, google_sans, heading_google_sans } from '@/app/fonts'
 import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
 import Script from 'next/script'
@@ -48,7 +48,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           }}
         />
       </head>
-      <body className={`${google_sans.variable} ${google_sans.className} ${plus_jakarta_sans.variable} antialiased`}>
+      <body className={`${google_sans.variable} ${google_sans.className} ${plus_jakarta_sans.variable} ${heading_google_sans.variable} antialiased`}>
         <noscript>
           <iframe
             src="https://www.googletagmanager.com/ns.html?id=GTM-KVD2WH7L"

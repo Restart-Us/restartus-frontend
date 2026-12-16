@@ -2,7 +2,7 @@
 const urlServeName = process.env.NODE_ENV === 'production' ? 'https://app.restartus.org' : '';
 
 const nextConfig = {
-  assetPrefix: urlServeName,
+  assetPrefix: process.env.RESTARTUS_PREVIEW_BUILD === '1' ? '' : urlServeName,
   async headers() {
     return [
       // CORS para APIs, assets (_next), imagens e vídeos
