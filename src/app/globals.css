@@ -22,6 +22,6 @@ body {
   font-family: 'Google Sans', Arial, sans-serif !important;
 }
 
-h1, h2, h3, h4, h5, h6, .font-heading {
-  font-family: 'Plus Jakarta Sans', var(--font-inter), sans-serif !important;
+h1, h2, h3, h4, h5, h6, [role="heading"], .font-heading {
+  font-family: var(--font-google-sans-heading), system-ui, sans-serif !important;
 }
